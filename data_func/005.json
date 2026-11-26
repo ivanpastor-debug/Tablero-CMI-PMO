@@ -1,7 +1,7 @@
 {
   "codigo": "005",
   "corte": "2026-11-24",
-  "generado": "2026-11-24 11:05",
+  "generado": "2026-11-26 15:11",
   "archivo": "HU_005_20261124.csv",
   "epics": [
     {
@@ -15,10 +15,10 @@
     {
       "i": "82",
       "t": "Evolutivos",
-      "n_f": 16,
-      "n": 64,
+      "n_f": 15,
+      "n": 63,
       "term": 37,
-      "pct": 0.7298
+      "pct": 0.7414
     },
     {
       "i": "578",
@@ -129,7 +129,7 @@
     {
       "i": "107",
       "t": "Dashboard de Facturación",
-      "e": "New",
+      "e": "Active",
       "ep": "82",
       "ept": "Evolutivos",
       "n": 8,
@@ -459,7 +459,7 @@
     {
       "i": "99",
       "t": "Nuevos campos reporte Tutelas",
-      "e": "New",
+      "e": "4. Cerrado",
       "ep": "82",
       "ept": "Evolutivos",
       "n": 1,
@@ -487,17 +487,6 @@
       "n": 1,
       "term": 0,
       "pct": 0.08,
-      "n_pct": 1
-    },
-    {
-      "i": "98",
-      "t": "Escalamiento Tutelas",
-      "e": "New",
-      "ep": "82",
-      "ept": "Evolutivos",
-      "n": 1,
-      "term": 0,
-      "pct": 0.0,
       "n_pct": 1
     },
     {
@@ -1961,8 +1950,8 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.0,
-      "f": "98",
-      "ep": "82",
+      "f": null,
+      "ep": null,
       "r": ""
     },
     {
@@ -3520,50 +3509,50 @@
   "kpi": {
     "n_hu": 253,
     "n_hu_activas": 251,
-    "hu_sin_feature": 1,
-    "n_feature": 63,
+    "hu_sin_feature": 2,
+    "n_feature": 62,
     "n_epic": 4,
-    "n_feature_con_hu": 63,
+    "n_feature_con_hu": 62,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
     "pct_global": 0.7984,
     "term_global": 167,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
-    "feature_100_sin_cerrar": 2,
-    "feature_estado_ajeno": 11,
+    "feature_100_sin_cerrar": 1,
+    "feature_estado_ajeno": 9,
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.8229,
-    "estrategico": 0.7778,
-    "n": 63,
+    "tactico": 0.8362,
+    "estrategico": 0.7903,
+    "n": 62,
     "d": 49,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 63,
+    "feat_total": 62,
     "feat_ent": 49,
-    "hu_total": 250,
+    "hu_total": 249,
     "buckets": {
       "100": 167,
       "75": 8,
       "50": 0,
       "20": 28,
-      "0": 47
+      "0": 46
     },
     "hu_buckets": {
       "100": 167,
       "75": 8,
       "50": 0,
       "20": 28,
-      "0": 47
+      "0": 46
     },
     "feat_buckets": {
       "100": 49,
       "75": 1,
       "50": 0,
       "20": 7,
-      "0": 6
+      "0": 5
     }
   }
 }
