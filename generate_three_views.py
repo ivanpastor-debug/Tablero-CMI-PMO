@@ -60,8 +60,11 @@ def build_views():
       <a href="master.html" class="live-pill master-link" style="text-decoration:none;font-weight:600;color:#7c3aed;border-color:color-mix(in srgb,#7c3aed 35%,transparent);gap:6px" title="Abrir panel Master PMO"><span style="font-size:12px">👑</span><span>Master PMO</span></a>"""
 
     # Limpiar cualquier enlace previo antes de reinsertar
-    cleaned_base = re.sub(r'<a href="consulta\.html"[^>]*>.*?</a>', '', base_html, flags=re.DOTALL)
-    cleaned_base = re.sub(r'<a href="master\.html"[^>]*>.*?</a>', '', cleaned_base, flags=re.DOTALL)
+    # (se retira también la sangría y el salto de línea de cada enlace para no acumular líneas vacías)
+    cleaned_base = re.sub(r'[ \t]*<a href="consulta\.html"[^>]*>.*?</a>[ \t]*\n?', '', base_html, flags=re.DOTALL)
+    cleaned_base = re.sub(r'[ \t]*<a href="master\.html"[^>]*>.*?</a>[ \t]*\n?', '', cleaned_base, flags=re.DOTALL)
+    # Limpieza de las líneas vacías acumuladas en corridas anteriores tras el botón de tema
+    cleaned_base = re.sub(r'(id="theme-btn".*?</button>\n)(?:[ \t]*\n)+', r'\1', cleaned_base, count=1, flags=re.DOTALL)
 
     # Insertar después del botón de tema
     pattern_theme_btn = r'(<button[^>]*id="theme-btn"[^>]*>.*?</button>)'

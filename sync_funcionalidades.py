@@ -7,26 +7,66 @@ import json
 import os
 import shutil
 import subprocess
+import tempfile
+import zipfile
 from pathlib import Path
+
+# Archivos del repo Tableros (carpeta web/) que alimentan el Tablero CMI
+SOURCE_ITEMS = ["web/data_func.json", "web/data_453_cpe.json", "web/data_rqc.json", "web/data_func"]
+
+
+def _git_cmd():
+    git_exe = os.path.join(str(Path.home()), "AppData", "Local", "Programs", "Git", "cmd", "git.exe")
+    return git_exe if os.path.exists(git_exe) else "git"
 
 
 def pull_latest_source(src_web):
-    """Realiza git pull en el repositorio origen Tableros para traer el último corte diario."""
+    """Obtiene el último corte diario publicado en Tableros (origin/main) SIN tocar el
+    árbol de trabajo ni las ramas locales de ese repositorio (puede tener commits propios
+    de otros frentes, p. ej. tableros de salud, que divergen de origin).
+
+    1. git fetch origin main (con unpackLimit alto: el fetch normal falla con
+       'invalid index-pack output' por el tamaño del repositorio).
+    2. git archive origin/main -> carpeta temporal con solo los JSON necesarios.
+
+    Devuelve (ruta_web_a_usar, carpeta_temporal_o_None). Si algo falla, usa src_web local.
+    """
     repo_root = os.path.dirname(src_web)
-    git_dir = os.path.join(repo_root, ".git")
-    if not os.path.exists(git_dir):
-        return
-    home = str(Path.home())
-    git_exe = os.path.join(home, "AppData", "Local", "Programs", "Git", "cmd", "git.exe")
-    git_cmd = git_exe if os.path.exists(git_exe) else "git"
+    if not os.path.exists(os.path.join(repo_root, ".git")):
+        return src_web, None
+    git = _git_cmd()
+    env = os.environ.copy()
+    env["GIT_TERMINAL_PROMPT"] = "0"
+    env["GCM_INTERACTIVE"] = "never"
+    print(f"Descargando último corte de Tableros (origin/main) en {repo_root}...")
     try:
-        print(f"Actualizando repositorio fuente ({repo_root}) desde GitHub...")
-        env = os.environ.copy()
-        env["GIT_TERMINAL_PROMPT"] = "0"
-        env["GCM_INTERACTIVE"] = "never"
-        subprocess.run([git_cmd, "-C", repo_root, "pull", "--ff-only", "origin", "main"], env=env, timeout=15, check=False)
+        res = subprocess.run(
+            [git, "-C", repo_root, "-c", "fetch.unpackLimit=1000000", "-c", "transfer.unpackLimit=1000000",
+             "fetch", "origin", "main"],
+            env=env, timeout=300, check=False,
+        )
+        if res.returncode != 0:
+            print("Aviso: git fetch falló; se usará la última copia conocida de origin/main.")
     except Exception as e:
-        print(f"Aviso git pull en Tableros: {e}")
+        print(f"Aviso git fetch en Tableros: {e}")
+
+    tmp = tempfile.mkdtemp(prefix="cmi_src_")
+    zip_path = os.path.join(tmp, "src.zip")
+    try:
+        subprocess.run(
+            [git, "-C", repo_root, "archive", "--format=zip", "-o", zip_path, "origin/main", *SOURCE_ITEMS],
+            env=env, timeout=120, check=True,
+        )
+        with zipfile.ZipFile(zip_path) as z:
+            z.extractall(tmp)
+        info = subprocess.run([git, "-C", repo_root, "log", "-1", "--format=%h %ci", "origin/main"],
+                              capture_output=True, text=True, env=env, check=False).stdout.strip()
+        print(f"Fuente: origin/main {info}")
+        return os.path.join(tmp, "web"), tmp
+    except Exception as e:
+        print(f"Aviso: no se pudo extraer origin/main ({e}); se usa la carpeta web local.")
+        shutil.rmtree(tmp, ignore_errors=True)
+        return src_web, None
 
 
 def build_consolidated_419(target_dir):
@@ -240,7 +280,7 @@ def main():
         print("ERROR: No se encontró la carpeta web del repositorio Tableros.")
         return
 
-    pull_latest_source(src_web)
+    src_web, tmp_dir = pull_latest_source(src_web)
 
     dest_dirs = [
         os.path.join(home, "Indicadores estra y tac"),
@@ -272,12 +312,15 @@ def main():
                 print(f"  -> {folder}/ ({len(os.listdir(target))} archivos)")
         build_consolidated_419(d)
         filter_348(d)
-        filter_421(d)
-        # Asegurar que data_func/453.json exista en la carpeta correspondiente replicando data_453_cpe.json
-        cpe_src = os.path.join(d, "data_453_cpe.json")
-        f453_dest = os.path.join(d, "data_func", "453.json")
-        if os.path.exists(cpe_src):
+        filter_421(d)
+        # Asegurar que data_func/453.json exista en la carpeta correspondiente replicando data_453_cpe.json
+        cpe_src = os.path.join(d, "data_453_cpe.json")
+        f453_dest = os.path.join(d, "data_func", "453.json")
+        if os.path.exists(cpe_src):
             shutil.copy2(cpe_src, f453_dest)
+
+    if tmp_dir:
+        shutil.rmtree(tmp_dir, ignore_errors=True)
 
     print("Sincronización completada con éxito.")
     try:
@@ -286,6 +329,13 @@ def main():
         enrich_func_cmi.main()
     except Exception as e:
         print(f"Aviso: No se pudo ejecutar el enriquecimiento CMI: {e}")
+
+    # Regenerar textos estáticos del HTML (callouts, op base, fechas de corte) desde los JSON
+    try:
+        import actualizar_callouts
+        actualizar_callouts.main()
+    except Exception as e:
+        print(f"Aviso: No se pudieron regenerar los callouts del tablero: {e}")
 
 
 if __name__ == "__main__":

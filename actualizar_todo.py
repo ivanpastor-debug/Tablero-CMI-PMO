@@ -62,7 +62,8 @@ def run_cmi_update(dry_run: bool = False) -> bool:
     if dry_run:
         cmd.append("--dry-run")
 
-    res = subprocess.run(cmd, cwd=str(DOCS_CMI))
+    env = dict(os.environ, CMI_ORQUESTADO="1")
+    res = subprocess.run(cmd, cwd=str(DOCS_CMI), env=env)
     return res.returncode == 0
 
 
@@ -106,7 +107,7 @@ def sync_mirrors(dry_run: bool = False) -> bool:
 
     # Sincronizar también scripts de sincronización/enriquecimiento al repositorio GitHub Pages
     # Sincronizar scripts de automatización al repositorio GitHub Pages
-    for sc in ("sync_funcionalidades.py", "enrich_func_cmi.py", "generate_three_views.py", "actualizar_todo.py", "ACTUALIZAR_TODO.bat", "verify_cmi_architecture.py", "GEMINI.md", "REGLAS_DE_NEGOCIO_CMI.md", "DIRECTORIO_CLAVES_PMO.md"):
+    for sc in ("sync_funcionalidades.py", "enrich_func_cmi.py", "actualizar_callouts.py", "generate_three_views.py", "actualizar_todo.py", "ACTUALIZAR_TODO.bat", "verify_cmi_architecture.py", "GEMINI.md", "REGLAS_DE_NEGOCIO_CMI.md", "DIRECTORIO_CLAVES_PMO.md"):
         s_file = DOCS_CMI / sc
         d_file = ROOT_REPO / sc
         if s_file.is_file() and ROOT_REPO.is_dir():
@@ -137,12 +138,28 @@ def run_architecture_audit() -> bool:
     return res.returncode == 0
 
 
+def build_commit_message() -> str:
+    """Mensaje de commit con la fecha de corte operativo y los indicadores vigentes."""
+    try:
+        import json
+        P = json.loads((DOCS_CMI / "data_func.json").read_text(encoding="utf-8"))["proyectos"]
+        corte = max((pr.get("corte") or "") for pr in P.values())[:10]
+        lines = [f"feat(cmi): actualizar indicadores operativos a corte {corte}", ""]
+        for k in sorted(P):
+            c = P[k].get("cmi") or {}
+            if c.get("n"):
+                lines.append(f"- {k}: tactico {c['tactico']*100:.2f}% | estrategico {c['estrategico']*100:.2f}% ({c['d']}/{c['n']})")
+        return "\n".join(lines)
+    except Exception:
+        return "feat(cmi): actualizacion operativa del tablero CMI PMO"
+
+
 def git_publish() -> bool:
     print_banner("4. Publicación en Producción (GitHub Pages)")
     try:
         subprocess.run(["git", "add", "."], cwd=str(ROOT_REPO), check=True)
         commit_res = subprocess.run(
-            ["git", "commit", "-m", "Blindaje de arquitectura CMI, auditoria integral y limpieza de repositorio"],
+            ["git", "commit", "-m", build_commit_message()],
             cwd=str(ROOT_REPO)
         )
         if commit_res.returncode == 0:

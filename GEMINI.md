@@ -1722,3 +1722,26 @@ enderCrono421Collapsible):**
     - Repositorio con árbol de trabajo 100% limpio (`working tree clean`).
   - **`REGLAS_DE_NEGOCIO_CMI.md`:**
     - Matriz maestra actualizada al corte vigente con la totalidad de los 13 proyectos y sus casuísticas particulares.
+
+
+---
+
+## 72. Registro de Corte Operativo 30-Nov-2026 y Nuevo Universo de 421 (01-dic-2026)
+
+* Snapshots de Azure DevOps al 30-nov extraídos de `Tableros` `origin/main` (`git archive`; el fetch requiere `-c fetch.unpackLimit=1000000`) y sincronizados con `sync_funcionalidades.py` + `enrich_func_cmi.py`.
+* **421 Balú:** el universo de producto pasa a **91 funcionalidades** (62 AyN + 29 RyC), aceptado por el usuario. Táctico 68,80%, estratégico 21,98% (20/91), RQC 44,29%.
+* **384:** 538 funcionalidades (106 en prod.). **348:** callout alineado con Azure (12/20 · 60%).
+* `keyMap` de `applyLiveFuncCmi` ampliado con 407, 414 y 019 (antes mostraban valores estáticos).
+* Nuevo script reutilizable `scratch/update_callouts_from_json.py`: regenera `PROJ_CALLOUT_META`, el `op` base, `PROJ_DATES_META` y la cabecera desde los JSON.
+* Auditoría sin errores; 3 visuales sincronizadas; publicado en GitHub Pages (`commit 3ab38a5`).
+
+
+---
+
+## 73. Registro de Automatización del Corte Diario en un Solo Comando (01-dic-2026)
+
+* `sync_funcionalidades.py`: descarga robusta (`git fetch -c fetch.unpackLimit=1000000` + `git archive origin/main`) sin tocar el repo de Tableros; luego ejecuta `actualizar_callouts.py`.
+* `actualizar_callouts.py` (nuevo): regenera callouts, op base, fechas y cabecera desde los JSON.
+* `actualizar_todo.py`: mensaje de commit dinámico con el corte; sin descarga duplicada desde `ACTUALIZAR.py` (`CMI_ORQUESTADO=1`).
+* `generate_three_views.py`: idempotente, sin acumular líneas vacías en la cabecera.
+* Uso diario: `ACTUALIZAR_TODO.bat` y responder `s` para publicar.

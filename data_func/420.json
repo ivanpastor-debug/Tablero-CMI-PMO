@@ -1,8 +1,8 @@
 {
   "codigo": "420",
-  "corte": "2026-11-30",
-  "generado": "2026-11-30 19:41",
-  "archivo": "HU_420_20261130.csv",
+  "corte": "2026-12-01",
+  "generado": "2026-12-01 09:25",
+  "archivo": "HU_420_20261201.csv",
   "epics": [
     {
       "i": "357078",
@@ -10,7 +10,7 @@
       "n_f": 14,
       "n": 188,
       "term": 152,
-      "pct": 0.925
+      "pct": 0.9234
     },
     {
       "i": "357729",
@@ -24,9 +24,9 @@
       "i": "356469",
       "t": "Transversales",
       "n_f": 5,
-      "n": 73,
+      "n": 74,
       "term": 71,
-      "pct": 0.9822
+      "pct": 0.9716
     },
     {
       "i": "357079",
@@ -132,7 +132,7 @@
       "ept": "Cuentas médicas",
       "n": 39,
       "term": 31,
-      "pct": 0.9205,
+      "pct": 0.9128,
       "n_pct": 39
     },
     {
@@ -152,10 +152,10 @@
       "e": "2. En Curso",
       "ep": "356469",
       "ept": "Transversales",
-      "n": 27,
+      "n": 28,
       "term": 26,
-      "pct": 0.9704,
-      "n_pct": 27
+      "pct": 0.9429,
+      "n_pct": 28
     },
     {
       "i": "356481",
@@ -2846,13 +2846,13 @@
     {
       "i": "359290",
       "t": "HU0008_Positiva_Notas_Modal_V1",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.2,
       "f": "377082",
       "ep": "357078",
-      "r": "Francisco Jose Hernandez Cordero"
+      "r": "Alba Lucero Tangarife Camargo"
     },
     {
       "i": "359382",
@@ -7637,7 +7637,7 @@
       "v": 0.5,
       "f": "377082",
       "ep": "357078",
-      "r": "Francisco Jose Hernandez Cordero"
+      "r": "Juan Pablo Prada Ortiz"
     },
     {
       "i": "572378",
@@ -7648,19 +7648,30 @@
       "v": 0.5,
       "f": "377082",
       "ep": "357078",
-      "r": "Francisco Jose Hernandez Cordero"
+      "r": "Juan Pablo Prada Ortiz"
+    },
+    {
+      "i": "583513",
+      "t": "420_Seguimiento_Administrativo_Equipo_de_QA_Sprint_80",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "356476",
+      "ep": "356469",
+      "r": "Tilson Fernandez"
     }
   ],
   "kpi": {
-    "n_hu": 629,
-    "n_hu_activas": 613,
+    "n_hu": 630,
+    "n_hu_activas": 614,
     "hu_sin_feature": 0,
     "n_feature": 57,
     "n_epic": 12,
     "n_feature_con_hu": 57,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
-    "pct_global": 0.9546,
+    "pct_global": 0.9529,
     "term_global": 546,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -7669,7 +7680,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.9018,
+    "tactico": 0.9011,
     "estrategico": 0.6667,
     "n": 57,
     "d": 38,
@@ -7677,20 +7688,20 @@
     "isEpics": false,
     "feat_total": 57,
     "feat_ent": 38,
-    "hu_total": 613,
+    "hu_total": 614,
     "buckets": {
       "100": 546,
       "75": 0,
       "50": 40,
-      "20": 6,
-      "0": 21
+      "20": 5,
+      "0": 23
     },
     "hu_buckets": {
       "100": 546,
       "75": 0,
       "50": 40,
-      "20": 6,
-      "0": 21
+      "20": 5,
+      "0": 23
     },
     "feat_buckets": {
       "100": 38,
