@@ -21,7 +21,10 @@ def pull_latest_source(src_web):
     git_cmd = git_exe if os.path.exists(git_exe) else "git"
     try:
         print(f"Actualizando repositorio fuente ({repo_root}) desde GitHub...")
-        subprocess.run([git_cmd, "-C", repo_root, "pull", "--ff-only", "origin", "main"], check=False)
+        env = os.environ.copy()
+        env["GIT_TERMINAL_PROMPT"] = "0"
+        env["GCM_INTERACTIVE"] = "never"
+        subprocess.run([git_cmd, "-C", repo_root, "pull", "--ff-only", "origin", "main"], env=env, timeout=15, check=False)
     except Exception as e:
         print(f"Aviso git pull en Tableros: {e}")
 

@@ -1,24 +1,24 @@
 {
   "codigo": "355",
-  "corte": "2026-11-26",
-  "generado": "2026-11-26 15:10",
-  "archivo": "HU_355_20261126.csv",
+  "corte": "2026-11-30",
+  "generado": "2026-11-30 19:41",
+  "archivo": "HU_355_20261130.csv",
   "epics": [
     {
       "i": "392936",
       "t": "416_Vida_Grupo y evolutivos",
-      "n_f": 12,
-      "n": 476,
+      "n_f": 7,
+      "n": 477,
       "term": 193,
-      "pct": 0.7032
+      "pct": 0.7061
     },
     {
       "i": "297933",
       "t": "416 Migración a Microservicios",
       "n_f": 6,
-      "n": 130,
-      "term": 122,
-      "pct": 0.9748
+      "n": 129,
+      "term": 121,
+      "pct": 0.9746
     },
     {
       "i": "397818",
@@ -26,7 +26,7 @@
       "n_f": 4,
       "n": 122,
       "term": 25,
-      "pct": 0.6391
+      "pct": 0.6386
     },
     {
       "i": "559751",
@@ -42,7 +42,7 @@
       "n_f": 4,
       "n": 84,
       "term": 0,
-      "pct": 0.1399
+      "pct": 0.1439
     },
     {
       "i": "385866",
@@ -64,9 +64,9 @@
       "i": "225903",
       "t": "06. Exequias EX",
       "n_f": 4,
-      "n": 56,
+      "n": 57,
       "term": 3,
-      "pct": 0.6106
+      "pct": 0.6008
     },
     {
       "i": "387250",
@@ -77,20 +77,20 @@
       "pct": 0.8169
     },
     {
-      "i": "117002",
-      "t": "01. Ramos- 2024",
-      "n_f": 6,
-      "n": 21,
-      "term": 4,
-      "pct": 0.5271
-    },
-    {
       "i": "225899",
       "t": "03. Póliza Salud PS",
       "n_f": 7,
       "n": 20,
       "term": 1,
       "pct": 0.6485
+    },
+    {
+      "i": "117002",
+      "t": "01. Ramos- 2024",
+      "n_f": 6,
+      "n": 19,
+      "term": 4,
+      "pct": 0.5542
     },
     {
       "i": "43765",
@@ -143,8 +143,8 @@
     {
       "i": "225898",
       "t": "02. Vida Individual VI",
-      "n_f": 2,
-      "n": 2,
+      "n_f": 1,
+      "n": 1,
       "term": 0,
       "pct": 0.2
     },
@@ -159,26 +159,37 @@
   ],
   "features": [
     {
-      "i": "394516",
-      "t": "416_VG_Siniestros",
-      "e": "X. Removido",
+      "i": "393412",
+      "t": "416_EV_VG_Siniestros",
+      "e": "2. En Curso",
       "ep": "392936",
       "ept": "416_Vida_Grupo y evolutivos",
-      "n": 150,
-      "term": 73,
-      "pct": 0.6936,
-      "n_pct": 149
+      "n": 197,
+      "term": 77,
+      "pct": 0.6473,
+      "n_pct": 196
     },
     {
-      "i": "394271",
-      "t": "416_VG_Emisión",
-      "e": "X. Removido",
+      "i": "392950",
+      "t": "416_EV_VG_REC_ Recaudo",
+      "e": "2. En Curso",
       "ep": "392936",
       "ept": "416_Vida_Grupo y evolutivos",
-      "n": 73,
-      "term": 35,
-      "pct": 0.8951,
-      "n_pct": 71
+      "n": 90,
+      "term": 41,
+      "pct": 0.6346,
+      "n_pct": 89
+    },
+    {
+      "i": "393363",
+      "t": "416_EV_VG_Emisión",
+      "e": "2. En Curso",
+      "ep": "392936",
+      "ept": "416_Vida_Grupo y evolutivos",
+      "n": 86,
+      "term": 38,
+      "pct": 0.8708,
+      "n_pct": 84
     },
     {
       "i": "297953",
@@ -199,41 +210,19 @@
       "ept": "416_Transversales",
       "n": 53,
       "term": 14,
-      "pct": 0.6949,
-      "n_pct": 53
+      "pct": 0.6948,
+      "n_pct": 52
     },
     {
-      "i": "393412",
-      "t": "416_EV_VG_Siniestros",
+      "i": "394146",
+      "t": "416_EV_VG_Novedades",
       "e": "2. En Curso",
-      "ep": "392936",
-      "ept": "416_Vida_Grupo y evolutivos",
-      "n": 47,
-      "term": 4,
-      "pct": 0.4836,
-      "n_pct": 47
-    },
-    {
-      "i": "396102",
-      "t": "416_VG_Recaudo",
-      "e": "X. Removido",
       "ep": "392936",
       "ept": "416_Vida_Grupo y evolutivos",
       "n": 46,
-      "term": 21,
-      "pct": 0.5958,
-      "n_pct": 45
-    },
-    {
-      "i": "392950",
-      "t": "416_EV_VG_REC_ Recaudo",
-      "e": "2. En Curso",
-      "ep": "392936",
-      "ept": "416_Vida_Grupo y evolutivos",
-      "n": 44,
-      "term": 20,
-      "pct": 0.6714,
-      "n_pct": 44
+      "term": 14,
+      "pct": 0.6698,
+      "n_pct": 42
     },
     {
       "i": "394216",
@@ -243,7 +232,7 @@
       "ept": "416_Vida_Grupo y evolutivos",
       "n": 42,
       "term": 19,
-      "pct": 0.8905,
+      "pct": 0.8881,
       "n_pct": 42
     },
     {
@@ -254,7 +243,7 @@
       "ept": "05. Colectivos Vigilantes",
       "n": 41,
       "term": 0,
-      "pct": 0.1956,
+      "pct": 0.2039,
       "n_pct": 41
     },
     {
@@ -269,17 +258,6 @@
       "n_pct": 40
     },
     {
-      "i": "394418",
-      "t": "416_VG_Novedades",
-      "e": "X. Removido",
-      "ep": "392936",
-      "ept": "416_Vida_Grupo y evolutivos",
-      "n": 32,
-      "term": 12,
-      "pct": 0.7357,
-      "n_pct": 28
-    },
-    {
       "i": "226113",
       "t": "416_EXE_EMI_Emisión",
       "e": "2. En Curso",
@@ -287,8 +265,8 @@
       "ept": "06. Exequias EX",
       "n": 31,
       "term": 0,
-      "pct": 0.6389,
-      "n_pct": 28
+      "pct": 0.6341,
+      "n_pct": 29
     },
     {
       "i": "297942",
@@ -347,7 +325,7 @@
     },
     {
       "i": "225928",
-      "t": "12. 416_SIN_Siniestros",
+      "t": "12. 416_VG_SIN_Siniestros",
       "e": "1. En Planeacion",
       "ep": "225897",
       "ept": "01. Vida Grupo VG",
@@ -358,7 +336,7 @@
     },
     {
       "i": "225923",
-      "t": "10. 416_REC_Recaudo",
+      "t": "10. 416_VG_REC_Recaudo",
       "e": "1. En Planeacion",
       "ep": "225897",
       "ept": "01. Vida Grupo VG",
@@ -467,28 +445,6 @@
       "n_pct": 14
     },
     {
-      "i": "394146",
-      "t": "416_EV_VG_Novedades",
-      "e": "2. En Curso",
-      "ep": "392936",
-      "ept": "416_Vida_Grupo y evolutivos",
-      "n": 13,
-      "term": 2,
-      "pct": 0.5062,
-      "n_pct": 13
-    },
-    {
-      "i": "393363",
-      "t": "416_EV_VG_Emisión",
-      "e": "2. En Curso",
-      "ep": "392936",
-      "ept": "416_Vida_Grupo y evolutivos",
-      "n": 13,
-      "term": 3,
-      "pct": 0.7167,
-      "n_pct": 12
-    },
-    {
       "i": "226029",
       "t": "12. 416_SIN_Siniestros",
       "e": "1. En Planeacion",
@@ -544,47 +500,36 @@
       "n_pct": 10
     },
     {
-      "i": "127260",
-      "t": "13. 387_N&M_Novedades - MMTO",
-      "e": "4. Cerrado",
-      "ep": "117002",
-      "ept": "01. Ramos- 2024",
-      "n": 8,
-      "term": 0,
-      "pct": 0.3613,
-      "n_pct": 8
-    },
-    {
       "i": "226220",
       "t": "416_EXE_SIN_Siniestros",
       "e": "2. En Curso",
       "ep": "225903",
       "ept": "06. Exequias EX",
-      "n": 8,
+      "n": 9,
       "term": 3,
-      "pct": 0.48,
-      "n_pct": 8
+      "pct": 0.4489,
+      "n_pct": 9
     },
     {
-      "i": "394394",
-      "t": "416_VG_Comisión",
-      "e": "X. Removido",
+      "i": "394208",
+      "t": "416_EV_VG_Comisiones",
+      "e": "2. En Curso",
       "ep": "392936",
       "ept": "416_Vida_Grupo y evolutivos",
-      "n": 8,
+      "n": 9,
       "term": 4,
-      "pct": 0.5925,
-      "n_pct": 8
+      "pct": 0.6211,
+      "n_pct": 9
     },
     {
-      "i": "297952",
-      "t": "13. 416_N&M_Novedades - MTTO",
-      "e": "1. En Planeacion",
-      "ep": "297933",
-      "ept": "416 Migración a Microservicios",
+      "i": "127260",
+      "t": "13. 387_N&M_Novedades - MMTO",
+      "e": "4. Cerrado",
+      "ep": "117002",
+      "ept": "01. Ramos- 2024",
       "n": 7,
-      "term": 4,
-      "pct": 0.9143,
+      "term": 0,
+      "pct": 0.3414,
       "n_pct": 7
     },
     {
@@ -607,6 +552,17 @@
       "n": 6,
       "term": 0,
       "pct": 0.75,
+      "n_pct": 6
+    },
+    {
+      "i": "297952",
+      "t": "13. 416_N&M_Novedades - MTTO",
+      "e": "1. En Planeacion",
+      "ep": "297933",
+      "ept": "416 Migración a Microservicios",
+      "n": 6,
+      "term": 3,
+      "pct": 0.9,
       "n_pct": 6
     },
     {
@@ -827,17 +783,6 @@
       "n": 2,
       "term": 1,
       "pct": 0.9,
-      "n_pct": 2
-    },
-    {
-      "i": "127072",
-      "t": "12. 387_SIN_Siniestros",
-      "e": "1. En Planeacion",
-      "ep": "117002",
-      "ept": "01. Ramos- 2024",
-      "n": 2,
-      "term": 0,
-      "pct": 0.12,
       "n_pct": 2
     },
     {
@@ -1105,17 +1050,6 @@
       "n_pct": 1
     },
     {
-      "i": "225973",
-      "t": "20. 416_CIE_Cierre",
-      "e": "1. En Planeacion",
-      "ep": "225898",
-      "ept": "02. Vida Individual VI",
-      "n": 1,
-      "term": 0,
-      "pct": 0.2,
-      "n_pct": 1
-    },
-    {
       "i": "303851",
       "t": "416_REA_Reaseguros",
       "e": "1. En Planeacion",
@@ -1124,17 +1058,6 @@
       "n": 1,
       "term": 0,
       "pct": 0.8,
-      "n_pct": 1
-    },
-    {
-      "i": "394208",
-      "t": "416_EV_VG_Comisiones",
-      "e": "2. En Curso",
-      "ep": "392936",
-      "ept": "416_Vida_Grupo y evolutivos",
-      "n": 1,
-      "term": 0,
-      "pct": 0.85,
       "n_pct": 1
     },
     {
@@ -1193,11 +1116,44 @@
       "n_pct": 1
     },
     {
+      "i": "127072",
+      "t": "12. 387_SIN_Siniestros",
+      "e": "1. En Planeacion",
+      "ep": "117002",
+      "ept": "01. Ramos- 2024",
+      "n": 1,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 1
+    },
+    {
       "i": "127258",
       "t": "7. 387_REA_Reaseguros",
       "e": "1. En Planeacion",
       "ep": "117002",
       "ept": "01. Ramos- 2024",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "n_pct": 0
+    },
+    {
+      "i": "225973",
+      "t": "20. 416_CIE_Cierre",
+      "e": "1. En Planeacion",
+      "ep": "225898",
+      "ept": "02. Vida Individual VI",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "n_pct": 0
+    },
+    {
+      "i": "225968",
+      "t": "13. 416_VI_Novedades",
+      "e": "1. En Planeacion",
+      "ep": "225898",
+      "ept": "02. Vida Individual VI",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -1248,17 +1204,6 @@
       "f": "41970",
       "ep": "43765",
       "r": ""
-    },
-    {
-      "i": "79899",
-      "t": "355_N&M_HU0309_Cambio de tomador",
-      "e": "Removido",
-      "p": "EXCLUIR",
-      "a": 0,
-      "v": null,
-      "f": "127260",
-      "ep": "117002",
-      "r": "Lesly Geraldine Perilla Franco"
     },
     {
       "i": "122387",
@@ -1581,13 +1526,13 @@
     },
     {
       "i": "227244",
-      "t": "416_SIN_HU682_Migración de los últimos 5 años Exequias",
+      "t": "416_EXE_SIN_HU682_Migración de los últimos 5 años Exequias",
       "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "127072",
-      "ep": "117002",
+      "f": "226220",
+      "ep": "225903",
       "r": "Diego Fernando Gil Gomez"
     },
     {
@@ -1603,7 +1548,7 @@
     },
     {
       "i": "227509",
-      "t": "416_N&M_NOV_HU675_Modificacion de periodo de facturación",
+      "t": "416_EV_NOV_HU675_Modificacion de periodo de facturación",
       "e": "6. Desarrollo",
       "p": "DESARROLLO",
       "a": 1,
@@ -1863,7 +1808,7 @@
       "v": 0.3,
       "f": "226113",
       "ep": "225903",
-      "r": "Johan Andres Malagon Maldonado"
+      "r": "Juan Sifontez"
     },
     {
       "i": "255340",
@@ -1878,7 +1823,7 @@
     },
     {
       "i": "255385",
-      "t": "416_SIN_HU618_Mejoras radicación",
+      "t": "416_VG_SIN_HU618_Mejoras radicación",
       "e": "10. En producción",
       "p": "EN PRODUCCIÓN",
       "a": 1,
@@ -2033,10 +1978,10 @@
     {
       "i": "270218",
       "t": "416_VI_N&M_HU0294_Cambio de Sucursal",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.5,
+      "e": "Removido",
+      "p": "EXCLUIR",
+      "a": 0,
+      "v": null,
       "f": "127260",
       "ep": "117002",
       "r": "Omar Fernando Cantor Largo"
@@ -2506,24 +2451,24 @@
     {
       "i": "288714",
       "t": "416_EXE_N&M_HU079_Rehabilitar Póliza Exequias",
-      "e": "8. Esperando Despliegue QA-UAT",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.8,
-      "f": "226221",
-      "ep": "225903",
-      "r": "Cristian Camilo Hurtado Quevedo"
-    },
-    {
-      "i": "288727",
-      "t": "416_EXE_N&M_HU295 cambio de intermediario  Exequias",
       "e": "7. Backlog QA",
       "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "226221",
       "ep": "225903",
-      "r": "Miriam Guerrero Infante"
+      "r": "Ivan Camilo Pulido Ibarra"
+    },
+    {
+      "i": "288727",
+      "t": "416_EXE_N&M_HU295 cambio de intermediario  Exequias",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.45,
+      "f": "226221",
+      "ep": "225903",
+      "r": "Johan Andres Malagon Maldonado"
     },
     {
       "i": "289072",
@@ -3144,13 +3089,13 @@
     {
       "i": "295742",
       "t": "416_EXE_N&M_HU294 Cambio de Sucursal",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "226221",
       "ep": "225903",
-      "r": "Miriam Guerrero Infante"
+      "r": "Johan Andres Malagon Maldonado"
     },
     {
       "i": "296001",
@@ -3518,10 +3463,10 @@
     {
       "i": "298328",
       "t": "416_MIG_N&M_VI_HU0082_Cargue de documentos",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
+      "e": "Removido",
+      "p": "EXCLUIR",
+      "a": 0,
+      "v": null,
       "f": "297952",
       "ep": "297933",
       "r": "Martin Felipe Balbin Roa"
@@ -4365,13 +4310,13 @@
     {
       "i": "300007",
       "t": "416_EXE_N&M_HU0310 Inclusión o Retiro Asegurados",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.45,
       "f": "226221",
       "ep": "225903",
-      "r": "Ivan Camilo Pulido Ibarra"
+      "r": "Juan Aguilar"
     },
     {
       "i": "300011",
@@ -4398,13 +4343,13 @@
     {
       "i": "300086",
       "t": "416_EXE_EMI_HU292 Autorización de Políticas",
-      "e": "Bloqueado",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": null,
+      "v": 0.5,
       "f": "226113",
       "ep": "225903",
-      "r": "Miguel Daniel Arturo Ariza Quintero"
+      "r": "Daniel Libardo Cubaque Hernandez"
     },
     {
       "i": "300169",
@@ -4783,10 +4728,10 @@
     {
       "i": "301837",
       "t": "416_CIE_VI_HU0678_Cierre de Ahorro",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
+      "e": "Removido",
+      "p": "EXCLUIR",
+      "a": 0,
+      "v": null,
       "f": "225973",
       "ep": "225898",
       "r": "Lesly Geraldine Perilla Franco"
@@ -4969,7 +4914,7 @@
     },
     {
       "i": "307926",
-      "t": "416_RECA_HU768_Ajuste reporte de aplicación de pagos",
+      "t": "416_VG_RECA_HU768_Ajuste reporte de aplicación de pagos",
       "e": "10. En producción",
       "p": "EN PRODUCCIÓN",
       "a": 1,
@@ -5042,7 +4987,7 @@
       "v": 0.85,
       "f": "226113",
       "ep": "225903",
-      "r": "Ivan Camilo Pulido Ibarra"
+      "r": "CRISTIAN CAMILO ORJUELA VARGAS"
     },
     {
       "i": "314954",
@@ -5053,7 +4998,7 @@
       "v": 0.85,
       "f": "226113",
       "ep": "225903",
-      "r": "Ivan Camilo Pulido Ibarra"
+      "r": "Mauricio Vargas Gordillo"
     },
     {
       "i": "314959",
@@ -5119,7 +5064,7 @@
       "v": 0.85,
       "f": "226113",
       "ep": "225903",
-      "r": "Ivan Camilo Pulido Ibarra"
+      "r": "Mauricio Vargas Gordillo"
     },
     {
       "i": "321156",
@@ -5245,13 +5190,13 @@
     {
       "i": "333058",
       "t": "416_EXE_N&M_HU296 Cambio de porcentaje de comisión",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "226221",
       "ep": "225903",
-      "r": "Diego Alexander Puentes Sanchez"
+      "r": "Miguel Daniel Arturo Ariza Quintero"
     },
     {
       "i": "334072",
@@ -5328,7 +5273,7 @@
       "v": 0.85,
       "f": "226221",
       "ep": "225903",
-      "r": "Ivan Camilo Pulido Ibarra"
+      "r": "CRISTIAN CAMILO ORJUELA VARGAS"
     },
     {
       "i": "380765",
@@ -5350,7 +5295,7 @@
       "v": 0.2,
       "f": "225937",
       "ep": "225897",
-      "r": "Maria Alejandra Ramirez Zambrano"
+      "r": "Nicolás Antonio Salazar Alvarez"
     },
     {
       "i": "382261",
@@ -6560,7 +6505,7 @@
       "v": 0.5,
       "f": "393369",
       "ep": "392936",
-      "r": "Miriam Guerrero Infante"
+      "r": "María Alejandra Ramírez Zambrano"
     },
     {
       "i": "393455",
@@ -6994,13 +6939,13 @@
     {
       "i": "394070",
       "t": "416_EV_VG_ EMI_ HU647_Amparos VGS",
-      "e": "6.2 Ajustes DEV",
+      "e": "8. Esperando Despliegue QA-UAT",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.45,
+      "v": 0.8,
       "f": "393363",
       "ep": "392936",
-      "r": "Jonathan Santiago Mora Lozano"
+      "r": "Maria Julieth Gonzalez Masmela"
     },
     {
       "i": "394071",
@@ -7253,7 +7198,7 @@
       "v": 0.85,
       "f": "394216",
       "ep": "392936",
-      "r": "Ivan Camilo Pulido Ibarra"
+      "r": "Omar Fernando Cantor Largo"
     },
     {
       "i": "394222",
@@ -7482,18 +7427,18 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Yury Viviana Ocampo Baracaldo"
     },
     {
       "i": "394273",
       "t": "416_VG_ NOV_HU446_Listado de Asegurados",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "8.1 Pruebas UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
-      "f": "394271",
+      "v": 0.85,
+      "f": "393363",
       "ep": "392936",
       "r": "Diego Alexander Puentes Sanchez"
     },
@@ -7504,7 +7449,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Daniel Libardo Cubaque Hernandez"
     },
@@ -7515,7 +7460,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.9,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7526,7 +7471,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -7537,7 +7482,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -7548,7 +7493,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7559,7 +7504,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7570,7 +7515,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Daniel Libardo Cubaque Hernandez"
     },
@@ -7581,7 +7526,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7592,7 +7537,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -7603,7 +7548,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7614,7 +7559,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7625,7 +7570,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7636,7 +7581,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7647,7 +7592,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -7658,7 +7603,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7669,7 +7614,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7680,7 +7625,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.9,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7691,7 +7636,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -7702,7 +7647,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -7713,7 +7658,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -7724,7 +7669,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7735,7 +7680,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7746,7 +7691,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7757,7 +7702,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -7768,7 +7713,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7779,7 +7724,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7790,7 +7735,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -7801,7 +7746,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Lesly Geraldine Perilla Franco"
     },
@@ -7812,7 +7757,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7823,7 +7768,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7834,7 +7779,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7845,7 +7790,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -7856,7 +7801,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394394",
+      "f": "394208",
       "ep": "392936",
       "r": ""
     },
@@ -7867,7 +7812,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394394",
+      "f": "394208",
       "ep": "392936",
       "r": ""
     },
@@ -7878,7 +7823,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394394",
+      "f": "394208",
       "ep": "392936",
       "r": ""
     },
@@ -7889,7 +7834,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394394",
+      "f": "394208",
       "ep": "392936",
       "r": ""
     },
@@ -7900,7 +7845,7 @@
       "p": "QA",
       "a": 1,
       "v": 0.6,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Jhon Deyver Vivas Henao"
     },
@@ -7911,7 +7856,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.3,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Steven Alvear Alvear Perafan"
     },
@@ -7922,7 +7867,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": null,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Jhon Deyver Vivas Henao"
     },
@@ -7933,7 +7878,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": null,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Joan Steven Medina Beltran"
     },
@@ -7944,7 +7889,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Omar Fernando Cantor Largo"
     },
@@ -7955,7 +7900,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": ""
     },
@@ -7966,7 +7911,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": ""
     },
@@ -7977,7 +7922,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": ""
     },
@@ -7988,7 +7933,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": ""
     },
@@ -7999,7 +7944,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": ""
     },
@@ -8010,7 +7955,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Chrystian Arana"
     },
@@ -8021,7 +7966,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Diego Alexander Puentes Sanchez"
     },
@@ -8032,7 +7977,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": ""
     },
@@ -8043,7 +7988,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": ""
     },
@@ -8054,7 +7999,7 @@
       "p": "QA",
       "a": 1,
       "v": 0.6,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Jhon Deyver Vivas Henao"
     },
@@ -8065,7 +8010,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Omar Fernando Cantor Largo"
     },
@@ -8076,7 +8021,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": ""
     },
@@ -8087,7 +8032,7 @@
       "p": "QA",
       "a": 1,
       "v": 0.6,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Daniel Libardo Cubaque Hernandez"
     },
@@ -8098,7 +8043,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.45,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Andres Esteban Saldarriaga Ramirez"
     },
@@ -8109,7 +8054,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": ""
     },
@@ -8120,7 +8065,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8131,7 +8076,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8142,7 +8087,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8153,7 +8098,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8164,7 +8109,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8175,7 +8120,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8186,7 +8131,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8197,7 +8142,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8208,7 +8153,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8219,7 +8164,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8230,7 +8175,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8241,7 +8186,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8252,7 +8197,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8263,7 +8208,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8274,7 +8219,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8285,7 +8230,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8296,7 +8241,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8307,7 +8252,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8318,7 +8263,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8329,7 +8274,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8340,7 +8285,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8351,7 +8296,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8362,7 +8307,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8373,7 +8318,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8384,7 +8329,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8395,7 +8340,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8406,7 +8351,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8417,7 +8362,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8428,7 +8373,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8439,7 +8384,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8450,7 +8395,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8461,7 +8406,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8472,7 +8417,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8483,7 +8428,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8494,7 +8439,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8505,7 +8450,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8516,7 +8461,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.45,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -8527,7 +8472,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8538,7 +8483,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -8549,7 +8494,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -8560,7 +8505,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8571,7 +8516,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8582,7 +8527,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8593,7 +8538,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8604,7 +8549,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8615,7 +8560,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8626,7 +8571,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8637,7 +8582,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8648,7 +8593,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8659,7 +8604,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8670,7 +8615,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8681,7 +8626,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8692,7 +8637,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8703,7 +8648,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8714,7 +8659,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8725,7 +8670,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8736,7 +8681,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8747,7 +8692,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8758,7 +8703,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8769,7 +8714,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8780,7 +8725,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8791,7 +8736,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8802,7 +8747,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -8813,7 +8758,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -8824,7 +8769,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8835,7 +8780,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8846,7 +8791,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8857,7 +8802,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8868,7 +8813,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8879,7 +8824,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -8890,7 +8835,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -8901,7 +8846,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -8912,7 +8857,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -8923,7 +8868,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -8934,7 +8879,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -8945,7 +8890,7 @@
       "p": "PENDIENTE POR DESPLEGAR EN PRODUCCIÓN",
       "a": 1,
       "v": 0.95,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -8956,7 +8901,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -8967,7 +8912,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -8978,7 +8923,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -8989,7 +8934,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9000,7 +8945,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9011,7 +8956,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9022,7 +8967,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9033,7 +8978,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9044,7 +8989,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9055,7 +9000,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9066,7 +9011,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": "CRISTIAN CAMILO ORJUELA VARGAS"
     },
@@ -9077,7 +9022,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.9,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": "CRISTIAN CAMILO ORJUELA VARGAS"
     },
@@ -9088,7 +9033,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9099,7 +9044,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9110,7 +9055,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9121,7 +9066,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9132,7 +9077,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9143,7 +9088,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9154,7 +9099,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9165,7 +9110,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9176,7 +9121,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9187,7 +9132,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": "CRISTIAN CAMILO ORJUELA VARGAS"
     },
@@ -9198,7 +9143,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9253,7 +9198,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -9722,21 +9667,21 @@
     {
       "i": "400818",
       "t": "416_TRAN_ REA_HU331_Liquidación de contratos",
-      "e": "7. Backlog QA",
-      "p": "QA",
-      "a": 1,
-      "v": 0.5,
-      "f": "400816",
-      "ep": "397818",
-      "r": "Angie Vanessa Guillen Yazo"
-    },
-    {
-      "i": "400819",
-      "t": "416_TRAN_ REA_HU332_Revisión de cifras contables de primas y Siniestros",
       "e": "6.2 Ajustes DEV",
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.45,
+      "f": "400816",
+      "ep": "397818",
+      "r": "Jhon Alexander Silva Campos"
+    },
+    {
+      "i": "400819",
+      "t": "416_TRAN_ REA_HU332_Revisión de cifras contables de primas y Siniestros",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
       "f": "400816",
       "ep": "397818",
       "r": "Jhon Alexander Silva Campos"
@@ -9777,13 +9722,13 @@
     {
       "i": "400824",
       "t": "416_TRAN_REA_HU342_Administración generación de formato",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.45,
       "f": "400816",
       "ep": "397818",
-      "r": "JENIFER AYALA AGUILAR"
+      "r": "Gustavo Eduardo Ortiz Yate"
     },
     {
       "i": "400825",
@@ -9853,7 +9798,7 @@
     },
     {
       "i": "405969",
-      "t": "416_SIN_HU762_Integración con Sarlaft",
+      "t": "416_EV_VG_SIN_HU762_Integración con Sarlaft",
       "e": "6.2 Ajustes DEV",
       "p": "DESARROLLO",
       "a": 1,
@@ -9865,13 +9810,13 @@
     {
       "i": "405973",
       "t": "416_EV_VG_ HU560_ Recibo novedades que no afecta prima",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.5,
       "f": null,
       "ep": null,
-      "r": "Lisseth Katherine Giron Muñoz"
+      "r": "Cristhian Camilo Tejada Perdomo"
     },
     {
       "i": "405980",
@@ -9898,13 +9843,13 @@
     {
       "i": "405984",
       "t": "416_EV_VG_HU382_Autorizacion en cambios en la prima",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.5,
       "f": null,
       "ep": null,
-      "r": "Juan Sifontez"
+      "r": "Diego Alexander Puentes Sanchez"
     },
     {
       "i": "405985",
@@ -9913,13 +9858,13 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": null,
-      "ep": null,
+      "f": "394146",
+      "ep": "392936",
       "r": "Omar Fernando Cantor Largo"
     },
     {
       "i": "405986",
-      "t": "416_EMI_EXE_CC_HU207 Estudio Tecnico VG",
+      "t": "416_EXE_EMI_CC_HU207 Estudio Tecnico VG",
       "e": "3. Aprobación de HU y Artefactos",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -9997,13 +9942,13 @@
     {
       "i": "406367",
       "t": "416_TRAN_ REASE__HU350_Estados de los contratos de reaseguros",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
+      "v": 0.45,
       "f": "400816",
       "ep": "397818",
-      "r": "Angie Vanessa Guillen Yazo"
+      "r": "Jhon Alexander Silva Campos"
     },
     {
       "i": "406368",
@@ -10041,13 +9986,13 @@
     {
       "i": "406372",
       "t": "416_TRAN_ REASE_HU656_Integración REA - EMI - N&M",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "Bloqueado",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": null,
       "f": "400816",
       "ep": "397818",
-      "r": "Angie Vanessa Guillen Yazo"
+      "r": "Jhon Alexander Silva Campos"
     },
     {
       "i": "406373",
@@ -10540,7 +10485,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -10551,7 +10496,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -10562,7 +10507,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -10573,7 +10518,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -10584,7 +10529,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -10595,7 +10540,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -10606,7 +10551,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -10617,7 +10562,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -10628,7 +10573,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -10639,7 +10584,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -10650,7 +10595,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -10716,7 +10661,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -10727,7 +10672,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -10738,7 +10683,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -10760,7 +10705,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -10771,7 +10716,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -10936,7 +10881,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Omar Fernando Cantor Largo"
     },
@@ -10972,6 +10917,17 @@
       "f": null,
       "ep": null,
       "r": ""
+    },
+    {
+      "i": "423398",
+      "t": "416_VI_HU836_Parámetros Productos Comercializados",
+      "e": "Removido",
+      "p": "EXCLUIR",
+      "a": 0,
+      "v": null,
+      "f": "225968",
+      "ep": "225898",
+      "r": "Omar Fernando Cantor Largo"
     },
     {
       "i": "424028",
@@ -11178,7 +11134,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -11189,7 +11145,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.9,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -11200,7 +11156,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -11211,7 +11167,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "JENIFER AYALA AGUILAR"
     },
@@ -11222,7 +11178,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -11244,7 +11200,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Kevin Alexander Parra Alvarez"
     },
@@ -11306,13 +11262,13 @@
     {
       "i": "482558",
       "t": "416_REFACT_TRAN_ REASE_HU520_Ver información Tasas",
-      "e": "8. Esperando Despliegue QA-UAT",
-      "p": "DESARROLLO",
+      "e": "8.1 Pruebas UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.85,
       "f": "400816",
       "ep": "397818",
-      "r": "Jhon Alexander Silva Campos"
+      "r": "Jhoana Carolina Tuta Castro"
     },
     {
       "i": "482559",
@@ -11328,32 +11284,32 @@
     {
       "i": "482560",
       "t": "416_REFACT_TRAN_ REASE_HU247_Parametrización de Contratos proporcionales",
-      "e": "8. Esperando Despliegue QA-UAT",
-      "p": "DESARROLLO",
+      "e": "8.1 Pruebas UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.85,
       "f": "400816",
       "ep": "397818",
-      "r": "Jhon Alexander Silva Campos"
+      "r": "Angie Vanessa Guillen Yazo"
     },
     {
       "i": "482561",
       "t": "416_REFACT_TRAN_ REASE_HU290_Consultar contratos de reaseguros",
-      "e": "6.2 Ajustes DEV",
-      "p": "DESARROLLO",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.45,
+      "v": 0.6,
       "f": "400816",
       "ep": "397818",
-      "r": "Jhon Alexander Silva Campos"
+      "r": "JENIFER AYALA AGUILAR"
     },
     {
       "i": "482562",
       "t": "416_REFACT_TRAN_ REASE_HU289_Ver detalle contrato Reaseguros",
-      "e": "7. Backlog QA",
+      "e": "7.1 Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "400816",
       "ep": "397818",
       "r": "Angie Vanessa Guillen Yazo"
@@ -11372,13 +11328,13 @@
     {
       "i": "482565",
       "t": "416_REFACT_TRAN_ REASE_HU291_Agregar novedad a un contrato",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
+      "v": 0.45,
       "f": "400816",
       "ep": "397818",
-      "r": "JENIFER AYALA AGUILAR"
+      "r": "Jhon Alexander Silva Campos"
     },
     {
       "i": "482566",
@@ -11477,7 +11433,7 @@
       "v": 0.3,
       "f": "225928",
       "ep": "225897",
-      "r": "Santiago Montero Garcia"
+      "r": "Jose Manuel Martinez Mendez"
     },
     {
       "i": "482578",
@@ -11708,7 +11664,7 @@
       "v": 0.3,
       "f": "392950",
       "ep": "392936",
-      "r": "Diego Alejandro Ruiz Sanchez"
+      "r": "Adelis Jose Trocoso"
     },
     {
       "i": "482611",
@@ -11933,24 +11889,24 @@
     {
       "i": "482636",
       "t": "416_REFACT_VG_ COT_HU006_Agregar una cotización_V2",
-      "e": "8.1 Pruebas UAT",
-      "p": "CLIENTE",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.85,
+      "v": 0.8,
       "f": "394216",
       "ep": "392936",
-      "r": "Miriam Guerrero Infante"
+      "r": "Andres Esteban Saldarriaga Ramirez"
     },
     {
       "i": "482637",
       "t": "416_REFACT_VG_ COT_HU009_Eliminar una cotización",
-      "e": "8.1 Pruebas UAT",
-      "p": "CLIENTE",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.85,
+      "v": 0.8,
       "f": "394216",
       "ep": "392936",
-      "r": "Miriam Guerrero Infante"
+      "r": "Andres Esteban Saldarriaga Ramirez"
     },
     {
       "i": "482638",
@@ -12038,7 +11994,7 @@
       "v": 0.85,
       "f": "394216",
       "ep": "392936",
-      "r": "Ivan Camilo Pulido Ibarra"
+      "r": "Omar Fernando Cantor Largo"
     },
     {
       "i": "482648",
@@ -12049,7 +12005,7 @@
       "v": 0.5,
       "f": "394216",
       "ep": "392936",
-      "r": "Zuleyne Astrid Vanegas Arevalo"
+      "r": "María Alejandra Ramírez Zambrano"
     },
     {
       "i": "482649",
@@ -12093,7 +12049,7 @@
       "v": 0.85,
       "f": "394216",
       "ep": "392936",
-      "r": "Ivan Camilo Pulido Ibarra"
+      "r": "Omar Fernando Cantor Largo"
     },
     {
       "i": "482653",
@@ -12104,7 +12060,7 @@
       "v": 0.85,
       "f": "394216",
       "ep": "392936",
-      "r": "Ivan Camilo Pulido Ibarra"
+      "r": "Omar Fernando Cantor Largo"
     },
     {
       "i": "482654",
@@ -12115,7 +12071,7 @@
       "v": 0.85,
       "f": "394216",
       "ep": "392936",
-      "r": "Ivan Camilo Pulido Ibarra"
+      "r": "Omar Fernando Cantor Largo"
     },
     {
       "i": "482655",
@@ -12126,7 +12082,7 @@
       "v": 0.85,
       "f": "394216",
       "ep": "392936",
-      "r": "Ivan Camilo Pulido Ibarra"
+      "r": "Omar Fernando Cantor Largo"
     },
     {
       "i": "482656",
@@ -12146,7 +12102,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -12157,7 +12113,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -12168,7 +12124,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.9,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -12179,7 +12135,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -12190,7 +12146,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -12201,7 +12157,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -12212,7 +12168,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Miriam Guerrero Infante"
     },
@@ -12223,18 +12179,18 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
     {
       "i": "482665",
       "t": "416_REFACT_VG_ EMI_HU230_Crear solicitud de póliza a partir de una cotización",
-      "e": "Bloqueado",
+      "e": "6.2 Ajustes DEV",
       "p": "DESARROLLO",
       "a": 1,
-      "v": null,
-      "f": "394271",
+      "v": 0.45,
+      "f": "393363",
       "ep": "392936",
       "r": "Andrea Lopez Grisales"
     },
@@ -12245,7 +12201,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Daniel Libardo Cubaque Hernandez"
     },
@@ -12256,7 +12212,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -12267,7 +12223,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -12278,7 +12234,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -12289,7 +12245,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.9,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -12300,7 +12256,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Daniel Libardo Cubaque Hernandez"
     },
@@ -12311,7 +12267,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -12322,7 +12278,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -12333,7 +12289,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -12344,7 +12300,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -12355,7 +12311,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -12366,7 +12322,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -12377,7 +12333,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -12388,7 +12344,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Yury Viviana Ocampo Baracaldo"
     },
@@ -12399,7 +12355,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -12410,7 +12366,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394394",
+      "f": "394208",
       "ep": "392936",
       "r": ""
     },
@@ -12421,7 +12377,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "394394",
+      "f": "394208",
       "ep": "392936",
       "r": ""
     },
@@ -12432,7 +12388,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394394",
+      "f": "394208",
       "ep": "392936",
       "r": "Diego Alejandro Ruiz Sanchez"
     },
@@ -12443,7 +12399,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "394394",
+      "f": "394208",
       "ep": "392936",
       "r": ""
     },
@@ -12454,7 +12410,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": null,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Miguel Daniel Arturo Ariza Quintero"
     },
@@ -12465,7 +12421,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.3,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Chrystian Arana"
     },
@@ -12476,7 +12432,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.3,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Andres Esteban Saldarriaga Ramirez"
     },
@@ -12487,7 +12443,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Diego Humberto Puerta Villareal"
     },
@@ -12498,7 +12454,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Omar Fernando Cantor Largo"
     },
@@ -12509,20 +12465,20 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
-      "r": "Joan Steven Medina Beltran"
+      "r": "Cristian David Franco Camacho"
     },
     {
       "i": "482695",
       "t": "416_REFACT_VG_NOV_HU301_MODIFICACIÓN DE DÍAS DE PLAZO PARA EL PAGO DE PRIMA",
-      "e": "8. Esperando Despliegue QA-UAT",
-      "p": "DESARROLLO",
+      "e": "8.1 Pruebas UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
-      "f": "394418",
+      "v": 0.85,
+      "f": "394146",
       "ep": "392936",
-      "r": "Steven Alvear Alvear Perafan"
+      "r": "Diego Alexander Puentes Sanchez"
     },
     {
       "i": "482696",
@@ -12531,7 +12487,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": null,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Jeremy Diaz"
     },
@@ -12542,20 +12498,20 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Lesly Geraldine Perilla Franco"
     },
     {
       "i": "482698",
       "t": "416_REFACT_VG_ NOV_HU310_Inclusión o retiro de asegurados",
-      "e": "6.2 Ajustes DEV",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.45,
-      "f": "394418",
+      "v": 0.5,
+      "f": "394146",
       "ep": "392936",
-      "r": "Chrystian Arana"
+      "r": "Daniel Libardo Cubaque Hernandez"
     },
     {
       "i": "482699",
@@ -12564,7 +12520,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.3,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Juan Sifontez"
     },
@@ -12575,7 +12531,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Omar Fernando Cantor Largo"
     },
@@ -12586,7 +12542,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -12597,7 +12553,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -12608,7 +12564,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -12619,20 +12575,20 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
     {
       "i": "482706",
       "t": "416_REFACT_VG_ SIN_HU175_Agregar solicitud reclamación Medios de pago siniestro",
-      "e": "6.2 Ajustes DEV",
+      "e": "8. Esperando Despliegue QA-UAT",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.45,
-      "f": "394516",
+      "v": 0.8,
+      "f": "393412",
       "ep": "392936",
-      "r": "Jose Manuel Martinez Mendez"
+      "r": "Santiago Montero Garcia"
     },
     {
       "i": "482707",
@@ -12641,7 +12597,7 @@
       "p": "QA",
       "a": 1,
       "v": 0.6,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Zair Estevan Leon Gomez"
     },
@@ -12652,7 +12608,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Jhojan Ferney Beltran Calderon"
     },
@@ -12663,7 +12619,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Jhojan Ferney Beltran Calderon"
     },
@@ -12674,20 +12630,20 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.45,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Jhojan Ferney Beltran Calderon"
     },
     {
       "i": "482711",
       "t": "416_REFACT_VG_ SIN_ HU186_Generar radicado",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
-      "f": "394516",
+      "v": 0.8,
+      "f": "393412",
       "ep": "392936",
-      "r": "Miriam Guerrero Infante"
+      "r": "Jose Manuel Martinez Mendez"
     },
     {
       "i": "482712",
@@ -12696,7 +12652,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -12707,7 +12663,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -12718,7 +12674,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -12729,7 +12685,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Jose Manuel Martinez Mendez"
     },
@@ -12740,7 +12696,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Jose Manuel Martinez Mendez"
     },
@@ -12751,20 +12707,20 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
     {
       "i": "482718",
       "t": "416_REFACT_VG_ SIN_HU205_Mantenimiento Verificacion de Derechos",
-      "e": "6.2 Ajustes DEV",
-      "p": "DESARROLLO",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.45,
-      "f": "394516",
+      "v": 0.6,
+      "f": "393412",
       "ep": "392936",
-      "r": "Bairon Suarez"
+      "r": "Zair Estevan Leon Gomez"
     },
     {
       "i": "482719",
@@ -12773,7 +12729,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -12784,7 +12740,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Miriam Guerrero Infante"
     },
@@ -12795,7 +12751,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Maria Alejandra Torrens Acosta"
     },
@@ -12806,7 +12762,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -12817,7 +12773,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -12828,7 +12784,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Santiago Montero Garcia"
     },
@@ -12839,7 +12795,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -12850,7 +12806,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -12861,7 +12817,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -12872,7 +12828,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -12883,7 +12839,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -12894,7 +12850,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.3,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Bairon Suarez"
     },
@@ -12905,7 +12861,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Bairon Suarez"
     },
@@ -12916,7 +12872,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Bairon Suarez"
     },
@@ -12927,7 +12883,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": null,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Zair Estevan Leon Gomez"
     },
@@ -12938,7 +12894,7 @@
       "p": "QA",
       "a": 1,
       "v": 0.5,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Cristhian Camilo Tejada Perdomo"
     },
@@ -12949,7 +12905,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Santiago Montero Garcia"
     },
@@ -12960,7 +12916,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -12971,7 +12927,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -12982,7 +12938,7 @@
       "p": "QA",
       "a": 1,
       "v": 0.6,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Cristhian Camilo Tejada Perdomo"
     },
@@ -12993,7 +12949,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.3,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Santiago Montero Garcia"
     },
@@ -13004,7 +12960,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Santiago Montero Garcia"
     },
@@ -13015,7 +12971,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.45,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Nicolas Valencia Valencia"
     },
@@ -13026,7 +12982,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -13037,7 +12993,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -13048,7 +13004,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.3,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Jose Manuel Martinez Mendez"
     },
@@ -13059,7 +13015,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -13070,7 +13026,7 @@
       "p": "QA",
       "a": 1,
       "v": 0.5,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Jhoana Carolina Tuta Castro"
     },
@@ -13081,7 +13037,7 @@
       "p": "QA",
       "a": 1,
       "v": 0.5,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Jhoana Carolina Tuta Castro"
     },
@@ -13092,20 +13048,20 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
     {
       "i": "482749",
       "t": "416_REFACT_VG_ SIN_HU453_Agregar beneficiarios a una reclamación",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
-      "f": "394516",
+      "v": 0.45,
+      "f": "393412",
       "ep": "392936",
-      "r": "Zair Estevan Leon Gomez"
+      "r": "Miguel Angel Ávila Orjuela"
     },
     {
       "i": "482750",
@@ -13114,7 +13070,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.3,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Jose Manuel Martinez Mendez"
     },
@@ -13125,7 +13081,7 @@
       "p": "QA",
       "a": 1,
       "v": 0.5,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Zair Estevan Leon Gomez"
     },
@@ -13136,7 +13092,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -13147,7 +13103,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Santiago Montero Garcia"
     },
@@ -13158,7 +13114,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -13169,7 +13125,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Bairon Suarez"
     },
@@ -13180,7 +13136,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Mauricio Vargas Gordillo"
     },
@@ -13191,7 +13147,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Bairon Suarez"
     },
@@ -13202,7 +13158,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.3,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Jose Manuel Martinez Mendez"
     },
@@ -13213,7 +13169,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Mauricio Vargas Gordillo"
     },
@@ -13224,7 +13180,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -13235,7 +13191,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -13246,7 +13202,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -13257,7 +13213,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.45,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Nicolas Valencia Valencia"
     },
@@ -13268,7 +13224,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.3,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Santiago Montero Garcia"
     },
@@ -13279,7 +13235,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -13290,7 +13246,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -13301,7 +13257,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -13312,7 +13268,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -13323,7 +13279,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -13334,7 +13290,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -13345,7 +13301,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -13356,7 +13312,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Santiago Montero Garcia"
     },
@@ -13367,7 +13323,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
     },
@@ -13378,7 +13334,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -13389,7 +13345,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": null,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": "Miguel Daniel Arturo Ariza Quintero"
     },
@@ -13400,7 +13356,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -13411,7 +13367,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": "CRISTIAN CAMILO ORJUELA VARGAS"
     },
@@ -13422,7 +13378,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -13433,7 +13389,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -13444,7 +13400,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -13455,7 +13411,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -13466,7 +13422,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -13477,7 +13433,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -13488,7 +13444,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -13499,7 +13455,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -13510,7 +13466,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.3,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": "Gustavo Eduardo Ortiz Yate"
     },
@@ -13521,7 +13477,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -13532,18 +13488,18 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
     {
       "i": "482791",
       "t": "416_REFACT_TRANS_RECA_HU398_Reporte de cartera",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
-      "f": "396102",
+      "v": 0.3,
+      "f": "392950",
       "ep": "392936",
       "r": "Juan Aguilar"
     },
@@ -13554,18 +13510,18 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
     {
       "i": "482793",
       "t": "416_REFACT_TRANS_RECA_HU400_Reporte de cuenta corriente intermediarios",
-      "e": "4. Refinamiento",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.17,
-      "f": "396102",
+      "v": 0.2,
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -13576,7 +13532,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": "Yury Viviana Ocampo Baracaldo"
     },
@@ -13587,7 +13543,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -13598,7 +13554,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "396102",
+      "f": "392950",
       "ep": "392936",
       "r": ""
     },
@@ -13631,7 +13587,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Zair Estevan Leon Gomez"
     },
@@ -13642,7 +13598,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -13653,7 +13609,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.9,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -13664,7 +13620,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "JENIFER AYALA AGUILAR"
     },
@@ -13675,7 +13631,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "JENIFER AYALA AGUILAR"
     },
@@ -13686,7 +13642,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -13697,7 +13653,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Zair Estevan Leon Gomez"
     },
@@ -13708,7 +13664,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Andrés Stick Melo Figueroa"
     },
@@ -13721,7 +13677,7 @@
       "v": 0.3,
       "f": "393412",
       "ep": "392936",
-      "r": "Santiago Montero Garcia"
+      "r": "Jose Manuel Martinez Mendez"
     },
     {
       "i": "482828",
@@ -13732,7 +13688,7 @@
       "v": 0.3,
       "f": "393412",
       "ep": "392936",
-      "r": "Santiago Montero Garcia"
+      "r": "Jose Manuel Martinez Mendez"
     },
     {
       "i": "482830",
@@ -13743,7 +13699,7 @@
       "v": 0.3,
       "f": "393412",
       "ep": "392936",
-      "r": "Santiago Montero Garcia"
+      "r": "Jose Manuel Martinez Mendez"
     },
     {
       "i": "482832",
@@ -13752,7 +13708,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -13763,7 +13719,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -13774,7 +13730,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "394516",
+      "f": "393412",
       "ep": "392936",
       "r": ""
     },
@@ -13785,7 +13741,7 @@
       "p": "EXCLUIR",
       "a": 0,
       "v": null,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": ""
     },
@@ -13796,7 +13752,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "JENIFER AYALA AGUILAR"
     },
@@ -14018,7 +13974,7 @@
       "v": 0.85,
       "f": null,
       "ep": null,
-      "r": "Joan Steven Medina Beltran"
+      "r": "Cristian David Franco Camacho"
     },
     {
       "i": "545366",
@@ -14093,7 +14049,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.3,
-      "f": "394418",
+      "f": "394146",
       "ep": "392936",
       "r": "Juan Sebastian Gachancipa Avila"
     },
@@ -14133,10 +14089,10 @@
     {
       "i": "560195",
       "t": "416_REFACT_SIN_HU183_Reclamaciones_ Anular reclamación/Siniestro",
-      "e": "7. Backlog QA",
+      "e": "7.1 Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": null,
       "ep": null,
       "r": "Zair Estevan Leon Gomez"
@@ -14155,13 +14111,13 @@
     {
       "i": "561749",
       "t": "416_REFACT_EV_VG_ RES_HU488_Constitución de reservas de siniestros ocurridos avisados",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": null,
       "ep": null,
-      "r": "Mauricio Vargas Gordillo"
+      "r": "Miguel Daniel Arturo Ariza Quintero"
     },
     {
       "i": "561949",
@@ -15358,20 +15314,20 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.45,
-      "f": "394271",
+      "f": "393363",
       "ep": "392936",
       "r": "Yively Patricia Alvarez Boscan"
     },
     {
       "i": "566188",
       "t": "416_VG_EMI_HU445_CERTIFICADO INDIVIDUAL",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
-      "f": "394271",
+      "v": 0.45,
+      "f": "393363",
       "ep": "392936",
-      "r": "Fernando Sastoque Patiño"
+      "r": "Juan Sebastian Ovallos Diaz"
     },
     {
       "i": "566995",
@@ -15404,7 +15360,7 @@
       "v": 0.5,
       "f": "226221",
       "ep": "225903",
-      "r": "Zuleyne Astrid Vanegas Arevalo"
+      "r": "María Alejandra Ramírez Zambrano"
     },
     {
       "i": "567099",
@@ -15594,17 +15550,6 @@
       "r": "Megan Nicol Ibague Pinzon"
     },
     {
-      "i": "567595",
-      "t": "416_VG_ EMI_HU244_Notas de Cobertura",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "226068",
-      "ep": "225902",
-      "r": "Andrés Stick Melo Figueroa"
-    },
-    {
       "i": "567596",
       "t": "416_CV_NOV_HU446_Listado de Asegurados",
       "e": "5. Backlog General",
@@ -15618,13 +15563,13 @@
     {
       "i": "567597",
       "t": "416_CV_ EMI_HU187_Datos Generales Solicitud de Póliza",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.6,
       "f": "226068",
       "ep": "225902",
-      "r": "Megan Nicol Ibague Pinzon"
+      "r": "Maria Julieth Gonzalez Masmela"
     },
     {
       "i": "567598",
@@ -15651,13 +15596,13 @@
     {
       "i": "567600",
       "t": "416_CV_EMI_HU190_Datos de Licitación",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.5,
       "f": "226068",
       "ep": "225902",
-      "r": "Megan Nicol Ibague Pinzon"
+      "r": "Maria Julieth Gonzalez Masmela"
     },
     {
       "i": "567630",
@@ -15723,7 +15668,7 @@
       "v": 0.3,
       "f": "226068",
       "ep": "225902",
-      "r": "Robinson Dario Calderon Roa"
+      "r": "Kevin Andres Sanjuan Sampayo"
     },
     {
       "i": "567941",
@@ -15793,36 +15738,36 @@
     },
     {
       "i": "567970",
-      "t": "416_VG_ EMI_HU271_Generación de carátula de póliza",
+      "t": "416_CV_ EMI_HU271_Generación de carátula de póliza",
       "e": "0. Pendiente Levantamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.04,
       "f": "226068",
       "ep": "225902",
-      "r": ""
+      "r": "Andrés Stick Melo Figueroa"
     },
     {
       "i": "567971",
-      "t": "416_VG_ EMI_HU272_Detalle campos de carátula",
+      "t": "416_CV_ EMI_HU272_Detalle campos de carátula",
       "e": "0. Pendiente Levantamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.04,
       "f": "226068",
       "ep": "225902",
-      "r": ""
+      "r": "Andrés Stick Melo Figueroa"
     },
     {
       "i": "567972",
-      "t": "416_VG_ EMI_HU282_Emisión de pólizas",
+      "t": "416_CV_ EMI_HU282_Emisión de pólizas",
       "e": "0. Pendiente Levantamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.04,
       "f": "226068",
       "ep": "225902",
-      "r": ""
+      "r": "Andrés Stick Melo Figueroa"
     },
     {
       "i": "567973",
@@ -15845,17 +15790,6 @@
       "f": "226068",
       "ep": "225902",
       "r": "Andrés Stick Melo Figueroa"
-    },
-    {
-      "i": "567975",
-      "t": "416_VG_ EMI_HU271_Generación de carátula de póliza (410899)",
-      "e": "0. Pendiente Levantamiento",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.04,
-      "f": "226068",
-      "ep": "225902",
-      "r": ""
     },
     {
       "i": "568201",
@@ -15970,10 +15904,10 @@
     {
       "i": "575681",
       "t": "416_REFACT_EV_VG_ SIN_ HU239_Verificar pago",
-      "e": "4. Refinamiento",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.17,
+      "v": 0.2,
       "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
@@ -16014,10 +15948,10 @@
     {
       "i": "575686",
       "t": "416_REFACT_EV_VG_ SIN_HU242_Reversar pago",
-      "e": "4. Refinamiento",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.17,
+      "v": 0.2,
       "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
@@ -16025,10 +15959,10 @@
     {
       "i": "575687",
       "t": "416_REFACT_EV_VG_ SIN_HU243_Anular pago",
-      "e": "4. Refinamiento",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.17,
+      "v": 0.2,
       "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
@@ -16058,10 +15992,10 @@
     {
       "i": "575690",
       "t": "416_REFACT_EV_VG_ SIN_HU386_ Bandeja Desembolso del pago",
-      "e": "4. Refinamiento",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.17,
+      "v": 0.2,
       "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
@@ -16113,10 +16047,10 @@
     {
       "i": "575695",
       "t": "416_REFACT_EV_VG_ SIN_HU662_Acciones para la bandeja de alistamiento",
-      "e": "4. Refinamiento",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.17,
+      "v": 0.2,
       "f": "393412",
       "ep": "392936",
       "r": "Diego Fernando Gil Gomez"
@@ -16817,10 +16751,10 @@
     {
       "i": "578504",
       "t": "416_REFACT_SIN_HU465_Duplicar reclamación segun cantidad de creditos",
-      "e": "0. Pendiente Levantamiento",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.04,
+      "v": 0.2,
       "f": "127072",
       "ep": "117002",
       "r": "Diego Fernando Gil Gomez"
@@ -16857,55 +16791,77 @@
       "f": "226068",
       "ep": "225902",
       "r": "Andrés Stick Melo Figueroa"
+    },
+    {
+      "i": "582154",
+      "t": "416_CV_EMI_HU445_CERTIFICADO INDIVIDUAL",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "226068",
+      "ep": "225902",
+      "r": "Andrés Stick Melo Figueroa"
+    },
+    {
+      "i": "582159",
+      "t": "416_CV_ EMI_HU574_Carnét para asegurados",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "226068",
+      "ep": "225902",
+      "r": "Andrés Stick Melo Figueroa"
     }
   ],
   "kpi": {
     "n_hu": 1423,
-    "n_hu_activas": 1348,
-    "hu_sin_feature": 96,
-    "n_feature": 95,
+    "n_hu_activas": 1345,
+    "hu_sin_feature": 95,
+    "n_feature": 91,
     "n_epic": 19,
-    "n_feature_con_hu": 94,
-    "feature_sin_hu": 1,
+    "n_feature_con_hu": 88,
+    "feature_sin_hu": 3,
     "hu_omitidas": 0,
-    "pct_global": 0.6402,
-    "term_global": 429,
+    "pct_global": 0.642,
+    "term_global": 428,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 7,
     "feature_estado_ajeno": 0,
-    "feature_removido_con_hu": 5
+    "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.4208,
-    "estrategico": 0.0638,
-    "n": 94,
+    "tactico": 0.4202,
+    "estrategico": 0.0682,
+    "n": 88,
     "d": 6,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 94,
+    "feat_total": 88,
     "feat_ent": 6,
-    "hu_total": 1252,
+    "hu_total": 1250,
     "buckets": {
-      "100": 398,
-      "75": 276,
+      "100": 397,
+      "75": 282,
       "50": 28,
-      "20": 72,
+      "20": 65,
       "0": 478
     },
     "hu_buckets": {
-      "100": 398,
-      "75": 276,
+      "100": 397,
+      "75": 282,
       "50": 28,
-      "20": 72,
+      "20": 65,
       "0": 478
     },
     "feat_buckets": {
       "100": 6,
-      "75": 16,
-      "50": 22,
-      "20": 21,
-      "0": 29
+      "75": 15,
+      "50": 20,
+      "20": 19,
+      "0": 28
     }
   }
 }

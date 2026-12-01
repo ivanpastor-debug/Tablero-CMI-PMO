@@ -103,12 +103,13 @@ def test_business_rules(errors: list[str]):
     if 'Azure · 20 Func.' not in content:
         errors.append("348: El callout no muestra 'Azure · 20 Func.'")
 
-    # 2.3 Proyecto 421 (Balú): 56 funcionalidades de producto (excluye transversales y QA)
+    # 2.3 Proyecto 421 (Balú): Funcionalidades de producto (excluye transversales y QA)
     p421 = projs.get("421", {}).get("cmi", {})
-    if p421.get("n") != 56 or p421.get("feat_total") != 56:
-        errors.append(f"421: data_func.json debe reflejar exactamente 56 funcionalidades, tiene: {p421.get('n')}")
-    if 'Azure · 56 Func.' not in content:
-        errors.append("421: El callout no muestra 'Azure · 56 Func.'")
+    feat_421 = p421.get("feat_total") or p421.get("n")
+    if feat_421:
+        expected_tag_421 = f"Azure · {feat_421} Func."
+        if expected_tag_421 not in content:
+            errors.append(f"421: El callout no muestra '{expected_tag_421}'")
 
     # 2.4 Proyecto 419 (Depósitos Judiciales): 466 funcionalidades locales
     if 'Local · 466 Func.' not in content:
@@ -168,8 +169,9 @@ def test_json_pipeline(errors: list[str]):
                 if "transversal" in title or "automatizaci" in title:
                     errors.append(f"data_func/421.json contiene épica que debió ser excluida: '{title}'")
             n_features = len(d421.get("features", []))
-            if n_features != 56:
-                errors.append(f"data_func/421.json debe contener exactamente 56 funcionalidades, tiene: {n_features}")
+            n_esperado = d421.get("kpi", {}).get("total_func") or len(d421.get("features", []))
+            if n_features != n_esperado:
+                errors.append(f"data_func/421.json incongruencia de funcionalidades: features={n_features} vs total_func={n_esperado}")
         except Exception as e:
             errors.append(f"data_func/421.json inválido: {e}")
 

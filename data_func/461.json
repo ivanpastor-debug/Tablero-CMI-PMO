@@ -1,8 +1,8 @@
 {
   "codigo": "461",
-  "corte": "2026-11-24",
-  "generado": "2026-11-26 15:11",
-  "archivo": "HU_461_20261124.csv",
+  "corte": "2026-11-30",
+  "generado": "2026-11-30 19:42",
+  "archivo": "HU_461_20261130.csv",
   "epics": [
     {
       "i": "457548",
@@ -10,7 +10,7 @@
       "n_f": 7,
       "n": 35,
       "term": 0,
-      "pct": 0.5677
+      "pct": 0.5866
     },
     {
       "i": "467870",
@@ -18,7 +18,7 @@
       "n_f": 5,
       "n": 24,
       "term": 0,
-      "pct": 0.3435
+      "pct": 0.3362
     },
     {
       "i": "435992",
@@ -26,15 +26,15 @@
       "n_f": 5,
       "n": 23,
       "term": 0,
-      "pct": 0.693
+      "pct": 0.7039
     },
     {
       "i": "487098",
       "t": "Declaración Anual de Patrimonio",
-      "n_f": 6,
+      "n_f": 5,
       "n": 15,
       "term": 0,
-      "pct": 0.256
+      "pct": 0.3227
     },
     {
       "i": "487090",
@@ -42,7 +42,7 @@
       "n_f": 5,
       "n": 11,
       "term": 0,
-      "pct": 0.2
+      "pct": 0.2111
     },
     {
       "i": "487094",
@@ -57,8 +57,8 @@
       "t": "Transversales",
       "n_f": 1,
       "n": 2,
-      "term": 1,
-      "pct": 0.925
+      "term": 0,
+      "pct": 0.85
     }
   ],
   "features": [
@@ -70,7 +70,7 @@
       "ept": "Parametrización y Configuración",
       "n": 12,
       "term": 0,
-      "pct": 0.5267,
+      "pct": 0.6017,
       "n_pct": 12
     },
     {
@@ -103,7 +103,7 @@
       "ept": "Gestión Electoral y Campañas",
       "n": 7,
       "term": 0,
-      "pct": 0.2714,
+      "pct": 0.3,
       "n_pct": 7
     },
     {
@@ -114,7 +114,7 @@
       "ept": "Gestión Electoral y Campañas",
       "n": 7,
       "term": 0,
-      "pct": 0.3143,
+      "pct": 0.2857,
       "n_pct": 7
     },
     {
@@ -126,6 +126,17 @@
       "n": 6,
       "term": 0,
       "pct": 0.45,
+      "n_pct": 6
+    },
+    {
+      "i": "565767",
+      "t": "Gestion Declaración Anual",
+      "e": "2. En Curso",
+      "ep": "487098",
+      "ept": "Declaración Anual de Patrimonio",
+      "n": 6,
+      "term": 0,
+      "pct": 0.35,
       "n_pct": 6
     },
     {
@@ -147,8 +158,8 @@
       "ept": "Parametrización y Configuración",
       "n": 5,
       "term": 0,
-      "pct": 0.57,
-      "n_pct": 5
+      "pct": 0.45,
+      "n_pct": 3
     },
     {
       "i": "487223",
@@ -158,7 +169,7 @@
       "ept": "Acceso e Identidad (IAM)",
       "n": 4,
       "term": 0,
-      "pct": 0.53,
+      "pct": 0.5925,
       "n_pct": 4
     },
     {
@@ -169,8 +180,8 @@
       "ept": "Parametrización y Configuración",
       "n": 4,
       "term": 0,
-      "pct": 0.6875,
-      "n_pct": 4
+      "pct": 0.7167,
+      "n_pct": 3
     },
     {
       "i": "487120",
@@ -192,17 +203,6 @@
       "n": 4,
       "term": 0,
       "pct": 0.17,
-      "n_pct": 4
-    },
-    {
-      "i": "487116",
-      "t": "Presentación y plazos (4 meses)",
-      "e": "2. En Curso",
-      "ep": "487098",
-      "ept": "Declaración Anual de Patrimonio",
-      "n": 4,
-      "term": 0,
-      "pct": 0.25,
       "n_pct": 4
     },
     {
@@ -235,7 +235,7 @@
       "ept": "Parametrización y Configuración",
       "n": 3,
       "term": 0,
-      "pct": 0.4333,
+      "pct": 0.4667,
       "n_pct": 3
     },
     {
@@ -246,8 +246,8 @@
       "ept": "Gestión Electoral y Campañas",
       "n": 3,
       "term": 0,
-      "pct": 0.4,
-      "n_pct": 2
+      "pct": 0.3233,
+      "n_pct": 3
     },
     {
       "i": "487123",
@@ -257,7 +257,7 @@
       "ept": "Finanzas y Contabilidad de Campaña",
       "n": 3,
       "term": 0,
-      "pct": 0.2,
+      "pct": 0.25,
       "n_pct": 2
     },
     {
@@ -278,8 +278,8 @@
       "ep": "467406",
       "ept": "Transversales",
       "n": 2,
-      "term": 1,
-      "pct": 0.925,
+      "term": 0,
+      "pct": 0.85,
       "n_pct": 2
     },
     {
@@ -349,17 +349,6 @@
       "n_pct": 2
     },
     {
-      "i": "487118",
-      "t": "Subsanación y verificación",
-      "e": "2. En Curso",
-      "ep": "487098",
-      "ept": "Declaración Anual de Patrimonio",
-      "n": 2,
-      "term": 0,
-      "pct": 0.2,
-      "n_pct": 2
-    },
-    {
       "i": "548331",
       "t": "Gestión de Agrupaciones",
       "e": "2. En Curso",
@@ -371,14 +360,14 @@
       "n_pct": 2
     },
     {
-      "i": "565767",
-      "t": "Gestion Declaración Anual",
+      "i": "487116",
+      "t": "Presentación y plazos (4 meses)",
       "e": "2. En Curso",
       "ep": "487098",
       "ept": "Declaración Anual de Patrimonio",
       "n": 2,
       "term": 0,
-      "pct": 0.2,
+      "pct": 0.35,
       "n_pct": 2
     },
     {
@@ -529,13 +518,13 @@
     {
       "i": "467379",
       "t": "HU_ParMar_022_Administrar índices de actualización",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "6.3 En Espera Despliegue a QA",
+      "p": "",
       "a": 1,
-      "v": 0.6,
+      "v": null,
       "f": "457549",
       "ep": "457548",
-      "r": "Nancy Natalie Valverde Morantes"
+      "r": "Jhon Alexander Rueda Sanchez"
     },
     {
       "i": "467410",
@@ -689,18 +678,18 @@
       "v": 0.45,
       "f": "457549",
       "ep": "457548",
-      "r": "Jose Luis Cortes Jerez"
+      "r": "Jhon Alexander Rueda Sanchez"
     },
     {
       "i": "479320",
       "t": "HU_ParGes_024_Administración de catálogo maestro CRUD",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.45,
       "f": "484511",
       "ep": "457548",
-      "r": "Osmar Peña González"
+      "r": "Jhon Alexander Rueda Sanchez"
     },
     {
       "i": "479457",
@@ -733,18 +722,18 @@
       "v": 0.6,
       "f": "487170",
       "ep": "457548",
-      "r": "John Sebastian Rincon Pulido"
+      "r": "Jhon Alexander Rueda Sanchez"
     },
     {
       "i": "480512",
       "t": "HU_ParGes_025_Extensibilidad por parametrización",
-      "e": "6. Desarrollo",
+      "e": "6.2 Ajustes DEV",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.3,
+      "v": 0.45,
       "f": "484511",
       "ep": "457548",
-      "r": "Javier Felipe Vasquez Roldan"
+      "r": "Jhon Alexander Rueda Sanchez"
     },
     {
       "i": "481896",
@@ -766,7 +755,7 @@
       "v": 0.45,
       "f": "484515",
       "ep": "457548",
-      "r": "Javier Felipe Vasquez Roldan"
+      "r": "Jhon Alexander Rueda Sanchez"
     },
     {
       "i": "482169",
@@ -782,10 +771,10 @@
     {
       "i": "482526",
       "t": "HU_ParTra_035_Historial de cambios de parámetros",
-      "e": "7. Backlog QA",
+      "e": "7.1 Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "484524",
       "ep": "457548",
       "r": "John Sebastian Rincon Pulido"
@@ -804,46 +793,46 @@
     {
       "i": "482983",
       "t": "HU_ParPar_028_Parametrizar límites de aportes por fuente e individuales",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "6.3 En Espera Despliegue a QA",
+      "p": "",
       "a": 1,
-      "v": 0.6,
+      "v": null,
       "f": "484515",
       "ep": "457548",
-      "r": "Osmar Peña González"
+      "r": "Jhon Alexander Rueda Sanchez"
     },
     {
       "i": "484249",
       "t": "HU_ParPar_029_Parametrizar plazos legales por tipo de elección",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.45,
       "f": "484515",
       "ep": "457548",
-      "r": "Osmar Peña González"
+      "r": "Jhon Alexander Rueda Sanchez"
     },
     {
       "i": "484251",
       "t": "HU_ParPar_030_Parametrizar umbral de reposición y valor por voto",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.45,
       "f": "484515",
       "ep": "457548",
-      "r": "Osmar Peña González"
+      "r": "Jhon Alexander Rueda Sanchez"
     },
     {
       "i": "484259",
       "t": "HU_ParPar_031_Recalcular valores base por índice al cambiar de vigencia",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "6.1 Esperando Despliegue DEV",
+      "p": "",
       "a": 1,
-      "v": 0.6,
+      "v": null,
       "f": "484515",
       "ep": "457548",
-      "r": "Osmar Peña González"
+      "r": "Jhon Alexander Rueda Sanchez"
     },
     {
       "i": "484281",
@@ -854,7 +843,7 @@
       "v": 0.6,
       "f": "484520",
       "ep": "457548",
-      "r": "Nancy Natalie Valverde Morantes"
+      "r": "Jhon Alexander Rueda Sanchez"
     },
     {
       "i": "484316",
@@ -903,10 +892,10 @@
     {
       "i": "486846",
       "t": "HU_AccNot_037_Smoke health IAM",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.85,
       "f": "487223",
       "ep": "435992",
       "r": "John Sebastian Rincon Pulido"
@@ -964,18 +953,18 @@
       "v": 0.5,
       "f": "487148",
       "ep": "467870",
-      "r": "John Sebastian Rincon Pulido"
+      "r": "Mabel Rocio Ramirez Bonilla"
     },
     {
       "i": "487812",
       "t": "HU_GesDes_055_Designar contador titulado que suscribe",
-      "e": "2.1 Bloqueado por Cliente",
-      "p": "",
+      "e": "4. Refinamiento",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": null,
+      "v": 0.17,
       "f": "487148",
       "ep": "467870",
-      "r": "Elkin Johan Imbachí Sánchez"
+      "r": "Mabel Rocio Ramirez Bonilla"
     },
     {
       "i": "487922",
@@ -1211,10 +1200,10 @@
     {
       "i": "496944",
       "t": "Migrar Spring Boot y remediar vulnerabilidades Trivy en servicios Backend",
-      "e": "10. En Producción",
-      "p": "EN PRODUCCIÓN",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 1.0,
+      "v": 0.85,
       "f": "467408",
       "ep": "467406",
       "r": "Felipe Andres Lopez"
@@ -1470,7 +1459,7 @@
       "v": 0.6,
       "f": "487170",
       "ep": "457548",
-      "r": "Nancy Natalie Valverde Morantes"
+      "r": "Osmar Peña González"
     },
     {
       "i": "503508",
@@ -1492,7 +1481,7 @@
       "v": 0.6,
       "f": "487170",
       "ep": "457548",
-      "r": "Nancy Natalie Valverde Morantes"
+      "r": "Osmar Peña González"
     },
     {
       "i": "503832",
@@ -1536,7 +1525,7 @@
       "v": 0.6,
       "f": "487224",
       "ep": "435992",
-      "r": "Osmar Peña González"
+      "r": "Nancy Natalie Valverde Morantes"
     },
     {
       "i": "507063",
@@ -1606,7 +1595,7 @@
     },
     {
       "i": "513952",
-      "t": "Sprint5 - Ivan",
+      "t": "Sprint10 - Ivan",
       "e": "0.0 Transversal",
       "p": "OMITIR",
       "a": 0,
@@ -1633,7 +1622,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.3,
-      "f": "487116",
+      "f": "565767",
       "ep": "487098",
       "r": "Carlos Alberto Medina Contreras"
     },
@@ -1644,20 +1633,20 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.3,
-      "f": "487116",
+      "f": "565767",
       "ep": "487098",
       "r": "Elkin Johan Imbachí Sánchez"
     },
     {
       "i": "514191",
       "t": "HU_DecGes_094_Registrar ingresos",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
-      "f": "487118",
+      "v": 0.3,
+      "f": "565767",
       "ep": "487098",
-      "r": "Ricardo Andres Prieto Callejas"
+      "r": "Elkin Johan Imbachí Sánchez"
     },
     {
       "i": "514206",
@@ -1666,7 +1655,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "487118",
+      "f": "565767",
       "ep": "487098",
       "r": "Ricardo Andres Prieto Callejas"
     },
@@ -1886,8 +1875,8 @@
       "p": "OMITIR",
       "a": 0,
       "v": null,
-      "f": null,
-      "ep": null,
+      "f": "467408",
+      "ep": "467406",
       "r": "Ivan Dario Uribe Gonzalez"
     },
     {
@@ -1959,13 +1948,13 @@
     {
       "i": "538613",
       "t": "HU_FinGas_100_Reporte medios de comunicación",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": "487123",
       "ep": "487090",
-      "r": "Alba Yaneth Pinto Pinto"
+      "r": "Jhon Alexander Rueda Sanchez"
     },
     {
       "i": "538614",
@@ -1992,13 +1981,13 @@
     {
       "i": "548203",
       "t": "HU_GesCan_104_Derivación de candidaturas y tipo de lista",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.5,
       "f": "487143",
       "ep": "467870",
-      "r": "Javier Felipe Vasquez Roldan"
+      "r": "John Sebastian Rincon Pulido"
     },
     {
       "i": "548242",
@@ -2031,7 +2020,7 @@
       "v": 0.5,
       "f": "487149",
       "ep": "467870",
-      "r": "Javier Felipe Vasquez Roldan"
+      "r": "John Sebastian Rincon Pulido"
     },
     {
       "i": "548297",
@@ -2064,7 +2053,7 @@
       "v": 0.5,
       "f": "548331",
       "ep": "487098",
-      "r": "John Sebastian Rincon Pulido"
+      "r": "Nancy Natalie Valverde Morantes"
     },
     {
       "i": "549209",
@@ -2113,13 +2102,13 @@
     {
       "i": "551615",
       "t": "HU_GesCam_109 Ajuste del tope de la campaña con motivo",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
+      "v": 0.3,
       "f": "487144",
       "ep": "467870",
-      "r": "John Sebastian Rincon Pulido"
+      "r": "Javier Felipe Vasquez Roldan"
     },
     {
       "i": "551777",
@@ -2168,35 +2157,35 @@
     {
       "i": "565744",
       "t": "HU_ParRol_112_Matriz de compatibilidad de roles (pestaña \"Matriz\")",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "487170",
       "ep": "457548",
-      "r": "Sebastian Ocampo Roa"
+      "r": "John Sebastian Rincon Pulido"
     },
     {
       "i": "565745",
       "t": "HU_ParRol_113_Consulta de compatibilidad de un rol específico (pestaña \"Por rol\")",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "487170",
       "ep": "457548",
-      "r": "Sebastian Ocampo Roa"
+      "r": "John Sebastian Rincon Pulido"
     },
     {
       "i": "565746",
       "t": "HU_ParRol_114_Gestión de reglas de incompatibilidad de roles (pestaña \"Reglas\")",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "487170",
       "ep": "457548",
-      "r": "Sebastian Ocampo Roa"
+      "r": "John Sebastian Rincon Pulido"
     },
     {
       "i": "565747",
@@ -2212,10 +2201,10 @@
     {
       "i": "565770",
       "t": "HU_DecGes_116_Generar borrador Formulario 1B",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "565767",
       "ep": "487098",
       "r": "Alison Michell Rozo Castrillon"
@@ -2223,10 +2212,10 @@
     {
       "i": "565771",
       "t": "HU_DecGes_117_Consultar reportes de ingresos y gastos",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "565767",
       "ep": "487098",
       "r": "Alison Michell Rozo Castrillon"
@@ -2245,10 +2234,10 @@
     {
       "i": "565773",
       "t": "HU_DecPre_119_Presentar declaración anual",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "487116",
       "ep": "487098",
       "r": "Alison Michell Rozo Castrillon"
@@ -2271,8 +2260,8 @@
       "p": "OMITIR",
       "a": 0,
       "v": null,
-      "f": null,
-      "ep": null,
+      "f": "467408",
+      "ep": "467406",
       "r": "lizeth paola monsalve"
     },
     {
@@ -2282,8 +2271,8 @@
       "p": "OMITIR",
       "a": 0,
       "v": null,
-      "f": null,
-      "ep": null,
+      "f": "467408",
+      "ep": "467406",
       "r": "Mabel Rocio Ramirez Bonilla"
     },
     {
@@ -2373,19 +2362,30 @@
       "f": "467408",
       "ep": "467406",
       "r": "Ivan Dario Uribe Gonzalez"
+    },
+    {
+      "i": "579175",
+      "t": "Sprint10 - UX",
+      "e": "0.0 Transversal",
+      "p": "OMITIR",
+      "a": 0,
+      "v": null,
+      "f": "467408",
+      "ep": "467406",
+      "r": "Dario Alejandro Gomez Torres"
     }
   ],
   "kpi": {
-    "n_hu": 177,
+    "n_hu": 178,
     "n_hu_activas": 120,
     "hu_sin_feature": 0,
-    "n_feature": 33,
+    "n_feature": 32,
     "n_epic": 7,
-    "n_feature_con_hu": 33,
+    "n_feature_con_hu": 32,
     "feature_sin_hu": 0,
-    "hu_omitidas": 54,
-    "pct_global": 0.4529,
-    "term_global": 1,
+    "hu_omitidas": 55,
+    "pct_global": 0.4631,
+    "term_global": 0,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 0,
@@ -2393,35 +2393,35 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.1607,
+    "tactico": 0.1671,
     "estrategico": 0.0,
-    "n": 33,
+    "n": 32,
     "d": 0,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 33,
+    "feat_total": 32,
     "feat_ent": 0,
     "hu_total": 120,
     "buckets": {
-      "100": 1,
-      "75": 23,
+      "100": 0,
+      "75": 25,
       "50": 0,
-      "20": 33,
-      "0": 63
+      "20": 34,
+      "0": 61
     },
     "hu_buckets": {
-      "100": 1,
-      "75": 23,
+      "100": 0,
+      "75": 25,
       "50": 0,
-      "20": 33,
-      "0": 63
+      "20": 34,
+      "0": 61
     },
     "feat_buckets": {
       "100": 0,
       "75": 2,
       "50": 3,
       "20": 5,
-      "0": 23
+      "0": 22
     }
   }
 }

@@ -1,16 +1,16 @@
 {
   "codigo": "005",
-  "corte": "2026-11-24",
-  "generado": "2026-11-26 15:11",
-  "archivo": "HU_005_20261124.csv",
+  "corte": "2026-11-30",
+  "generado": "2026-11-30 19:42",
+  "archivo": "HU_005_20261130.csv",
   "epics": [
     {
       "i": "2227",
       "t": "Garantía - En producción",
       "n_f": 44,
-      "n": 124,
+      "n": 123,
       "term": 122,
-      "pct": 0.9919
+      "pct": 0.9959
     },
     {
       "i": "82",
@@ -18,7 +18,7 @@
       "n_f": 15,
       "n": 63,
       "term": 37,
-      "pct": 0.7414
+      "pct": 0.7446
     },
     {
       "i": "578",
@@ -26,13 +26,13 @@
       "n_f": 2,
       "n": 56,
       "term": 8,
-      "pct": 0.4855
+      "pct": 0.525
     },
     {
       "i": "568",
       "t": "Épica de gestión",
       "n_f": 1,
-      "n": 6,
+      "n": 2,
       "term": 0,
       "pct": 0.5
     }
@@ -46,7 +46,7 @@
       "ept": "Deuda Técnica y Contractual",
       "n": 36,
       "term": 1,
-      "pct": 0.4233,
+      "pct": 0.4667,
       "n_pct": 36
     },
     {
@@ -57,7 +57,7 @@
       "ept": "Deuda Técnica y Contractual",
       "n": 20,
       "term": 7,
-      "pct": 0.5975,
+      "pct": 0.63,
       "n_pct": 20
     },
     {
@@ -160,17 +160,6 @@
       "n_pct": 6
     },
     {
-      "i": "1462",
-      "t": "Épica de Gestión",
-      "e": "Active",
-      "ep": "568",
-      "ept": "Épica de gestión",
-      "n": 6,
-      "term": 0,
-      "pct": 0.5,
-      "n_pct": 6
-    },
-    {
       "i": "2521",
       "t": "PQRD Transversales",
       "e": "4. Cerrado",
@@ -233,7 +222,7 @@
       "ept": "Evolutivos",
       "n": 4,
       "term": 0,
-      "pct": 0.3675,
+      "pct": 0.4175,
       "n_pct": 4
     },
     {
@@ -325,11 +314,11 @@
       "n_pct": 2
     },
     {
-      "i": "646",
-      "t": "Bugs y Gestión Soporte - Zendesk",
+      "i": "1462",
+      "t": "Épica de Gestión",
       "e": "Active",
-      "ep": "2227",
-      "ept": "Garantía - En producción",
+      "ep": "568",
+      "ept": "Épica de gestión",
       "n": 2,
       "term": 0,
       "pct": 0.5,
@@ -465,6 +454,17 @@
       "n": 1,
       "term": 1,
       "pct": 1.0,
+      "n_pct": 1
+    },
+    {
+      "i": "646",
+      "t": "Bugs y Gestión Soporte - Zendesk",
+      "e": "Active",
+      "ep": "2227",
+      "ept": "Garantía - En producción",
+      "n": 1,
+      "term": 0,
+      "pct": 0.5,
       "n_pct": 1
     },
     {
@@ -1165,13 +1165,13 @@
     {
       "i": "583",
       "t": "Documentos históricos en Alfresco sin relación en base de datos",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "9. Esperando Despliegue UAT-PROD",
+      "p": "PENDIENTE POR DESPLEGAR EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.3,
+      "v": 0.95,
       "f": "579",
       "ep": "578",
-      "r": "Julian Prieto"
+      "r": "Jhonatan Rocha"
     },
     {
       "i": "584",
@@ -1204,7 +1204,7 @@
       "v": 0.3,
       "f": "579",
       "ep": "578",
-      "r": "jhan.rivero 3tcapital.co"
+      "r": "Yadimir Molina"
     },
     {
       "i": "587",
@@ -1226,7 +1226,7 @@
       "v": 0.3,
       "f": "579",
       "ep": "578",
-      "r": "jhan.rivero 3tcapital.co"
+      "r": "Yadimir Molina"
     },
     {
       "i": "589",
@@ -1417,7 +1417,7 @@
     },
     {
       "i": "607",
-      "t": "C001-Anexo1-Técnico 5.6.5.",
+      "t": "C001-Anexo1-Técnico 5.6.5. Garantizar que la base de datos cumpla con ACID (Atomicidad, Consistencia, Aislamiento y Durabilidad) y proporcionar control de las transacciones para que estas se realicen de forma “atómica”.",
       "e": "New",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -1484,28 +1484,6 @@
     {
       "i": "613",
       "t": "C001-Anexo1-Técnico 5.8.1. Tener mecanismos para controlar el tratamiento de datos personales de acuerdo con la Ley de protección de datos personales de Colombia.",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.3,
-      "f": "601",
-      "ep": "578",
-      "r": "Brayan Correa"
-    },
-    {
-      "i": "614",
-      "t": "C001-Anexo1-Técnico 5.8.4. Permitir mecanismos de rectificación, actualización o supresión de la información registrada en la Solución.",
-      "e": "4. Refinamiento",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.17,
-      "f": "601",
-      "ep": "578",
-      "r": "Brayan Correa"
-    },
-    {
-      "i": "615",
-      "t": "C001-Anexo1-Técnico 5.9.3. Registrar los usuarios no autorizados que intenten acceder a la Solución.",
       "e": "7.1 Pruebas QA",
       "p": "QA",
       "a": 1,
@@ -1513,6 +1491,28 @@
       "f": "601",
       "ep": "578",
       "r": "Mery Rojas"
+    },
+    {
+      "i": "614",
+      "t": "C001-Anexo1-Técnico 5.8.4. Permitir mecanismos de rectificación, actualización o supresión de la información registrada en la Solución.",
+      "e": "7. Backlog QA",
+      "p": "QA",
+      "a": 1,
+      "v": 0.5,
+      "f": "601",
+      "ep": "578",
+      "r": "Mery Rojas"
+    },
+    {
+      "i": "615",
+      "t": "C001-Anexo1-Técnico 5.9.3. Registrar los usuarios no autorizados que intenten acceder a la Solución.",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.8,
+      "f": "601",
+      "ep": "578",
+      "r": "Jhonatan Rocha"
     },
     {
       "i": "616",
@@ -1561,13 +1561,13 @@
     {
       "i": "620",
       "t": "C001-Anexo1-Técnico 5.9.10. El sistema y todos los componentes que le brindan soporte, deben contar con mecanismos de parametrización de auditoría",
-      "e": "4. Refinamiento",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.17,
+      "v": 0.3,
       "f": "601",
       "ep": "578",
-      "r": "Jhostin Ladino"
+      "r": "Jorge Barragan"
     },
     {
       "i": "621",
@@ -1583,10 +1583,10 @@
     {
       "i": "622",
       "t": "C001-Anexo1-Técnico 5.10.8. Administrar y controlar las excepciones en el proceso de consumo del servicio de integración y el paso de mensajes.",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "601",
       "ep": "578",
       "r": "Esteban Pallares"
@@ -1605,10 +1605,10 @@
     {
       "i": "624",
       "t": "C001-Anexo1-Técnico 5.10.10. Llevar un registro histórico del consumo de servicios de integración con estampa de tiempo del servidor.",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "601",
       "ep": "578",
       "r": "Esteban Pallares"
@@ -1616,10 +1616,10 @@
     {
       "i": "625",
       "t": "C001-Anexo2-SGP 1.2.6.",
-      "e": "6. Desarrollo",
+      "e": "6.1 Esperando Despliegue DEV-QA",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.3,
+      "v": 0.4,
       "f": "601",
       "ep": "578",
       "r": "Cristian Roa"
@@ -1627,10 +1627,10 @@
     {
       "i": "626",
       "t": "C001-Anexo2-SGP 1.3.1.",
-      "e": "6. Desarrollo",
+      "e": "6.1 Esperando Despliegue DEV-QA",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.3,
+      "v": 0.4,
       "f": "601",
       "ep": "578",
       "r": "Cristian Roa"
@@ -1670,7 +1670,7 @@
     },
     {
       "i": "630",
-      "t": "C004-Anexo-Técnico 1.2 TICKET/68149",
+      "t": "C004-Anexo-Técnico 1.2 TICKET/68149 Respaldos y seguridad de la información: políticas de respaldo regular y restauración; protección contra ciberataques y fallos de hardware; gestión y aprobación en Nexus.",
       "e": "6. Desarrollo",
       "p": "DESARROLLO",
       "a": 1,
@@ -1763,8 +1763,8 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.5,
-      "f": "646",
-      "ep": "2227",
+      "f": "1462",
+      "ep": "568",
       "r": "jhan.rivero 3tcapital.co"
     },
     {
@@ -1867,39 +1867,6 @@
       "r": "Julian Prieto"
     },
     {
-      "i": "1463",
-      "t": "Gestión Líder Tecnico",
-      "e": "Active",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.5,
-      "f": "1462",
-      "ep": "568",
-      "r": "Jhonatan Rocha"
-    },
-    {
-      "i": "1521",
-      "t": "Gestion Lider funcional",
-      "e": "Active",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.5,
-      "f": "1462",
-      "ep": "568",
-      "r": "Rafael Realess"
-    },
-    {
-      "i": "1570",
-      "t": "Gestión Scrum Master",
-      "e": "Active",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.5,
-      "f": "1462",
-      "ep": "568",
-      "r": "jhan.rivero 3tcapital.co"
-    },
-    {
       "i": "1609",
       "t": "Bugs y Gestión Soporte - Zendesk",
       "e": "Active",
@@ -1919,7 +1886,7 @@
       "v": 0.5,
       "f": "86",
       "ep": "82",
-      "r": "Angie Hernandez"
+      "r": "Esteban Pallares"
     },
     {
       "i": "1637",
@@ -1944,17 +1911,6 @@
       "r": "Jhostin Ladino"
     },
     {
-      "i": "1652",
-      "t": "Escalamiento Tutelas",
-      "e": "New",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.0,
-      "f": null,
-      "ep": null,
-      "r": ""
-    },
-    {
       "i": "1655",
       "t": "Proceso de Pagos en el Flujo de Facturacion, implementacion de subflujos",
       "e": "1. Levantamiento",
@@ -1964,28 +1920,6 @@
       "f": "115",
       "ep": "82",
       "r": "Jairo Tibaquira"
-    },
-    {
-      "i": "1692",
-      "t": "Gestión Ana Ortiz",
-      "e": "Active",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.5,
-      "f": "1462",
-      "ep": "568",
-      "r": "Ana Maria Ortiz Alba"
-    },
-    {
-      "i": "1693",
-      "t": "Gestión John Garzón",
-      "e": "Active",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.5,
-      "f": "1462",
-      "ep": "568",
-      "r": "John Elicecer Garzon Maldonado"
     },
     {
       "i": "1748",
@@ -2007,17 +1941,6 @@
       "v": 0.5,
       "f": "1753",
       "ep": "82",
-      "r": "Angie Hernandez"
-    },
-    {
-      "i": "1948",
-      "t": "Gestión Angie Hernandez",
-      "e": "Active",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.5,
-      "f": "1462",
-      "ep": "568",
       "r": "Angie Hernandez"
     },
     {
@@ -2128,7 +2051,7 @@
       "v": 0.5,
       "f": "86",
       "ep": "82",
-      "r": "Angie Hernandez"
+      "r": "Esteban Pallares"
     },
     {
       "i": "2172",
@@ -2139,7 +2062,7 @@
       "v": 0.5,
       "f": "86",
       "ep": "82",
-      "r": "Angie Hernandez"
+      "r": "Esteban Pallares"
     },
     {
       "i": "2180",
@@ -2150,7 +2073,7 @@
       "v": 0.5,
       "f": "86",
       "ep": "82",
-      "r": "Angie Hernandez"
+      "r": "Esteban Pallares"
     },
     {
       "i": "2184",
@@ -2161,7 +2084,7 @@
       "v": 0.5,
       "f": "86",
       "ep": "82",
-      "r": "Angie Hernandez"
+      "r": "Mery Rojas"
     },
     {
       "i": "2187",
@@ -2172,7 +2095,7 @@
       "v": 0.5,
       "f": "86",
       "ep": "82",
-      "r": "Angie Hernandez"
+      "r": "Mery Rojas"
     },
     {
       "i": "2188",
@@ -2183,7 +2106,7 @@
       "v": 0.5,
       "f": "86",
       "ep": "82",
-      "r": "Angie Hernandez"
+      "r": "Mery Rojas"
     },
     {
       "i": "2189",
@@ -2194,7 +2117,7 @@
       "v": 0.5,
       "f": "86",
       "ep": "82",
-      "r": "Angie Hernandez"
+      "r": "Esteban Pallares"
     },
     {
       "i": "2223",
@@ -3464,13 +3387,13 @@
     {
       "i": "3396",
       "t": "HU-CUFE-03_Historico_de_cargues",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.5,
       "f": "3329",
       "ep": "82",
-      "r": "Angie Hernandez"
+      "r": "Alvaro Fernando Lopez Bolivar"
     },
     {
       "i": "3399",
@@ -3481,7 +3404,7 @@
       "v": 0.5,
       "f": "3329",
       "ep": "82",
-      "r": "Angie Hernandez"
+      "r": "Alvaro Fernando Lopez Bolivar"
     },
     {
       "i": "3403",
@@ -3492,7 +3415,7 @@
       "v": 0.5,
       "f": "3329",
       "ep": "82",
-      "r": "Angie Hernandez"
+      "r": "Alvaro Fernando Lopez Bolivar"
     },
     {
       "i": "3688",
@@ -3504,18 +3427,29 @@
       "f": "3687",
       "ep": "2227",
       "r": "Esteban Pallares"
+    },
+    {
+      "i": "3954",
+      "t": "Épica de Gestión",
+      "e": "Active",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "1462",
+      "ep": "568",
+      "r": "jhan.rivero 3tcapital.co"
     }
   ],
   "kpi": {
-    "n_hu": 253,
-    "n_hu_activas": 251,
-    "hu_sin_feature": 2,
+    "n_hu": 247,
+    "n_hu_activas": 245,
+    "hu_sin_feature": 1,
     "n_feature": 62,
     "n_epic": 4,
     "n_feature_con_hu": 62,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
-    "pct_global": 0.7984,
+    "pct_global": 0.8176,
     "term_global": 167,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -3524,7 +3458,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.8362,
+    "tactico": 0.8387,
     "estrategico": 0.7903,
     "n": 62,
     "d": 49,
@@ -3532,27 +3466,27 @@
     "isEpics": false,
     "feat_total": 62,
     "feat_ent": 49,
-    "hu_total": 249,
+    "hu_total": 244,
     "buckets": {
       "100": 167,
-      "75": 8,
+      "75": 12,
       "50": 0,
-      "20": 28,
-      "0": 46
+      "20": 25,
+      "0": 40
     },
     "hu_buckets": {
       "100": 167,
-      "75": 8,
+      "75": 12,
       "50": 0,
-      "20": 28,
-      "0": 46
+      "20": 25,
+      "0": 40
     },
     "feat_buckets": {
       "100": 49,
       "75": 1,
       "50": 0,
-      "20": 7,
-      "0": 5
+      "20": 8,
+      "0": 4
     }
   }
 }

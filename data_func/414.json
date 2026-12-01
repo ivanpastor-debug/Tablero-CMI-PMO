@@ -1,8 +1,8 @@
 {
   "codigo": "414",
-  "corte": "2026-11-24",
-  "generado": "2026-11-26 15:11",
-  "archivo": "HU_414_20261124.csv",
+  "corte": "2026-11-30",
+  "generado": "2026-11-30 19:42",
+  "archivo": "HU_414_20261130.csv",
   "epics": [
     {
       "i": "270309",
@@ -37,20 +37,20 @@
       "pct": 0.8308
     },
     {
+      "i": "536643",
+      "t": "Administrador del Gestor Web + Listas inteligentes.",
+      "n_f": 3,
+      "n": 28,
+      "term": 0,
+      "pct": 0.7214
+    },
+    {
       "i": "460466",
       "t": "Migración Elementor - Bricks",
       "n_f": 3,
       "n": 27,
       "term": 15,
       "pct": 0.6585
-    },
-    {
-      "i": "536643",
-      "t": "Administrador del Gestor Web + Listas inteligentes.",
-      "n_f": 3,
-      "n": 27,
-      "term": 0,
-      "pct": 0.5222
     },
     {
       "i": "236314",
@@ -472,7 +472,7 @@
       "ept": "Administrador del Gestor Web + Listas inteligentes.",
       "n": 10,
       "term": 0,
-      "pct": 0.32,
+      "pct": 0.8,
       "n_pct": 10
     },
     {
@@ -498,6 +498,17 @@
       "n_pct": 9
     },
     {
+      "i": "549038",
+      "t": "Fase 1 — DOCU-REQ-001 Motor documental y listas inteligentes",
+      "e": "2. En Curso",
+      "ep": "536643",
+      "ept": "Administrador del Gestor Web + Listas inteligentes.",
+      "n": 9,
+      "term": 0,
+      "pct": 0.5556,
+      "n_pct": 9
+    },
+    {
       "i": "549039",
       "t": "Fase 2 — BIDO Gobernanza, matriz y seguimiento",
       "e": "2. En Curso",
@@ -505,7 +516,7 @@
       "ept": "Administrador del Gestor Web + Listas inteligentes.",
       "n": 9,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.8,
       "n_pct": 9
     },
     {
@@ -539,17 +550,6 @@
       "n": 8,
       "term": 8,
       "pct": 1.0,
-      "n_pct": 8
-    },
-    {
-      "i": "549038",
-      "t": "Fase 1 — DOCU-REQ-001 Motor documental y listas inteligentes",
-      "e": "2. En Curso",
-      "ep": "536643",
-      "ept": "Administrador del Gestor Web + Listas inteligentes.",
-      "n": 8,
-      "term": 0,
-      "pct": 0.8,
       "n_pct": 8
     },
     {
@@ -7608,10 +7608,10 @@
     {
       "i": "549040",
       "t": "HU_001_DOCU_Acceso y roles",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "549038",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7619,10 +7619,10 @@
     {
       "i": "549041",
       "t": "HU_002_DOCU_Versiones y formulario",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "549038",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7630,10 +7630,10 @@
     {
       "i": "549042",
       "t": "HU_003_DOCU_Páginas y lista inteligente",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "549038",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7641,10 +7641,10 @@
     {
       "i": "549043",
       "t": "HU_004_DOCU_Guardado e historial",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "549038",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7652,10 +7652,10 @@
     {
       "i": "549044",
       "t": "HU_005_DOCU_Búsqueda y registro",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "549038",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7663,10 +7663,10 @@
     {
       "i": "549045",
       "t": "HU_006_DOCU_Visibilidad y retiro",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "549038",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7674,10 +7674,10 @@
     {
       "i": "549046",
       "t": "HU_007_DOCU_Documentos heredados",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "549038",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7685,10 +7685,10 @@
     {
       "i": "549047",
       "t": "HU_008_DOCU_Carga masiva",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "549038",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7696,211 +7696,211 @@
     {
       "i": "549048",
       "t": "HU_001_BIDO_Catálogo de áreas",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "549039",
       "ep": "536643",
-      "r": "Joshua Aranza Cubides"
+      "r": "Alix Fraile"
     },
     {
       "i": "549049",
       "t": "HU_002_BIDO_Inventario de URL",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "549039",
       "ep": "536643",
-      "r": "Joshua Aranza Cubides"
+      "r": "Alix Fraile"
     },
     {
       "i": "549050",
       "t": "HU_003_BIDO_Cascada por asignación",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "549039",
       "ep": "536643",
-      "r": "Joshua Aranza Cubides"
+      "r": "Alix Fraile"
     },
     {
       "i": "549051",
       "t": "HU_004_BIDO_Matriz de seguimiento",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "549039",
       "ep": "536643",
-      "r": "Joshua Aranza Cubides"
+      "r": "Alix Fraile"
     },
     {
       "i": "549052",
       "t": "HU_005_BIDO_Aranda e historial de la carga",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "549039",
       "ep": "536643",
-      "r": "Joshua Aranza Cubides"
+      "r": "Alix Fraile"
     },
     {
       "i": "549053",
       "t": "HU_006_BIDO_Sin publicador asignado",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "549039",
       "ep": "536643",
-      "r": "Joshua Aranza Cubides"
+      "r": "Alix Fraile"
     },
     {
       "i": "549054",
       "t": "HU_007_BIDO_Estados y resumen por URL",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "549039",
       "ep": "536643",
-      "r": "Joshua Aranza Cubides"
+      "r": "Alix Fraile"
     },
     {
       "i": "549055",
       "t": "HU_008_BIDO_Historial de la Biblioteca de medios",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "549039",
       "ep": "536643",
-      "r": "Joshua Aranza Cubides"
+      "r": "Alix Fraile"
     },
     {
       "i": "565830",
       "t": "HU_001_GEWE_Usuarios y acceso",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "565829",
       "ep": "536643",
-      "r": "Fabian Camilo Peralta Gutierrez"
+      "r": "Alix Fraile"
     },
     {
       "i": "565831",
       "t": "HU_002_GEWE_Asignación de URL, permisos y periodicidad",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.8,
       "f": "565829",
       "ep": "536643",
-      "r": "Fabian Camilo Peralta Gutierrez"
+      "r": "Alix Fraile"
     },
     {
       "i": "565832",
       "t": "HU_003_GEWE_Configuración de periodicidades y avisos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "565829",
       "ep": "536643",
-      "r": "Fabian Camilo Peralta Gutierrez"
+      "r": "Alix Fraile"
     },
     {
       "i": "565833",
       "t": "HU_004_GEWE_Asociación de documento a URL por el publicador",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.8,
       "f": "565829",
       "ep": "536643",
-      "r": "Fabian Camilo Peralta Gutierrez"
+      "r": "Alix Fraile"
     },
     {
       "i": "565834",
       "t": "HU_005_GEWE_Publicación asistida por Aranda",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.8,
       "f": "565829",
       "ep": "536643",
-      "r": "Fabian Camilo Peralta Gutierrez"
+      "r": "Alix Fraile"
     },
     {
       "i": "565835",
       "t": "HU_006_GEWE_Historial de la URL y exportación",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.8,
       "f": "565829",
       "ep": "536643",
-      "r": "Fabian Camilo Peralta Gutierrez"
+      "r": "Alix Fraile"
     },
     {
       "i": "565836",
       "t": "HU_007_GEWE_Matriz de seguimiento",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "565829",
       "ep": "536643",
-      "r": "Joshua Aranza Cubides"
+      "r": "Alix Fraile"
     },
     {
       "i": "565837",
       "t": "HU_008_GEWE_Tablero de indicadores",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.8,
       "f": "565829",
       "ep": "536643",
-      "r": "Fabian Camilo Peralta Gutierrez"
+      "r": "Alix Fraile"
     },
     {
       "i": "565838",
       "t": "HU_009_GEWE_Reclamar y campana de avisos",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.8,
       "f": "565829",
       "ep": "536643",
-      "r": "Fabian Camilo Peralta Gutierrez"
+      "r": "Alix Fraile"
     },
     {
       "i": "565839",
       "t": "HU_010_GEWE_Configuración de correos y listas",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "565829",
       "ep": "536643",
-      "r": "Fabian Camilo Peralta Gutierrez"
+      "r": "Alix Fraile"
     },
     {
       "i": "573050",
       "t": "HU_009_BIDO_Roles, permisos y acceso por URL",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "549039",
       "ep": "536643",
-      "r": "Joshua Aranza Cubides"
+      "r": "Alix Fraile"
     },
     {
       "i": "573088",
@@ -7912,18 +7912,29 @@
       "f": "387427",
       "ep": "387417",
       "r": "Joshua Aranza Cubides"
+    },
+    {
+      "i": "575744",
+      "t": "HU_009_DOCU_Conexión con el seguimiento de publicaciones",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "549038",
+      "ep": "536643",
+      "r": "Joshua Aranza Cubides"
     }
   ],
   "kpi": {
-    "n_hu": 602,
-    "n_hu_activas": 595,
+    "n_hu": 603,
+    "n_hu_activas": 596,
     "hu_sin_feature": 12,
     "n_feature": 89,
     "n_epic": 38,
     "n_feature_con_hu": 88,
     "feature_sin_hu": 1,
     "hu_omitidas": 0,
-    "pct_global": 0.9438,
+    "pct_global": 0.9524,
     "term_global": 538,
     "feature_sin_frente": 2,
     "hu_sin_frente": 21,
@@ -7932,7 +7943,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.9202,
+    "tactico": 0.9247,
     "estrategico": 0.8409,
     "n": 88,
     "d": 74,
@@ -7940,26 +7951,26 @@
     "isEpics": false,
     "feat_total": 88,
     "feat_ent": 74,
-    "hu_total": 583,
+    "hu_total": 584,
     "buckets": {
       "100": 526,
       "75": 0,
-      "50": 13,
-      "20": 22,
-      "0": 22
+      "50": 24,
+      "20": 17,
+      "0": 17
     },
     "hu_buckets": {
       "100": 526,
       "75": 0,
-      "50": 13,
-      "20": 22,
-      "0": 22
+      "50": 24,
+      "20": 17,
+      "0": 17
     },
     "feat_buckets": {
       "100": 74,
       "75": 6,
-      "50": 3,
-      "20": 1,
+      "50": 4,
+      "20": 0,
       "0": 4
     }
   }

@@ -1,16 +1,16 @@
 {
   "codigo": "419-RAMA",
-  "corte": "2026-11-26",
-  "generado": "2026-11-26 15:10",
-  "archivo": "HU_419-RAMA_20261126.csv",
+  "corte": "2026-11-30",
+  "generado": "2026-11-30 19:41",
+  "archivo": "HU_419-RAMA_20261130.csv",
   "epics": [
     {
       "i": "531912",
       "t": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n_f": 13,
-      "n": 62,
+      "n": 63,
       "term": 0,
-      "pct": 0.5403
+      "pct": 0.5397
     },
     {
       "i": "373561",
@@ -64,9 +64,9 @@
       "i": "417388",
       "t": "419_EP_RAMA_ PRIORIZACIÓN_7",
       "n_f": 3,
-      "n": 18,
+      "n": 17,
       "term": 0,
-      "pct": 0.8
+      "pct": 0.8176
     },
     {
       "i": "360689",
@@ -431,14 +431,14 @@
       "n_pct": 5
     },
     {
-      "i": "421344",
-      "t": "419_PR_REFINAMIENTO",
-      "e": "3. Entregado",
-      "ep": "417388",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_7",
+      "i": "532409",
+      "t": "419_PR_REFINAMIENTO SPRINT 8",
+      "e": "2. En Curso",
+      "ep": "531912",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 5,
       "term": 0,
-      "pct": 0.66,
+      "pct": 0.46,
       "n_pct": 5
     },
     {
@@ -541,6 +541,17 @@
       "n_pct": 4
     },
     {
+      "i": "421344",
+      "t": "419_PR_REFINAMIENTO",
+      "e": "3. Entregado",
+      "ep": "417388",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_7",
+      "n": 4,
+      "term": 0,
+      "pct": 0.7,
+      "n_pct": 4
+    },
+    {
       "i": "532415",
       "t": "419_PR_CREACIÓN PROCESOS – INDIVIDUAL",
       "e": "3. Entregado",
@@ -549,17 +560,6 @@
       "n": 4,
       "term": 0,
       "pct": 0.5,
-      "n_pct": 4
-    },
-    {
-      "i": "532409",
-      "t": "419_PR_REFINAMIENTO SPRINT 8",
-      "e": "2. En Curso",
-      "ep": "531912",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
-      "n": 4,
-      "term": 0,
-      "pct": 0.45,
       "n_pct": 4
     },
     {
@@ -4047,8 +4047,8 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.5,
-      "f": "421344",
-      "ep": "417388",
+      "f": "532409",
+      "ep": "531912",
       "r": "Eduardo Tordecilla Paez"
     },
     {
@@ -4247,7 +4247,7 @@
       "v": 0.5,
       "f": "532569",
       "ep": "531912",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Juan Jose Oquendo Medina"
     },
     {
       "i": "532575",
@@ -4258,7 +4258,7 @@
       "v": 0.5,
       "f": "532569",
       "ep": "531912",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Juan Jose Oquendo Medina"
     },
     {
       "i": "532577",
@@ -4873,7 +4873,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.6662,
+    "tactico": 0.6669,
     "estrategico": 0.4032,
     "n": 62,
     "d": 25,

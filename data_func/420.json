@@ -1,16 +1,16 @@
 {
   "codigo": "420",
-  "corte": "2026-11-24",
-  "generado": "2026-11-26 15:11",
-  "archivo": "HU_420_20261124.csv",
+  "corte": "2026-11-30",
+  "generado": "2026-11-30 19:41",
+  "archivo": "HU_420_20261130.csv",
   "epics": [
     {
       "i": "357078",
       "t": "Cuentas médicas",
       "n_f": 14,
       "n": 188,
-      "term": 148,
-      "pct": 0.916
+      "term": 152,
+      "pct": 0.925
     },
     {
       "i": "357729",
@@ -18,15 +18,15 @@
       "n_f": 12,
       "n": 100,
       "term": 92,
-      "pct": 0.939
+      "pct": 0.942
     },
     {
       "i": "356469",
       "t": "Transversales",
       "n_f": 5,
       "n": 73,
-      "term": 70,
-      "pct": 0.9712
+      "term": 71,
+      "pct": 0.9822
     },
     {
       "i": "357079",
@@ -41,8 +41,8 @@
       "t": "Atenciones Call Center",
       "n_f": 3,
       "n": 62,
-      "term": 51,
-      "pct": 0.9355
+      "term": 55,
+      "pct": 0.9484
     },
     {
       "i": "358672",
@@ -109,8 +109,8 @@
       "ep": "357081",
       "ept": "Atenciones Call Center",
       "n": 43,
-      "term": 32,
-      "pct": 0.907,
+      "term": 36,
+      "pct": 0.9256,
       "n_pct": 43
     },
     {
@@ -164,8 +164,8 @@
       "ep": "356469",
       "ept": "Transversales",
       "n": 22,
-      "term": 21,
-      "pct": 0.9636,
+      "term": 22,
+      "pct": 1.0,
       "n_pct": 22
     },
     {
@@ -241,8 +241,8 @@
       "ep": "357078",
       "ept": "Cuentas médicas",
       "n": 15,
-      "term": 8,
-      "pct": 0.8267,
+      "term": 11,
+      "pct": 0.8667,
       "n_pct": 15
     },
     {
@@ -264,7 +264,7 @@
       "ept": "Cuentas médicas",
       "n": 14,
       "term": 3,
-      "pct": 0.7571,
+      "pct": 0.8,
       "n_pct": 14
     },
     {
@@ -275,7 +275,7 @@
       "ept": "Usuarios",
       "n": 13,
       "term": 12,
-      "pct": 0.9615,
+      "pct": 0.9846,
       "n_pct": 13
     },
     {
@@ -340,8 +340,8 @@
       "ep": "357078",
       "ept": "Cuentas médicas",
       "n": 11,
-      "term": 8,
-      "pct": 0.8636,
+      "term": 9,
+      "pct": 0.9091,
       "n_pct": 11
     },
     {
@@ -6861,10 +6861,10 @@
     {
       "i": "502277",
       "t": "HU0194_Positiva_Generación_Reporte_ACM_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "507072",
       "ep": "357078",
       "r": "Sindy Mabel Lozada Ruiz"
@@ -6916,10 +6916,10 @@
     {
       "i": "507089",
       "t": "HU0198_Positiva_Generación_Reporte_Log_ACM_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "507072",
       "ep": "357078",
       "r": "Sindy Mabel Lozada Ruiz"
@@ -7169,10 +7169,10 @@
     {
       "i": "525628",
       "t": "HU0209_Positiva_Crear_Reporte_FTP_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "507072",
       "ep": "357078",
       "r": "Sindy Mabel Lozada Ruiz"
@@ -7213,10 +7213,10 @@
     {
       "i": "529358",
       "t": "HU0204_Positiva_Integración_MediSmart_Autenticación_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "356947",
       "ep": "357081",
       "r": "Sebastian Bernal"
@@ -7224,10 +7224,10 @@
     {
       "i": "529365",
       "t": "HU0205_Positiva_Integración_MediSmart_Verificación_autorización_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "356947",
       "ep": "357081",
       "r": "Sebastian Bernal"
@@ -7235,10 +7235,10 @@
     {
       "i": "529366",
       "t": "HU0206_Positiva_Integración_MediSmart_Registro_atención_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "356947",
       "ep": "357081",
       "r": "Sebastian Bernal"
@@ -7246,10 +7246,10 @@
     {
       "i": "529372",
       "t": "HU0207_Positiva_Integración_MediSmart_Consulta_Asegurado_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "356947",
       "ep": "357081",
       "r": "Sebastian Bernal"
@@ -7257,24 +7257,24 @@
     {
       "i": "531232",
       "t": "HU0213_Positiva_Correo_Certificado_Consolidado_Facturas_Radicadas_V1",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "531229",
       "ep": "357078",
-      "r": "Johan David Velasco Rios"
+      "r": "Sindy Mabel Lozada Ruiz"
     },
     {
       "i": "531233",
       "t": "HU0214_Positiva_Correo_Certificado_Notificación_Aceptación_Factura_Auditoría_Inicial_V1",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "531229",
       "ep": "357078",
-      "r": "Johan David Velasco Rios"
+      "r": "Sindy Mabel Lozada Ruiz"
     },
     {
       "i": "531234",
@@ -7565,13 +7565,13 @@
     {
       "i": "562017",
       "t": "HU0226_Positiva_Componente_Herramientas_Accesibilidad_V1",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.5,
+      "v": 1.0,
       "f": "468613",
       "ep": "357078",
-      "r": "Jhon Sebastian Peña"
+      "r": "Sebastian Bernal"
     },
     {
       "i": "562257",
@@ -7598,10 +7598,10 @@
     {
       "i": "565899",
       "t": "420_Seguimiento_Administrativo_Desarrollo_Sprint_79",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "356481",
       "ep": "356469",
       "r": "Tilson Fernandez"
@@ -7609,13 +7609,13 @@
     {
       "i": "566415",
       "t": "HU0150_Positiva_Usuario_Auditor_Ajuste_V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "375072",
       "ep": "357729",
-      "r": "orlando perez"
+      "r": "Sebastian Bernal"
     },
     {
       "i": "568107",
@@ -7637,7 +7637,7 @@
       "v": 0.5,
       "f": "377082",
       "ep": "357078",
-      "r": "orlando perez"
+      "r": "Francisco Jose Hernandez Cordero"
     },
     {
       "i": "572378",
@@ -7648,7 +7648,7 @@
       "v": 0.5,
       "f": "377082",
       "ep": "357078",
-      "r": "orlando perez"
+      "r": "Francisco Jose Hernandez Cordero"
     }
   ],
   "kpi": {
@@ -7660,42 +7660,42 @@
     "n_feature_con_hu": 57,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
-    "pct_global": 0.9488,
-    "term_global": 537,
+    "pct_global": 0.9546,
+    "term_global": 546,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
-    "feature_100_sin_cerrar": 36,
+    "feature_100_sin_cerrar": 37,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.896,
-    "estrategico": 0.6491,
+    "tactico": 0.9018,
+    "estrategico": 0.6667,
     "n": 57,
-    "d": 37,
+    "d": 38,
     "u": "funcionalidades",
     "isEpics": false,
     "feat_total": 57,
-    "feat_ent": 37,
+    "feat_ent": 38,
     "hu_total": 613,
     "buckets": {
-      "100": 537,
+      "100": 546,
       "75": 0,
-      "50": 44,
-      "20": 10,
-      "0": 22
+      "50": 40,
+      "20": 6,
+      "0": 21
     },
     "hu_buckets": {
-      "100": 537,
+      "100": 546,
       "75": 0,
-      "50": 44,
-      "20": 10,
-      "0": 22
+      "50": 40,
+      "20": 6,
+      "0": 21
     },
     "feat_buckets": {
-      "100": 37,
+      "100": 38,
       "75": 12,
-      "50": 5,
+      "50": 4,
       "20": 2,
       "0": 1
     }

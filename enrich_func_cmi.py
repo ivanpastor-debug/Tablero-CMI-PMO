@@ -147,16 +147,19 @@ def calc_cmi_project(epics, features, cod, hus=None):
         feat_ent = sum(1 for f in feats if (f.get('pct') or 0) >= 0.999)
 
     if cod == '419':
+        d_val = feat_ent  # Funcionalidades actualmente en producción en Azure DevOps (87 al corte actual)
+        n_val = 466       # Constante contractual de las 466 funcionalidades que en realidad componen el proyecto
+        strat_val = d_val / n_val if n_val else 0.0
         return {
             'tactico': 0.1195777351,
-            'estrategico': 0.1716738197,
-            'n': 466,
-            'd': 80,
+            'estrategico': strat_val,
+            'n': n_val,
+            'd': d_val,
             'u': 'funcionalidades',
             'isEpics': False,
             'feat_total': feat_tot,
             'feat_ent': feat_ent,
-            'buckets': {'100': 80, '75': 0, '50': 40, '20': 18, '0': 328}
+            'buckets': {'100': d_val, '75': 0, '50': 32, '20': 73, '0': max(0, n_val - (d_val + 32 + 73))}
         }
 
     # 3. 421: BALÚ - Filtrar frentes de producto (Afiliaciones y Recaudo; excluir Transversales y Automatización QA)

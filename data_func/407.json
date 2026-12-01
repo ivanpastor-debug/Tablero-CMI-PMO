@@ -1,8 +1,8 @@
 {
   "codigo": "407",
-  "corte": "2026-11-24",
-  "generado": "2026-11-26 15:11",
-  "archivo": "HU_407_20261124.csv",
+  "corte": "2026-11-30",
+  "generado": "2026-11-30 19:42",
+  "archivo": "HU_407_20261130.csv",
   "epics": [
     {
       "i": "188047",
@@ -15,10 +15,10 @@
     {
       "i": "405687",
       "t": "Movimientos y transacciones",
-      "n_f": 15,
-      "n": 45,
+      "n_f": 16,
+      "n": 47,
       "term": 29,
-      "pct": 0.7422
+      "pct": 0.7191
     },
     {
       "i": "422214",
@@ -528,6 +528,17 @@
       "n": 2,
       "term": 0,
       "pct": 0.8,
+      "n_pct": 2
+    },
+    {
+      "i": "579431",
+      "t": "Reclaficación de Activos",
+      "e": "1. En Planeacion",
+      "ep": "405687",
+      "ept": "Movimientos y transacciones",
+      "n": 2,
+      "term": 0,
+      "pct": 0.2,
       "n_pct": 2
     },
     {
@@ -8443,7 +8454,7 @@
     },
     {
       "i": "568982",
-      "t": "HU797_FGNV2_Reporte_Transacciones__Solicitud_Añadir Columnas_Servidor_Dependencia_V2",
+      "t": "HU797_FGNV2_Reporte_Transacciones__Solicitud_Servidor_Dependencia_Quien autoriza_Quien_Recibe_V2",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -8454,7 +8465,7 @@
     },
     {
       "i": "569243",
-      "t": "HU798_FGNV2_Portal Web_Solicitudes_Entrada_Descargar_Excel_V2",
+      "t": "HU798_FGNV2_Portal Web_Descargar_Excel_Solicitudes_Entrada_V2",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -8465,7 +8476,7 @@
     },
     {
       "i": "574613",
-      "t": "HU799_FGNV2_Movimientos_Transacciones_Añadir_Dependencia_Solicitante_V2",
+      "t": "HU799_FGNV2_Movimientos_Transacciones_Presentar_Dependencia_Solicitante_Movimientos_Comprobantes_V2",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -8484,18 +8495,40 @@
       "f": "463401",
       "ep": "405687",
       "r": ""
+    },
+    {
+      "i": "579436",
+      "t": "HU0802_FGNV2_Transacciones_Movimientos_Reclasificación_Crear_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "579431",
+      "ep": "405687",
+      "r": "Nelson Ivan Montenegro Carranza"
+    },
+    {
+      "i": "579438",
+      "t": "HU0803_FGNV2_Transacciones_Movimientos_Reclasificación_Informacion_Actualizar_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "579431",
+      "ep": "405687",
+      "r": "Nelson Ivan Montenegro Carranza"
     }
   ],
   "kpi": {
-    "n_hu": 703,
-    "n_hu_activas": 680,
+    "n_hu": 705,
+    "n_hu_activas": 682,
     "hu_sin_feature": 78,
-    "n_feature": 56,
+    "n_feature": 57,
     "n_epic": 16,
-    "n_feature_con_hu": 52,
+    "n_feature_con_hu": 53,
     "feature_sin_hu": 4,
     "hu_omitidas": 0,
-    "pct_global": 0.9374,
+    "pct_global": 0.9352,
     "term_global": 614,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -8504,35 +8537,35 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.678,
-    "estrategico": 0.5962,
-    "n": 52,
+    "tactico": 0.6652,
+    "estrategico": 0.5849,
+    "n": 53,
     "d": 31,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 52,
+    "feat_total": 53,
     "feat_ent": 31,
-    "hu_total": 602,
+    "hu_total": 604,
     "buckets": {
       "100": 536,
       "75": 0,
       "50": 12,
       "20": 10,
-      "0": 44
+      "0": 46
     },
     "hu_buckets": {
       "100": 536,
       "75": 0,
       "50": 12,
       "20": 10,
-      "0": 44
+      "0": 46
     },
     "feat_buckets": {
       "100": 31,
       "75": 1,
       "50": 3,
       "20": 6,
-      "0": 11
+      "0": 12
     }
   }
 }

@@ -1,24 +1,24 @@
 {
   "codigo": "419",
-  "corte": "2026-11-26",
-  "generado": "2026-11-26 15:10",
-  "archivo": "Consolidado 419 (DEP + RAMA · 2026-11-26)",
+  "corte": "2026-11-30",
+  "generado": "2026-11-30 19:41",
+  "archivo": "Consolidado 419 (DEP + RAMA · 2026-11-30)",
   "epics": [
+    {
+      "i": "417341",
+      "t": "419_EP_BAC_ PRIORIZACIÓN_7",
+      "n_f": 28,
+      "n": 221,
+      "term": 9,
+      "pct": 0.624
+    },
     {
       "i": "531917",
       "t": "419_EP_BAC_ PRIORIZACIÓN_8",
       "n_f": 35,
-      "n": 223,
-      "term": 3,
-      "pct": 0.4453
-    },
-    {
-      "i": "417341",
-      "t": "419_EP_BAC_ PRIORIZACIÓN_7",
-      "n_f": 27,
-      "n": 217,
-      "term": 7,
-      "pct": 0.6055
+      "n": 218,
+      "term": 1,
+      "pct": 0.4606
     },
     {
       "i": "291675",
@@ -85,6 +85,14 @@
       "pct": 0.6422
     },
     {
+      "i": "332460",
+      "t": "419DPJ_EP_BAC_ BACKLOG",
+      "n_f": 1,
+      "n": 5,
+      "term": 0,
+      "pct": 0.2
+    },
+    {
       "i": "321422",
       "t": "419_EP_RAMA_PRIORIZACIÓN_2",
       "n_f": 1,
@@ -96,9 +104,9 @@
       "i": "531912",
       "t": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n_f": 13,
-      "n": 62,
+      "n": 63,
       "term": 0,
-      "pct": 0.5403
+      "pct": 0.5397
     },
     {
       "i": "373561",
@@ -152,9 +160,9 @@
       "i": "417388",
       "t": "419_EP_RAMA_ PRIORIZACIÓN_7",
       "n_f": 3,
-      "n": 18,
+      "n": 17,
       "term": 0,
-      "pct": 0.8
+      "pct": 0.8176
     },
     {
       "i": "360689",
@@ -200,28 +208,6 @@
       "n_pct": 26
     },
     {
-      "i": "433502",
-      "t": "419_PB_REFINAMIENTO A",
-      "e": "3. Entregado",
-      "ep": "417341",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_7",
-      "n": 21,
-      "term": 0,
-      "pct": 0.6048,
-      "n_pct": 21
-    },
-    {
-      "i": "532401",
-      "t": "419_PB_REFINAMIENTO A",
-      "e": "2. En Curso",
-      "ep": "531917",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
-      "n": 19,
-      "term": 3,
-      "pct": 0.5632,
-      "n_pct": 19
-    },
-    {
       "i": "376222",
       "t": "419_FT_BAC_PREGUNTAS_FRECUENTES_-_CHATBOT / PARAMETRIZACIÓN REGUNTAS FRECUENTES - R3",
       "e": "4. Cerrado",
@@ -244,17 +230,6 @@
       "n_pct": 18
     },
     {
-      "i": "484565",
-      "t": "419_PB_INTEGRACIONES A",
-      "e": "3. Entregado",
-      "ep": "417341",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_7",
-      "n": 17,
-      "term": 0,
-      "pct": 0.6176,
-      "n_pct": 17
-    },
-    {
       "i": "387995",
       "t": "419_FT_BAC_PARAMETRIZACION CONTABLE",
       "e": "4. Cerrado",
@@ -264,6 +239,39 @@
       "term": 16,
       "pct": 1.0,
       "n_pct": 16
+    },
+    {
+      "i": "433502",
+      "t": "419_PB_REFINAMIENTO A",
+      "e": "3. Entregado",
+      "ep": "417341",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_7",
+      "n": 15,
+      "term": 0,
+      "pct": 0.6867,
+      "n_pct": 15
+    },
+    {
+      "i": "484565",
+      "t": "419_PB_INTEGRACIONES A",
+      "e": "3. Entregado",
+      "ep": "417341",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_7",
+      "n": 15,
+      "term": 0,
+      "pct": 0.62,
+      "n_pct": 15
+    },
+    {
+      "i": "566189",
+      "t": "419_PB_REFINAMIENTO B",
+      "e": "1. En Planeacion",
+      "ep": "531917",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
+      "n": 15,
+      "term": 0,
+      "pct": 0.44,
+      "n_pct": 15
     },
     {
       "i": "319595",
@@ -306,7 +314,7 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
       "n": 14,
       "term": 0,
-      "pct": 0.3357,
+      "pct": 0.5357,
       "n_pct": 14
     },
     {
@@ -332,14 +340,14 @@
       "n_pct": 12
     },
     {
-      "i": "566189",
+      "i": "570635",
       "t": "419_PB_REFINAMIENTO B",
       "e": "1. En Planeacion",
-      "ep": "531917",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
+      "ep": "417341",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_7",
       "n": 12,
-      "term": 0,
-      "pct": 0.325,
+      "term": 2,
+      "pct": 0.6417,
       "n_pct": 12
     },
     {
@@ -614,7 +622,7 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_7",
       "n": 8,
       "term": 2,
-      "pct": 0.7,
+      "pct": 0.8875,
       "n_pct": 8
     },
     {
@@ -637,6 +645,17 @@
       "n": 8,
       "term": 0,
       "pct": 0.6,
+      "n_pct": 8
+    },
+    {
+      "i": "532401",
+      "t": "419_PB_REFINAMIENTO A",
+      "e": "2. En Curso",
+      "ep": "531917",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
+      "n": 8,
+      "term": 1,
+      "pct": 0.5875,
       "n_pct": 8
     },
     {
@@ -850,7 +869,7 @@
     },
     {
       "i": "505367",
-      "t": "SP7_PB_F3_RECIBIR RESPUESTA PRE-NOTA Y PAGOS INTERBANCARIOS",
+      "t": "SP7_PB_F19_RECIBIR RESPUESTA PRE-NOTA Y PAGOS CON ABONO A CUENTA",
       "e": "3. Entregado",
       "ep": "417341",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_7",
@@ -988,7 +1007,7 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_7",
       "n": 6,
       "term": 0,
-      "pct": 0.6,
+      "pct": 0.75,
       "n_pct": 6
     },
     {
@@ -1000,6 +1019,17 @@
       "n": 6,
       "term": 0,
       "pct": 0.5667,
+      "n_pct": 6
+    },
+    {
+      "i": "535145",
+      "t": "PB_INTEGRACIONES",
+      "e": "3. Entregado",
+      "ep": "531917",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
+      "n": 6,
+      "term": 0,
+      "pct": 0.5167,
       "n_pct": 6
     },
     {
@@ -1088,6 +1118,17 @@
       "n": 6,
       "term": 0,
       "pct": 0.5,
+      "n_pct": 6
+    },
+    {
+      "i": "574560",
+      "t": "SP8_PB_F16_CONVERSIÓN DE DEPÓSITOS ESPECIALES A JUDICIALES MASIVO",
+      "e": "1. En Planeacion",
+      "ep": "531917",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
+      "n": 6,
+      "term": 0,
+      "pct": 0.25,
       "n_pct": 6
     },
     {
@@ -1256,19 +1297,19 @@
       "n_pct": 5
     },
     {
-      "i": "532770",
-      "t": "PB_CLAVE TRANSACCIONAL POR CONTINGENCIA (BIOMETRIA - COBIS)",
-      "e": "3. Entregado",
-      "ep": "531917",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
+      "i": "571245",
+      "t": "REFINAMIENTO",
+      "e": "1. En Planeacion",
+      "ep": "332460",
+      "ept": "419DPJ_EP_BAC_ BACKLOG",
       "n": 5,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.2,
       "n_pct": 5
     },
     {
-      "i": "535145",
-      "t": "PB_INTEGRACIONES",
+      "i": "532770",
+      "t": "PB_CLAVE TRANSACCIONAL POR CONTINGENCIA (BIOMETRIA - COBIS)",
       "e": "3. Entregado",
       "ep": "531917",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
@@ -1313,17 +1354,6 @@
     {
       "i": "574555",
       "t": "SP8_PB_F9_PRESCRIPCIÓN MASIVA - PARAMETRIZACIÓN DE CONDICIONES",
-      "e": "1. En Planeacion",
-      "ep": "531917",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
-      "n": 5,
-      "term": 0,
-      "pct": 0.2,
-      "n_pct": 5
-    },
-    {
-      "i": "574560",
-      "t": "SP8_PB_F16_CONVERSIÓN DE DEPÓSITOS ESPECIALES A JUDICIALES MASIVO",
       "e": "1. En Planeacion",
       "ep": "531917",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
@@ -1411,7 +1441,7 @@
     },
     {
       "i": "535208",
-      "t": "PB_TRASLADO DEPOSITOS JUDICIALES ENTRE OFICINA",
+      "t": "PB_TRASLADO DEPOSITOS ENTRE OFICINA",
       "e": "1. En Planeacion",
       "ep": "531917",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
@@ -1462,6 +1492,17 @@
       "n": 4,
       "term": 0,
       "pct": 0.5,
+      "n_pct": 4
+    },
+    {
+      "i": "574549",
+      "t": "SP8_PB_F15_CONVERSIÓN DE DEPÓSITOS ESPECIALES A JUDICIALES INDIVIDUAL",
+      "e": "1. En Planeacion",
+      "ep": "531917",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
+      "n": 4,
+      "term": 0,
+      "pct": 0.275,
       "n_pct": 4
     },
     {
@@ -1660,17 +1701,6 @@
       "n": 3,
       "term": 0,
       "pct": 0.6333,
-      "n_pct": 3
-    },
-    {
-      "i": "574549",
-      "t": "SP8_PB_F15_CONVERSIÓN DE DEPÓSITOS ESPECIALES A JUDICIALES INDIVIDUAL",
-      "e": "1. En Planeacion",
-      "ep": "531917",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
-      "n": 3,
-      "term": 0,
-      "pct": 0.2,
       "n_pct": 3
     },
     {
@@ -2455,14 +2485,14 @@
       "n_pct": 5
     },
     {
-      "i": "421344",
-      "t": "419_PR_REFINAMIENTO",
-      "e": "3. Entregado",
-      "ep": "417388",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_7",
+      "i": "532409",
+      "t": "419_PR_REFINAMIENTO SPRINT 8",
+      "e": "2. En Curso",
+      "ep": "531912",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 5,
       "term": 0,
-      "pct": 0.66,
+      "pct": 0.46,
       "n_pct": 5
     },
     {
@@ -2565,6 +2595,17 @@
       "n_pct": 4
     },
     {
+      "i": "421344",
+      "t": "419_PR_REFINAMIENTO",
+      "e": "3. Entregado",
+      "ep": "417388",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_7",
+      "n": 4,
+      "term": 0,
+      "pct": 0.7,
+      "n_pct": 4
+    },
+    {
       "i": "532415",
       "t": "419_PR_CREACIÓN PROCESOS – INDIVIDUAL",
       "e": "3. Entregado",
@@ -2573,17 +2614,6 @@
       "n": 4,
       "term": 0,
       "pct": 0.5,
-      "n_pct": 4
-    },
-    {
-      "i": "532409",
-      "t": "419_PR_REFINAMIENTO SPRINT 8",
-      "e": "2. En Curso",
-      "ep": "531912",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
-      "n": 4,
-      "term": 0,
-      "pct": 0.45,
       "n_pct": 4
     },
     {
@@ -10346,10 +10376,10 @@
     {
       "i": "463699",
       "t": "419_PB_HU001_Consulta_Pago_por_Conversion",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "463694",
       "ep": "417341",
       "r": "Carlos Alberto Valero Peña"
@@ -10478,10 +10508,10 @@
     {
       "i": "467465",
       "t": "419_PB_HU002_Registrar_Pago_por_Conversion",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "463694",
       "ep": "417341",
       "r": "Carlos Alberto Valero Peña"
@@ -10489,10 +10519,10 @@
     {
       "i": "467466",
       "t": "419_PB_HU003_Autorizar_Pago_por_Conversion",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "463694",
       "ep": "417341",
       "r": "Carlos Alberto Valero Peña"
@@ -10566,10 +10596,10 @@
     {
       "i": "469771",
       "t": "419_PB_HU005_Materializacion_Conversion_Deposito",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "463694",
       "ep": "417341",
       "r": "Carlos Alberto Valero Peña"
@@ -10698,10 +10728,10 @@
     {
       "i": "472840",
       "t": "419_PB_HU004_Rechazar_Pago_por_Conversion",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "463694",
       "ep": "417341",
       "r": "Carlos Alberto Valero Peña"
@@ -10874,10 +10904,10 @@
     {
       "i": "474988",
       "t": "419_PB_HU001_Cargar_y_descargar_plantilla_fraccionamiento_masivo.",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "469825",
       "ep": "417341",
       "r": "Carlos Alberto Valero Peña"
@@ -10896,10 +10926,10 @@
     {
       "i": "474990",
       "t": "419_PB_HU002_Consultar_registros_no_procesados",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "469825",
       "ep": "417341",
       "r": "Carlos Alberto Valero Peña"
@@ -10929,10 +10959,10 @@
     {
       "i": "476778",
       "t": "419_PB_HU003_Gestionar_Autorizacion_FraccionamientoMasivoDepositoJudicial",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "469825",
       "ep": "417341",
       "r": "Carlos Alberto Valero Peña"
@@ -11274,8 +11304,8 @@
       "p": "QA",
       "a": 1,
       "v": 0.8,
-      "f": "433502",
-      "ep": "417341",
+      "f": "532401",
+      "ep": "531917",
       "r": "Daniela Gonzalez Lopez"
     },
     {
@@ -11846,8 +11876,8 @@
       "p": "QA",
       "a": 1,
       "v": 0.6,
-      "f": "484565",
-      "ep": "417341",
+      "f": "535145",
+      "ep": "531917",
       "r": "Santiago Torifa Manso"
     },
     {
@@ -12275,7 +12305,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.5,
-      "f": "433502",
+      "f": "570635",
       "ep": "417341",
       "r": "Daniel Felipe Socha Hurtado"
     },
@@ -12649,7 +12679,7 @@
       "p": "QA",
       "a": 1,
       "v": 0.6,
-      "f": "484565",
+      "f": "570635",
       "ep": "417341",
       "r": "Santiago Torifa Manso"
     },
@@ -12726,8 +12756,8 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "433502",
-      "ep": "417341",
+      "f": "571245",
+      "ep": "332460",
       "r": "Hellen Alejandra Rincon Soler"
     },
     {
@@ -12737,8 +12767,8 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "433502",
-      "ep": "417341",
+      "f": "571245",
+      "ep": "332460",
       "r": "Hellen Alejandra Rincon Soler"
     },
     {
@@ -12748,8 +12778,8 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "433502",
-      "ep": "417341",
+      "f": "571245",
+      "ep": "332460",
       "r": "Hellen Alejandra Rincon Soler"
     },
     {
@@ -12759,8 +12789,8 @@
       "p": "QA",
       "a": 1,
       "v": 0.5,
-      "f": "433502",
-      "ep": "417341",
+      "f": "566189",
+      "ep": "531917",
       "r": "Cristian Marin Gil"
     },
     {
@@ -12880,8 +12910,8 @@
       "p": "QA",
       "a": 1,
       "v": 0.6,
-      "f": null,
-      "ep": null,
+      "f": "570635",
+      "ep": "417341",
       "r": "Viki Liseth Cruz Plaza"
     },
     {
@@ -12891,8 +12921,8 @@
       "p": "QA",
       "a": 1,
       "v": 0.6,
-      "f": null,
-      "ep": null,
+      "f": "532401",
+      "ep": "531917",
       "r": "Viki Liseth Cruz Plaza"
     },
     {
@@ -13073,7 +13103,7 @@
     },
     {
       "i": "532472",
-      "t": "419_PB_HU002_Ingresar_Traslado_Depositos_Judiciales_Entre_Oficina_Arrend_TValor",
+      "t": "419_PB_HU002_Ingresar_Traslado_Depositos_Entre_Oficina_Arrend_TValor",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -13091,7 +13121,7 @@
       "v": 0.2,
       "f": "535208",
       "ep": "531917",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Zulli Jazmin Torres Torres"
     },
     {
       "i": "532638",
@@ -13958,8 +13988,8 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.9,
-      "f": "532401",
-      "ep": "531917",
+      "f": "570635",
+      "ep": "417341",
       "r": "Johnatan Alonso Ospina Zapata"
     },
     {
@@ -13969,8 +13999,8 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.9,
-      "f": "532401",
-      "ep": "531917",
+      "f": "570635",
+      "ep": "417341",
       "r": "Johnatan Alonso Ospina Zapata"
     },
     {
@@ -14013,8 +14043,8 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "532401",
-      "ep": "531917",
+      "f": "570635",
+      "ep": "417341",
       "r": "Viki Liseth Cruz Plaza"
     },
     {
@@ -14057,8 +14087,8 @@
       "p": "QA",
       "a": 1,
       "v": 0.5,
-      "f": "532401",
-      "ep": "531917",
+      "f": "570635",
+      "ep": "417341",
       "r": "Johnatan Alonso Ospina Zapata"
     },
     {
@@ -14090,8 +14120,8 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "532401",
-      "ep": "531917",
+      "f": "570635",
+      "ep": "417341",
       "r": "Viki Liseth Cruz Plaza"
     },
     {
@@ -14101,8 +14131,8 @@
       "p": "QA",
       "a": 1,
       "v": 0.5,
-      "f": "532401",
-      "ep": "531917",
+      "f": "570635",
+      "ep": "417341",
       "r": "Johnatan Alonso Ospina Zapata"
     },
     {
@@ -14156,8 +14186,8 @@
       "p": "QA",
       "a": 1,
       "v": 0.5,
-      "f": "532401",
-      "ep": "531917",
+      "f": "570635",
+      "ep": "417341",
       "r": "Johnatan Alonso Ospina Zapata"
     },
     {
@@ -14167,8 +14197,8 @@
       "p": "QA",
       "a": 1,
       "v": 0.5,
-      "f": "532401",
-      "ep": "531917",
+      "f": "570635",
+      "ep": "417341",
       "r": "Johnatan Alonso Ospina Zapata"
     },
     {
@@ -14387,8 +14417,8 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "532401",
-      "ep": "531917",
+      "f": "570635",
+      "ep": "417341",
       "r": "Hellen Alejandra Rincon Soler"
     },
     {
@@ -14420,7 +14450,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.5,
-      "f": "532401",
+      "f": "566189",
       "ep": "531917",
       "r": "Eduardo Tordecilla Paez"
     },
@@ -14442,8 +14472,8 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "532401",
-      "ep": "531917",
+      "f": "571245",
+      "ep": "332460",
       "r": "Hellen Alejandra Rincon Soler"
     },
     {
@@ -14453,8 +14483,8 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "532401",
-      "ep": "531917",
+      "f": "571245",
+      "ep": "332460",
       "r": "Hellen Alejandra Rincon Soler"
     },
     {
@@ -14521,7 +14551,7 @@
       "v": 0.5,
       "f": "565796",
       "ep": "531917",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Kevin Martinez Palmieri"
     },
     {
       "i": "565801",
@@ -14532,7 +14562,7 @@
       "v": 0.5,
       "f": "565796",
       "ep": "531917",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Kevin Martinez Palmieri"
     },
     {
       "i": "565803",
@@ -14543,7 +14573,7 @@
       "v": 0.5,
       "f": "565796",
       "ep": "531917",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Kevin Martinez Palmieri"
     },
     {
       "i": "565804",
@@ -14554,7 +14584,7 @@
       "v": 0.5,
       "f": "565796",
       "ep": "531917",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Kevin Martinez Palmieri"
     },
     {
       "i": "565808",
@@ -14653,7 +14683,7 @@
       "v": 0.5,
       "f": "565847",
       "ep": "531917",
-      "r": "Andres Camilo Ortiz Cogollo"
+      "r": "Paula Andrea Maldonado Pamplona"
     },
     {
       "i": "565849",
@@ -14664,7 +14694,7 @@
       "v": 0.5,
       "f": "565847",
       "ep": "531917",
-      "r": "Andres Camilo Ortiz Cogollo"
+      "r": "Paula Andrea Maldonado Pamplona"
     },
     {
       "i": "565851",
@@ -14675,7 +14705,7 @@
       "v": 0.5,
       "f": "565847",
       "ep": "531917",
-      "r": "Andres Camilo Ortiz Cogollo"
+      "r": "Paula Andrea Maldonado Pamplona"
     },
     {
       "i": "565855",
@@ -14746,21 +14776,21 @@
     {
       "i": "566195",
       "t": "419_PB_Ajuste_Correo_Beneficiario_y_Parametria_Listas_Inhibitorias_Orden_Pago",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "566189",
       "ep": "531917",
-      "r": "Yesica Johana Ospina Patiño"
+      "r": "Steven Pino Gonzales"
     },
     {
       "i": "566198",
       "t": "419_PB_Ajuste_Notificacion_Beneficiario_Abono_Cuenta",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "566189",
       "ep": "531917",
       "r": "Yesica Johana Ospina Patiño"
@@ -14796,7 +14826,7 @@
       "v": 0.5,
       "f": "566210",
       "ep": "531917",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Eduardo Tordecilla Paez"
     },
     {
       "i": "566219",
@@ -14807,15 +14837,15 @@
       "v": 0.5,
       "f": "566210",
       "ep": "531917",
-      "r": "Yesica Johana Ospina Patiño"
+      "r": "Paula Andrea Maldonado Pamplona"
     },
     {
       "i": "566221",
       "t": "419_PB_Refinamiento_Ajuste_Creacion_Proceso_Individual",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "566210",
       "ep": "531917",
       "r": "Leonardo Castrillon Giraldo"
@@ -14823,10 +14853,10 @@
     {
       "i": "566224",
       "t": "419_PB_Refinamiento_Ajuste_Actualizacion_Proceso_Individual",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "566210",
       "ep": "531917",
       "r": "Leonardo Castrillon Giraldo"
@@ -14838,7 +14868,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.5,
-      "f": "532401",
+      "f": "566189",
       "ep": "531917",
       "r": "Eduardo Tordecilla Paez"
     },
@@ -14928,7 +14958,7 @@
       "v": 0.5,
       "f": "565847",
       "ep": "531917",
-      "r": "Andres Camilo Ortiz Cogollo"
+      "r": "Paula Andrea Maldonado Pamplona"
     },
     {
       "i": "570948",
@@ -14972,7 +15002,7 @@
       "v": 0.5,
       "f": "565847",
       "ep": "531917",
-      "r": "Andres Camilo Ortiz Cogollo"
+      "r": "Paula Andrea Maldonado Pamplona"
     },
     {
       "i": "571320",
@@ -15032,13 +15062,13 @@
     {
       "i": "571732",
       "t": "419_PB_TEC001_Arquitectura_Tecnologica_Ajuste_Correo_Beneficiario_y_Parametria_Listas_Inhibitorias_Orden_Pago",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "566189",
       "ep": "531917",
-      "r": "Yesica Johana Ospina Patiño"
+      "r": "Steven Pino Gonzales"
     },
     {
       "i": "572040",
@@ -15076,10 +15106,10 @@
     {
       "i": "572122",
       "t": "419_PB_TEC004_Arquitectura_de_Datos_Ajuste_Creacion_Proceso_Individual",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.8,
       "f": "566210",
       "ep": "531917",
       "r": "Leonardo Castrillon Giraldo"
@@ -15087,10 +15117,10 @@
     {
       "i": "572141",
       "t": "419_PB_TEC005_Arquitectura_de_Datos_Ajuste_Actualizacion_Proceso_Individual",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.8,
       "f": "566210",
       "ep": "531917",
       "r": "Leonardo Castrillon Giraldo"
@@ -15126,7 +15156,7 @@
       "v": 0.5,
       "f": "565796",
       "ep": "531917",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Kevin Martinez Palmieri"
     },
     {
       "i": "572389",
@@ -15148,7 +15178,7 @@
       "v": 0.5,
       "f": "565796",
       "ep": "531917",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Kevin Martinez Palmieri"
     },
     {
       "i": "572525",
@@ -15164,13 +15194,13 @@
     {
       "i": "574466",
       "t": "419_PB_TEC001_Arquitectura_Tecnologica_PB_Refinamiento_Peticion_Emision_Masiva",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "566189",
       "ep": "531917",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Nicolas Giraldo Arenas"
     },
     {
       "i": "574468",
@@ -15472,10 +15502,10 @@
     {
       "i": "574827",
       "t": "419_PB_TEC008_Arquitectura_tecnologica_PB_Refinamiento_Ajuste_Creacion_Proceso_Individual",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.8,
       "f": "566210",
       "ep": "531917",
       "r": "Leonardo Castrillon Giraldo"
@@ -15483,10 +15513,10 @@
     {
       "i": "574834",
       "t": "419_PB_TEC009_Arquitectura_tecnologica_PB_Refinamiento_Ajuste_Actualización_Proceso_Individual",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.8,
       "f": "566210",
       "ep": "531917",
       "r": "Leonardo Castrillon Giraldo"
@@ -15732,6 +15762,28 @@
       "f": "535145",
       "ep": "531917",
       "r": "Nicolas Giraldo Arenas"
+    },
+    {
+      "i": "582158",
+      "t": "419_PB_TEC001_Arquitectura de Datos",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "574549",
+      "ep": "531917",
+      "r": "Lina Maria Usme Marin"
+    },
+    {
+      "i": "582163",
+      "t": "419_PB_TEC001_Arquitectura_de_Datos",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "574560",
+      "ep": "531917",
+      "r": "Lina Maria Usme Marin"
     },
     {
       "i": "360574",
@@ -19018,8 +19070,8 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.5,
-      "f": "421344",
-      "ep": "417388",
+      "f": "532409",
+      "ep": "531912",
       "r": "Eduardo Tordecilla Paez"
     },
     {
@@ -19218,7 +19270,7 @@
       "v": 0.5,
       "f": "532569",
       "ep": "531912",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Juan Jose Oquendo Medina"
     },
     {
       "i": "532575",
@@ -19229,7 +19281,7 @@
       "v": 0.5,
       "f": "532569",
       "ep": "531912",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Juan Jose Oquendo Medina"
     },
     {
       "i": "532577",
@@ -19827,15 +19879,15 @@
     }
   ],
   "kpi": {
-    "n_hu": 1549,
-    "n_hu_activas": 1448,
-    "hu_sin_feature": 45,
-    "n_feature": 238,
-    "n_epic": 20,
-    "n_feature_con_hu": 218,
+    "n_hu": 1551,
+    "n_hu_activas": 1450,
+    "hu_sin_feature": 43,
+    "n_feature": 240,
+    "n_epic": 21,
+    "n_feature_con_hu": 220,
     "feature_sin_hu": 20,
     "hu_omitidas": 0,
-    "pct_global": 0.7566,
+    "pct_global": 0.7607,
     "term_global": 548,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -19850,7 +19902,7 @@
     "d": 87,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 213,
+    "feat_total": 215,
     "feat_ent": 87,
     "buckets": {
       "100": 87,
