@@ -1,8 +1,8 @@
 {
   "codigo": "414",
-  "corte": "2026-12-01",
-  "generado": "2026-12-01 09:25",
-  "archivo": "HU_414_20261201.csv",
+  "corte": "2026-12-02",
+  "generado": "2026-12-02 09:22",
+  "archivo": "HU_414_20261202.csv",
   "epics": [
     {
       "i": "270309",
@@ -97,8 +97,8 @@
       "t": "Aviso de Siniestros Flujo Completo",
       "n_f": 3,
       "n": 14,
-      "term": 11,
-      "pct": 0.9029
+      "term": 13,
+      "pct": 0.9314
     },
     {
       "i": "236409",
@@ -889,8 +889,8 @@
       "ep": "460471",
       "ept": "Aviso de Siniestros Flujo Completo",
       "n": 2,
-      "term": 0,
-      "pct": 0.8,
+      "term": 2,
+      "pct": 1.0,
       "n_pct": 2
     },
     {
@@ -7069,13 +7069,13 @@
     {
       "i": "481182",
       "t": "SINI_LOGIN_HU0002_DespliegueDesarrolloDEV",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "481170",
       "ep": "460471",
-      "r": "Johan Esteban Benitez Bermúdez"
+      "r": ""
     },
     {
       "i": "484349",
@@ -7201,13 +7201,13 @@
     {
       "i": "485875",
       "t": "LOG_HU0002_IntegracionWSConsultaTomadorAsegurado",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "481170",
       "ep": "460471",
-      "r": "Johan Esteban Benitez Bermúdez"
+      "r": ""
     },
     {
       "i": "486725",
@@ -7934,42 +7934,42 @@
     "n_feature_con_hu": 88,
     "feature_sin_hu": 1,
     "hu_omitidas": 0,
-    "pct_global": 0.9504,
-    "term_global": 538,
+    "pct_global": 0.9511,
+    "term_global": 540,
     "feature_sin_frente": 2,
     "hu_sin_frente": 21,
-    "feature_100_sin_cerrar": 66,
+    "feature_100_sin_cerrar": 67,
     "feature_estado_ajeno": 56,
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.9224,
-    "estrategico": 0.8409,
+    "tactico": 0.9281,
+    "estrategico": 0.8523,
     "n": 88,
-    "d": 74,
+    "d": 75,
     "u": "funcionalidades",
     "isEpics": false,
     "feat_total": 88,
-    "feat_ent": 74,
+    "feat_ent": 75,
     "hu_total": 584,
     "buckets": {
-      "100": 526,
+      "100": 528,
       "75": 0,
-      "50": 18,
+      "50": 16,
       "20": 23,
       "0": 17
     },
     "hu_buckets": {
-      "100": 526,
+      "100": 528,
       "75": 0,
-      "50": 18,
+      "50": 16,
       "20": 23,
       "0": 17
     },
     "feat_buckets": {
-      "100": 74,
+      "100": 75,
       "75": 6,
-      "50": 3,
+      "50": 2,
       "20": 1,
       "0": 4
     }

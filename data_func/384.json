@@ -1,24 +1,24 @@
 {
   "codigo": "384",
-  "corte": "2026-12-01",
-  "generado": "2026-12-01 09:25",
-  "archivo": "HU_384_20261201.csv",
+  "corte": "2026-12-02",
+  "generado": "2026-12-02 09:22",
+  "archivo": "HU_384_20261202.csv",
   "epics": [
     {
       "i": "83564",
       "t": "13 TES_TESORERIA",
       "n_f": 68,
-      "n": 997,
-      "term": 500,
-      "pct": 0.8513
+      "n": 1004,
+      "term": 504,
+      "pct": 0.8475
     },
     {
       "i": "83562",
       "t": "01 NFI_NEGOCIOS FIDUCIARIOS",
       "n_f": 33,
-      "n": 592,
+      "n": 594,
       "term": 389,
-      "pct": 0.9157
+      "pct": 0.9133
     },
     {
       "i": "88338",
@@ -26,15 +26,15 @@
       "n_f": 69,
       "n": 381,
       "term": 149,
-      "pct": 0.8089
+      "pct": 0.7995
     },
     {
       "i": "83563",
       "t": "16 FIC_FONDOS DE INVERSIÓN COLECTIVA",
       "n_f": 53,
-      "n": 355,
+      "n": 356,
       "term": 193,
-      "pct": 0.8977
+      "pct": 0.8958
     },
     {
       "i": "83566",
@@ -42,7 +42,7 @@
       "n_f": 44,
       "n": 321,
       "term": 280,
-      "pct": 0.9623
+      "pct": 0.9632
     },
     {
       "i": "88337",
@@ -56,17 +56,17 @@
       "i": "88327",
       "t": "18 CLI_CLIENTES",
       "n_f": 10,
-      "n": 265,
+      "n": 266,
       "term": 141,
-      "pct": 0.9008
+      "pct": 0.8992
     },
     {
       "i": "88336",
       "t": "09 CXP_CUENTAS POR PAGAR",
       "n_f": 20,
-      "n": 247,
+      "n": 248,
       "term": 95,
-      "pct": 0.8417
+      "pct": 0.8391
     },
     {
       "i": "466629",
@@ -82,7 +82,7 @@
       "n_f": 16,
       "n": 178,
       "term": 37,
-      "pct": 0.791
+      "pct": 0.8112
     },
     {
       "i": "88334",
@@ -130,7 +130,7 @@
       "n_f": 2,
       "n": 145,
       "term": 28,
-      "pct": 0.7062
+      "pct": 0.7476
     },
     {
       "i": "88328",
@@ -178,7 +178,7 @@
       "n_f": 8,
       "n": 78,
       "term": 35,
-      "pct": 0.8744
+      "pct": 0.8782
     },
     {
       "i": "159753",
@@ -330,10 +330,10 @@
       "e": "2. En Curso",
       "ep": "83562",
       "ept": "01 NFI_NEGOCIOS FIDUCIARIOS",
-      "n": 109,
+      "n": 111,
       "term": 57,
-      "pct": 0.8826,
-      "n_pct": 109
+      "pct": 0.8703,
+      "n_pct": 111
     },
     {
       "i": "267135",
@@ -343,7 +343,7 @@
       "ept": "07 RC_RENDICION DE CUENTAS",
       "n": 94,
       "term": 23,
-      "pct": 0.7053,
+      "pct": 0.7436,
       "n_pct": 94
     },
     {
@@ -380,6 +380,17 @@
       "n_pct": 81
     },
     {
+      "i": "85720",
+      "t": "TES_Cuentas_Bancarias",
+      "e": "2. En Curso",
+      "ep": "83564",
+      "ept": "13 TES_TESORERIA",
+      "n": 79,
+      "term": 54,
+      "pct": 0.9063,
+      "n_pct": 79
+    },
+    {
       "i": "85709",
       "t": "TES_Estructuras_Bancarias",
       "e": "3. Entregado",
@@ -389,17 +400,6 @@
       "term": 27,
       "pct": 0.8615,
       "n_pct": 78
-    },
-    {
-      "i": "85720",
-      "t": "TES_Cuentas_Bancarias",
-      "e": "2. En Curso",
-      "ep": "83564",
-      "ept": "13 TES_TESORERIA",
-      "n": 77,
-      "term": 50,
-      "pct": 0.9143,
-      "n_pct": 77
     },
     {
       "i": "468292",
@@ -418,10 +418,10 @@
       "e": "3. Entregado",
       "ep": "88336",
       "ept": "09 CXP_CUENTAS POR PAGAR",
-      "n": 71,
+      "n": 72,
       "term": 31,
-      "pct": 0.8789,
-      "n_pct": 71
+      "pct": 0.8694,
+      "n_pct": 72
     },
     {
       "i": "411322",
@@ -486,7 +486,7 @@
       "ept": "07 RC_RENDICION DE CUENTAS",
       "n": 51,
       "term": 5,
-      "pct": 0.7078,
+      "pct": 0.7549,
       "n_pct": 51
     },
     {
@@ -550,10 +550,10 @@
       "e": "1. En Planeacion",
       "ep": "88327",
       "ept": "18 CLI_CLIENTES",
-      "n": 39,
+      "n": 40,
       "term": 11,
-      "pct": 0.841,
-      "n_pct": 39
+      "pct": 0.8325,
+      "n_pct": 40
     },
     {
       "i": "92848",
@@ -607,7 +607,7 @@
       "ept": "Portal FIC's_Clientes",
       "n": 34,
       "term": 0,
-      "pct": 0.7912,
+      "pct": 0.8,
       "n_pct": 34
     },
     {
@@ -651,7 +651,7 @@
       "ept": "08 CON_CONTABILIDAD",
       "n": 31,
       "term": 23,
-      "pct": 0.9194,
+      "pct": 0.929,
       "n_pct": 31
     },
     {
@@ -875,6 +875,17 @@
       "n_pct": 25
     },
     {
+      "i": "118813",
+      "t": "FICS_Cierre de fondos de inversión",
+      "e": "1. En Planeacion",
+      "ep": "83563",
+      "ept": "16 FIC_FONDOS DE INVERSIÓN COLECTIVA",
+      "n": 24,
+      "term": 6,
+      "pct": 0.8125,
+      "n_pct": 24
+    },
+    {
       "i": "547959",
       "t": "NFI_Garantias",
       "e": "1. En Planeacion",
@@ -904,19 +915,8 @@
       "ept": "Portal FIC's_Clientes",
       "n": 24,
       "term": 10,
-      "pct": 0.7833,
+      "pct": 0.8333,
       "n_pct": 24
-    },
-    {
-      "i": "118813",
-      "t": "FICS_Cierre de fondos de inversión",
-      "e": "1. En Planeacion",
-      "ep": "83563",
-      "ept": "16 FIC_FONDOS DE INVERSIÓN COLECTIVA",
-      "n": 23,
-      "term": 6,
-      "pct": 0.8391,
-      "n_pct": 23
     },
     {
       "i": "125906",
@@ -950,6 +950,17 @@
       "term": 15,
       "pct": 0.8955,
       "n_pct": 22
+    },
+    {
+      "i": "109116",
+      "t": "TES_Generar Grupo de Dispersión",
+      "e": "2. En Curso",
+      "ep": "83564",
+      "ept": "13 TES_TESORERIA",
+      "n": 21,
+      "term": 8,
+      "pct": 0.7333,
+      "n_pct": 21
     },
     {
       "i": "114288",
@@ -1227,17 +1238,6 @@
       "n_pct": 16
     },
     {
-      "i": "109116",
-      "t": "TES_Generar Grupo de Dispersión",
-      "e": "2. En Curso",
-      "ep": "83564",
-      "ept": "13 TES_TESORERIA",
-      "n": 16,
-      "term": 8,
-      "pct": 0.9,
-      "n_pct": 16
-    },
-    {
       "i": "259820",
       "t": "CXP_07_Conceptos_de_Pago",
       "e": "2. En Curso",
@@ -1289,7 +1289,7 @@
       "ept": "20 SAR_SARLAFT",
       "n": 15,
       "term": 5,
-      "pct": 0.7867,
+      "pct": 0.8067,
       "n_pct": 15
     },
     {
@@ -1883,7 +1883,7 @@
       "ept": "Portal FIC's_Clientes",
       "n": 11,
       "term": 1,
-      "pct": 0.6818,
+      "pct": 0.8182,
       "n_pct": 11
     },
     {
@@ -3038,7 +3038,7 @@
       "ept": "Portal FIC's_Clientes",
       "n": 6,
       "term": 1,
-      "pct": 0.7333,
+      "pct": 0.7833,
       "n_pct": 6
     },
     {
@@ -3632,7 +3632,7 @@
       "ept": "11 NOR_NORMATIVO",
       "n": 5,
       "term": 1,
-      "pct": 0.84,
+      "pct": 0.6,
       "n_pct": 5
     },
     {
@@ -3643,7 +3643,7 @@
       "ept": "11 NOR_NORMATIVO",
       "n": 5,
       "term": 1,
-      "pct": 0.84,
+      "pct": 0.6,
       "n_pct": 5
     },
     {
@@ -3654,7 +3654,7 @@
       "ept": "11 NOR_NORMATIVO",
       "n": 5,
       "term": 1,
-      "pct": 0.84,
+      "pct": 0.6,
       "n_pct": 5
     },
     {
@@ -6118,7 +6118,7 @@
       "ept": "Portal FIC's_Clientes",
       "n": 1,
       "term": 0,
-      "pct": 0.2,
+      "pct": 0.5,
       "n_pct": 1
     },
     {
@@ -7035,22 +7035,22 @@
       "n_pct": 0
     },
     {
-      "i": "323444",
-      "t": "SAR_Reportes",
-      "e": "2. En Curso",
-      "ep": "83561",
-      "ept": "20 SAR_SARLAFT",
+      "i": "356381",
+      "t": "TRI_HU0010_Generación_Información_Exógena_No_Contable",
+      "e": "1. En Planeacion",
+      "ep": "88337",
+      "ept": "10 TRI_TRIBUTARIO",
       "n": 0,
       "term": 0,
       "pct": null,
       "n_pct": 0
     },
     {
-      "i": "356381",
-      "t": "TRI_HU0010_Generación_Información_Exógena_No_Contable",
-      "e": "1. En Planeacion",
-      "ep": "88337",
-      "ept": "10 TRI_TRIBUTARIO",
+      "i": "323444",
+      "t": "SAR_Reportes",
+      "e": "2. En Curso",
+      "ep": "83561",
+      "ept": "20 SAR_SARLAFT",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -29609,28 +29609,6 @@
       "r": "Santiago Osorio Pulgarin"
     },
     {
-      "i": "323446",
-      "t": "SAR_HU0012_SARLAFT_Reportes_Listado_V1",
-      "e": "X. Removido",
-      "p": "EXCLUIR",
-      "a": 0,
-      "v": null,
-      "f": "323444",
-      "ep": "83561",
-      "r": "Alejandro Valencia"
-    },
-    {
-      "i": "323450",
-      "t": "SAR_HU0012_SARLAFT_Reportes_Descargar_Excel_V1",
-      "e": "X. Removido",
-      "p": "EXCLUIR",
-      "a": 0,
-      "v": null,
-      "f": "323444",
-      "ep": "83561",
-      "r": "Alejandro Valencia"
-    },
-    {
       "i": "323634",
       "t": "CB_HU002_P4/6_Conciliacion_Autorizar_V1",
       "e": "3. Entregado",
@@ -38013,17 +37991,6 @@
       "r": "Laura Alejandra Alarcon Amaya"
     },
     {
-      "i": "390330",
-      "t": "TRI_HU007_P6/4_Equivalencias_Informacion_Exogena_Importacion_Masiva_V1",
-      "e": "X. Removido",
-      "p": "EXCLUIR",
-      "a": 0,
-      "v": null,
-      "f": "332775",
-      "ep": "88337",
-      "r": "Laura Alejandra Alarcon Amaya"
-    },
-    {
       "i": "390335",
       "t": "NOR_NFI_HU0053_P2/6_Generación_Certificados_de_inexistencia_de_embargos_Generar PDF_V2",
       "e": "4. Cerrado",
@@ -38352,17 +38319,6 @@
       "f": "106411",
       "ep": "88335",
       "r": "Paula Andrea Ruiz Jiménez"
-    },
-    {
-      "i": "391232",
-      "t": "TRI_HU007_P7/7_NF_Asociacion_Automatica_Equivalencias_Informacion_Exogena_V1",
-      "e": "X. Removido",
-      "p": "EXCLUIR",
-      "a": 0,
-      "v": null,
-      "f": "332775",
-      "ep": "88337",
-      "r": "Laura Alejandra Alarcon Amaya"
     },
     {
       "i": "391233",
@@ -44439,10 +44395,10 @@
     {
       "i": "423125",
       "t": "TES_HU0005_P18/19 Cuentas_Bancarias_Reexpresiones_Ver_V2",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "85720",
       "ep": "83564",
       "r": "Karem Giovanna Parra Moreno"
@@ -44516,10 +44472,10 @@
     {
       "i": "423404",
       "t": "TES_HU0013_P15/11 Cuentas_Bancarias_SaldoInicial_Ver_V2",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "85720",
       "ep": "83564",
       "r": "Karem Giovanna Parra Moreno"
@@ -53850,7 +53806,7 @@
       "v": 0.5,
       "f": "471479",
       "ep": "88338",
-      "r": "cesar blandon"
+      "r": "Luis Alejandro Grajales Acevedo"
     },
     {
       "i": "471550",
@@ -59047,10 +59003,10 @@
     {
       "i": "491965",
       "t": "TES_HU0013_P13/19 Cuentas_Bancarias_SaldoInicial_Crear_V2.1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "85720",
       "ep": "83564",
       "r": "Karem Giovanna Parra Moreno"
@@ -59069,10 +59025,10 @@
     {
       "i": "491983",
       "t": "TES_HU0006_P3/12_Cuentas_Bancarias_Listado_Descargar_V2.1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "85720",
       "ep": "83564",
       "r": "Karem Giovanna Parra Moreno"
@@ -66126,7 +66082,7 @@
       "v": 0.5,
       "f": "530784",
       "ep": "88338",
-      "r": "cesar blandon"
+      "r": "Luis Alejandro Grajales Acevedo"
     },
     {
       "i": "530802",
@@ -68843,11 +68799,11 @@
       "v": 0.8,
       "f": "85720",
       "ep": "83564",
-      "r": "Junior Ramírez Castaño"
+      "r": "Karem Giovanna Parra Moreno"
     },
     {
       "i": "542569",
-      "t": "TES_HU0005_P2/19_Cuentas_Bancarias_Listado_Estado_V3",
+      "t": "TES_HU0005_P1/19_Cuentas_Bancarias_Listado_V6.1",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -68865,7 +68821,7 @@
       "v": 0.8,
       "f": "85720",
       "ep": "83564",
-      "r": "Junior Ramírez Castaño"
+      "r": "Karem Giovanna Parra Moreno"
     },
     {
       "i": "542573",
@@ -70355,10 +70311,10 @@
     {
       "i": "548008",
       "t": "NOR_HU0073_P1/3_Generación_Formato_CGN2009_BDME_RETIROS_Crear_V3",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.8,
+      "v": 0.2,
       "f": "434002",
       "ep": "88338",
       "r": "Yennifer Andrea Gutierez Ospina"
@@ -70366,10 +70322,10 @@
     {
       "i": "548009",
       "t": "NOR_HU0073_P2/3_Generación_Formato_CGN2009_BDME_RETIROS_Descargar_Txt_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.8,
+      "v": 0.2,
       "f": "434002",
       "ep": "88338",
       "r": "Yennifer Andrea Gutierez Ospina"
@@ -70377,10 +70333,10 @@
     {
       "i": "548011",
       "t": "NOR_HU0077_P1/3_Generación_Formato_CGN2011_BDME_ACTUALIZACION_Crear_V3",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.8,
+      "v": 0.2,
       "f": "434022",
       "ep": "88338",
       "r": "Yennifer Andrea Gutierez Ospina"
@@ -70388,10 +70344,10 @@
     {
       "i": "548014",
       "t": "NOR_HU0077_P2/3_Generación_Formato_CGN2011_BDME_ACTUALIZACION_Descargar_Txt_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.8,
+      "v": 0.2,
       "f": "434022",
       "ep": "88338",
       "r": "Yennifer Andrea Gutierez Ospina"
@@ -70410,10 +70366,10 @@
     {
       "i": "548016",
       "t": "NOR_HU0078_P1/3_Generación_Formato_CGN2009_BDME_CANCELACION_ACUERDOS_DE_PAGO_Crear_V3",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.8,
+      "v": 0.2,
       "f": "434040",
       "ep": "88338",
       "r": "Yennifer Andrea Gutierez Ospina"
@@ -70421,10 +70377,10 @@
     {
       "i": "548017",
       "t": "NOR_HU0078_P2/3_Generación_Formato_CGN2009_BDME_CANCELACION_ACUERDOS_DE_PAGO_Descargar_Txt_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.8,
+      "v": 0.2,
       "f": "434040",
       "ep": "88338",
       "r": "Yennifer Andrea Gutierez Ospina"
@@ -70883,24 +70839,24 @@
     {
       "i": "550565",
       "t": "RC_HU0001_P3/33_Rendición_De_Cuentas_Pestaña_Introducción_Y_Alcance_Crear_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "267135",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "550686",
       "t": "RC_HU0001_P4y5/33_Rendición_De_Cuentas_Pestaña_Descripción_Y_Operación_Crear_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "267135",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "550725",
@@ -70938,68 +70894,68 @@
     {
       "i": "550766",
       "t": "RC_HU0001_P6y7/33_Rendición_De_Cuentas_Pestaña_Información_Financiera_Y_De_Inversión_Crear_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "267135",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "550776",
       "t": "RC_HU0001_P8/33_Rendición_De_Cuentas_Pestaña_Legal_Y_Riesgos_Crear_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "267135",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "550861",
       "t": "RC_HU0001_P14/33_Rendición_De_Cuentas_Pestaña_Introducción_Y_Alcance_Editar_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "267135",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "550865",
       "t": "RC_HU0001_P15y16/33_Rendición_De_Cuentas_Pestaña_Descripción_Y_Operación_Editar_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "267135",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "550867",
       "t": "RC_HU0001_P17y18/33_Rendición_De_Cuentas_Pestaña_Información_Financiera_Y_De_Inversión_Editar_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "267135",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "550869",
       "t": "RC_HU0001_P19/33_Rendición_De_Cuentas_Pestaña_Legal_Y_Riesgos_Editar_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "267135",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "551048",
@@ -71026,68 +70982,68 @@
     {
       "i": "551281",
       "t": "RC_HU002_Informe_De_Gestion_Introduccion_Y_Alcance_Crear_V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "346766",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "551283",
       "t": "RC_HU002_Informe_De_Gestion_Descripción_Y_Operación_Crear_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "346766",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "551284",
       "t": "RC_HU002_Informe_De_Gestion_Legal_Y_Riesgos_Crear_V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "346766",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "551286",
       "t": "RC_HU003_Informe_De_Gestion_Introduccion_Y_Alcance_Editar_V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "346766",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "551287",
       "t": "RC_HU003_Informe_De_Gestion_Descripción_Y_Operación_Editar_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "346766",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "551288",
       "t": "RC_HU003_Informe_De_Gestion_Legal_Y_Riesgos_Editar_V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "346766",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "551358",
@@ -71560,7 +71516,7 @@
       "v": 0.2,
       "f": "254919",
       "ep": "88344",
-      "r": "Jhoan Steven Gómez Padilla"
+      "r": "Nicolas Garcia Ramirez"
     },
     {
       "i": "559669",
@@ -71571,7 +71527,7 @@
       "v": 0.2,
       "f": "254919",
       "ep": "88344",
-      "r": "Jhoan Steven Gómez Padilla"
+      "r": "Nicolas Garcia Ramirez"
     },
     {
       "i": "559711",
@@ -71626,7 +71582,7 @@
       "v": 0.5,
       "f": "560315",
       "ep": "560367",
-      "r": "Andres Guerrero Guerrero"
+      "r": "Jose Arsuza"
     },
     {
       "i": "560386",
@@ -71862,13 +71818,13 @@
     {
       "i": "561097",
       "t": "SAR_HU0020_NF_Notificacion_Resolucion_SARLAFT_Tesoreria_V1",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "90035",
       "ep": "83561",
-      "r": "Juan Pablo Trejos Valencia"
+      "r": "Daniela Garcia Orrego"
     },
     {
       "i": "561122",
@@ -72011,7 +71967,7 @@
       "v": 0.2,
       "f": "561407",
       "ep": "83564",
-      "r": "Alvis Valerio"
+      "r": "Chelsy Gonzalez"
     },
     {
       "i": "561410",
@@ -72022,7 +71978,7 @@
       "v": 0.2,
       "f": "561407",
       "ep": "83564",
-      "r": "Alvis Valerio"
+      "r": "Chelsy Gonzalez"
     },
     {
       "i": "561411",
@@ -72033,7 +71989,7 @@
       "v": 0.2,
       "f": "561407",
       "ep": "83564",
-      "r": "Alvis Valerio"
+      "r": "Chelsy Gonzalez"
     },
     {
       "i": "561412",
@@ -72044,7 +72000,7 @@
       "v": 0.2,
       "f": "561407",
       "ep": "83564",
-      "r": "Alvis Valerio"
+      "r": "Chelsy Gonzalez"
     },
     {
       "i": "561413",
@@ -72055,7 +72011,7 @@
       "v": 0.2,
       "f": "561407",
       "ep": "83564",
-      "r": "Alvis Valerio"
+      "r": "Chelsy Gonzalez"
     },
     {
       "i": "561414",
@@ -72066,7 +72022,7 @@
       "v": 0.2,
       "f": "561407",
       "ep": "83564",
-      "r": "Alvis Valerio"
+      "r": "Chelsy Gonzalez"
     },
     {
       "i": "561415",
@@ -72077,7 +72033,7 @@
       "v": 0.2,
       "f": "561407",
       "ep": "83564",
-      "r": "Alvis Valerio"
+      "r": "Chelsy Gonzalez"
     },
     {
       "i": "561416",
@@ -72088,7 +72044,7 @@
       "v": 0.2,
       "f": "561407",
       "ep": "83564",
-      "r": "Alvis Valerio"
+      "r": "Chelsy Gonzalez"
     },
     {
       "i": "561417",
@@ -72099,7 +72055,7 @@
       "v": 0.2,
       "f": "561407",
       "ep": "83564",
-      "r": "Alvis Valerio"
+      "r": "Chelsy Gonzalez"
     },
     {
       "i": "561418",
@@ -72110,7 +72066,7 @@
       "v": 0.2,
       "f": "561407",
       "ep": "83564",
-      "r": "Alvis Valerio"
+      "r": "Chelsy Gonzalez"
     },
     {
       "i": "561420",
@@ -72121,7 +72077,7 @@
       "v": 0.2,
       "f": "561407",
       "ep": "83564",
-      "r": "Alvis Valerio"
+      "r": "Chelsy Gonzalez"
     },
     {
       "i": "561421",
@@ -72132,7 +72088,7 @@
       "v": 0.2,
       "f": "561407",
       "ep": "83564",
-      "r": "Alvis Valerio"
+      "r": "Chelsy Gonzalez"
     },
     {
       "i": "561423",
@@ -72143,7 +72099,7 @@
       "v": 0.2,
       "f": "561407",
       "ep": "83564",
-      "r": "Alvis Valerio"
+      "r": "Chelsy Gonzalez"
     },
     {
       "i": "561424",
@@ -72154,7 +72110,7 @@
       "v": 0.2,
       "f": "561407",
       "ep": "83564",
-      "r": "Alvis Valerio"
+      "r": "Chelsy Gonzalez"
     },
     {
       "i": "561425",
@@ -72165,7 +72121,7 @@
       "v": 0.2,
       "f": "561407",
       "ep": "83564",
-      "r": "Alvis Valerio"
+      "r": "Chelsy Gonzalez"
     },
     {
       "i": "561440",
@@ -72352,7 +72308,7 @@
       "v": 0.5,
       "f": "283452",
       "ep": "88336",
-      "r": "Cristian Andres Ortiz Millan"
+      "r": "Angel Arturo Rosas Correa"
     },
     {
       "i": "563785",
@@ -72715,7 +72671,7 @@
       "v": 0.8,
       "f": "85720",
       "ep": "83564",
-      "r": "Junior Ramírez Castaño"
+      "r": "Karem Giovanna Parra Moreno"
     },
     {
       "i": "566070",
@@ -72726,7 +72682,7 @@
       "v": 0.5,
       "f": "273719",
       "ep": "88336",
-      "r": "Cristian Andres Ortiz Millan"
+      "r": "Angel Arturo Rosas Correa"
     },
     {
       "i": "566077",
@@ -72737,7 +72693,7 @@
       "v": 0.5,
       "f": "273719",
       "ep": "88336",
-      "r": "Cristian Andres Ortiz Millan"
+      "r": "Angel Arturo Rosas Correa"
     },
     {
       "i": "566107",
@@ -72847,7 +72803,7 @@
       "v": 0.5,
       "f": "92858",
       "ep": "83563",
-      "r": "Nicol Steeven Gomez Marin"
+      "r": "Deyner Steven Rendon Valladales"
     },
     {
       "i": "566600",
@@ -72858,40 +72814,40 @@
       "v": 0.5,
       "f": "283452",
       "ep": "88336",
-      "r": "Cristian Andres Ortiz Millan"
+      "r": "Angel Arturo Rosas Correa"
     },
     {
       "i": "566805",
       "t": "RC_HU0001_P23/33_Rendición_De_Cuentas_Pestaña_Introducción_Y_Alcance_Ver_V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "267135",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "566850",
       "t": "RC_HU004_Informe_De_Gestion_Descripción_Y_Operación_Ver_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "346766",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "566857",
       "t": "RC_HU004_Informe_De_Gestion_Legal_Y_Riesgos_Ver_V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "346766",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "566933",
@@ -72907,13 +72863,13 @@
     {
       "i": "566968",
       "t": "RC_HU0001_P24y25/33_Rendición_De_Cuentas_Pestaña_Descripción_Y_Operación_Ver_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "267135",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "566991",
@@ -72951,24 +72907,24 @@
     {
       "i": "567028",
       "t": "RC_HU0001_P26y27/33_Rendición_De_Cuentas_Pestaña_Información_Financiera_Y_De_Inversión_Ver_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "267135",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "567055",
       "t": "RC_HU0001_P28/33_Rendición_De_Cuentas_Pestaña_Legal_Y_Riesgos_Ver_V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "267135",
       "ep": "83565",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "567261",
@@ -73067,7 +73023,7 @@
       "v": 0.8,
       "f": "85720",
       "ep": "83564",
-      "r": "Juan David Ríos Arbelaez"
+      "r": "Karem Giovanna Parra Moreno"
     },
     {
       "i": "567633",
@@ -73776,57 +73732,57 @@
     {
       "i": "571232",
       "t": "PFIC_HU0036_Administrar_Usuarios_Delegados_y_Permisos_Listar_V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "391030",
       "ep": "331836",
-      "r": "Norbey Andrian Correa Narváez"
+      "r": "Daniela Garcia Orrego"
     },
     {
       "i": "571239",
       "t": "PFIC_HU0036_Gestion_de_Usuarios_Delegados_y_Permisos_Crear_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "391030",
       "ep": "331836",
-      "r": "Norbey Andrian Correa Narváez"
+      "r": "Daniela Garcia Orrego"
     },
     {
       "i": "571278",
       "t": "PFIC_HU0036_Gestion_de_Usuarios_Delegados_y_Permisos_Editar_V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "391030",
       "ep": "331836",
-      "r": "Norbey Andrian Correa Narváez"
+      "r": "Daniela Garcia Orrego"
     },
     {
       "i": "571285",
       "t": "PFIC_NF_HU0052_Usuario_Consulta_Permisos_V1",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "391030",
       "ep": "331836",
-      "r": "Norbey Andrian Correa Narváez"
+      "r": "Daniela Garcia Orrego"
     },
     {
       "i": "571302",
       "t": "PFIC_NF_HU0053_Administrador_Suplente_Permisos_V1",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "391030",
       "ep": "331836",
-      "r": "Norbey Andrian Correa Narváez"
+      "r": "Daniela Garcia Orrego"
     },
     {
       "i": "571675",
@@ -73892,7 +73848,7 @@
       "v": 0.5,
       "f": "547954",
       "ep": "83562",
-      "r": "Yeison Alexis Velasco Trejos"
+      "r": "Viviana Jacome Sanchez"
     },
     {
       "i": "572279",
@@ -73903,7 +73859,7 @@
       "v": 0.5,
       "f": "547954",
       "ep": "83562",
-      "r": "Yeison Alexis Velasco Trejos"
+      "r": "Viviana Jacome Sanchez"
     },
     {
       "i": "572295",
@@ -73914,7 +73870,7 @@
       "v": 0.5,
       "f": "85702",
       "ep": "83562",
-      "r": "Yeison Alexis Velasco Trejos"
+      "r": "Viviana Jacome Sanchez"
     },
     {
       "i": "572315",
@@ -73925,7 +73881,7 @@
       "v": 0.5,
       "f": "85702",
       "ep": "83562",
-      "r": "Yeison Alexis Velasco Trejos"
+      "r": "Viviana Jacome Sanchez"
     },
     {
       "i": "572489",
@@ -73936,7 +73892,7 @@
       "v": 0.2,
       "f": "561407",
       "ep": "83564",
-      "r": "Alfredo Alexis Pantoja Villamarin"
+      "r": "Chelsy Gonzalez"
     },
     {
       "i": "572501",
@@ -74007,10 +73963,10 @@
     {
       "i": "572537",
       "t": "PFIC_HU0026_P33/33_Vinculacion_PJ_Firmas_Autorizadas_V1",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "547179",
       "ep": "331836",
       "r": "Juan Jose Gomez Fernandez"
@@ -74024,7 +73980,7 @@
       "v": 0.5,
       "f": "217603",
       "ep": "88327",
-      "r": "Johan Restrepo"
+      "r": "Alejandro Valencia Castañeda"
     },
     {
       "i": "572771",
@@ -74035,7 +73991,7 @@
       "v": 0.5,
       "f": "547953",
       "ep": "83562",
-      "r": "Yeison Alexis Velasco Trejos"
+      "r": "Viviana Jacome Sanchez"
     },
     {
       "i": "572786",
@@ -74046,7 +74002,7 @@
       "v": 0.5,
       "f": "547953",
       "ep": "83562",
-      "r": "Yeison Alexis Velasco Trejos"
+      "r": "Viviana Jacome Sanchez"
     },
     {
       "i": "572818",
@@ -74497,7 +74453,7 @@
       "v": 0.5,
       "f": "92858",
       "ep": "83563",
-      "r": "Nicol Steeven Gomez Marin"
+      "r": "Deyner Steven Rendon Valladales"
     },
     {
       "i": "576088",
@@ -74788,10 +74744,10 @@
     {
       "i": "577889",
       "t": "CON_HU0044_P4/4_Consulta_comprobante_Descargar_PDF_V6.2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "85725",
       "ep": "83566",
       "r": "Juan David Gomez Gallego"
@@ -74876,13 +74832,13 @@
     {
       "i": "578909",
       "t": "PFIC_HU008_Portal_FIC_Operaciones_Listado_V3",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "331922",
       "ep": "331836",
-      "r": "Dayana Gomez Valencia"
+      "r": "Nicol Steeven Gomez Marin"
     },
     {
       "i": "578920",
@@ -74997,13 +74953,13 @@
     {
       "i": "579132",
       "t": "PFIC_HU0030_Panel_principal_V2",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "335726",
       "ep": "331836",
-      "r": "Dayana Gomez Valencia"
+      "r": "Nicol Steeven Gomez Marin"
     },
     {
       "i": "579273",
@@ -75080,7 +75036,7 @@
       "v": 0.5,
       "f": "163645",
       "ep": "83566",
-      "r": "Camilo Andrés Loaiza Bustamante"
+      "r": "Faber Gonzalez Garcia"
     },
     {
       "i": "579416",
@@ -75091,7 +75047,7 @@
       "v": 0.5,
       "f": "163645",
       "ep": "83566",
-      "r": "Camilo Andrés Loaiza Bustamante"
+      "r": "Faber Gonzalez Garcia"
     },
     {
       "i": "579445",
@@ -75107,13 +75063,13 @@
     {
       "i": "579452",
       "t": "PFIC_HU0055_Mis_Inversiones_Listado_V1",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "579413",
       "ep": "331836",
-      "r": "Dayana Gomez Valencia"
+      "r": "Nicol Steeven Gomez Marin"
     },
     {
       "i": "579460",
@@ -75162,13 +75118,13 @@
     {
       "i": "579901",
       "t": "PFIC_HU009_Portal_FICs_Operaciones_Aportar_V3.1",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "331922",
       "ep": "331836",
-      "r": "Dayana Gomez Valencia"
+      "r": "Nicol Steeven Gomez Marin"
     },
     {
       "i": "579983",
@@ -75184,13 +75140,13 @@
     {
       "i": "580023",
       "t": "PFIC_HU0010_Portal_FICs_Operaciones_Retirar_V3.6",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "331922",
       "ep": "331836",
-      "r": "Dayana Gomez Valencia"
+      "r": "Nicol Steeven Gomez Marin"
     },
     {
       "i": "580032",
@@ -75239,13 +75195,13 @@
     {
       "i": "580109",
       "t": "PFIC_HU0011_Portal_FICs_Operaciones_Trasladar_V3.6",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "331922",
       "ep": "331836",
-      "r": "Dayana Gomez Valencia"
+      "r": "Nicol Steeven Gomez Marin"
     },
     {
       "i": "580110",
@@ -75289,7 +75245,7 @@
       "v": 0.5,
       "f": "92849",
       "ep": "83563",
-      "r": "Nicol Steeven Gomez Marin"
+      "r": "Yeison Mateo Patiño Gallego"
     },
     {
       "i": "580303",
@@ -75300,7 +75256,7 @@
       "v": 0.5,
       "f": "92849",
       "ep": "83563",
-      "r": "Nicol Steeven Gomez Marin"
+      "r": "Yeison Mateo Patiño Gallego"
     },
     {
       "i": "580307",
@@ -75311,7 +75267,7 @@
       "v": 0.5,
       "f": "92849",
       "ep": "83563",
-      "r": "Nicol Steeven Gomez Marin"
+      "r": "Yeison Mateo Patiño Gallego"
     },
     {
       "i": "580413",
@@ -75322,7 +75278,7 @@
       "v": 0.5,
       "f": "83596",
       "ep": "83563",
-      "r": "Yeison Mateo Patiño Gallego"
+      "r": "Javier Andres Rojas Montoya"
     },
     {
       "i": "580417",
@@ -78578,7 +78534,7 @@
       "v": 0.5,
       "f": "583078",
       "ep": "88338",
-      "r": "Andres Fernando Mejia Jimenez"
+      "r": "Daniel Felipe Herrera Zambrano"
     },
     {
       "i": "583086",
@@ -78589,7 +78545,7 @@
       "v": 0.5,
       "f": "583078",
       "ep": "88338",
-      "r": "Andres Fernando Mejia Jimenez"
+      "r": "Daniel Felipe Herrera Zambrano"
     },
     {
       "i": "583088",
@@ -78600,7 +78556,7 @@
       "v": 0.5,
       "f": "583078",
       "ep": "88338",
-      "r": "Andres Fernando Mejia Jimenez"
+      "r": "Daniel Felipe Herrera Zambrano"
     },
     {
       "i": "583092",
@@ -78611,7 +78567,7 @@
       "v": 0.5,
       "f": "583078",
       "ep": "88338",
-      "r": "Andres Fernando Mejia Jimenez"
+      "r": "Daniel Felipe Herrera Zambrano"
     },
     {
       "i": "583094",
@@ -78622,7 +78578,7 @@
       "v": 0.5,
       "f": "583078",
       "ep": "88338",
-      "r": "Andres Fernando Mejia Jimenez"
+      "r": "Daniel Felipe Herrera Zambrano"
     },
     {
       "i": "583106",
@@ -78656,19 +78612,162 @@
       "f": "329192",
       "ep": "88340",
       "r": "Camilo Andrés Loaiza Bustamante"
+    },
+    {
+      "i": "583711",
+      "t": "TES_HU0005_Cuentas_Bancarias_Estados_Editar_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "85720",
+      "ep": "83564",
+      "r": "Herman Oswaldo Diaz Luna"
+    },
+    {
+      "i": "583712",
+      "t": "TES_HU0005_Cuentas_Bancarias_Estados_Ver_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "85720",
+      "ep": "83564",
+      "r": "Herman Oswaldo Diaz Luna"
+    },
+    {
+      "i": "583774",
+      "t": "CXP_HU0016_NF_Preliquidación_Automática_Instrucciones_Portal_Pagos_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "273719",
+      "ep": "88336",
+      "r": "Angel Arturo Rosas Correa"
+    },
+    {
+      "i": "584009",
+      "t": "TES_HU0047_P1/5_Grupo_Dispersión_Transferencia_Mismo_Banco_V5",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "109116",
+      "ep": "83564",
+      "r": "Danna Paola Riaño"
+    },
+    {
+      "i": "584011",
+      "t": "TES_HU0047_P2/5_Grupo_Dispersión_Transferencia_Otras_Entidades_V5",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "109116",
+      "ep": "83564",
+      "r": "Danna Paola Riaño"
+    },
+    {
+      "i": "584012",
+      "t": "TES_HU0047_P3/5_Grupo_Dispersión_Otros_Bancos_V5",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "109116",
+      "ep": "83564",
+      "r": "Danna Paola Riaño"
+    },
+    {
+      "i": "584014",
+      "t": "TES_HU0047_P4/5_Grupo_Dispersión_Nóminas_V5",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "109116",
+      "ep": "83564",
+      "r": "Danna Paola Riaño"
+    },
+    {
+      "i": "584017",
+      "t": "TES_HU0047_P5/5_Grupo_Dispersión_Proveedores_V5",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "109116",
+      "ep": "83564",
+      "r": "Danna Paola Riaño"
+    },
+    {
+      "i": "584132",
+      "t": "CLI_HU000_NF_Alcance_modulo_Clientes_V1",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "298570",
+      "ep": "88327",
+      "r": "Camilo Andrés Loaiza Bustamante"
+    },
+    {
+      "i": "584134",
+      "t": "Historia de prueba",
+      "e": "X. Removido",
+      "p": "EXCLUIR",
+      "a": 0,
+      "v": null,
+      "f": null,
+      "ep": null,
+      "r": "Alvis Valerio"
+    },
+    {
+      "i": "584144",
+      "t": "NFI_NF_HU0099_Venta_de_inmueble_titular_encargo_individual_V1.1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "242449",
+      "ep": "83562",
+      "r": "Jhoan Steven Gómez Padilla"
+    },
+    {
+      "i": "584188",
+      "t": "NFI_HU0100_Cesión_de_comprador_ajuste_de_titulares_encargo_individual_V1.1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "242449",
+      "ep": "83562",
+      "r": "Jhoan Steven Gómez Padilla"
+    },
+    {
+      "i": "584199",
+      "t": "FIC_HU0080_Reglas_Y_Cálculos_Para_Cierre_De_Fondos_De_Inversión_V3.5",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "118813",
+      "ep": "83563",
+      "r": "William Eduardo Salazar Orellana"
     }
   ],
   "kpi": {
-    "n_hu": 6485,
-    "n_hu_activas": 5674,
+    "n_hu": 6494,
+    "n_hu_activas": 5686,
     "hu_sin_feature": 19,
     "n_feature": 638,
     "n_epic": 37,
     "n_feature_con_hu": 540,
     "feature_sin_hu": 98,
     "hu_omitidas": 0,
-    "pct_global": 0.8484,
-    "term_global": 2761,
+    "pct_global": 0.8483,
+    "term_global": 2765,
     "feature_sin_frente": 1,
     "hu_sin_frente": 1,
     "feature_100_sin_cerrar": 101,
@@ -78676,7 +78775,7 @@
     "feature_removido_con_hu": 7
   },
   "cmi": {
-    "tactico": 0.6566,
+    "tactico": 0.6561,
     "estrategico": 0.1981,
     "n": 540,
     "d": 107,
@@ -78684,27 +78783,27 @@
     "isEpics": false,
     "feat_total": 540,
     "feat_ent": 107,
-    "hu_total": 5655,
+    "hu_total": 5667,
     "buckets": {
-      "100": 2759,
+      "100": 2763,
       "75": 0,
-      "50": 2259,
-      "20": 351,
-      "0": 286
+      "50": 2277,
+      "20": 330,
+      "0": 297
     },
     "hu_buckets": {
-      "100": 2759,
+      "100": 2763,
       "75": 0,
-      "50": 2259,
-      "20": 351,
-      "0": 286
+      "50": 2277,
+      "20": 330,
+      "0": 297
     },
     "feat_buckets": {
       "100": 107,
-      "75": 130,
-      "50": 209,
-      "20": 54,
-      "0": 40
+      "75": 129,
+      "50": 210,
+      "20": 55,
+      "0": 39
     }
   }
 }

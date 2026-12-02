@@ -1,8 +1,8 @@
 {
   "codigo": "407",
-  "corte": "2026-12-01",
-  "generado": "2026-12-01 09:25",
-  "archivo": "HU_407_20261201.csv",
+  "corte": "2026-12-02",
+  "generado": "2026-12-02 09:22",
+  "archivo": "HU_407_20261202.csv",
   "epics": [
     {
       "i": "188047",
@@ -16,9 +16,9 @@
       "i": "405687",
       "t": "Movimientos y transacciones",
       "n_f": 16,
-      "n": 47,
+      "n": 52,
       "term": 29,
-      "pct": 0.7191
+      "pct": 0.6692
     },
     {
       "i": "422214",
@@ -300,6 +300,17 @@
       "n_pct": 9
     },
     {
+      "i": "532942",
+      "t": "Entrada de Activos Fijos",
+      "e": "1. En Planeacion",
+      "ep": "405687",
+      "ept": "Movimientos y transacciones",
+      "n": 8,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 8
+    },
+    {
       "i": "163598",
       "t": "Portal web, Servicios integrados",
       "e": "4. Cerrado",
@@ -366,6 +377,17 @@
       "n_pct": 5
     },
     {
+      "i": "435792",
+      "t": "Entrada de bienes de consumo",
+      "e": "2. En Curso",
+      "ep": "405687",
+      "ept": "Movimientos y transacciones",
+      "n": 4,
+      "term": 1,
+      "pct": 0.4,
+      "n_pct": 4
+    },
+    {
       "i": "506823",
       "t": "Reporte Saldos de Almacén por Seccional",
       "e": "2. En Curso",
@@ -385,17 +407,6 @@
       "n": 4,
       "term": 2,
       "pct": 0.9,
-      "n_pct": 4
-    },
-    {
-      "i": "532942",
-      "t": "Entrada de Activos Fijos",
-      "e": "1. En Planeacion",
-      "ep": "405687",
-      "ept": "Movimientos y transacciones",
-      "n": 4,
-      "term": 0,
-      "pct": 0.2,
       "n_pct": 4
     },
     {
@@ -429,17 +440,6 @@
       "n": 3,
       "term": 0,
       "pct": 0.4,
-      "n_pct": 3
-    },
-    {
-      "i": "435792",
-      "t": "Entrada de bienes de consumo",
-      "e": "2. En Curso",
-      "ep": "405687",
-      "ept": "Movimientos y transacciones",
-      "n": 3,
-      "term": 1,
-      "pct": 0.4667,
       "n_pct": 3
     },
     {
@@ -8539,18 +8539,73 @@
       "f": "582538",
       "ep": "510799",
       "r": ""
+    },
+    {
+      "i": "584207",
+      "t": "HU0804_FGNV2_Movimientos_BienesConsumo_Entrada_Carga_Masiva_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "435792",
+      "ep": "405687",
+      "r": "Nelson Ivan Montenegro Carranza"
+    },
+    {
+      "i": "584470",
+      "t": "HU0805_FGNV2_Transacciones_Movimientos_Activos_Ver_AgregarAtributos_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "532942",
+      "ep": "405687",
+      "r": "Nelson Ivan Montenegro Carranza"
+    },
+    {
+      "i": "584476",
+      "t": "HU0806_FGNV2_Transacciones_Movimientos_Activos_Gestionar_Atributos_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "532942",
+      "ep": "405687",
+      "r": "Nelson Ivan Montenegro Carranza"
+    },
+    {
+      "i": "584479",
+      "t": "HU0807_FGNV2_Transacciones_Movimientos_Activos_Ver_Eliminar_Atributos_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "532942",
+      "ep": "405687",
+      "r": "Nelson Ivan Montenegro Carranza"
+    },
+    {
+      "i": "585076",
+      "t": "HU0808_FGNV2_Transacciones_Movimientos_Crear_Activos_Gestionar_V2",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "532942",
+      "ep": "405687",
+      "r": "Nelson Ivan Montenegro Carranza"
     }
   ],
   "kpi": {
-    "n_hu": 706,
-    "n_hu_activas": 683,
+    "n_hu": 711,
+    "n_hu_activas": 688,
     "hu_sin_feature": 78,
     "n_feature": 58,
     "n_epic": 16,
     "n_feature_con_hu": 54,
     "feature_sin_hu": 4,
     "hu_omitidas": 0,
-    "pct_global": 0.9341,
+    "pct_global": 0.9288,
     "term_global": 614,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -8559,7 +8614,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.6529,
+    "tactico": 0.6513,
     "estrategico": 0.5741,
     "n": 54,
     "d": 31,
@@ -8567,20 +8622,20 @@
     "isEpics": false,
     "feat_total": 54,
     "feat_ent": 31,
-    "hu_total": 605,
+    "hu_total": 610,
     "buckets": {
       "100": 536,
       "75": 0,
       "50": 12,
       "20": 10,
-      "0": 47
+      "0": 52
     },
     "hu_buckets": {
       "100": 536,
       "75": 0,
       "50": 12,
       "20": 10,
-      "0": 47
+      "0": 52
     },
     "feat_buckets": {
       "100": 31,

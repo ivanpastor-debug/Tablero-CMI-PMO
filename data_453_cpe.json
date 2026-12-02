@@ -1,8 +1,8 @@
 {
   "codigo": "453",
-  "corte": "2026-12-01",
-  "generado": "2026-12-01 09:15",
-  "archivo": "snapshot HU + Feature (HU_453_20261201.csv)",
+  "corte": "2026-12-02",
+  "generado": "2026-12-02 09:09",
+  "archivo": "snapshot HU + Feature (HU_453_20261202.csv)",
   "hitos_epoca": "HITOS_453_20260909.csv",
   "hitos_epocas": [
     "HITOS_453_20260909.csv"
@@ -157,11 +157,11 @@
       "n": "Sprint II",
       "hito": null,
       "sem": "sin_hito",
-      "n_hu": 148,
+      "n_hu": 147,
       "term": 0,
-      "pct": 0.2009,
-      "pct_hu": 0.2009,
-      "n_pct": 148,
+      "pct": 0.2011,
+      "pct_hu": 0.2011,
+      "n_pct": 147,
       "n_cu": 20,
       "term_cu": 0,
       "pct_cu": 0.158,
@@ -172,11 +172,11 @@
       "n": "Sprint III",
       "hito": null,
       "sem": "sin_hito",
-      "n_hu": 155,
+      "n_hu": 158,
       "term": 0,
-      "pct": 0.2916,
-      "pct_hu": 0.2916,
-      "n_pct": 155,
+      "pct": 0.2893,
+      "pct_hu": 0.2893,
+      "n_pct": 158,
       "n_cu": 14,
       "term_cu": 0,
       "pct_cu": 0.1179,
@@ -294,12 +294,12 @@
       "peso": 0.15,
       "aporte": 0.0271,
       "sem": "en_curso",
-      "n_hu": 322,
+      "n_hu": 324,
       "term": 0,
       "pct": 0.1806,
       "pct_hu": 0.1806,
-      "n_pct": 322,
-      "n_hu_todas": 389,
+      "n_pct": 324,
+      "n_hu_todas": 392,
       "n_cu": 32,
       "n_cu_medibles": 31,
       "term_cu": 0,
@@ -1386,11 +1386,11 @@
       "it": "otra:sprint ii",
       "itn": "Sprint II",
       "r": "Cristian Eduardo Lopez bocanegra",
-      "n": 17,
+      "n": 16,
       "term": 0,
-      "pct": 0.21,
-      "pct_hu": 0.21,
-      "n_pct": 17,
+      "pct": 0.2125,
+      "pct_hu": 0.2125,
+      "n_pct": 16,
       "its": [
         "otra:sprint ii",
         "otra:sprint iii"
@@ -1626,11 +1626,11 @@
       "it": "otra:sprint iii",
       "itn": "Sprint III",
       "r": "Cristian Eduardo Lopez bocanegra",
-      "n": 11,
+      "n": 14,
       "term": 0,
       "pct": 0.17,
       "pct_hu": 0.17,
-      "n_pct": 11,
+      "n_pct": 14,
       "its": [
         "otra:sprint iii"
       ],
@@ -1664,7 +1664,7 @@
     },
     {
       "i": "539729",
-      "t": "CU_SME_ENC_020_Descargar_Aplicacion_PWA",
+      "t": "CU_SME_ENC_020_Descargar_Aplicacion_de_Encuesta",
       "e": "2.1 En refinamiento",
       "ei": "05. En elaboración Escenarios",
       "proc_cu": "REQUERIMIENTOS",
@@ -8064,19 +8064,19 @@
     {
       "i": "552496",
       "t": "SME_ENC_008_E06_VerificarBancoInhabilitadoEnEncuestaPendienteYActiva",
-      "e": "4. Refinamiento",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.17,
+      "e": "x. Removido",
+      "p": "EXCLUIR",
+      "a": 0,
+      "v": null,
       "f": "C",
-      "cu": "539719",
+      "cu": null,
       "it": "otra:sprint ii",
       "itn": "Sprint II",
       "r": "Cristian Eduardo Lopez bocanegra"
     },
     {
       "i": "552497",
-      "t": "SME_ENC_008_E11_IncorporarDosCopiasDeUnaPreguntaDelBancoEnSeccionYSuelta",
+      "t": "SME_ENC_008_E10_IncorporarDosCopiasDeUnaPreguntaDelBancoEnSeccionYSuelta",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -8089,7 +8089,7 @@
     },
     {
       "i": "552498",
-      "t": "SME_ENC_008_E14_IncorporarPreguntaDelBancoEnEncuestaRechazadaYPasarABorrador",
+      "t": "SME_ENC_008_E13_IncorporarPreguntaDelBancoEnEncuestaRechazadaYPasarABorrador",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -8102,7 +8102,7 @@
     },
     {
       "i": "552499",
-      "t": "SME_ENC_008_E15_CancelarBancoYSalirDeCopiaDelBancoSinGuardar",
+      "t": "SME_ENC_008_E14_CancelarBancoYSalirDeCopiaDelBancoSinGuardar",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -8921,7 +8921,7 @@
     },
     {
       "i": "558201",
-      "t": "SME_ENC_018_E01_EditarFichaDeAplicacionPendienteDePublicacion",
+      "t": "SME_ENC_018_E01_CorregirFichaDeUnaAplicacionPendienteDePublicacion",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -8934,7 +8934,7 @@
     },
     {
       "i": "558208",
-      "t": "SME_ENC_018_E02_AgregarPoblacionYLugaresEnFichaDeAplicacionPublicada",
+      "t": "SME_ENC_018_E02_AmpliarFichaDeUnaAplicacionPublicada",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -8947,7 +8947,7 @@
     },
     {
       "i": "558209",
-      "t": "SME_ENC_018_E03_AgregarLugaresEnFichaDeAplicacionSuspendida",
+      "t": "SME_ENC_018_E03_AmpliarFichaDeUnaAplicacionSuspendidaDesdeLaPestana",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -8960,7 +8960,7 @@
     },
     {
       "i": "558210",
-      "t": "SME_ENC_018_E04_AjustarTiempoProgramadoDeAplicacionPendienteDePublicacion",
+      "t": "SME_ENC_018_E04_ReprogramarTiempoDeUnaAplicacionPendienteDePublicacion",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -8973,7 +8973,7 @@
     },
     {
       "i": "558211",
-      "t": "SME_ENC_018_E05_AjustarInicioDeAplicacionPublicadaConRespuestas",
+      "t": "SME_ENC_018_E05_AdelantarInicioDeUnaAplicacionPublicadaConRespuestas",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -8986,7 +8986,7 @@
     },
     {
       "i": "558212",
-      "t": "SME_ENC_018_E06_AjustarFinDeAplicacionSuspendidaConFinVencido",
+      "t": "SME_ENC_018_E06_ReprogramarUnaAplicacionSuspendidaVencidaYReactivarla",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -8999,7 +8999,7 @@
     },
     {
       "i": "558213",
-      "t": "SME_ENC_018_E07_ValidarCamposAlEditarFichaDeAplicacion",
+      "t": "SME_ENC_018_E07_RechazarCorreccionesInvalidasEnLaFichaPendiente",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -9012,7 +9012,7 @@
     },
     {
       "i": "558214",
-      "t": "SME_ENC_018_E08_ValidarTiempoProgramadoAlAjustarAplicacion",
+      "t": "SME_ENC_018_E08_RechazarFechasInvalidasAlReprogramarLaAplicacion",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -9025,7 +9025,7 @@
     },
     {
       "i": "558215",
-      "t": "SME_ENC_018_E09_VerificarQueAplicacionFinalizadaNoAdmiteEditarFichaNiAjustarTiempo",
+      "t": "SME_ENC_018_E10_RechazarCambiosEnUnaAplicacionFinalizada",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -9038,7 +9038,7 @@
     },
     {
       "i": "558216",
-      "t": "SME_ENC_018_E10_IntentarEditarFichaYAjustarTiempoSinPermisoDeGestionarAplicaciones",
+      "t": "SME_ENC_018_E11_NegarEdicionYAjusteSinPermisoGestionarAplicaciones",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -11651,7 +11651,7 @@
     },
     {
       "i": "578955",
-      "t": "SME_ENC_008_E07_VerificarBancoInhabilitadoEnEncuestaInactivaYCerrada",
+      "t": "SME_ENC_008_E06_VerificarBancoInhabilitadoEnEstadosQueNoAdmitenCambios",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -11664,7 +11664,7 @@
     },
     {
       "i": "578956",
-      "t": "SME_ENC_008_E08_RechazarIncorporacionDePreguntaQueDejoDeEstarAprobadaEnElBanco",
+      "t": "SME_ENC_008_E07_RechazarIncorporacionDePreguntaQueDejoDeEstarAprobadaEnElBanco",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -11677,7 +11677,7 @@
     },
     {
       "i": "578957",
-      "t": "SME_ENC_008_E09_IntentarIncorporarDesdeElBancoSinPermisoDeDisenar",
+      "t": "SME_ENC_008_E08_IntentarIncorporarDesdeElBancoSinPermisoDeDisenar",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -11690,7 +11690,7 @@
     },
     {
       "i": "578958",
-      "t": "SME_ENC_008_E10_IntentarAbrirEncuestaParaElBancoSinConsultarEncuestas",
+      "t": "SME_ENC_008_E09_IntentarAbrirEncuestaParaElBancoSinConsultarEncuestas",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -11703,7 +11703,7 @@
     },
     {
       "i": "578959",
-      "t": "SME_ENC_008_E12_EliminarCopiaYEncuestaSinRestarUsosDelBanco",
+      "t": "SME_ENC_008_E11_EliminarCopiaYEncuestaSinRestarUsosDelBanco",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -11716,7 +11716,7 @@
     },
     {
       "i": "578960",
-      "t": "SME_ENC_008_E13_ActualizarPreguntaDelBancoSinCambiarLaCopiaIncorporada",
+      "t": "SME_ENC_008_E12_ActualizarPreguntaDelBancoSinCambiarLaCopiaIncorporada",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -12246,6 +12246,45 @@
       "it": "otra:sprint iv",
       "itn": "Sprint IV",
       "r": ""
+    },
+    {
+      "i": "584433",
+      "t": "SME_ENC_018_E09_RechazarAmpliacionesQueRecortanLaAplicacionPublicada",
+      "e": "4. Refinamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.17,
+      "f": "C",
+      "cu": "539728",
+      "it": "otra:sprint iii",
+      "itn": "Sprint III",
+      "r": "Cristian Eduardo Lopez bocanegra"
+    },
+    {
+      "i": "584434",
+      "t": "SME_ENC_018_E12_RechazarEdicionCuandoElSistemaFinalizaLaAplicacion",
+      "e": "4. Refinamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.17,
+      "f": "C",
+      "cu": "539728",
+      "it": "otra:sprint iii",
+      "itn": "Sprint III",
+      "r": "Cristian Eduardo Lopez bocanegra"
+    },
+    {
+      "i": "584435",
+      "t": "SME_ENC_018_E13_RechazarEdicionTrasCambiosDeOtroUsuario",
+      "e": "4. Refinamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.17,
+      "f": "C",
+      "cu": "539728",
+      "it": "otra:sprint iii",
+      "itn": "Sprint III",
+      "r": "Cristian Eduardo Lopez bocanegra"
     }
   ],
   "kpi": {
@@ -12253,8 +12292,8 @@
     "n_cu_medibles": 75,
     "cu_entregados": 29,
     "pct_cu_global": 0.4938,
-    "n_hu": 772,
-    "n_hu_activas": 648,
+    "n_hu": 775,
+    "n_hu_activas": 650,
     "hu_sin_cu": 9,
     "hu_fuera_de_su_cu": 124,
     "sin_iteracion": 13,
@@ -12262,12 +12301,12 @@
     "hu_omitidas": 61,
     "focos_activas": {
       "A": 326,
-      "C": 322
+      "C": 324
     },
     "focos_todas": {
       "A": 382,
       "B": 1,
-      "C": 389
+      "C": 392
     },
     "cus_activas": {
       "A": 46,
@@ -12283,7 +12322,7 @@
     "cu_multi_foco": 1,
     "hu_sin_pct": 0,
     "pct_global": 0.3822,
-    "pct_global_hu": 0.5364,
+    "pct_global_hu": 0.5352,
     "avance_modo": "peso_foco",
     "term_global": 7
   },
