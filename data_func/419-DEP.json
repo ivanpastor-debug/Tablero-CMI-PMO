@@ -1,8 +1,8 @@
 {
   "codigo": "419-DEP",
-  "corte": "2026-12-02",
-  "generado": "2026-12-02 09:22",
-  "archivo": "HU_419-DEP_20261202.csv",
+  "corte": "2026-12-03",
+  "generado": "2026-12-03 09:29",
+  "archivo": "HU_419-DEP_20261203.csv",
   "epics": [
     {
       "i": "417341",
@@ -10,7 +10,7 @@
       "n_f": 28,
       "n": 221,
       "term": 9,
-      "pct": 0.719
+      "pct": 0.7398
     },
     {
       "i": "291675",
@@ -26,7 +26,7 @@
       "n_f": 23,
       "n": 163,
       "term": 1,
-      "pct": 0.5669
+      "pct": 0.5798
     },
     {
       "i": "379729",
@@ -50,7 +50,7 @@
       "n_f": 12,
       "n": 73,
       "term": 0,
-      "pct": 0.2877
+      "pct": 0.2989
     },
     {
       "i": "373564",
@@ -250,7 +250,7 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
       "n": 14,
       "term": 0,
-      "pct": 0.5786,
+      "pct": 0.5571,
       "n_pct": 14
     },
     {
@@ -613,7 +613,7 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_7",
       "n": 8,
       "term": 0,
-      "pct": 0.575,
+      "pct": 0.9,
       "n_pct": 8
     },
     {
@@ -866,7 +866,7 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
       "n": 7,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.5857,
       "n_pct": 7
     },
     {
@@ -1009,7 +1009,7 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_7",
       "n": 6,
       "term": 0,
-      "pct": 0.5667,
+      "pct": 0.9,
       "n_pct": 6
     },
     {
@@ -1020,7 +1020,7 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
       "n": 6,
       "term": 0,
-      "pct": 0.7167,
+      "pct": 0.8167,
       "n_pct": 6
     },
     {
@@ -1064,7 +1064,7 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 6,
       "term": 0,
-      "pct": 0.3367,
+      "pct": 0.3233,
       "n_pct": 6
     },
     {
@@ -1361,7 +1361,7 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 5,
       "term": 0,
-      "pct": 0.26,
+      "pct": 0.44,
       "n_pct": 5
     },
     {
@@ -1455,12 +1455,12 @@
     {
       "i": "565780",
       "t": "SP8_PB_CONFIGURACIÓN SARLAFT",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "531917",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
       "n": 4,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.8,
       "n_pct": 4
     },
     {
@@ -10961,10 +10961,10 @@
     {
       "i": "491054",
       "t": "419_PB_HU001_ConsultaUsuario_TipoPago",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "490982",
       "ep": "417341",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -10972,10 +10972,10 @@
     {
       "i": "491127",
       "t": "419_PB_HU002_Ingreso_OrdenPago_Oficina",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "490982",
       "ep": "417341",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -10983,10 +10983,10 @@
     {
       "i": "491129",
       "t": "419_PB_HU003_Autorizacion_OrdenPago_Y_Rechazo",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "490982",
       "ep": "417341",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -10994,10 +10994,10 @@
     {
       "i": "491156",
       "t": "419_PB_HU004_Comprobante_OrdenPagoAutorizacion",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "490982",
       "ep": "417341",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -12094,10 +12094,10 @@
     {
       "i": "517933",
       "t": "419_PB_HU001_Consultar_Parametrizacion_Clase_Especialidad_Por_Entidad",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "517931",
       "ep": "417341",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -12105,10 +12105,10 @@
     {
       "i": "517938",
       "t": "419_PB_HU002_Crear_Parametrizacion_Clase_Especialidad_Por_Entidad",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "517931",
       "ep": "417341",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -12116,10 +12116,10 @@
     {
       "i": "517942",
       "t": "419_PB_HU003_Modificar_Parametrizacion_Clase_Especialidad_Por_Entidad",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "517931",
       "ep": "417341",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -12127,10 +12127,10 @@
     {
       "i": "517943",
       "t": "419_PB_HU004_Autorizar_Parametrizacion_Clase_Especialidad_Por_Entidad",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "517931",
       "ep": "417341",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -12138,10 +12138,10 @@
     {
       "i": "517945",
       "t": "419_PB_HU005_Rechazar_Parametrizacion_Clase_Especialidad_Por_Entidad",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "517931",
       "ep": "417341",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -12149,10 +12149,10 @@
     {
       "i": "517947",
       "t": "419_PB_HU006_Registrar_Parametrización_Clase_Especialidad_Por_Entidad",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "517931",
       "ep": "417341",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -12204,10 +12204,10 @@
     {
       "i": "520709",
       "t": "419_PB_TEC001_Arquitectura de Datos",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.9,
       "f": "490982",
       "ep": "417341",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -12281,10 +12281,10 @@
     {
       "i": "524467",
       "t": "419_PB_TEC002_Arquitectura_Tecnologica",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.9,
       "f": "490982",
       "ep": "417341",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -12314,10 +12314,10 @@
     {
       "i": "525735",
       "t": "419_PB_TEC001_Arquitectura_Tecnologica",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.9,
       "f": "517931",
       "ep": "417341",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -12325,10 +12325,10 @@
     {
       "i": "527005",
       "t": "419_PB_TEC002_Arquitectura_De_Datos",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.9,
       "f": "517931",
       "ep": "417341",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -12380,13 +12380,13 @@
     {
       "i": "532638",
       "t": "419_PB_HU004_Anulacion_Transacciones_Bloqueantes_Traslado",
-      "e": "1. En Planeacion",
+      "e": "2. Elaboración HU",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.2,
+      "v": 0.12,
       "f": "535208",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Zulli Jazmin Torres Torres"
     },
     {
       "i": "532679",
@@ -13909,24 +13909,24 @@
     {
       "i": "565843",
       "t": "419_PB_HU001_Consultar_Configuración_SARLAFT",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "565780",
       "ep": "531917",
-      "r": "Dilan Alejandro Saavedra Melo"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "565845",
       "t": "419_PB_HU002_Activar_Inactivar_Configuración_SARLAFT",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "565780",
       "ep": "531917",
-      "r": "Dilan Alejandro Saavedra Melo"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "565848",
@@ -13997,10 +13997,10 @@
     {
       "i": "565866",
       "t": "419_PB_HU004_Activar/Desactivar_Parametrización_de_Orden_de_Pago_Permanente_(OPP)",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "565852",
       "ep": "531917",
       "r": "Luisa Fernanda Escobar Marquez"
@@ -14008,10 +14008,10 @@
     {
       "i": "565868",
       "t": "419_PB_HU005_Autorizar_parametrizaciones_de_orden_de_pago_permanente",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "565852",
       "ep": "531917",
       "r": "Luisa Fernanda Escobar Marquez"
@@ -14074,13 +14074,13 @@
     {
       "i": "566213",
       "t": "419_PB_Refinamiento_Validación_SARLAFT_según_Configuración",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "566210",
       "ep": "531917",
-      "r": "William Alexis Rodríguez castaño"
+      "r": "Sergio Alejandro Yepes Gallego"
     },
     {
       "i": "566219",
@@ -14096,10 +14096,10 @@
     {
       "i": "566221",
       "t": "419_PB_Refinamiento_Ajuste_Creacion_Proceso_Individual",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.8,
+      "v": 0.5,
       "f": "566210",
       "ep": "531917",
       "r": "Dilan Alejandro Saavedra Melo"
@@ -14107,10 +14107,10 @@
     {
       "i": "566224",
       "t": "419_PB_Refinamiento_Ajuste_Actualizacion_Proceso_Individual",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.8,
+      "v": 0.5,
       "f": "566210",
       "ep": "531917",
       "r": "Dilan Alejandro Saavedra Melo"
@@ -14239,13 +14239,13 @@
     {
       "i": "571157",
       "t": "419_PB_TEC001_Arquitectura de Datos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "565780",
       "ep": "531917",
-      "r": "Dilan Alejandro Saavedra Melo"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "571304",
@@ -14393,13 +14393,13 @@
     {
       "i": "572369",
       "t": "419_PB_TEC002_Arquitectura_Tecnologica",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "565780",
       "ep": "531917",
-      "r": "Dilan Alejandro Saavedra Melo"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "572372",
@@ -14525,35 +14525,35 @@
     {
       "i": "574552",
       "t": "419_PB_CEJ_HU001_Consultar_Deposito_Especial_para_Conversion",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "574549",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Eduardo Tordecilla Paez"
     },
     {
       "i": "574556",
       "t": "419_PB_CEJ_HU002_Registrar_Conversion_Deposito_Especial_a_Judicial",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "574549",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Eduardo Tordecilla Paez"
     },
     {
       "i": "574557",
       "t": "419_PB_CEJ_HU003_Autorizar_y_Rechazar_Conversion_Deposito_Especial_a_Judicial",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "574549",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Eduardo Tordecilla Paez"
     },
     {
       "i": "574558",
@@ -14861,7 +14861,7 @@
       "v": 0.2,
       "f": "575219",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Nicolas Giraldo Arenas"
     },
     {
       "i": "575229",
@@ -14872,7 +14872,7 @@
       "v": 0.2,
       "f": "575219",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Nicolas Giraldo Arenas"
     },
     {
       "i": "575230",
@@ -14883,7 +14883,7 @@
       "v": 0.2,
       "f": "575218",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Leonardo Castrillon Giraldo"
     },
     {
       "i": "575232",
@@ -14894,7 +14894,7 @@
       "v": 0.2,
       "f": "575219",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Nicolas Giraldo Arenas"
     },
     {
       "i": "575239",
@@ -14905,7 +14905,7 @@
       "v": 0.2,
       "f": "575218",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Leonardo Castrillon Giraldo"
     },
     {
       "i": "575240",
@@ -14916,7 +14916,7 @@
       "v": 0.2,
       "f": "575219",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Nicolas Giraldo Arenas"
     },
     {
       "i": "575241",
@@ -14927,7 +14927,7 @@
       "v": 0.2,
       "f": "575218",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Leonardo Castrillon Giraldo"
     },
     {
       "i": "575244",
@@ -14938,7 +14938,7 @@
       "v": 0.2,
       "f": "575218",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Leonardo Castrillon Giraldo"
     },
     {
       "i": "575254",
@@ -14998,24 +14998,24 @@
     {
       "i": "575438",
       "t": "419_PB_TEC002_Arquitectura_Tecnologica_Creacion_Actualizacion_Terceros_Integracion_COBIS",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "535145",
       "ep": "531917",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Juliana Andrea Arroyave Trujillo"
     },
     {
       "i": "575455",
       "t": "419_PB_TEC003_Arquitectura_Tecnologica_Clave_Transaccional_Contingencia_Idempotencia_Integracion_COBIS",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "535145",
       "ep": "531917",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Cristian Marin Gil"
     },
     {
       "i": "582158",
@@ -15258,7 +15258,7 @@
     "n_feature_con_hu": 158,
     "feature_sin_hu": 20,
     "hu_omitidas": 0,
-    "pct_global": 0.7666,
+    "pct_global": 0.7734,
     "term_global": 437,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -15267,7 +15267,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.6322,
+    "tactico": 0.6432,
     "estrategico": 0.4052,
     "n": 153,
     "d": 62,
@@ -15278,23 +15278,23 @@
     "hu_total": 1036,
     "buckets": {
       "100": 421,
-      "75": 179,
-      "50": 31,
-      "20": 335,
-      "0": 70
+      "75": 193,
+      "50": 38,
+      "20": 317,
+      "0": 67
     },
     "hu_buckets": {
       "100": 421,
-      "75": 179,
-      "50": 31,
-      "20": 335,
-      "0": 70
+      "75": 193,
+      "50": 38,
+      "20": 317,
+      "0": 67
     },
     "feat_buckets": {
       "100": 62,
-      "75": 19,
-      "50": 11,
-      "20": 44,
+      "75": 21,
+      "50": 13,
+      "20": 40,
       "0": 17
     }
   }

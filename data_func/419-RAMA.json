@@ -1,8 +1,8 @@
 {
   "codigo": "419-RAMA",
-  "corte": "2026-12-02",
-  "generado": "2026-12-02 09:22",
-  "archivo": "HU_419-RAMA_20261202.csv",
+  "corte": "2026-12-03",
+  "generado": "2026-12-03 09:29",
+  "archivo": "HU_419-RAMA_20261203.csv",
   "epics": [
     {
       "i": "531912",
@@ -10,7 +10,7 @@
       "n_f": 13,
       "n": 63,
       "term": 0,
-      "pct": 0.5397
+      "pct": 0.5492
     },
     {
       "i": "373561",
@@ -67,6 +67,14 @@
       "n": 17,
       "term": 0,
       "pct": 0.8176
+    },
+    {
+      "i": "585964",
+      "t": "419_EP_RAMA_ PRIORIZACIÓN_9",
+      "n_f": 3,
+      "n": 11,
+      "term": 0,
+      "pct": 0.2
     },
     {
       "i": "360689",
@@ -367,7 +375,7 @@
     {
       "i": "546349",
       "t": "419_PR_SOLICITUD NOVEDADES DE CUENTA JUDICIAL",
-      "e": "3. Entregado",
+      "e": "2. En Curso",
       "ep": "531912",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 6,
@@ -460,7 +468,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 5,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.62,
       "n_pct": 5
     },
     {
@@ -472,6 +480,17 @@
       "n": 5,
       "term": 0,
       "pct": 0.5,
+      "n_pct": 5
+    },
+    {
+      "i": "585933",
+      "t": "PR_F6_PAGO POR CONVERSIÓN MASIVO CON Y SIN NUMERO DE PROCESO (CARGUE, VALIDACION, INGRESO, AUTORIZACION, RECHAZO). FLUJO DE AUTORIZACION",
+      "e": "1. En Planeacion",
+      "ep": "585964",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
+      "n": 5,
+      "term": 0,
+      "pct": 0.2,
       "n_pct": 5
     },
     {
@@ -692,6 +711,28 @@
       "n": 3,
       "term": 0,
       "pct": 0.7333,
+      "n_pct": 3
+    },
+    {
+      "i": "585895",
+      "t": "PR_F5_PAGO POR CONVERSIÓN INDIVIDUAL  (INGRESO, AUTORIZACION, RECHAZO). FLUJO DE AUTORIZACION",
+      "e": "1. En Planeacion",
+      "ep": "585964",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
+      "n": 3,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 3
+    },
+    {
+      "i": "585941",
+      "t": "PR_F3_EMITIR COMUNICADO EMBARGO",
+      "e": "1. En Planeacion",
+      "ep": "585964",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
+      "n": 3,
+      "term": 0,
+      "pct": 0.2,
       "n_pct": 3
     },
     {
@@ -4610,29 +4651,29 @@
       "v": 0.5,
       "f": "551692",
       "ep": "531912",
-      "r": "Yuliana Delgado Osorio"
+      "r": "Johnatan Alonso Ospina Zapata"
     },
     {
       "i": "551742",
       "t": "419_PR_RAP_HU002- Recibir_proceso_del_sistema_procesal",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "551692",
       "ep": "531912",
-      "r": "Yuliana Delgado Osorio"
+      "r": "Johnatan Alonso Ospina Zapata"
     },
     {
       "i": "551763",
       "t": "419_PR_RAP_HU003 - Crear_proceso_en_PWT_II_Banco_y_asociar_cuenta_judicial",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "551692",
       "ep": "531912",
-      "r": "Yuliana Delgado Osorio"
+      "r": "Johnatan Alonso Ospina Zapata"
     },
     {
       "i": "551766",
@@ -4853,18 +4894,139 @@
       "f": "532627",
       "ep": "531912",
       "r": "Guillermo Peñaranda Hernandez"
+    },
+    {
+      "i": "585914",
+      "t": "419_PR_PCI_HU001_Consultar_Depositos_Conversion_Individual",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "585895",
+      "ep": "585964",
+      "r": "Hellen Alejandra Rincon Soler"
+    },
+    {
+      "i": "585922",
+      "t": "419_PR_PCI_HU002_Registrar_Solicitud_Conversion_Individual",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "585895",
+      "ep": "585964",
+      "r": "Hellen Alejandra Rincon Soler"
+    },
+    {
+      "i": "585927",
+      "t": "419_PR_PCI_HU003_Autorizar_Conversion_Individual",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "585895",
+      "ep": "585964",
+      "r": "Hellen Alejandra Rincon Soler"
+    },
+    {
+      "i": "585937",
+      "t": "419_PR_HU001_Descargar_Plantilla_Pago_Conversión_Masiva",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "585933",
+      "ep": "585964",
+      "r": "Hellen Alejandra Rincon Soler"
+    },
+    {
+      "i": "585940",
+      "t": "419_PR_HU002_Cargar_Archivo_Pago_Conversión_Masiva",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "585933",
+      "ep": "585964",
+      "r": "Hellen Alejandra Rincon Soler"
+    },
+    {
+      "i": "585944",
+      "t": "419_PR_HU003_Autorizar_Rechazar_Pago_Conversión_Masiva",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "585933",
+      "ep": "585964",
+      "r": "Hellen Alejandra Rincon Soler"
+    },
+    {
+      "i": "585947",
+      "t": "419_PR_HU004_Procesar_Registros_Pago_Conversión_Masiva",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "585933",
+      "ep": "585964",
+      "r": "Hellen Alejandra Rincon Soler"
+    },
+    {
+      "i": "585950",
+      "t": "419_PR_HU001_Consultar_Proceso_Comunicado_Embargo",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "585941",
+      "ep": "585964",
+      "r": "Hellen Alejandra Rincon Soler"
+    },
+    {
+      "i": "585953",
+      "t": "419_PR_HU005_Ver_Resultados_Pago_Conversión_Masiva",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "585933",
+      "ep": "585964",
+      "r": "Hellen Alejandra Rincon Soler"
+    },
+    {
+      "i": "585969",
+      "t": "419_PR_HU002_Diligenciar_Editar_Comunicado_Embargo",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "585941",
+      "ep": "585964",
+      "r": "Hellen Alejandra Rincon Soler"
+    },
+    {
+      "i": "585972",
+      "t": "419_PR_HU003_Previsualizar_Enviar_Comunicado_Embargo",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "585941",
+      "ep": "585964",
+      "r": "Hellen Alejandra Rincon Soler"
     }
   ],
   "kpi": {
-    "n_hu": 372,
-    "n_hu_activas": 369,
+    "n_hu": 383,
+    "n_hu_activas": 380,
     "hu_sin_feature": 13,
-    "n_feature": 62,
-    "n_epic": 9,
-    "n_feature_con_hu": 62,
+    "n_feature": 65,
+    "n_epic": 10,
+    "n_feature_con_hu": 65,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
-    "pct_global": 0.8063,
+    "pct_global": 0.7904,
     "term_global": 117,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -4873,35 +5035,35 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.6669,
-    "estrategico": 0.4032,
-    "n": 62,
+    "tactico": 0.638,
+    "estrategico": 0.3846,
+    "n": 65,
     "d": 25,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 62,
+    "feat_total": 65,
     "feat_ent": 25,
-    "hu_total": 356,
+    "hu_total": 367,
     "buckets": {
       "100": 117,
       "75": 92,
-      "50": 60,
-      "20": 70,
-      "0": 17
+      "50": 62,
+      "20": 68,
+      "0": 28
     },
     "hu_buckets": {
       "100": 117,
       "75": 92,
-      "50": 60,
-      "20": 70,
-      "0": 17
+      "50": 62,
+      "20": 68,
+      "0": 28
     },
     "feat_buckets": {
       "100": 25,
       "75": 3,
       "50": 16,
       "20": 13,
-      "0": 5
+      "0": 8
     }
   }
 }

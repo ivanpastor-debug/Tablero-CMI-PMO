@@ -1,8 +1,8 @@
 {
   "codigo": "005",
-  "corte": "2026-12-02",
-  "generado": "2026-12-02 09:22",
-  "archivo": "HU_005_20261202.csv",
+  "corte": "2026-12-03",
+  "generado": "2026-12-03 09:30",
+  "archivo": "HU_005_20261203.csv",
   "epics": [
     {
       "i": "2227",
@@ -18,7 +18,7 @@
       "n_f": 15,
       "n": 63,
       "term": 37,
-      "pct": 0.7637
+      "pct": 0.7695
     },
     {
       "i": "578",
@@ -26,7 +26,7 @@
       "n_f": 2,
       "n": 56,
       "term": 8,
-      "pct": 0.5563
+      "pct": 0.5625
     },
     {
       "i": "568",
@@ -35,6 +35,14 @@
       "n": 2,
       "term": 0,
       "pct": 0.5
+    },
+    {
+      "i": "153",
+      "t": "Deuda",
+      "n_f": 1,
+      "n": 1,
+      "term": 0,
+      "pct": 0.3
     }
   ],
   "features": [
@@ -46,7 +54,7 @@
       "ept": "Deuda Técnica y Contractual",
       "n": 36,
       "term": 1,
-      "pct": 0.5069,
+      "pct": 0.5111,
       "n_pct": 36
     },
     {
@@ -57,7 +65,7 @@
       "ept": "Deuda Técnica y Contractual",
       "n": 20,
       "term": 7,
-      "pct": 0.645,
+      "pct": 0.655,
       "n_pct": 20
     },
     {
@@ -123,7 +131,7 @@
       "ept": "Evolutivos",
       "n": 8,
       "term": 0,
-      "pct": 0.55,
+      "pct": 0.6375,
       "n_pct": 8
     },
     {
@@ -508,7 +516,7 @@
       "ept": "Evolutivos",
       "n": 1,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.17,
       "n_pct": 1
     },
     {
@@ -718,6 +726,17 @@
       "n": 1,
       "term": 1,
       "pct": 1.0,
+      "n_pct": 1
+    },
+    {
+      "i": "4287",
+      "t": "Deuda",
+      "e": "New",
+      "ep": "153",
+      "ept": "Deuda",
+      "n": 1,
+      "term": 0,
+      "pct": 0.3,
       "n_pct": 1
     }
   ],
@@ -1017,7 +1036,7 @@
       "v": 0.8,
       "f": "125",
       "ep": "82",
-      "r": "Yuly Andrea Rodriguez Vela"
+      "r": "Jhonatan Rocha"
     },
     {
       "i": "180",
@@ -1242,13 +1261,13 @@
     {
       "i": "590",
       "t": "Componentizar el frontend existente",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "579",
       "ep": "578",
-      "r": "Alvaro Fernando Lopez Bolivar"
+      "r": "Jhonatan Rocha"
     },
     {
       "i": "591",
@@ -1418,13 +1437,13 @@
     {
       "i": "607",
       "t": "C001-Anexo1-Técnico 5.6.5. Garantizar que la base de datos cumpla con ACID (Atomicidad, Consistencia, Aislamiento y Durabilidad) y proporcionar control de las transacciones para que estas se realicen de forma “atómica”.",
-      "e": "Active",
+      "e": "8. Esperando Despliegue QA-UAT",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "601",
       "ep": "578",
-      "r": "Carlos Cansina"
+      "r": "Jhonatan Rocha"
     },
     {
       "i": "608",
@@ -1484,13 +1503,13 @@
     {
       "i": "613",
       "t": "C001-Anexo1-Técnico 5.8.1. Tener mecanismos para controlar el tratamiento de datos personales de acuerdo con la Ley de protección de datos personales de Colombia.",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.45,
       "f": "601",
       "ep": "578",
-      "r": "Mery Rojas"
+      "r": "Brayan Correa"
     },
     {
       "i": "614",
@@ -1880,10 +1899,10 @@
     {
       "i": "1628",
       "t": "HU-DA-01_Mostrar_el_ingreso_con_cuenta_corporativa_en_la_pantalla_de_inicio",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "86",
       "ep": "82",
       "r": "Esteban Pallares"
@@ -1935,13 +1954,13 @@
     {
       "i": "1754",
       "t": "Gestion  PQRSD Express",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "4. Refinamiento",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.17,
       "f": "1753",
       "ep": "82",
-      "r": "Angie Hernandez"
+      "r": "Jhostin Ladino"
     },
     {
       "i": "1994",
@@ -2045,10 +2064,10 @@
     {
       "i": "2170",
       "t": "HU-DA-02_Autenticar_con_cuenta_corporativa_y_validar_la_identidad",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "86",
       "ep": "82",
       "r": "Esteban Pallares"
@@ -2089,32 +2108,32 @@
     {
       "i": "2187",
       "t": "HU-DA-06_Crear_el_usuario_automaticamente_e_informar_la_cuenta_sin_acceso",
-      "e": "7. Backlog QA",
+      "e": "7.1 Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "86",
       "ep": "82",
-      "r": "Mery Rojas"
+      "r": "Esteban Pallares"
     },
     {
       "i": "2188",
       "t": "HU-DA-07_Habilitar_al_usuario_creado_por_cuenta_corporativa",
-      "e": "7. Backlog QA",
+      "e": "7.1 Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "86",
       "ep": "82",
-      "r": "Mery Rojas"
+      "r": "Esteban Pallares"
     },
     {
       "i": "2189",
       "t": "HU-DA-08_Mantener_permisos_equivalentes_y_la_vigencia_de_la_sesion_corporativa",
-      "e": "7. Backlog QA",
+      "e": "7.1 Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "86",
       "ep": "82",
       "r": "Esteban Pallares"
@@ -3438,55 +3457,66 @@
       "f": "1462",
       "ep": "568",
       "r": "jhan.rivero 3tcapital.co"
+    },
+    {
+      "i": "4288",
+      "t": "Validación y corrección de extensiones de archivos PDF recibidos por integración",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "4287",
+      "ep": "153",
+      "r": "Bryan Chaves"
     }
   ],
   "kpi": {
-    "n_hu": 247,
-    "n_hu_activas": 245,
+    "n_hu": 248,
+    "n_hu_activas": 246,
     "hu_sin_feature": 1,
-    "n_feature": 62,
-    "n_epic": 4,
-    "n_feature_con_hu": 62,
+    "n_feature": 63,
+    "n_epic": 5,
+    "n_feature_con_hu": 63,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
-    "pct_global": 0.8296,
+    "pct_global": 0.8304,
     "term_global": 167,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 1,
-    "feature_estado_ajeno": 9,
+    "feature_estado_ajeno": 10,
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.8571,
-    "estrategico": 0.7903,
-    "n": 62,
+    "tactico": 0.8431,
+    "estrategico": 0.7778,
+    "n": 63,
     "d": 49,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 62,
+    "feat_total": 63,
     "feat_ent": 49,
-    "hu_total": 244,
+    "hu_total": 245,
     "buckets": {
       "100": 167,
-      "75": 16,
+      "75": 20,
       "50": 0,
-      "20": 23,
-      "0": 38
+      "20": 17,
+      "0": 41
     },
     "hu_buckets": {
       "100": 167,
-      "75": 16,
+      "75": 20,
       "50": 0,
-      "20": 23,
-      "0": 38
+      "20": 17,
+      "0": 41
     },
     "feat_buckets": {
       "100": 49,
       "75": 3,
-      "50": 0,
-      "20": 6,
-      "0": 4
+      "50": 1,
+      "20": 4,
+      "0": 6
     }
   }
 }

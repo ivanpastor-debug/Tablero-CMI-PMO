@@ -1,8 +1,8 @@
 {
   "codigo": "457",
-  "corte": "2026-12-02",
-  "generado": "2026-12-02 09:22",
-  "archivo": "HU_457_20261202.csv",
+  "corte": "2026-12-03",
+  "generado": "2026-12-03 09:30",
+  "archivo": "HU_457_20261203.csv",
   "epics": [
     {
       "i": "292522",
@@ -10,7 +10,7 @@
       "n_f": 5,
       "n": 109,
       "term": 64,
-      "pct": 0.8017
+      "pct": 0.809
     },
     {
       "i": "94588",
@@ -62,7 +62,7 @@
       "ept": "Nuevas Funcionalidades- 2026",
       "n": 40,
       "term": 32,
-      "pct": 0.9037,
+      "pct": 0.9187,
       "n_pct": 40
     },
     {
@@ -73,7 +73,7 @@
       "ept": "Nuevas Funcionalidades- 2026",
       "n": 29,
       "term": 5,
-      "pct": 0.6821,
+      "pct": 0.689,
       "n_pct": 29
     },
     {
@@ -3326,10 +3326,10 @@
     {
       "i": "406474",
       "t": "NPDI_HU0031_Módulo_PNV_Rol administrador",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "259028",
       "ep": "292522",
       "r": "Sergio Andres Rodriguez Toloza"
@@ -3612,13 +3612,13 @@
     {
       "i": "484694",
       "t": "NPDC_HU0013_Card_de_Información_del_Intermediarios",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7.1  Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "295069",
       "ep": "292522",
-      "r": "Fabian Camilo Peralta Gutierrez"
+      "r": "Sergio Andres Rodriguez Toloza"
     },
     {
       "i": "484696",
@@ -3733,10 +3733,10 @@
     {
       "i": "496652",
       "t": "NPDC_HU0011_Información_adicional_Administrador",
-      "e": "7. Backlog QA",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "295069",
       "ep": "292522",
       "r": "Sergio Andres Rodriguez Toloza"
@@ -4008,10 +4008,10 @@
     {
       "i": "576858",
       "t": "NPDI_HU0039_Gestión_De_Comisiones - V2",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "259028",
       "ep": "292522",
       "r": "Sergio Andres Rodriguez Toloza"
@@ -4037,7 +4037,7 @@
     "n_feature_con_hu": 51,
     "feature_sin_hu": 3,
     "hu_omitidas": 0,
-    "pct_global": 0.9224,
+    "pct_global": 0.9252,
     "term_global": 239,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -4046,7 +4046,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.9619,
+    "tactico": 0.9625,
     "estrategico": 0.9216,
     "n": 51,
     "d": 47,
@@ -4057,16 +4057,16 @@
     "hu_total": 284,
     "buckets": {
       "100": 238,
-      "75": 15,
+      "75": 17,
       "50": 0,
-      "20": 18,
+      "20": 16,
       "0": 13
     },
     "hu_buckets": {
       "100": 238,
-      "75": 15,
+      "75": 17,
       "50": 0,
-      "20": 18,
+      "20": 16,
       "0": 13
     },
     "feat_buckets": {

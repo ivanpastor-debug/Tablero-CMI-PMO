@@ -1,8 +1,8 @@
 {
   "codigo": "020",
-  "corte": "2026-12-02",
-  "generado": "2026-12-02 09:22",
-  "archivo": "HU_020_20261202.csv",
+  "corte": "2026-12-03",
+  "generado": "2026-12-03 09:30",
+  "archivo": "HU_020_20261203.csv",
   "epics": [
     {
       "i": "525431",
@@ -10,7 +10,7 @@
       "n_f": 5,
       "n": 75,
       "term": 66,
-      "pct": 0.904
+      "pct": 0.92
     },
     {
       "i": "525428",
@@ -49,7 +49,7 @@
       "ept": "OPERACIÓN",
       "n": 26,
       "term": 23,
-      "pct": 0.9077,
+      "pct": 0.9538,
       "n_pct": 26
     },
     {
@@ -1278,10 +1278,10 @@
     {
       "i": "573925",
       "t": "HU_004_ID_020_CIERRES MENSUALES – RESERVA MATEMÁTICA, MOVIMIENTO DE RESERVAS CIRCULAR 035 Y RECAUDO",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.8,
       "f": "527006",
       "ep": "525431",
       "r": "nicolas.barrera wimbu.co"
@@ -1289,10 +1289,10 @@
     {
       "i": "573931",
       "t": "HU_005_ID_020_AJUSTES AGENTES – RAMAZAI: ANONIMIZACIÓN, PROMPTS Y LÓGICA PCL",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.8,
       "f": "527006",
       "ep": "525431",
       "r": "nicolas.barrera wimbu.co"
@@ -1450,7 +1450,7 @@
     "n_feature_con_hu": 8,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
-    "pct_global": 0.8983,
+    "pct_global": 0.9085,
     "term_global": 103,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -1459,7 +1459,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.8868,
+    "tactico": 0.8916,
     "estrategico": 0.25,
     "n": 8,
     "d": 2,
@@ -1471,16 +1471,16 @@
     "buckets": {
       "100": 101,
       "75": 0,
-      "50": 0,
+      "50": 2,
       "20": 0,
-      "0": 15
+      "0": 13
     },
     "hu_buckets": {
       "100": 101,
       "75": 0,
-      "50": 0,
+      "50": 2,
       "20": 0,
-      "0": 15
+      "0": 13
     },
     "feat_buckets": {
       "100": 2,
