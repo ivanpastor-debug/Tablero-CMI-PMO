@@ -71,9 +71,10 @@ HOMOLOGACION_ESTADOS = {
 # Pesos propios en la Escala CMI (100/75/50/20/0) por proyecto, SOLO para el Indicador Táctico.
 # Se aplican antes de la regla general de hu_escala_item. Llave = prefijo del estado Azure.
 # 461 · OpenRendix-e (decisión PMO 04-dic-2026): al no llegar a producción, 7.1 Pruebas QA pesa 75%
-# y 6.4 Desplegado QA pesa 50%. Los demás estados siguen la regla general.
+# y 6.4 Desplegado QA pesa 50%. Desde "6. En Desarrollo" (6, 6.1, 6.2, 6.3) cuenta 20%.
+# Los demás estados siguen la regla general.
 ESCALA_CMI_PROYECTO = {
-    '461': {'7.1': 0.75, '6.4': 0.50},
+    '461': {'7.1': 0.75, '6.4': 0.50, '6': 0.20, '6.1': 0.20, '6.2': 0.20, '6.3': 0.20},
 }
 
 
