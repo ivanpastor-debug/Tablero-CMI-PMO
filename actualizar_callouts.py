@@ -29,6 +29,9 @@ def set_field(line, field, value):
     return re.sub(rf'({field}: ")[^"]*(")', lambda m: m.group(1) + value + m.group(2), line, count=1)
 
 
+SIN_PRODUCCION = {"461"}  # proyectos cuyo estado terminal no es producción (ver homologación V2)
+
+
 def main():
     html = HTML.read_text(encoding="utf-8")
     P = json.loads((ROOT / "data_func.json").read_text(encoding="utf-8"))["proyectos"]
@@ -59,7 +62,8 @@ def main():
             n, d = c["n"], c["d"]
             ln = set_field(ln, "tag", f"Azure · {n} Func.")
             ln = re.sub(r'(sub: ")\d+( Funcionalidades)', lambda m: f"{m.group(1)}{n}{m.group(2)}", ln, count=1)
-            ln = set_field(ln, "ent", f"{d} en prod.")
+            # 461 es interno y no llega a producción: su estado final es "7.2 Aprobación por cliente a QA"
+            ln = set_field(ln, "ent", f"{d} terminadas" if k in SIN_PRODUCCION else f"{d} en prod.")
             ln = set_field(ln, "pct", f"{fmt_pct(c['estrategico'])} cerrado")
         out.append(ln)
     # 453 (Casos de Uso) desde data_453_cpe.json
@@ -82,7 +86,7 @@ def main():
         c = pr.get("cmi")
         if not c or k in ("419", "456", "397", "416", "POS"):
             continue
-        pat = re.compile(rf'(id:"{re.escape(k)}",[^\n]*?op:\{{)av:[0-9.]+,ent:\d+/\d+,n:\d+,d:\d+')
+        pat = re.compile(rf'(id:"{re.escape(k)}",[^\n]*?op:\{{)av:[0-9.]+,ent:[0-9./]+,n:\d+,d:\d+')
         html = pat.sub(lambda m: f"{m.group(1)}av:{c['tactico']:.4f},ent:{c['d']}/{c['n']},n:{c['n']},d:{c['d']}", html, count=1)
         html = re.sub(rf'(id:"{re.escape(k)}",[^\n]*?featTotal:)\d+,featEnt:\d+',
                       lambda m: f"{m.group(1)}{c.get('feat_total', c['n'])},featEnt:{c.get('feat_ent', c['d'])}", html, count=1)

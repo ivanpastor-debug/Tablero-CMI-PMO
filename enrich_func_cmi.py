@@ -38,6 +38,84 @@ EI_453_MAP = {
 }
 
 
+# ---------------------------------------------------------------------------------------------
+# Homologación de estados Azure por proyecto
+# Fuente: "Archivos de referencia/Homologación estados Azure proyectos V2.xlsx" (una hoja por proyecto).
+# El snapshot de Tableros trae en cada HU un % ('v') y una fase ('p') con una escala GENÉRICA común a
+# todos los proyectos. Cuando un proyecto tiene homologación propia, aquí se reemplazan 'v' y 'p' según
+# su hoja, y se recalculan los % de funcionalidades, épicas y KPI antes del cálculo CMI.
+# Llave = prefijo numérico del estado Azure ("6.1 Esperando..." -> "6.1"); valor = (escala, fase).
+# ---------------------------------------------------------------------------------------------
+HOMOLOGACION_ESTADOS = {
+    # 461 · Cuentas Claras CNE: proyecto interno, NO llega a producción. El estado terminal es
+    # "7.2 Aprobación por cliente a QA" (100%, Terminado). Los estados 8.x, 9 y 10 no se utilizan.
+    '461': {
+        '0':   (0.04, 'REQUERIMIENTOS'),   # 0. Pendiente levantamiento
+        '1':   (0.08, 'REQUERIMIENTOS'),   # 1. Levantamiento
+        '2':   (0.12, 'REQUERIMIENTOS'),   # 2. Elaboración de la HU
+        '3':   (0.16, 'REQUERIMIENTOS'),   # 3. Aprobación HU
+        '4':   (0.14, 'REQUERIMIENTOS'),   # 4. Refinamiento HU (devolución)
+        '5':   (0.20, 'REQUERIMIENTOS'),   # 5. Backlog general
+        '6':   (0.35, 'DESARROLLO'),       # 6. En Desarrollo
+        '6.1': (0.50, 'DESARROLLO'),       # 6.1 Esperando despliegue DEV-QA
+        '6.2': (0.43, 'DESARROLLO'),       # 6.2 Ajustes DEV (devolución)
+        '6.3': (0.50, 'DESARROLLO'),       # Azure "6.3 En Espera Despliegue a QA" ≡ 6.1 (no está en la hoja)
+        '6.4': (0.65, 'QA'),               # Azure "6.4 Desplegado QA" ≡ 7. Backlog QA (no está en la hoja)
+        '7':   (0.65, 'QA'),               # 7. Backlog QA
+        '7.1': (0.80, 'QA'),               # 7.1 Pruebas QA
+        '7.2': (1.00, 'EN PRODUCCIÓN'),    # 7.2 Aprobación por cliente a QA = Terminado (estado final)
+    },
+}
+
+
+def _prefijo_estado(estado):
+    import re
+    m = re.match(r'\s*(\d+(?:\.\d+)?)', str(estado or ''))  # "7. Backlog" -> "7", "7.1 Pruebas" -> "7.1"
+    return m.group(1) if m else None
+
+
+def aplicar_homologacion(data, cod):
+    """Reescribe 'v'/'p' de las HU según la homologación del proyecto y recalcula agregados.
+    Los estados sin homologación (p. ej. '2.1 Bloqueado por Cliente') se dejan intactos."""
+    mapa = HOMOLOGACION_ESTADOS.get(cod)
+    if not mapa:
+        return
+    hus = data.get('hus') or []
+    sin_mapa = {}
+    for h in hus:
+        if h.get('a') == 0:
+            continue
+        pref = _prefijo_estado(h.get('e'))
+        if pref in mapa:
+            h['v'], h['p'] = mapa[pref]
+        else:
+            sin_mapa[h.get('e')] = sin_mapa.get(h.get('e'), 0) + 1
+    if sin_mapa:
+        print(f"  [{cod}] Estados sin homologación (se conservan): {sin_mapa}")
+
+    def _agg(items):
+        act = [h for h in items if h.get('a') != 0]
+        vs = [h['v'] for h in act if h.get('v') is not None]
+        return len(act), len(vs), (round(sum(vs) / len(vs), 4) if vs else 0.0), sum(1 for v in vs if v >= 0.999)
+
+    for f in data.get('features') or []:
+        n, n_pct, pct, term = _agg([h for h in hus if h.get('f') == f.get('i')])
+        f.update({'n': n, 'n_pct': n_pct, 'pct': pct, 'term': term})
+    for e in data.get('epics') or []:
+        n, _, pct, term = _agg([h for h in hus if h.get('ep') == e.get('i')])
+        e.update({'n': n, 'pct': pct, 'term': term})
+
+    kpi = data.get('kpi')
+    if isinstance(kpi, dict):
+        feats = data.get('features') or []
+        tot_n = sum(f.get('n', 0) or 0 for f in feats)
+        kpi['pct_global'] = round(sum((f.get('pct') or 0) * (f.get('n') or 0) for f in feats) / tot_n, 4) if tot_n else 0.0
+        kpi['term_global'] = sum(1 for h in hus if h.get('a') != 0 and h.get('v') is not None and h['v'] >= 0.999)
+        kpi['feature_100_sin_cerrar'] = sum(
+            1 for f in feats if (f.get('pct') or 0) >= 0.999 and not str(f.get('e', '')).startswith('4'))
+    data['homologacion'] = 'Homologación estados Azure proyectos V2.xlsx · hoja ' + cod
+
+
 def hu_escala_item(h):
     if not h or h.get('a') == 0:
         return None
@@ -73,7 +151,7 @@ def hu_escala_item(h):
     if (st.startswith("8. esperando despliegue qa-uat") or 
         st.startswith("7.2") or 
         st.startswith("3. entregado") or 
-        (v is not None and v >= 0.80)):
+        (v is not None and v > 0.80)):  # REGLAS 2.1: 50% = "En curso > 80%" (estricto, igual que escala_pmo)
         return 0.50
 
     # 4. 20% - QA (Backlog QA y Pruebas QA en curso)
@@ -319,8 +397,8 @@ def main():
     for path in sorted(json_files):
         with open(path, 'r', encoding='utf-8-sig') as f:
             data = json.load(f)
-        cod = data.get('codigo') or os.path.splitext(os.path.basename(path))[0]
-        if cod == '453':
+        cod = data.get('codigo') or os.path.splitext(os.path.basename(path))[0]
+        if cod == '453':
             continue
 
         if cod == '421':
@@ -366,6 +444,9 @@ def main():
                 "feature_removido_con_hu": 0,
             }
 
+        aplicar_homologacion(data, cod)
+        if cod in HOMOLOGACION_ESTADOS and cod in index_data.get('proyectos', {}) and data.get('kpi'):
+            index_data['proyectos'][cod]['kpi'] = data['kpi']
         cmi = calc_cmi_project(data.get('epics', []), data.get('features', []), cod, data.get('hus', []))
         data['cmi'] = cmi
         if cod == '421' and rqc_421_block:
