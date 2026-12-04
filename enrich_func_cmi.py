@@ -68,6 +68,15 @@ HOMOLOGACION_ESTADOS = {
 }
 
 
+# Pesos propios en la Escala CMI (100/75/50/20/0) por proyecto, SOLO para el Indicador Táctico.
+# Se aplican antes de la regla general de hu_escala_item. Llave = prefijo del estado Azure.
+# 461 · OpenRendix-e (decisión PMO 04-dic-2026): al no llegar a producción, 7.1 Pruebas QA pesa 75%
+# y 6.4 Desplegado QA pesa 50%. Los demás estados siguen la regla general.
+ESCALA_CMI_PROYECTO = {
+    '461': {'7.1': 0.75, '6.4': 0.50},
+}
+
+
 def _prefijo_estado(estado):
     import re
     m = re.match(r'\s*(\d+(?:\.\d+)?)', str(estado or ''))  # "7. Backlog" -> "7", "7.1 Pruebas" -> "7.1"
@@ -302,8 +311,11 @@ def calc_cmi_project(epics, features, cod, hus=None):
     for f in feats:
         f_hus = hu_by_feat.get(f.get('i'), [])
         hu_scores = []
+        esc_proy = ESCALA_CMI_PROYECTO.get(cod, {})
         for h in f_hus:
             sc = hu_escala_item(h)
+            if sc is not None and esc_proy:
+                sc = esc_proy.get(_prefijo_estado(h.get('e')), sc)
             if sc is not None:
                 total_hus_eval += 1
                 hu_scores.append(sc)

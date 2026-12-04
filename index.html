@@ -851,7 +851,7 @@ const P=[
    hitos:[["1.1.1","Enero - Operación e Infraestructura",160.4,160.4,"Facturado"],["1.2.1","Febrero - Operación e Infraestructura",160.4,160.4,"Facturado"],["1.3.1","Marzo - Operación e Infraestructura",160.4,160.4,"Facturado"],["1.4.1","Abril - Operación e Infraestructura",160.4,160.4,"Facturado"],["1.5.1","Mayo - Operación e Infraestructura",160.4,160.4,"Facturado"],["1.6.1","Junio - Operación e Infraestructura",160.4,160.4,"Facturado"],["1.7.1","Julio - Operación e Infraestructura",160.4,0,"Pendiente"],["1.8.1","Agosto - Operación e Infraestructura",160.4,0,"Pendiente"],["1.9.1","Septiembre - Operación e Infraestructura",160.4,0,"Pendiente"],["1.10.1","Octubre - Operación e Infraestructura",160.4,0,"Pendiente"],["1.11.1","Noviembre - Operación e Infraestructura",160.4,0,"Pendiente"],["1.12.1","Diciembre - Operación e Infraestructura",160.4,0,"Pendiente"],["2.1.1","POC Modelo Comparativo GCP - Balu vs Siarp 50%",190.0,190.0,"Facturado"],["2.1.2","POC Modelo Comparativo GCP - Balu vs Siarp 50%",190.0,0,"Pendiente"]],
    diag:["good","Contrato por $1.936,5 M ($2.304,4 M con IVA): 90,94% de avance de facturación sin IVA (79,05% con IVA) con $1.588,3 M recaudados (90,83% de cumplimiento sobre recaudo esperado neto). Costo acumulado Ene–Oct de $1.136,6 M con CPI forecast 1,26 y CPI presupuesto 1,41 (EVM sobre 88,01% de avance táctico bajo escala calibrada). Equipo de analítica con costo de $616,2 M."]}
 ,
- {id:"461",name:"461 - PROYECTO OpenRendix-e",sub:"Consejo Nacional Electoral · OpenRendix-e (antes Cuentas Claras 2.0)",opOnly:true,finNote:"Proyecto incorporado mediante Captura Directa desde Azure DevOps (corte 03-nov-2026). El libro de seguimiento financiero aún no se encuentra cargado en la carpeta Información Financiera.",op:{av:0.2129,ent:2/32,n:32,d:2,u:"funcionalidades",isAzure:true,featTotal:32,featEnt:2},
+ {id:"461",name:"461 - PROYECTO OpenRendix-e",sub:"Consejo Nacional Electoral · OpenRendix-e (antes Cuentas Claras 2.0)",opOnly:true,finNote:"Proyecto incorporado mediante Captura Directa desde Azure DevOps (corte 03-nov-2026). El libro de seguimiento financiero aún no se encuentra cargado en la carpeta Información Financiera.",op:{av:0.2668,ent:2/32,n:32,d:2,u:"funcionalidades",isAzure:true,featTotal:32,featEnt:2},
   diag:["warn","Incorporado con captura directa desde Azure DevOps (corte 03-nov-2026): 3 de 7 épicas en rango 50–80% (Parametrización y Configuración 57,7%, Acceso e Identidad 67,7%, Transversales 80,0%, cada una al 20% en la escala CMI PMO) y 4 épicas en curso <50% (Gestión Electoral 31,9%, Finanzas 22,0%, Declaración Anual 21,0%, Rendición de Cuentas 17,9% -> 0% en la escala CMI). Avance táctico oficial 8,57%, avance estratégico 0,00% (0 de 7 épicas al 100%). Desglose técnico: 32 funcionalidades en Azure, 108 HU activas (43,41% de avance global). Pendiente cargue de libro financiero."]},
   {id:"420",name:"420 - PROYECTO PÓLIZAS DE SALUD",sub:"Positiva Compañía de Seguros · Pólizas de Salud",op:{av:0.9005,ent:37/57,n:57,d:37,u:"funcionalidades",isAzure:true,featTotal:57,featEnt:37},
    cpiP:0.4138,cpiF:0.4941,icff:-0.1757,avFin:0.8673,ppto:720.1,fcst:859.8,
@@ -4156,6 +4156,12 @@ function huEscalaPmo(h) {
   const st = String(h.e || "").toLowerCase().trim();
   const v = h.v;
   if (st.startsWith("x") || st === "removido" || sg === "EXCLUIR" || sg === "OMITIR") return null;
+
+  // 461 OpenRendix-e (decisión PMO 04-dic): no llega a producción; 7.1 Pruebas QA = 75%, 6.4 Desplegado QA = 50%
+  if (cur === "461") {
+    if (/^7\.1\b/.test(st)) return 0.75;
+    if (/^6\.4\b/.test(st)) return 0.50;
+  }
 
   // 1. 100% - Terminado / En Producción
   if (sg === "EN PRODUCCIÓN" || st.startsWith("4. cerrado") || st.startsWith("10. en producción") || st.startsWith("10. en produccion") || st.startsWith("12 - en producción") || st.startsWith("12 - en produccion") || st.startsWith("20. aprobado") || (v != null && v >= 0.999)) return 1.0;
