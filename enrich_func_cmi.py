@@ -47,7 +47,7 @@ EI_453_MAP = {
 # Llave = prefijo numérico del estado Azure ("6.1 Esperando..." -> "6.1"); valor = (escala, fase).
 # ---------------------------------------------------------------------------------------------
 HOMOLOGACION_ESTADOS = {
-    # 461 · Cuentas Claras CNE: proyecto interno, NO llega a producción. El estado terminal es
+    # 461 · OpenRendix-e (CNE, antes Cuentas Claras): proyecto interno, NO llega a producción. El estado terminal es
     # "7.2 Aprobación por cliente a QA" (100%, Terminado). Los estados 8.x, 9 y 10 no se utilizan.
     '461': {
         '0':   (0.04, 'REQUERIMIENTOS'),   # 0. Pendiente levantamiento

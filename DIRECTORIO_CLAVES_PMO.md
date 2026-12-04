@@ -33,7 +33,7 @@ Cada cliente o líder técnico utiliza su clave única para consultar **exclusiv
 | **397** | 397 - PROYECTO CORE ANDINA | Andina Seguros | `ANDI-397-CORE` |
 | **457** | 457 - PROYECTO PORTALES DIGITALES INTEGRADOS | La Equidad Seguros | `EQUI-457-PORTAL` |
 | **020** | 020 - PROYECTO SERVICIOS DE ANALITICA | Positiva Compañía de Seguros | `POS-020-DATA` |
-| **461** | 461 - PROYECTO CUENTAS CLARAS | Consejo Nacional Electoral (CNE) | `CNE-461-CUENTAS` |
+| **461** | 461 - PROYECTO OpenRendix-e | Consejo Nacional Electoral (CNE) | `CNE-461-CUENTAS` |
 | **420** | 420 - PROYECTO PÓLIZAS DE SALUD | Positiva Compañía de Seguros | `POS-420-SALUD` |
 
 ---
