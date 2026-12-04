@@ -1,8 +1,8 @@
 {
   "codigo": "005",
-  "corte": "2026-12-03",
-  "generado": "2026-12-03 09:30",
-  "archivo": "HU_005_20261203.csv",
+  "corte": "2026-12-04",
+  "generado": "2026-12-04 08:54",
+  "archivo": "HU_005_20261204.csv",
   "epics": [
     {
       "i": "2227",
@@ -18,7 +18,7 @@
       "n_f": 15,
       "n": 63,
       "term": 37,
-      "pct": 0.7695
+      "pct": 0.7727
     },
     {
       "i": "578",
@@ -26,7 +26,7 @@
       "n_f": 2,
       "n": 56,
       "term": 8,
-      "pct": 0.5625
+      "pct": 0.5741
     },
     {
       "i": "568",
@@ -54,7 +54,7 @@
       "ept": "Deuda Técnica y Contractual",
       "n": 36,
       "term": 1,
-      "pct": 0.5111,
+      "pct": 0.5292,
       "n_pct": 36
     },
     {
@@ -131,7 +131,7 @@
       "ept": "Evolutivos",
       "n": 8,
       "term": 0,
-      "pct": 0.6375,
+      "pct": 0.6625,
       "n_pct": 8
     },
     {
@@ -1481,10 +1481,10 @@
     {
       "i": "611",
       "t": "C001-Anexo1-Técnico 5.7.13. Permitir parametrizar y clasificar que campos son sensibles de acuerdo con la ley 1581 de 2012. Ofuscación.",
-      "e": "New",
-      "p": "REQUERIMIENTOS",
+      "e": "6.1 Esperando Despliegue DEV-QA",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.0,
+      "v": 0.4,
       "f": "601",
       "ep": "578",
       "r": "Cristian Roa"
@@ -1503,24 +1503,24 @@
     {
       "i": "613",
       "t": "C001-Anexo1-Técnico 5.8.1. Tener mecanismos para controlar el tratamiento de datos personales de acuerdo con la Ley de protección de datos personales de Colombia.",
-      "e": "6.2 Ajustes DEV",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.45,
+      "v": 0.5,
       "f": "601",
       "ep": "578",
-      "r": "Brayan Correa"
+      "r": "Mery Rojas"
     },
     {
       "i": "614",
       "t": "C001-Anexo1-Técnico 5.8.4. Permitir mecanismos de rectificación, actualización o supresión de la información registrada en la Solución.",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.5,
       "f": "601",
       "ep": "578",
-      "r": "Brayan Correa"
+      "r": "Mery Rojas"
     },
     {
       "i": "615",
@@ -1645,7 +1645,7 @@
     },
     {
       "i": "626",
-      "t": "C001-Anexo2-SGP 1.3.1.",
+      "t": "C001-Anexo2-SGP 1.3.1. Permitir al administrador del flujo de trabajo realizar las siguientes tareas de gestión sobre los flujos de trabajo que tiene a su cargo",
       "e": "6.1 Esperando Despliegue DEV-QA",
       "p": "DESARROLLO",
       "a": 1,
@@ -1711,7 +1711,7 @@
     },
     {
       "i": "632",
-      "t": "C004-Anexo-Técnico 4.4",
+      "t": "C004-Anexo-Técnico 4.4 IA: generación de resúmenes inteligentes y extracción de entidades clave.",
       "e": "6.2 Ajustes DEV",
       "p": "DESARROLLO",
       "a": 1,
@@ -2075,13 +2075,13 @@
     {
       "i": "2172",
       "t": "HU-DA-03_Identificar_al_usuario_por_vinculo_permanente_o_por_correo",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "86",
       "ep": "82",
-      "r": "Esteban Pallares"
+      "r": "Mery Rojas"
     },
     {
       "i": "2180",
@@ -2092,7 +2092,7 @@
       "v": 0.6,
       "f": "86",
       "ep": "82",
-      "r": "Esteban Pallares"
+      "r": "Mery Rojas"
     },
     {
       "i": "2184",
@@ -3479,7 +3479,7 @@
     "n_feature_con_hu": 63,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
-    "pct_global": 0.8304,
+    "pct_global": 0.8339,
     "term_global": 167,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -3488,7 +3488,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.8431,
+    "tactico": 0.8445,
     "estrategico": 0.7778,
     "n": 63,
     "d": 49,
@@ -3499,17 +3499,17 @@
     "hu_total": 245,
     "buckets": {
       "100": 167,
-      "75": 20,
+      "75": 21,
       "50": 0,
-      "20": 17,
-      "0": 41
+      "20": 19,
+      "0": 38
     },
     "hu_buckets": {
       "100": 167,
-      "75": 20,
+      "75": 21,
       "50": 0,
-      "20": 17,
-      "0": 41
+      "20": 19,
+      "0": 38
     },
     "feat_buckets": {
       "100": 49,

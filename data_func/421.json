@@ -1,16 +1,16 @@
 {
   "codigo": "421",
-  "corte": "2026-12-03",
-  "generado": "2026-12-03 09:29",
-  "archivo": "HU_421_20261203.csv",
+  "corte": "2026-12-04",
+  "generado": "2026-12-04 08:53",
+  "archivo": "HU_421_20261204.csv",
   "epics": [
     {
       "i": "83469",
       "t": "Afiliaciones y Novedades",
-      "n_f": 62,
-      "n": 472,
+      "n_f": 65,
+      "n": 471,
       "term": 280,
-      "pct": 0.8593
+      "pct": 0.8637
     },
     {
       "i": "83437",
@@ -18,7 +18,7 @@
       "n_f": 29,
       "n": 415,
       "term": 189,
-      "pct": 0.8092
+      "pct": 0.8117
     }
   ],
   "features": [
@@ -39,10 +39,10 @@
       "e": "2. En Curso",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
-      "n": 45,
-      "term": 33,
-      "pct": 0.9689,
-      "n_pct": 45
+      "n": 43,
+      "term": 32,
+      "pct": 0.9733,
+      "n_pct": 43
     },
     {
       "i": "307852",
@@ -61,10 +61,10 @@
       "e": "1. En Planeacion",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
-      "n": 33,
+      "n": 32,
       "term": 30,
-      "pct": 0.9758,
-      "n_pct": 33
+      "pct": 0.9797,
+      "n_pct": 32
     },
     {
       "i": "98062",
@@ -72,20 +72,9 @@
       "e": "3. Entregado",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
-      "n": 32,
-      "term": 26,
-      "pct": 0.9537,
-      "n_pct": 32
-    },
-    {
-      "i": "85834",
-      "t": "000_Web Service",
-      "e": "2. En Curso",
-      "ep": "83469",
-      "ept": "Afiliaciones y Novedades",
       "n": 31,
-      "term": 28,
-      "pct": 0.9952,
+      "term": 25,
+      "pct": 0.9584,
       "n_pct": 31
     },
     {
@@ -94,10 +83,21 @@
       "e": "3. Entregado",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
-      "n": 25,
-      "term": 23,
-      "pct": 0.988,
-      "n_pct": 25
+      "n": 27,
+      "term": 25,
+      "pct": 0.9889,
+      "n_pct": 27
+    },
+    {
+      "i": "307037",
+      "t": "002_Afiliaciones - Registro",
+      "e": "3. Entregado",
+      "ep": "83469",
+      "ept": "Afiliaciones y Novedades",
+      "n": 26,
+      "term": 25,
+      "pct": 0.9942,
+      "n_pct": 26
     },
     {
       "i": "307833",
@@ -118,7 +118,7 @@
       "ept": "Sistema de Recaudo y Cartera",
       "n": 23,
       "term": 0,
-      "pct": 0.7413,
+      "pct": 0.7457,
       "n_pct": 23
     },
     {
@@ -162,7 +162,7 @@
       "ept": "Sistema de Recaudo y Cartera",
       "n": 20,
       "term": 7,
-      "pct": 0.7965,
+      "pct": 0.8015,
       "n_pct": 20
     },
     {
@@ -173,7 +173,7 @@
       "ept": "Sistema de Recaudo y Cartera",
       "n": 20,
       "term": 0,
-      "pct": 0.3867,
+      "pct": 0.42,
       "n_pct": 15
     },
     {
@@ -199,6 +199,17 @@
       "n_pct": 19
     },
     {
+      "i": "313434",
+      "t": "003_Afiliaciones - Afiliación -  Empleadores",
+      "e": "3. Entregado",
+      "ep": "83469",
+      "ept": "Afiliaciones y Novedades",
+      "n": 18,
+      "term": 17,
+      "pct": 0.9972,
+      "n_pct": 18
+    },
+    {
       "i": "434061",
       "t": "021_Recaudo - Devolución de aportes (nuevo alcance).",
       "e": "2. En Curso",
@@ -210,28 +221,6 @@
       "n_pct": 18
     },
     {
-      "i": "307037",
-      "t": "002_Afiliaciones - Registro",
-      "e": "3. Entregado",
-      "ep": "83469",
-      "ept": "Afiliaciones y Novedades",
-      "n": 17,
-      "term": 17,
-      "pct": 1.0,
-      "n_pct": 17
-    },
-    {
-      "i": "314150",
-      "t": "005_Afiliaciones_Facturación_Inicial_/_Liquidación_de_aportes_/_Pólizas",
-      "e": "3. Entregado",
-      "ep": "83469",
-      "ept": "Afiliaciones y Novedades",
-      "n": 17,
-      "term": 13,
-      "pct": 0.9882,
-      "n_pct": 17
-    },
-    {
       "i": "307827",
       "t": "005_Recaudo - Procesamiento archivos de recaudo SISE.",
       "e": "2. En Curso",
@@ -241,6 +230,17 @@
       "term": 15,
       "pct": 0.9906,
       "n_pct": 16
+    },
+    {
+      "i": "85834",
+      "t": "000_Web Service",
+      "e": "2. En Curso",
+      "ep": "83469",
+      "ept": "Afiliaciones y Novedades",
+      "n": 15,
+      "term": 12,
+      "pct": 0.99,
+      "n_pct": 15
     },
     {
       "i": "307837",
@@ -276,14 +276,14 @@
       "n_pct": 14
     },
     {
-      "i": "313434",
-      "t": "003_Afiliaciones - Afiliación -  Empleadores",
-      "e": "3. Entregado",
+      "i": "84186",
+      "t": "014_Independientes_Afiliados_Novedades_Web",
+      "e": "2. En Curso",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
       "n": 13,
-      "term": 12,
-      "pct": 0.9962,
+      "term": 13,
+      "pct": 1.0,
       "n_pct": 13
     },
     {
@@ -296,17 +296,6 @@
       "term": 4,
       "pct": 0.8923,
       "n_pct": 13
-    },
-    {
-      "i": "84186",
-      "t": "014_Independientes_Afiliados_Novedades_Web",
-      "e": "2. En Curso",
-      "ep": "83469",
-      "ept": "Afiliaciones y Novedades",
-      "n": 12,
-      "term": 12,
-      "pct": 1.0,
-      "n_pct": 12
     },
     {
       "i": "307841",
@@ -338,7 +327,7 @@
       "ept": "Sistema de Recaudo y Cartera",
       "n": 11,
       "term": 0,
-      "pct": 0.53,
+      "pct": 0.5522,
       "n_pct": 9
     },
     {
@@ -367,6 +356,17 @@
       "i": "94067",
       "t": "006_Empleador_Afiliado_Afiliar_Trabajadores",
       "e": "2. En Curso",
+      "ep": "83469",
+      "ept": "Afiliaciones y Novedades",
+      "n": 10,
+      "term": 9,
+      "pct": 0.995,
+      "n_pct": 10
+    },
+    {
+      "i": "560611",
+      "t": "029_Pólizas_automática",
+      "e": "1. En Planeacion",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
       "n": 10,
@@ -485,6 +485,17 @@
       "n_pct": 7
     },
     {
+      "i": "314150",
+      "t": "005_Liquidación_de_aportes_automática",
+      "e": "3. Entregado",
+      "ep": "83469",
+      "ept": "Afiliaciones y Novedades",
+      "n": 7,
+      "term": 4,
+      "pct": 0.9786,
+      "n_pct": 7
+    },
+    {
       "i": "573868",
       "t": "035_Modulo_funcionario_para_parametrizar_las_excepciones",
       "e": "2. En Curso",
@@ -525,7 +536,7 @@
       "ept": "Sistema de Recaudo y Cartera",
       "n": 6,
       "term": 5,
-      "pct": 0.975,
+      "pct": 0.9917,
       "n_pct": 6
     },
     {
@@ -591,12 +602,12 @@
       "ept": "Afiliaciones y Novedades",
       "n": 5,
       "term": 0,
-      "pct": 0.22,
+      "pct": 0.26,
       "n_pct": 5
     },
     {
       "i": "180577",
-      "t": "027_Carné_Plantillas",
+      "t": "027_Genrar_Carné_Individual_Empleador",
       "e": "3. Entregado",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
@@ -639,17 +650,6 @@
       "n_pct": 4
     },
     {
-      "i": "573901",
-      "t": "041_Modulo_carnés_masivos_empleador",
-      "e": "2. En Curso",
-      "ep": "83469",
-      "ept": "Afiliaciones y Novedades",
-      "n": 4,
-      "term": 0,
-      "pct": 0.55,
-      "n_pct": 4
-    },
-    {
       "i": "574145",
       "t": "084_AJUSTES MÓDULO CONSULTA GENERAL_FUNCIONARIO",
       "e": "2. En Curso",
@@ -668,7 +668,7 @@
       "ept": "Afiliaciones y Novedades",
       "n": 4,
       "term": 0,
-      "pct": 0.1925,
+      "pct": 0.2175,
       "n_pct": 4
     },
     {
@@ -685,7 +685,7 @@
     {
       "i": "83504",
       "t": "021_Funcionario_Gestión_Comercial",
-      "e": "3. Entregado",
+      "e": "4. Cerrado",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
       "n": 3,
@@ -756,8 +756,19 @@
       "ept": "Afiliaciones y Novedades",
       "n": 3,
       "term": 0,
-      "pct": 0.51,
+      "pct": 0.525,
       "n_pct": 2
+    },
+    {
+      "i": "573901",
+      "t": "041_Modulo_carnés_masivos_empleador",
+      "e": "2. En Curso",
+      "ep": "83469",
+      "ept": "Afiliaciones y Novedades",
+      "n": 3,
+      "term": 0,
+      "pct": 0.7,
+      "n_pct": 3
     },
     {
       "i": "573899",
@@ -767,7 +778,7 @@
       "ept": "Afiliaciones y Novedades",
       "n": 3,
       "term": 0,
-      "pct": 0.6667,
+      "pct": 0.7,
       "n_pct": 3
     },
     {
@@ -779,6 +790,17 @@
       "n": 2,
       "term": 2,
       "pct": 1.0,
+      "n_pct": 2
+    },
+    {
+      "i": "587159",
+      "t": "096_Funcionario_Afiliar trabajadores",
+      "e": "4. Cerrado",
+      "ep": "83469",
+      "ept": "Afiliaciones y Novedades",
+      "n": 2,
+      "term": 1,
+      "pct": 0.95,
       "n_pct": 2
     },
     {
@@ -866,7 +888,7 @@
       "ept": "Afiliaciones y Novedades",
       "n": 2,
       "term": 0,
-      "pct": 0.6,
+      "pct": 0.7,
       "n_pct": 2
     },
     {
@@ -916,6 +938,17 @@
     {
       "i": "98002",
       "t": "010_Empleador_Afiliado_Multiempresa",
+      "e": "4. Cerrado",
+      "ep": "83469",
+      "ept": "Afiliaciones y Novedades",
+      "n": 1,
+      "term": 1,
+      "pct": 1.0,
+      "n_pct": 1
+    },
+    {
+      "i": "587222",
+      "t": "097_Multiafiliación.",
       "e": "4. Cerrado",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
@@ -1009,7 +1042,7 @@
       "ept": "Afiliaciones y Novedades",
       "n": 1,
       "term": 0,
-      "pct": 0.2,
+      "pct": 0.33,
       "n_pct": 1
     },
     {
@@ -1020,7 +1053,7 @@
       "ept": "Afiliaciones y Novedades",
       "n": 1,
       "term": 0,
-      "pct": 0.2,
+      "pct": 0.33,
       "n_pct": 1
     }
   ],
@@ -1208,7 +1241,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "85834",
+      "f": "307037",
       "ep": "83469",
       "r": "Juan Jose Aviles Roa"
     },
@@ -1219,7 +1252,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "85834",
+      "f": "313434",
       "ep": "83469",
       "r": "Santiago Gonzalez Perdomo"
     },
@@ -1846,7 +1879,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "85834",
+      "f": "307037",
       "ep": "83469",
       "r": "Harol Alberto Paez Hernandez"
     },
@@ -1857,7 +1890,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "85834",
+      "f": "307037",
       "ep": "83469",
       "r": "Cesar Torrens"
     },
@@ -1868,7 +1901,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "85834",
+      "f": "307037",
       "ep": "83469",
       "r": "Paola Peña"
     },
@@ -1879,7 +1912,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "85834",
+      "f": "313434",
       "ep": "83469",
       "r": "Paola Peña"
     },
@@ -1901,7 +1934,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "85834",
+      "f": "307037",
       "ep": "83469",
       "r": "Harol Alberto Paez Hernandez"
     },
@@ -1923,7 +1956,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "85834",
+      "f": "307037",
       "ep": "83469",
       "r": "Santiago Gonzalez Perdomo"
     },
@@ -1978,7 +2011,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "85834",
+      "f": "307037",
       "ep": "83469",
       "r": "Juan Jose Aviles Roa"
     },
@@ -2110,7 +2143,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "85834",
+      "f": "313434",
       "ep": "83469",
       "r": "Santiago Gonzalez Perdomo"
     },
@@ -2462,7 +2495,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "100219",
+      "f": "587159",
       "ep": "83469",
       "r": "Cesar Torrens"
     },
@@ -2495,7 +2528,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "98062",
+      "f": "84186",
       "ep": "83469",
       "r": "Andrés Álvarez Vergel"
     },
@@ -2990,7 +3023,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "314150",
+      "f": "560611",
       "ep": "83469",
       "r": "Santiago Gonzalez Perdomo"
     },
@@ -4497,7 +4530,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "314150",
+      "f": "560611",
       "ep": "83469",
       "r": "Paola Peña"
     },
@@ -4937,7 +4970,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "85834",
+      "f": "313434",
       "ep": "83469",
       "r": "Emmanuel Camacho Orozco"
     },
@@ -4959,7 +4992,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "85834",
+      "f": "313434",
       "ep": "83469",
       "r": "Emmanuel Camacho Orozco"
     },
@@ -5003,7 +5036,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "314150",
+      "f": "560611",
       "ep": "83469",
       "r": "Miguel Angel Suarez Sanchez"
     },
@@ -5619,7 +5652,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "314150",
+      "f": "560611",
       "ep": "83469",
       "r": "Andres Felipe Moreno Cruz"
     },
@@ -5729,7 +5762,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "85834",
+      "f": "307037",
       "ep": "83469",
       "r": "Paula Gomez Cantor"
     },
@@ -6367,7 +6400,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "307037",
+      "f": "587222",
       "ep": "83469",
       "r": "Paola Peña"
     },
@@ -6400,7 +6433,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.9,
-      "f": "100219",
+      "f": "587159",
       "ep": "83469",
       "r": "Jerson Octavio Lopez Hernandez"
     },
@@ -6763,7 +6796,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "314150",
+      "f": "560611",
       "ep": "83469",
       "r": "Victor Alejandro Moreno Gonzalez"
     },
@@ -6774,7 +6807,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "314150",
+      "f": "560611",
       "ep": "83469",
       "r": "César Alejandro Garcia Tous"
     },
@@ -6785,7 +6818,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "314150",
+      "f": "560611",
       "ep": "83469",
       "r": "Cesar Torrens"
     },
@@ -6796,7 +6829,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "314150",
+      "f": "560611",
       "ep": "83469",
       "r": "Arnold Joan Brinez Tamara"
     },
@@ -6807,7 +6840,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "314150",
+      "f": "560611",
       "ep": "83469",
       "r": "Jhon Fredy Torres Peña"
     },
@@ -6953,17 +6986,6 @@
       "f": "574054",
       "ep": "83469",
       "r": "Jerson Octavio Lopez Hernandez"
-    },
-    {
-      "i": "329311",
-      "t": "185622_HU011_Reportes_Modulo_funcionarios",
-      "e": "X. Removido",
-      "p": "EXCLUIR",
-      "a": 0,
-      "v": null,
-      "f": "185622",
-      "ep": "83469",
-      "r": "Yiced Baracaldo"
     },
     {
       "i": "329639",
@@ -8589,7 +8611,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.85,
-      "f": "313337",
+      "f": "307037",
       "ep": "83469",
       "r": "Andres Mauricio Quintero Mejia"
     },
@@ -8622,7 +8644,7 @@
       "p": "PENDIENTE POR DESPLEGAR EN PRODUCCIÓN",
       "a": 1,
       "v": 0.95,
-      "f": "314150",
+      "f": "560611",
       "ep": "83469",
       "r": "Jhon Fredy Torres Peña"
     },
@@ -8787,7 +8809,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "85834",
+      "f": "307037",
       "ep": "83469",
       "r": "Jhon Fredy Torres Peña"
     },
@@ -9080,10 +9102,10 @@
     {
       "i": "454868",
       "t": "100219_HU068_Ajuste_afiliaciones_empleadores",
-      "e": "8.1. Pruebas UAT",
-      "p": "CLIENTE",
+      "e": "9. Esperando Despliegue UAT.PROD",
+      "p": "PENDIENTE POR DESPLEGAR EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.85,
+      "v": 0.95,
       "f": "100219",
       "ep": "83469",
       "r": "Yiced Baracaldo"
@@ -9168,13 +9190,13 @@
     {
       "i": "456102",
       "t": "434003_HU006_Detalle_de_Planillas_Validación_PILA",
-      "e": "8.1. Pruebas UAT",
-      "p": "CLIENTE",
+      "e": "9. Esperando Despliegue UAT.PROD",
+      "p": "PENDIENTE POR DESPLEGAR EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.85,
+      "v": 0.95,
       "f": "434003",
       "ep": "83437",
-      "r": "Alejandra Calderón Pérez"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "456757",
@@ -9894,10 +9916,10 @@
     {
       "i": "473699",
       "t": "100219_HU111_Espacio_de_trabajo_funcionario_reclasificacion",
-      "e": "8.2 Aprobación por Cliente UAT",
-      "p": "CLIENTE",
+      "e": "9. Esperando Despliegue UAT.PROD",
+      "p": "PENDIENTE POR DESPLEGAR EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.9,
+      "v": 0.95,
       "f": "100219",
       "ep": "83469",
       "r": "Paula Gomez Cantor"
@@ -9993,10 +10015,10 @@
     {
       "i": "480045",
       "t": "100219_HU071_Actualizar poliza por funcionario",
-      "e": "4. Refinamiento",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.17,
+      "v": 0.2,
       "f": "573906",
       "ep": "83469",
       "r": "Paula Gomez Cantor"
@@ -10558,7 +10580,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "85834",
+      "f": "96139",
       "ep": "83469",
       "r": "Jhon Fredy Torres Peña"
     },
@@ -10569,7 +10591,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "85834",
+      "f": "96139",
       "ep": "83469",
       "r": "Jhon Fredy Torres Peña"
     },
@@ -11368,13 +11390,13 @@
     {
       "i": "518852",
       "t": "308714_HU007_B3_Determinar_Resultado_de_Cada_Periodo (Ventana)",
-      "e": "6.3 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "308714",
       "ep": "83437",
-      "r": "Javier Alfonso Santiago Salazar"
+      "r": "Miguel Angel Rodriguez Castillo"
     },
     {
       "i": "518853",
@@ -11390,6 +11412,17 @@
     {
       "i": "518854",
       "t": "308714_HU011_B4_Consolidar_Estado_del_Siniestro",
+      "e": "7. Backlog QA",
+      "p": "QA",
+      "a": 1,
+      "v": 0.5,
+      "f": "308714",
+      "ep": "83437",
+      "r": "Yesid Sanabria Rey"
+    },
+    {
+      "i": "518855",
+      "t": "308714_HU013_B5_Ejecutar_Revalidacion_Diaria",
       "e": "6. Desarrollo Backend",
       "p": "DESARROLLO",
       "a": 1,
@@ -11399,34 +11432,23 @@
       "r": "Lina María Ramirez Martinez"
     },
     {
-      "i": "518855",
-      "t": "308714_HU013_B5_Ejecutar_Revalidacion_Diaria",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "308714",
-      "ep": "83437",
-      "r": "Lina María Ramirez Martinez"
-    },
-    {
       "i": "518927",
       "t": "96139_HU021_Generar los carnés de afiliación de varios trabajadores",
-      "e": "6.3 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "573901",
       "ep": "83469",
-      "r": "sofia sepulveda"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "519061",
       "t": "96139_HU022_Solicitar por correo electrónico la generación de más de 100 carnés",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
+      "e": "X. Removido",
+      "p": "EXCLUIR",
+      "a": 0,
+      "v": null,
       "f": "573901",
       "ep": "83469",
       "r": "Jose Luis Monasterio Yeguez"
@@ -11445,13 +11467,13 @@
     {
       "i": "519618",
       "t": "100219_HU_137_Generar carnés de varios trabajadores en un único archivo PDF (hasta 100)_por_funcionario_(opción «Agrupado o individuales»)",
-      "e": "6.3 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "573899",
       "ep": "83469",
-      "r": "sofia sepulveda"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "519772",
@@ -11852,10 +11874,10 @@
     {
       "i": "524775",
       "t": "485086_HU018_Consultar_Reporte_Correos_Masivos_Otras_Administradoras",
-      "e": "7. Backlog QA",
+      "e": "7.1. Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "485086",
       "ep": "83437",
       "r": "Carlos Andres Romero Benitez"
@@ -11885,24 +11907,24 @@
     {
       "i": "524921",
       "t": "481244_HU008_Registro de auditoría de modificaciones a archivos maestros",
-      "e": "6. Desarrollo Backend",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.5,
       "f": "481244",
       "ep": "83437",
-      "r": "Santiago Cardenas Amaya"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "530473",
       "t": "307836_HU012_Envío de Notificación de NO VINCULADO al Aportante",
-      "e": "6.3 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "307836",
       "ep": "83437",
-      "r": "Santiago Cardenas Amaya"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "531596",
@@ -12116,13 +12138,13 @@
     {
       "i": "546210",
       "t": "313436_HU007 Acceso y despliegue del formulario de afiliación individual con parámetros predeterminados",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "574120",
       "ep": "83469",
-      "r": "Nain Grande Ortiz"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "546213",
@@ -12545,13 +12567,13 @@
     {
       "i": "566288",
       "t": "308714_HU008_B2_Ajustar_Estados_Candidato_y_Apto_para_Recobro",
-      "e": "6.3 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "308714",
       "ep": "83437",
-      "r": "Javier Alfonso Santiago Salazar"
+      "r": "Miguel Angel Rodriguez Castillo"
     },
     {
       "i": "568244",
@@ -12600,10 +12622,10 @@
     {
       "i": "575557",
       "t": "574123_HU047_Cotizante_76_Autogestion_Portal_Transaccional",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": "574123",
       "ep": "83469",
       "r": "Paola Peña"
@@ -12622,10 +12644,10 @@
     {
       "i": "576773",
       "t": "573893_HU_002_Empleador_Descarga del comprobante de afiliación (PDF) después del cargue masivo",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6.1 Backlog Frontend",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.33,
       "f": "573893",
       "ep": "83469",
       "r": "sofia sepulveda"
@@ -12666,10 +12688,10 @@
     {
       "i": "576795",
       "t": "573890_HU_002_Funcionario_Descarga del comprobante de afiliación (PDF) después del cargue masivo",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6.1 Backlog Frontend",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.33,
       "f": "573890",
       "ep": "83469",
       "r": "sofia sepulveda"
@@ -12710,10 +12732,10 @@
     {
       "i": "582072",
       "t": "574124_HU050_Cotizante_76_Afiliacion_Masiva_Funcionario",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": "574124",
       "ep": "83469",
       "r": "Ricardo Andres Marin Pinilla"
@@ -12787,10 +12809,10 @@
     {
       "i": "585700",
       "t": "574124_HU051_Cotizante_76_Crear_NIT_Especial_Centros_Trabajo_Permite_Actualizar_Datos_Empresa",
-      "e": "6. Desarrollo Backend",
+      "e": "6.3 Esperando Despliegue DEV-QA",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.3,
+      "v": 0.4,
       "f": "574124",
       "ep": "83469",
       "r": "Paola Peña"
@@ -12808,67 +12830,67 @@
     },
     {
       "i": "586093",
-      "t": "98062_HU305_Mensaje_advertencia_para_seleccionar_NIT_cuando_empleador_o_contratante_es_personajurídica",
-      "e": "4. Refinamiento",
-      "p": "REQUERIMIENTOS",
+      "t": "98062_HU305_Mensaje_advertencia_para_seleccionar_NIT_cuando_empleador_o_contratante_es_persona_jurídica",
+      "e": "6.2 Desarrollo Frontend",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.17,
+      "v": 0.36,
       "f": "98062",
       "ep": "83469",
-      "r": "Jerson Octavio Lopez Hernandez"
+      "r": "Andrés Álvarez Vergel"
     }
   ],
   "kpi": {
-    "n_hu": 1072,
-    "n_hu_activas": 887,
+    "n_hu": 1071,
+    "n_hu_activas": 886,
     "hu_sin_feature": 0,
-    "n_feature": 91,
+    "n_feature": 94,
     "n_epic": 2,
-    "n_feature_con_hu": 91,
+    "n_feature_con_hu": 94,
     "feature_sin_hu": 0,
     "hu_omitidas": 185,
-    "pct_global": 0.8339,
+    "pct_global": 0.8375,
     "term_global": 469,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
-    "feature_100_sin_cerrar": 10,
+    "feature_100_sin_cerrar": 8,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.7016,
-    "estrategico": 0.2198,
-    "n": 91,
+    "tactico": 0.7139,
+    "estrategico": 0.2128,
+    "n": 94,
     "d": 20,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 91,
+    "feat_total": 94,
     "feat_ent": 20,
-    "hu_total": 887,
+    "hu_total": 886,
     "buckets": {
       "100": 469,
-      "75": 251,
+      "75": 252,
       "50": 0,
-      "20": 33,
-      "0": 134
+      "20": 35,
+      "0": 130
     },
     "hu_buckets": {
       "100": 469,
-      "75": 251,
+      "75": 252,
       "50": 0,
-      "20": 33,
-      "0": 134
+      "20": 35,
+      "0": 130
     },
     "feat_buckets": {
       "100": 20,
-      "75": 39,
-      "50": 10,
-      "20": 10,
+      "75": 42,
+      "50": 11,
+      "20": 9,
       "0": 12
     }
   },
   "rqc": {
-    "corte": "2026-12-03",
+    "corte": "2026-12-04",
     "total": 913,
     "removidos": 283,
     "activos": 630,
@@ -12882,18 +12904,18 @@
     },
     "por_componente": {
       "AFILIACIONES Y NOVEDADES": {
-        "total": 508,
+        "total": 507,
         "removido": 151,
-        "cumplido": 208,
-        "activos": 357,
-        "cumplimiento": 0.5826
+        "cumplido": 207,
+        "activos": 356,
+        "cumplimiento": 0.5815
       },
       "EN BLANCO": {
-        "total": 11,
+        "total": 12,
         "removido": 11,
-        "cumplido": 0,
-        "activos": 0,
-        "cumplimiento": null
+        "cumplido": 1,
+        "activos": 1,
+        "cumplimiento": 1.0
       },
       "GESTIÓN INTERNA": {
         "total": 2,

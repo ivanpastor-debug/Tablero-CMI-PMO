@@ -1,8 +1,8 @@
 {
   "codigo": "420",
-  "corte": "2026-12-03",
-  "generado": "2026-12-03 09:30",
-  "archivo": "HU_420_20261203.csv",
+  "corte": "2026-12-04",
+  "generado": "2026-12-04 08:54",
+  "archivo": "HU_420_20261204.csv",
   "epics": [
     {
       "i": "357078",
@@ -24,9 +24,9 @@
       "i": "356469",
       "t": "Transversales",
       "n_f": 5,
-      "n": 74,
+      "n": 76,
       "term": 71,
-      "pct": 0.9716
+      "pct": 0.9513
     },
     {
       "i": "357079",
@@ -163,10 +163,10 @@
       "e": "2. En Curso",
       "ep": "356469",
       "ept": "Transversales",
-      "n": 22,
+      "n": 24,
       "term": 22,
-      "pct": 1.0,
-      "n_pct": 22
+      "pct": 0.9333,
+      "n_pct": 24
     },
     {
       "i": "358512",
@@ -7660,52 +7660,74 @@
       "f": "356476",
       "ep": "356469",
       "r": "Tilson Fernandez"
+    },
+    {
+      "i": "586570",
+      "t": "420_Seguimiento_Administrativo_Desarrollo_Sprint_80",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "356481",
+      "ep": "356469",
+      "r": "Tilson Fernandez"
+    },
+    {
+      "i": "586572",
+      "t": "420_Seguimiento_Administrativo_Desarrollo_Sprint_81",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "356481",
+      "ep": "356469",
+      "r": "Tilson Fernandez"
     }
   ],
   "kpi": {
-    "n_hu": 630,
-    "n_hu_activas": 614,
+    "n_hu": 632,
+    "n_hu_activas": 616,
     "hu_sin_feature": 0,
     "n_feature": 57,
     "n_epic": 12,
     "n_feature_con_hu": 57,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
-    "pct_global": 0.9533,
+    "pct_global": 0.9508,
     "term_global": 547,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
-    "feature_100_sin_cerrar": 37,
+    "feature_100_sin_cerrar": 36,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.9019,
-    "estrategico": 0.6667,
+    "tactico": 0.9005,
+    "estrategico": 0.6491,
     "n": 57,
-    "d": 38,
+    "d": 37,
     "u": "funcionalidades",
     "isEpics": false,
     "feat_total": 57,
-    "feat_ent": 38,
-    "hu_total": 614,
+    "feat_ent": 37,
+    "hu_total": 616,
     "buckets": {
       "100": 547,
       "75": 0,
       "50": 39,
       "20": 5,
-      "0": 23
+      "0": 25
     },
     "hu_buckets": {
       "100": 547,
       "75": 0,
       "50": 39,
       "20": 5,
-      "0": 23
+      "0": 25
     },
     "feat_buckets": {
-      "100": 38,
-      "75": 12,
+      "100": 37,
+      "75": 13,
       "50": 4,
       "20": 2,
       "0": 1
