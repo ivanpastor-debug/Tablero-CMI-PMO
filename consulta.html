@@ -4309,6 +4309,12 @@ function fncBody(C) {
   const huDe = {};
   (C.hus || []).forEach(h => { if (h.f) (huDe[h.f] = huDe[h.f] || []).push(h); });
 
+  // Frentes (épicas) de mayor a menor % de avance; "sin frente" siempre al final
+  epics.sort((a, b) => {
+    const sa = a.i === FNC_SIN_FRENTE, sb = b.i === FNC_SIN_FRENTE;
+    if (sa !== sb) return sa ? 1 : -1;
+    return (b.pct == null ? -1 : b.pct) - (a.pct == null ? -1 : a.pct) || (b.n || 0) - (a.n || 0);
+  });
   const filas = epics.map(e => {
     const fs = (porEpic[e.i] || []).filter(f => f.n).sort((a, b) => b.n - a.n);
     if (!fs.length) return "";
