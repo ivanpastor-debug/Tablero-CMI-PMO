@@ -1445,7 +1445,8 @@ function cmiOverviewHTML(p){
   const exito020 = 0.9343; // 93,43% Ponderado total
 
   // Proyecto 453 - Monitoreo CPE: Cronograma de 4 Focos ponderados con % de avance CU (similar a 456)
-  const exito453 = 0.3981; // 39,81% Ponderado: Focos en Cronograma × % Avance CU
+  // Ponderado vivo: Σ peso del foco × % avance CU del foco (enrich_func_cmi.py → data_453_cpe.json cmi.exito)
+  const exito453 = (CPE453 && CPE453.cmi && CPE453.cmi.exito != null) ? CPE453.cmi.exito : 0.3981;
   const meta453 = 0.5500;  // 55,00% Meta proyectada al corte 06-Nov (Foco A [40%] + Foco C [15%] vencidos)
   const brecha453 = exito453 - meta453; // -0.1519 (-15,19 pp)
 
@@ -4096,7 +4097,7 @@ function updateTopOpTiles(cmi, subLabel) {
 
   if (p && p.id === "453") {
     const heroExitoVal = document.querySelector(".cmi-hero-card.success .cmi-value");
-    if (heroExitoVal) heroExitoVal.textContent = "39,81%";
+    if (heroExitoVal && CPE453 && CPE453.cmi && CPE453.cmi.exito != null) heroExitoVal.textContent = pct(CPE453.cmi.exito);
     const heroExitoPill = document.querySelector(".cmi-hero-card.success .cmi-pill");
     if (heroExitoPill) {
       heroExitoPill.className = "cmi-pill warn";
