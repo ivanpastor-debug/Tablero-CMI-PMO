@@ -4132,7 +4132,7 @@ function getFncCodeForProj(p) {
   if (!p) return null;
   const id = p.id;
   if (id === "005") return "005";
-  if (id === "POS") return "355";
+  if (id === "POS") return "POS"; // árbol unificado 355 + 416 (data_func/POS.json)
   if (id === "456") return "456";
   if (id === "453") return "453";
   return id;
@@ -4161,6 +4161,7 @@ function fncLoad(cod) {
         const codActual = getFncCodeForProj(p);
         if (codActual === cod || (p && p.subs && p.subs.includes(cod)) || (cur === "419" && cod.startsWith("419"))) {
           const lblMap = {
+            "POS": "Consolidado 355 + 416",
             "355": "355 Core Positiva",
             "416": "416 Evolutivos",
             "419": "Consolidado 419",
@@ -4206,6 +4207,7 @@ function fncChangeSub(cod) {
   const cmi = C ? (C.cmi || (C.features ? calcCmiFromFeatures(C.features, C.hus) : null)) : null;
   if (cmi) {
     const lblMap = {
+      "POS": "Consolidado 355 + 416",
       "355": "355 Core Positiva",
       "416": "416 Evolutivos",
       "419": "Consolidado 419",
@@ -4477,9 +4479,10 @@ function funcCard(cod) {
   const stat = (v, l, c) => `<div class="fst"><div class="fstv" style="color:${c}">${v}</div><div class="fstl">${l}</div></div>`;
 
   let subSelector = "";
-  if (cod === "355" || cod === "416") {
+  if (cod === "POS" || cod === "355" || cod === "416") {
     subSelector = `<div class="seg" style="margin-bottom:12px">
-      <span class="eyebrow" style="align-self:center;margin-right:6px">Subproyecto:</span>
+      <span class="eyebrow" style="align-self:center;margin-right:6px">Filtro 416:</span>
+      <button aria-pressed="${cod === "POS"}" onclick="fncChangeSub('POS')">Consolidado 416 (355 + 416)</button>
       <button aria-pressed="${cod === "355"}" onclick="fncChangeSub('355')">355 Core Positiva</button>
       <button aria-pressed="${cod === "416"}" onclick="fncChangeSub('416')">416 Evolutivos</button>
     </div>`;
@@ -4513,32 +4516,32 @@ function funcCard(cod) {
         <div>
           <div style="display:flex;align-items:center;gap:8px">
             <span style="font-size:15px">🎯</span>
-            <b style="font-size:13px;color:var(--ink)">Insumo CMI Oficial PMO · ${cod==="419"?"Medición sobre 466 Entregables (87 en producción Azure)":cod==="456"?"Supervisión Contractual (6 Hitos) + Captura Azure DevOps":(cmi.isEpics||cmi.u==="épicas"||cmi.u==="frentes")?`Medición por Épicas / Frentes (${cmi.n} ${cmi.u})`:"Indicadores Táctico y Estratégico"}</b>
+            <b style="font-size:13px;color:var(--ink)">Insumo CMI Oficial PMO · ${cod==="POS"?`Consolidado 416 · ${cmi.n} entregables (355 + 416)`:cod==="419"?"Medición sobre 466 Entregables (87 en producción Azure)":cod==="456"?"Supervisión Contractual (6 Hitos) + Captura Azure DevOps":(cmi.isEpics||cmi.u==="épicas"||cmi.u==="frentes")?`Medición por Épicas / Frentes (${cmi.n} ${cmi.u})`:"Indicadores Táctico y Estratégico"}</b>
             <span class="tag" style="background:var(--surface-2);border:1px solid var(--line);font-size:10px;font-weight:700;color:var(--good)">${cod==="419"?"Azure DevOps en vivo":cod==="456"?"Contractual + Azure DevOps":"Azure DevOps en vivo"}</span>
           </div>
           <p class="hint" style="margin:3px 0 0 24px">
-            ${cod==="419"?`Medición contractual sobre <b>466 entregables</b> (${cmi.d} en producción) con desglose en Azure de <b>${cmi.feat_total||203} funcionalidades</b>`:cod==="456"?`Medición contractual sobre <b>6 entregables</b> (1 al 100%, 1 al 50%) con captura en vivo de <b>${cmi.epic_total||1} épica</b>, <b>${cmi.feat_total||4} funcionalidades</b> y <b>${cmi.hu_total||16} HU</b> en Azure DevOps`:(cmi.isEpics||cmi.u==="épicas"||cmi.u==="frentes")?`Ponderación de <b>${cmi.n}</b> ${cmi.u} evaluadas bajo la <b>Escala CMI por entregable</b> con desglose de <b>${cmi.feat_total} funcionalidades</b> en Azure`:`Ponderación de <b>${cmi.n}</b> ${cmi.u||"funcionalidades"} evaluadas bajo la <b>Escala CMI por entregable</b> (${cmi.d} cerradas al 100%)`}
+            ${cod==="POS"?`Consolidado de <b>${cmi.n} entregables</b> (funcionalidades del 355 + ramos del 416; ${cmi.d} al 100%) con el árbol unificado de <b>${cmi.feat_total} funcionalidades</b> en Azure DevOps`:cod==="419"?`Medición contractual sobre <b>466 entregables</b> (${cmi.d} en producción) con desglose en Azure de <b>${cmi.feat_total||203} funcionalidades</b>`:cod==="456"?`Medición contractual sobre <b>6 entregables</b> (1 al 100%, 1 al 50%) con captura en vivo de <b>${cmi.epic_total||1} épica</b>, <b>${cmi.feat_total||4} funcionalidades</b> y <b>${cmi.hu_total||16} HU</b> en Azure DevOps`:(cmi.isEpics||cmi.u==="épicas"||cmi.u==="frentes")?`Ponderación de <b>${cmi.n}</b> ${cmi.u} evaluadas bajo la <b>Escala CMI por entregable</b> con desglose de <b>${cmi.feat_total} funcionalidades</b> en Azure`:`Ponderación de <b>${cmi.n}</b> ${cmi.u||"funcionalidades"} evaluadas bajo la <b>Escala CMI por entregable</b> (${cmi.d} cerradas al 100%)`}
           </p>
         </div>
         
       </div>
       <div style="margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-        <span style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase">${(cmi.isEpics||cmi.u==="épicas"||cmi.u==="frentes")?`Distribución de las ${cmi.n} ${cmi.u}:`:cod==="419"?"Distribución base contractual (466):":`Distribución en Escala (${cmi.hu_total ? `${cmi.hu_total} HU activas` : `${cmi.n} ${cmi.u||"funcionalidades"}`}):`}</span>
+        <span style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase">${cod==="POS"?"Distribución en Escala (HU 355 + ramos 416):":(cmi.isEpics||cmi.u==="épicas"||cmi.u==="frentes")?`Distribución de las ${cmi.n} ${cmi.u}:`:cod==="419"?"Distribución base contractual (466):":`Distribución en Escala (${cmi.hu_total ? `${cmi.hu_total} HU activas` : `${cmi.n} ${cmi.u||"funcionalidades"}`}):`}</span>
         <div style="display:flex;gap:6px;flex-wrap:wrap;flex:1">
           <div style="background:color-mix(in srgb,var(--good) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--good) 30%,transparent);padding:3px 8px;border-radius:6px;font-size:11px">
-            <b style="color:var(--good)">100% ✓</b> ${cod==="419"?"En producción":"En prod"}: <b>${cmi.buckets["100"]}</b> <small style="color:var(--muted)">(${pct(cmi.buckets["100"]/(cmi.hu_total||cmi.n))})</small>
+            <b style="color:var(--good)">100% ✓</b> ${cod==="419"?"En producción":"En prod"}: <b>${cmi.buckets["100"]}</b> <small style="color:var(--muted)">(${pct(cmi.buckets["100"]/(cod==="POS"?Object.values(cmi.buckets).reduce((x,y)=>x+y,0):(cmi.hu_total||cmi.n)))})</small>
           </div>
           <div style="background:color-mix(in srgb,#38bdf8 12%,var(--surface));border:1px solid color-mix(in srgb,#38bdf8 30%,transparent);padding:3px 8px;border-radius:6px;font-size:11px">
-            <b style="color:#0284c7">75%</b> En UAT: <b>${cmi.buckets["75"]}</b> <small style="color:var(--muted)">(${pct(cmi.buckets["75"]/(cmi.hu_total||cmi.n))})</small>
+            <b style="color:#0284c7">75%</b> En UAT: <b>${cmi.buckets["75"]}</b> <small style="color:var(--muted)">(${pct(cmi.buckets["75"]/(cod==="POS"?Object.values(cmi.buckets).reduce((x,y)=>x+y,0):(cmi.hu_total||cmi.n)))})</small>
           </div>
           <div style="background:color-mix(in srgb,var(--warn) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--warn) 30%,transparent);padding:3px 8px;border-radius:6px;font-size:11px">
-            <b style="color:var(--warn)">50%</b> Pre-UAT / QA concl.: <b>${cmi.buckets["50"]}</b> <small style="color:var(--muted)">(${pct(cmi.buckets["50"]/(cmi.hu_total||cmi.n))})</small>
+            <b style="color:var(--warn)">50%</b> Pre-UAT / QA concl.: <b>${cmi.buckets["50"]}</b> <small style="color:var(--muted)">(${pct(cmi.buckets["50"]/(cod==="POS"?Object.values(cmi.buckets).reduce((x,y)=>x+y,0):(cmi.hu_total||cmi.n)))})</small>
           </div>
           <div style="background:color-mix(in srgb,var(--warn) 8%,var(--surface));border:1px solid color-mix(in srgb,var(--warn) 20%,transparent);padding:3px 8px;border-radius:6px;font-size:11px">
-            <b style="color:var(--warn)">20%</b> QA en curso: <b>${cmi.buckets["20"]}</b> <small style="color:var(--muted)">(${pct(cmi.buckets["20"]/(cmi.hu_total||cmi.n))})</small>
+            <b style="color:var(--warn)">20%</b> QA en curso: <b>${cmi.buckets["20"]}</b> <small style="color:var(--muted)">(${pct(cmi.buckets["20"]/(cod==="POS"?Object.values(cmi.buckets).reduce((x,y)=>x+y,0):(cmi.hu_total||cmi.n)))})</small>
           </div>
           <div style="background:color-mix(in srgb,var(--crit) 10%,var(--surface));border:1px solid color-mix(in srgb,var(--crit) 25%,transparent);padding:3px 8px;border-radius:6px;font-size:11px">
-            <b style="color:var(--crit)">0%</b> Dev / Req: <b>${cmi.buckets["0"]}</b> <small style="color:var(--muted)">(${pct(cmi.buckets["0"]/(cmi.hu_total||cmi.n))})</small>
+            <b style="color:var(--crit)">0%</b> Dev / Req: <b>${cmi.buckets["0"]}</b> <small style="color:var(--muted)">(${pct(cmi.buckets["0"]/(cod==="POS"?Object.values(cmi.buckets).reduce((x,y)=>x+y,0):(cmi.hu_total||cmi.n)))})</small>
           </div>
         </div>
       </div>

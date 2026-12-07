@@ -369,6 +369,44 @@ def calc_cmi_project(epics, features, cod, hus=None):
         'feat_buckets': feat_buckets
     }
 
+def write_consolidated_pos(data_func_dir, d355, d416, cmi_pos):
+    """Genera data_func/POS.json: un solo árbol Épica → Funcionalidad → HU con 355 y 416.
+
+    Los indicadores (cmi) son los del consolidado POS (355 por funcionalidades + 416 por ramos);
+    el árbol solo une el detalle para mostrarlo en una sola visual, como el consolidado 419.
+    """
+    k1 = d355.get('kpi') or {}
+    k2 = d416.get('kpi') or {}
+    suma = lambda key: (k1.get(key) or 0) + (k2.get(key) or 0)
+    n_act = suma('n_hu_activas')
+    pct_glob = (
+        ((k1.get('n_hu_activas') or 0) * (k1.get('pct_global') or 0.0)
+         + (k2.get('n_hu_activas') or 0) * (k2.get('pct_global') or 0.0)) / n_act
+        if n_act else 0.0
+    )
+    kpi = {key: suma(key) for key in (
+        'n_hu', 'n_hu_activas', 'hu_sin_feature', 'n_feature', 'n_epic', 'n_feature_con_hu',
+        'feature_sin_hu', 'hu_omitidas', 'term_global', 'feature_sin_frente', 'hu_sin_frente',
+        'feature_100_sin_cerrar', 'feature_estado_ajeno', 'feature_removido_con_hu')}
+    kpi['pct_global'] = round(pct_glob, 4)
+    corte = max(d355.get('corte') or '', d416.get('corte') or '')
+    pos = {
+        'codigo': 'POS',
+        'corte': corte,
+        'generado': d355.get('generado') or d416.get('generado') or '',
+        'archivo': f'Consolidado Positiva Core (355 + 416 · {corte})',
+        'epics': (d355.get('epics') or []) + (d416.get('epics') or []),
+        'features': (d355.get('features') or []) + (d416.get('features') or []),
+        'hus': (d355.get('hus') or []) + (d416.get('hus') or []),
+        'kpi': kpi,
+        'cmi': cmi_pos,
+    }
+    with open(os.path.join(data_func_dir, 'POS.json'), 'w', encoding='utf-8') as f:
+        json.dump(pos, f, ensure_ascii=False, indent=2)
+    print(f"[POS árbol] {kpi['n_epic']} épicas · {kpi['n_feature']} funcionalidades · {kpi['n_hu']} HU (355 + 416)")
+    return kpi
+
+
 def main():
     base_dir = os.path.dirname(os.path.abspath(__file__))
     data_func_dir = os.path.join(base_dir, 'data_func')
@@ -383,6 +421,7 @@ def main():
         index_data = json.load(f)
 
     cmi_por_cod = {}
+    kpi_pos_arbol = None
 
     # 0. Cargar data_rqc.json si existe para Proyecto 421 (Balú)
     rqc_file = os.path.join(base_dir, 'data_rqc.json')
@@ -407,11 +446,12 @@ def main():
 
     # 1. Procesar cada archivo individual de detalle de funcionalidades
     json_files = glob.glob(os.path.join(data_func_dir, '*.json'))
+    det_por_cod = {}  # detalle ya enriquecido de 355 y 416, para armar el árbol unificado POS
     for path in sorted(json_files):
         with open(path, 'r', encoding='utf-8-sig') as f:
             data = json.load(f)
         cod = data.get('codigo') or os.path.splitext(os.path.basename(path))[0]
-        if cod == '453':
+        if cod in ('453', 'POS'):  # POS.json es derivado: se regenera abajo desde 355 + 416
             continue
 
         if cod == '421':
@@ -465,6 +505,8 @@ def main():
         if cod == '421' and rqc_421_block:
             data['rqc'] = rqc_421_block
         cmi_por_cod[cod] = cmi
+        if cod in ('355', '416'):
+            det_por_cod[cod] = data
 
         with open(path, 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, indent=2)
@@ -500,6 +542,10 @@ def main():
         }
         print(f"[POS cons] Táctico: {cmi_por_cod['POS']['tactico']*100:6.2f}% | Estratégico: {cmi_por_cod['POS']['estrategico']*100:6.2f}% ({d_pos}/{n_pos} épicas) | Feat: {f_ent_pos}/{f_tot_pos}")
 
+        # 2.1 Árbol unificado Épica → Funcionalidad → HU para POS (355 + 416), igual que el consolidado 419
+        if '355' in det_por_cod and '416' in det_por_cod:
+            kpi_pos_arbol = write_consolidated_pos(data_func_dir, det_por_cod['355'], det_por_cod['416'], cmi_por_cod['POS'])
+
     # 3. Guardar en data_func.json
     corte_pos = index_data.get('proyectos', {}).get('355', {}).get('corte', '2026-10-26')
     for cod, cmi in cmi_por_cod.items():
@@ -511,6 +557,9 @@ def main():
                 'archivo': 'Consolidado Positiva Core (355 + 416)',
                 'cmi': cmi
             }
+
+    if kpi_pos_arbol and 'POS' in index_data.get('proyectos', {}):
+        index_data['proyectos']['POS']['kpi'] = kpi_pos_arbol
 
     if rqc_421_block and '421' in index_data.get('proyectos', {}):
         index_data['proyectos']['421']['rqc'] = rqc_421_block
