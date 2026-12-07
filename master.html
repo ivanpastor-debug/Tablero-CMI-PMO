@@ -4741,7 +4741,16 @@ function cpeBodyHtml(C) {
   C.cus.forEach(c => { cuIdx[c.i] = c; });
   const universo = _cpeUniverso(C);
   const porFoco = _cpeRamas(C, universo);
-  const orden = _cpeOrdenFocos(C, porFoco);
+  // Focos de mayor a menor % de avance CU; "(sin foco)" siempre al final
+  const _pctCuFoco = k => {
+    const v = [...porFoco[k].cus].map(id => cuIdx[id]).filter(c => c && c.pct_cu != null).map(c => c.pct_cu);
+    return v.length ? v.reduce((a, b) => a + b, 0) / v.length : -1;
+  };
+  const orden = _cpeOrdenFocos(C, porFoco).filter(k => porFoco[k]).sort((a, b) => {
+    const sa = a === CPE_SIN_FOCO, sb = b === CPE_SIN_FOCO;
+    if (sa !== sb) return sa ? 1 : -1;
+    return _pctCuFoco(b) - _pctCuFoco(a);
+  });
   const filas = !orden.length
     ? `<tr><td colspan="6" class="hint">Sin HU en la medición para el foco elegido.</td></tr>`
     : orden.map(k => {
@@ -4830,7 +4839,9 @@ function cpeDetalleFoco(C, focoK, R, cuIdx) {
 
 function cpeDetalleIt(I, cuIdx, ramaHus) {
   const C = CPE453;
-  const ids = [...I.cus].map(i => cuIdx[i]).filter(Boolean).sort((a, b) => a.t.localeCompare(b.t));
+  // Casos de uso de mayor a menor % de avance CU (empate: alfabético)
+  const ids = [...I.cus].map(i => cuIdx[i]).filter(Boolean).sort((a, b) =>
+    (b.pct_cu == null ? -1 : b.pct_cu) - (a.pct_cu == null ? -1 : a.pct_cu) || a.t.localeCompare(b.t));
   if (!ids.length) return `<tr><td colspan="8" class="hint">Sin casos de uso en esta iteración.</td></tr>`;
   const porCu = {};
   I.hus.forEach(h => { if (h.cu) (porCu[h.cu] = porCu[h.cu] || []).push(h); });
