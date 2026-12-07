@@ -1,16 +1,16 @@
 {
   "codigo": "019",
-  "corte": "2026-12-04",
-  "generado": "2026-12-04 08:54",
-  "archivo": "HU_019_20261204.csv",
+  "corte": "2026-12-07",
+  "generado": "2026-12-07 11:12",
+  "archivo": "HU_019_20261207.csv",
   "epics": [
     {
       "i": "388889",
       "t": "019_Cotización Fase II",
       "n_f": 3,
-      "n": 61,
+      "n": 62,
       "term": 23,
-      "pct": 0.8228
+      "pct": 0.8189
     },
     {
       "i": "392869",
@@ -97,7 +97,7 @@
       "ept": "019_Cotización Fase II",
       "n": 26,
       "term": 15,
-      "pct": 0.8558,
+      "pct": 0.8573,
       "n_pct": 26
     },
     {
@@ -106,10 +106,10 @@
       "e": "1. En Planeacion",
       "ep": "388889",
       "ept": "019_Cotización Fase II",
-      "n": 24,
+      "n": 25,
       "term": 2,
-      "pct": 0.7721,
-      "n_pct": 24
+      "pct": 0.7612,
+      "n_pct": 25
     },
     {
       "i": "392773",
@@ -130,7 +130,7 @@
       "ept": "019_Cotización Fase II",
       "n": 11,
       "term": 6,
-      "pct": 0.8555,
+      "pct": 0.8591,
       "n_pct": 11
     },
     {
@@ -1271,10 +1271,10 @@
     {
       "i": "407560",
       "t": "019_Cotización Fase II_Cotización y Emisión_HU275 - Inhabilitar Departamento y Ciudad en el encabezado al cotizar desde cotizadores",
-      "e": "3. Aprobación de HU y Artefactos",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.16,
+      "v": 0.2,
       "f": "392770",
       "ep": "388889",
       "r": "tania.goenaga wimbu.co"
@@ -2107,10 +2107,10 @@
     {
       "i": "478900",
       "t": "HU348 – Gestionar Departamento, Ciudad y Sucursal del Tomador en cotizaciones creadas desde los servicios web",
-      "e": "3. Aprobación de HU y Artefactos",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.16,
+      "v": 0.2,
       "f": "392762",
       "ep": "388889",
       "r": "tania.goenaga wimbu.co"
@@ -2367,18 +2367,29 @@
       "f": "413566",
       "ep": "413565",
       "r": ""
+    },
+    {
+      "i": "588421",
+      "t": "HU368 - Procesar importaciones masivas de asegurados en segundo plano y notificar el resultado al usuario.",
+      "e": "7. Backlog QA",
+      "p": "QA",
+      "a": 1,
+      "v": 0.5,
+      "f": "392763",
+      "ep": "388889",
+      "r": "tania.goenaga wimbu.co"
     }
   ],
   "kpi": {
-    "n_hu": 195,
-    "n_hu_activas": 177,
+    "n_hu": 196,
+    "n_hu_activas": 178,
     "hu_sin_feature": 35,
     "n_feature": 13,
     "n_epic": 9,
     "n_feature_con_hu": 13,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
-    "pct_global": 0.6511,
+    "pct_global": 0.6507,
     "term_global": 35,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -2387,7 +2398,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.6088,
+    "tactico": 0.6074,
     "estrategico": 0.3077,
     "n": 13,
     "d": 4,
@@ -2395,19 +2406,19 @@
     "isEpics": false,
     "feat_total": 13,
     "feat_ent": 4,
-    "hu_total": 142,
+    "hu_total": 143,
     "buckets": {
       "100": 31,
       "75": 44,
       "50": 0,
-      "20": 5,
+      "20": 6,
       "0": 62
     },
     "hu_buckets": {
       "100": 31,
       "75": 44,
       "50": 0,
-      "20": 5,
+      "20": 6,
       "0": 62
     },
     "feat_buckets": {

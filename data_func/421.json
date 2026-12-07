@@ -1,16 +1,16 @@
 {
   "codigo": "421",
-  "corte": "2026-12-04",
-  "generado": "2026-12-04 08:53",
-  "archivo": "HU_421_20261204.csv",
+  "corte": "2026-12-07",
+  "generado": "2026-12-07 11:12",
+  "archivo": "HU_421_20261207.csv",
   "epics": [
     {
       "i": "83469",
       "t": "Afiliaciones y Novedades",
-      "n_f": 65,
+      "n_f": 66,
       "n": 471,
       "term": 280,
-      "pct": 0.8637
+      "pct": 0.8649
     },
     {
       "i": "83437",
@@ -18,7 +18,7 @@
       "n_f": 29,
       "n": 415,
       "term": 189,
-      "pct": 0.8117
+      "pct": 0.8155
     }
   ],
   "features": [
@@ -52,18 +52,18 @@
       "ept": "Sistema de Recaudo y Cartera",
       "n": 38,
       "term": 13,
-      "pct": 0.773,
-      "n_pct": 37
+      "pct": 0.7889,
+      "n_pct": 36
     },
     {
       "i": "313337",
       "t": "001_Afiliaciones - Transversales",
-      "e": "1. En Planeacion",
+      "e": "2. En Curso",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
       "n": 32,
       "term": 30,
-      "pct": 0.9797,
+      "pct": 0.9828,
       "n_pct": 32
     },
     {
@@ -72,10 +72,10 @@
       "e": "3. Entregado",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
-      "n": 31,
-      "term": 25,
-      "pct": 0.9584,
-      "n_pct": 31
+      "n": 27,
+      "term": 22,
+      "pct": 0.9611,
+      "n_pct": 27
     },
     {
       "i": "96139",
@@ -91,7 +91,7 @@
     {
       "i": "307037",
       "t": "002_Afiliaciones - Registro",
-      "e": "3. Entregado",
+      "e": "4. Cerrado",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
       "n": 26,
@@ -118,7 +118,7 @@
       "ept": "Sistema de Recaudo y Cartera",
       "n": 23,
       "term": 0,
-      "pct": 0.7457,
+      "pct": 0.7761,
       "n_pct": 23
     },
     {
@@ -173,7 +173,7 @@
       "ept": "Sistema de Recaudo y Cartera",
       "n": 20,
       "term": 0,
-      "pct": 0.42,
+      "pct": 0.4333,
       "n_pct": 15
     },
     {
@@ -201,7 +201,7 @@
     {
       "i": "313434",
       "t": "003_Afiliaciones - Afiliación -  Empleadores",
-      "e": "3. Entregado",
+      "e": "2. En Curso",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
       "n": 18,
@@ -547,7 +547,7 @@
       "ept": "Afiliaciones y Novedades",
       "n": 6,
       "term": 0,
-      "pct": 0.4783,
+      "pct": 0.5117,
       "n_pct": 6
     },
     {
@@ -630,12 +630,23 @@
     {
       "i": "98058",
       "t": "022_Funcionario_Retiro_Empleador",
-      "e": "3. Entregado",
+      "e": "2. En Curso",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
       "n": 4,
       "term": 1,
       "pct": 0.28,
+      "n_pct": 4
+    },
+    {
+      "i": "574040",
+      "t": "060_Cerftificados especiales",
+      "e": "1. En Planeacion",
+      "ep": "83469",
+      "ept": "Afiliaciones y Novedades",
+      "n": 4,
+      "term": 3,
+      "pct": 0.975,
       "n_pct": 4
     },
     {
@@ -696,7 +707,7 @@
     {
       "i": "314170",
       "t": "023_Funcionario_Gestión_De_Usuarios",
-      "e": "3. Entregado",
+      "e": "4. Cerrado",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
       "n": 3,
@@ -855,7 +866,7 @@
       "ept": "Afiliaciones y Novedades",
       "n": 2,
       "term": 0,
-      "pct": 0.7,
+      "pct": 0.75,
       "n_pct": 2
     },
     {
@@ -916,7 +927,7 @@
     {
       "i": "98041",
       "t": "008_Empleador_Afiliado_Radicación_Retiro_Empleador",
-      "e": "1. En Planeacion",
+      "e": "X. Removido",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
       "n": 1,
@@ -925,9 +936,9 @@
       "n_pct": 1
     },
     {
-      "i": "314158",
-      "t": "016_Independiente_Afiliado_Retiro_Independiente",
-      "e": "2. En Curso",
+      "i": "574035",
+      "t": "059_Modulo_retiro_independiente",
+      "e": "1. En Planeacion",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
       "n": 1,
@@ -4185,13 +4196,13 @@
     {
       "i": "233390",
       "t": "308714_HU010_F3_Consultar_Bitacora_y_Registrar_Observaciones",
-      "e": "6.3 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "308714",
       "ep": "83437",
-      "r": "Andrés Álvarez Vergel"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "233897",
@@ -5949,9 +5960,9 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.04,
-      "f": "314158",
+      "f": "574035",
       "ep": "83469",
-      "r": "Yiced Baracaldo"
+      "r": "Luis Rosemberg Zambrano Guerrero"
     },
     {
       "i": "292613",
@@ -7137,7 +7148,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "98062",
+      "f": "574040",
       "ep": "83469",
       "r": "Yiced Baracaldo"
     },
@@ -7148,7 +7159,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "98062",
+      "f": "574040",
       "ep": "83469",
       "r": "Yiced Baracaldo"
     },
@@ -7214,7 +7225,7 @@
       "p": "CLIENTE",
       "a": 1,
       "v": 0.9,
-      "f": "98062",
+      "f": "574040",
       "ep": "83469",
       "r": "Paula Gomez Cantor"
     },
@@ -7225,7 +7236,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "98062",
+      "f": "574040",
       "ep": "83469",
       "r": "Paula Gomez Cantor"
     },
@@ -10846,7 +10857,7 @@
       "v": 0.8,
       "f": "307852",
       "ep": "83437",
-      "r": "Yesid Sanabria Rey"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "497079",
@@ -10857,7 +10868,7 @@
       "v": 0.8,
       "f": "307852",
       "ep": "83437",
-      "r": "Yesid Sanabria Rey"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "497081",
@@ -10868,7 +10879,7 @@
       "v": 0.8,
       "f": "307852",
       "ep": "83437",
-      "r": "Yesid Sanabria Rey"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "497082",
@@ -10879,7 +10890,7 @@
       "v": 0.8,
       "f": "307852",
       "ep": "83437",
-      "r": "Yesid Sanabria Rey"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "497084",
@@ -10890,7 +10901,7 @@
       "v": 0.8,
       "f": "307852",
       "ep": "83437",
-      "r": "Yesid Sanabria Rey"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "497087",
@@ -10939,10 +10950,10 @@
     {
       "i": "499194",
       "t": "308714_HU012_FB4_Consultar_Informacion_Faltante_de_un_Periodo",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": "308714",
       "ep": "83437",
       "r": "Javier Alfonso Santiago Salazar"
@@ -11198,7 +11209,7 @@
       "v": 0.8,
       "f": "574046",
       "ep": "83469",
-      "r": "Yesid Sanabria Rey"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "510169",
@@ -11440,7 +11451,7 @@
       "v": 0.5,
       "f": "573901",
       "ep": "83469",
-      "r": "Yesid Sanabria Rey"
+      "r": "Maria Victoria Martins Souza"
     },
     {
       "i": "519061",
@@ -11473,7 +11484,7 @@
       "v": 0.5,
       "f": "573899",
       "ep": "83469",
-      "r": "Yesid Sanabria Rey"
+      "r": "Maria Victoria Martins Souza"
     },
     {
       "i": "519772",
@@ -11495,7 +11506,7 @@
       "v": 0.8,
       "f": "307852",
       "ep": "83437",
-      "r": "Yesid Sanabria Rey"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "519971",
@@ -11528,7 +11539,7 @@
       "v": 0.8,
       "f": "307852",
       "ep": "83437",
-      "r": "Yesid Sanabria Rey"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "519974",
@@ -11555,10 +11566,10 @@
     {
       "i": "519976",
       "t": "307852_Parte2_10_HU37_B6_Conservar_Comunicaciones_Tres_Periodos_Y_Depurar_Vencidas",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": "307852",
       "ep": "83437",
       "r": "Emmanuel Camacho Orozco"
@@ -11566,10 +11577,10 @@
     {
       "i": "519977",
       "t": "307852_Parte2_09_HU38_B5_Generar_Comunicaciones_Masivas_Con_Entrega_Del_ZIP",
-      "e": "6. Desarrollo Backend",
+      "e": "BLOQUEADO",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.3,
+      "v": null,
       "f": "307852",
       "ep": "83437",
       "r": "Emmanuel Camacho Orozco"
@@ -11715,7 +11726,7 @@
       "v": 0.8,
       "f": "574046",
       "ep": "83469",
-      "r": "Yesid Sanabria Rey"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "522032",
@@ -11808,24 +11819,24 @@
     {
       "i": "524745",
       "t": "485086_HU013_Consultar_Reportes_Generales_Cargue",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "485086",
       "ep": "83437",
-      "r": "Maralis Villadiego Gasabon"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "524746",
       "t": "485086_HU014_Identificar_Pagos_Otras_Administradoras_Consulta_Aportante",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "485086",
       "ep": "83437",
-      "r": "Maralis Villadiego Gasabon"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "524748",
@@ -11852,10 +11863,10 @@
     {
       "i": "524754",
       "t": "485086_HU017_Generar_Archivo_SISE_Cargue",
-      "e": "7. Backlog QA",
+      "e": "7.1. Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "485086",
       "ep": "83437",
       "r": "Maralis Villadiego Gasabon"
@@ -11874,13 +11885,13 @@
     {
       "i": "524775",
       "t": "485086_HU018_Consultar_Reporte_Correos_Masivos_Otras_Administradoras",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "485086",
       "ep": "83437",
-      "r": "Carlos Andres Romero Benitez"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "524785",
@@ -11891,7 +11902,7 @@
       "v": 0.8,
       "f": "485086",
       "ep": "83437",
-      "r": "Yesid Sanabria Rey"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "524788",
@@ -11924,7 +11935,7 @@
       "v": 0.5,
       "f": "307836",
       "ep": "83437",
-      "r": "Yesid Sanabria Rey"
+      "r": "Carlos Andres Romero Benitez"
     },
     {
       "i": "531596",
@@ -11968,7 +11979,7 @@
       "v": 0.8,
       "f": "307852",
       "ep": "83437",
-      "r": "Yesid Sanabria Rey"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "534595",
@@ -12006,10 +12017,10 @@
     {
       "i": "535773",
       "t": "313337_HU023_Ajuste_Notificación_electronica -CC2",
-      "e": "7. Backlog QA",
+      "e": "7.1. Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "313337",
       "ep": "83469",
       "r": "Maria Victoria Martins Souza"
@@ -12078,7 +12089,7 @@
       "v": 0.8,
       "f": "574145",
       "ep": "83469",
-      "r": "Yesid Sanabria Rey"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "545763",
@@ -12144,7 +12155,7 @@
       "v": 0.8,
       "f": "574120",
       "ep": "83469",
-      "r": "Yesid Sanabria Rey"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "546213",
@@ -12490,10 +12501,10 @@
     {
       "i": "559907",
       "t": "313436_HU003 Procesamiento y validación campo a campo de los registros",
-      "e": "7. Backlog QA",
+      "e": "7.1. Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "574119",
       "ep": "83469",
       "r": "Nestor Camilo Camacho García"
@@ -12501,10 +12512,10 @@
     {
       "i": "559912",
       "t": "313436_HU004 Procesamiento de registros exitosos y asignación de póliza",
-      "e": "7. Backlog QA",
+      "e": "7.1. Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "574119",
       "ep": "83469",
       "r": "Nestor Camilo Camacho García"
@@ -12545,10 +12556,10 @@
     {
       "i": "560303",
       "t": "100219_HU_101_CC1_Descargar_certificados_individual_masivo_empleador y trabajador_por_funcionario",
-      "e": "7. Backlog QA",
+      "e": "7.1. Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "573888",
       "ep": "83469",
       "r": "Maria Victoria Martins Souza"
@@ -12804,7 +12815,7 @@
       "v": 0.2,
       "f": "307852",
       "ep": "83437",
-      "r": "Erika Catherine Botero Quintero"
+      "r": "Emmanuel Camacho Orozco"
     },
     {
       "i": "585700",
@@ -12831,10 +12842,10 @@
     {
       "i": "586093",
       "t": "98062_HU305_Mensaje_advertencia_para_seleccionar_NIT_cuando_empleador_o_contratante_es_persona_jurídica",
-      "e": "6.2 Desarrollo Frontend",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.36,
+      "v": 0.5,
       "f": "98062",
       "ep": "83469",
       "r": "Andrés Álvarez Vergel"
@@ -12844,12 +12855,12 @@
     "n_hu": 1071,
     "n_hu_activas": 886,
     "hu_sin_feature": 0,
-    "n_feature": 94,
+    "n_feature": 95,
     "n_epic": 2,
-    "n_feature_con_hu": 94,
+    "n_feature_con_hu": 95,
     "feature_sin_hu": 0,
     "hu_omitidas": 185,
-    "pct_global": 0.8375,
+    "pct_global": 0.8398,
     "term_global": 469,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -12858,39 +12869,39 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.7139,
-    "estrategico": 0.2128,
-    "n": 94,
+    "tactico": 0.7171,
+    "estrategico": 0.2105,
+    "n": 95,
     "d": 20,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 94,
+    "feat_total": 95,
     "feat_ent": 20,
     "hu_total": 886,
     "buckets": {
       "100": 469,
-      "75": 252,
+      "75": 255,
       "50": 0,
-      "20": 35,
-      "0": 130
+      "20": 33,
+      "0": 129
     },
     "hu_buckets": {
       "100": 469,
-      "75": 252,
+      "75": 255,
       "50": 0,
-      "20": 35,
-      "0": 130
+      "20": 33,
+      "0": 129
     },
     "feat_buckets": {
       "100": 20,
-      "75": 42,
+      "75": 43,
       "50": 11,
       "20": 9,
       "0": 12
     }
   },
   "rqc": {
-    "corte": "2026-12-04",
+    "corte": "2026-12-07",
     "total": 913,
     "removidos": 283,
     "activos": 630,

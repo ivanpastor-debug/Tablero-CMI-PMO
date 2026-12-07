@@ -1,24 +1,24 @@
 {
   "codigo": "020",
-  "corte": "2026-12-04",
-  "generado": "2026-12-04 08:54",
-  "archivo": "HU_020_20261204.csv",
+  "corte": "2026-12-07",
+  "generado": "2026-12-07 11:12",
+  "archivo": "HU_020_20261207.csv",
   "epics": [
     {
       "i": "525431",
       "t": "OPERACIÓN",
       "n_f": 5,
-      "n": 76,
-      "term": 71,
-      "pct": 0.9513
+      "n": 81,
+      "term": 76,
+      "pct": 0.9506
     },
     {
       "i": "525428",
       "t": "SOPORTE",
       "n_f": 2,
-      "n": 34,
-      "term": 29,
-      "pct": 0.8912
+      "n": 37,
+      "term": 34,
+      "pct": 0.9351
     },
     {
       "i": "561213",
@@ -36,10 +36,10 @@
       "e": "2. En Curso",
       "ep": "525428",
       "ept": "SOPORTE",
-      "n": 29,
-      "term": 25,
-      "pct": 0.9,
-      "n_pct": 29
+      "n": 32,
+      "term": 29,
+      "pct": 0.925,
+      "n_pct": 32
     },
     {
       "i": "527006",
@@ -47,10 +47,10 @@
       "e": "2. En Curso",
       "ep": "525431",
       "ept": "OPERACIÓN",
-      "n": 26,
-      "term": 25,
-      "pct": 0.9692,
-      "n_pct": 26
+      "n": 28,
+      "term": 26,
+      "pct": 0.9429,
+      "n_pct": 28
     },
     {
       "i": "527008",
@@ -58,10 +58,10 @@
       "e": "2. En Curso",
       "ep": "525431",
       "ept": "OPERACIÓN",
-      "n": 23,
-      "term": 21,
-      "pct": 0.9435,
-      "n_pct": 23
+      "n": 24,
+      "term": 23,
+      "pct": 0.9667,
+      "n_pct": 24
     },
     {
       "i": "527007",
@@ -69,10 +69,21 @@
       "e": "2. En Curso",
       "ep": "525431",
       "ept": "OPERACIÓN",
-      "n": 13,
-      "term": 12,
-      "pct": 0.9385,
-      "n_pct": 13
+      "n": 14,
+      "term": 13,
+      "pct": 0.9429,
+      "n_pct": 14
+    },
+    {
+      "i": "543997",
+      "t": "Gestión",
+      "e": "1. En Planeacion",
+      "ep": "525431",
+      "ept": "OPERACIÓN",
+      "n": 8,
+      "term": 7,
+      "pct": 0.9,
+      "n_pct": 8
     },
     {
       "i": "527009",
@@ -83,17 +94,6 @@
       "n": 7,
       "term": 7,
       "pct": 1.0,
-      "n_pct": 7
-    },
-    {
-      "i": "543997",
-      "t": "Gestión",
-      "e": "1. En Planeacion",
-      "ep": "525431",
-      "ept": "OPERACIÓN",
-      "n": 7,
-      "term": 6,
-      "pct": 0.8857,
       "n_pct": 7
     },
     {
@@ -114,8 +114,8 @@
       "ep": "525428",
       "ept": "SOPORTE",
       "n": 5,
-      "term": 4,
-      "pct": 0.84,
+      "term": 5,
+      "pct": 1.0,
       "n_pct": 5
     }
   ],
@@ -948,13 +948,13 @@
     {
       "i": "553005",
       "t": "HU_011_ID_020_MIGRACIÓN TABLERO CHATBOT A LOOKER PRO",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "527007",
       "ep": "525431",
-      "r": ""
+      "r": "Sasha Nicolle Vargas Garzon"
     },
     {
       "i": "553010",
@@ -1344,10 +1344,10 @@
     {
       "i": "583563",
       "t": "HU_001_ID_020_PROCESO DE DOCUMENTACIÓN EN GIT – MODELO MARKET SHARE",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "527697",
       "ep": "525428",
       "r": "Sasha Nicolle Vargas Garzon"
@@ -1355,10 +1355,10 @@
     {
       "i": "583569",
       "t": "HU_002_ID_020_PROCESO DE DOCUMENTACIÓN EN GIT – MODELO 408",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "527697",
       "ep": "525428",
       "r": "Sasha Nicolle Vargas Garzon"
@@ -1366,10 +1366,10 @@
     {
       "i": "583575",
       "t": "HU_003_ID_020_PROCESO DE DOCUMENTACIÓN EN GIT – MODELO 533",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.5,
+      "v": 1.0,
       "f": "527697",
       "ep": "525428",
       "r": "jair.vargas wimbu.co"
@@ -1377,10 +1377,10 @@
     {
       "i": "583581",
       "t": "HU_004_ID_020_COMPLETITUD TABLAS DE RECAUDO – CARGA Y OPTIMIZACIÓN DE CONSULTAS",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.5,
+      "v": 1.0,
       "f": "527008",
       "ep": "525431",
       "r": "jair.vargas wimbu.co"
@@ -1388,10 +1388,10 @@
     {
       "i": "583587",
       "t": "HU_005_ID_020_CIERRES MENSUALES – RECAUDO, INVENTARIO EMPRESAS, MUSA Y ALISSTA",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "527006",
       "ep": "525431",
       "r": "nicolas.barrera wimbu.co"
@@ -1399,10 +1399,10 @@
     {
       "i": "583593",
       "t": "HU_006_ID_020_PASO A PRODUCCIÓN – REGLAS DEL PROCESO DE FRAUDE",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "527695",
       "ep": "525428",
       "r": "nicolas.barrera wimbu.co"
@@ -1410,10 +1410,10 @@
     {
       "i": "583599",
       "t": "HU_007_ID_020_PROCESO DE DOCUMENTACIÓN EN GIT – PROCESO DE EXTRACCIÓN PARTICIONADA",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "527697",
       "ep": "525428",
       "r": "Camilo Linares Villegas"
@@ -1421,10 +1421,10 @@
     {
       "i": "583605",
       "t": "HU_008_ID_020_CREACIÓN DELTAS – CAMPOS FALTANTES TABLA PE_SOL_REGISTRO_DETALLE_IT",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "527008",
       "ep": "525431",
       "r": "Camilo Linares Villegas"
@@ -1432,10 +1432,10 @@
     {
       "i": "583611",
       "t": "HU_009_ID_020_GESTIÓN Y COORDINACIÓN TÉCNICA",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "543997",
       "ep": "525431",
       "r": "vladimir.silva wimbu.co"
@@ -1450,52 +1450,140 @@
       "f": "543997",
       "ep": "525431",
       "r": "Sasha Nicolle Vargas Garzon"
+    },
+    {
+      "i": "589654",
+      "t": "HU_001_ID_020_PROCESO DE DOCUMENTACIÓN EN GIT – MODELO RECAUDO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "527697",
+      "ep": "525428",
+      "r": "Sasha Nicolle Vargas Garzon"
+    },
+    {
+      "i": "589659",
+      "t": "HU_002_ID_020_PROCESO DE DOCUMENTACIÓN EN GIT – MODELO 532",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "527697",
+      "ep": "525428",
+      "r": "Sasha Nicolle Vargas Garzon"
+    },
+    {
+      "i": "589664",
+      "t": "HU_003_ID_020_TABLERO INFORME ESTADÍSTICO ATEL – INTEGRACIÓN FURAT",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "527007",
+      "ep": "525431",
+      "r": "jair.vargas wimbu.co"
+    },
+    {
+      "i": "589669",
+      "t": "HU_004_ID_020_CIERRES MENSUALES – SCG POBLACIÓN, DIMENSIONES, POBLACIÓN E IBNR",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "527006",
+      "ep": "525431",
+      "r": "nicolas.barrera wimbu.co"
+    },
+    {
+      "i": "589674",
+      "t": "HU_005_ID_020_RAMAZAI V2 – EJECUCIÓN SOBRE MUESTRA HISTÓRICA Y CALIBRACIÓN",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "527006",
+      "ep": "525431",
+      "r": "nicolas.barrera wimbu.co"
+    },
+    {
+      "i": "589679",
+      "t": "HU_006_ID_020_PROCESO DE DOCUMENTACIÓN EN GIT – PROCESO DE EXTRACCIÓN PARTICIONADA PARALELIZADA",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "527697",
+      "ep": "525428",
+      "r": "Camilo Linares Villegas"
+    },
+    {
+      "i": "589684",
+      "t": "HU_007_ID_020_CREACIÓN PROCESO DELTA – TABLA MCB (PARTE 3): CREACIÓN DE TRIGGERS",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "527008",
+      "ep": "525431",
+      "r": "Camilo Linares Villegas"
+    },
+    {
+      "i": "589689",
+      "t": "HU_008_ID_020_GESTIÓN Y COORDINACIÓN TÉCNICA",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "543997",
+      "ep": "525431",
+      "r": "vladimir.silva wimbu.co"
     }
   ],
   "kpi": {
-    "n_hu": 121,
-    "n_hu_activas": 119,
+    "n_hu": 129,
+    "n_hu_activas": 127,
     "hu_sin_feature": 2,
     "n_feature": 8,
     "n_epic": 3,
     "n_feature_con_hu": 8,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
-    "pct_global": 0.9378,
-    "term_global": 109,
+    "pct_global": 0.9496,
+    "term_global": 119,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
-    "feature_100_sin_cerrar": 1,
+    "feature_100_sin_cerrar": 2,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.9166,
-    "estrategico": 0.25,
+    "tactico": 0.9496,
+    "estrategico": 0.375,
     "n": 8,
-    "d": 2,
+    "d": 3,
     "u": "funcionalidades",
     "isEpics": false,
     "feat_total": 8,
-    "feat_ent": 2,
-    "hu_total": 117,
+    "feat_ent": 3,
+    "hu_total": 125,
     "buckets": {
-      "100": 107,
+      "100": 117,
       "75": 0,
       "50": 0,
-      "20": 2,
+      "20": 0,
       "0": 8
     },
     "hu_buckets": {
-      "100": 107,
+      "100": 117,
       "75": 0,
       "50": 0,
-      "20": 2,
+      "20": 0,
       "0": 8
     },
     "feat_buckets": {
-      "100": 2,
-      "75": 6,
+      "100": 3,
+      "75": 5,
       "50": 0,
       "20": 0,
       "0": 0

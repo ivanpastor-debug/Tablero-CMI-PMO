@@ -1,8 +1,8 @@
 {
   "codigo": "414",
-  "corte": "2026-12-04",
-  "generado": "2026-12-04 08:54",
-  "archivo": "HU_414_20261204.csv",
+  "corte": "2026-12-07",
+  "generado": "2026-12-07 11:12",
+  "archivo": "HU_414_20261207.csv",
   "epics": [
     {
       "i": "270309",
@@ -42,7 +42,7 @@
       "n_f": 3,
       "n": 28,
       "term": 8,
-      "pct": 0.7643
+      "pct": 0.7
     },
     {
       "i": "460466",
@@ -472,7 +472,7 @@
       "ept": "Administrador del Gestor Web + Listas inteligentes.",
       "n": 10,
       "term": 0,
-      "pct": 0.78,
+      "pct": 0.6,
       "n_pct": 10
     },
     {
@@ -7784,10 +7784,10 @@
     {
       "i": "565830",
       "t": "HU_001_GEWE_Usuarios y acceso",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "565829",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7795,10 +7795,10 @@
     {
       "i": "565831",
       "t": "HU_002_GEWE_Asignación de URL, permisos y periodicidad",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "565829",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7806,10 +7806,10 @@
     {
       "i": "565832",
       "t": "HU_003_GEWE_Configuración de periodicidades y avisos",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "565829",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7817,10 +7817,10 @@
     {
       "i": "565833",
       "t": "HU_004_GEWE_Asociación de documento a URL por el publicador",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "565829",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7828,10 +7828,10 @@
     {
       "i": "565834",
       "t": "HU_005_GEWE_Publicación asistida por Aranda",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "565829",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7839,10 +7839,10 @@
     {
       "i": "565835",
       "t": "HU_006_GEWE_Historial de la URL y exportación",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "565829",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7861,10 +7861,10 @@
     {
       "i": "565837",
       "t": "HU_008_GEWE_Tablero de indicadores",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "565829",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7872,10 +7872,10 @@
     {
       "i": "565838",
       "t": "HU_009_GEWE_Reclamar y campana de avisos",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "565829",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7883,10 +7883,10 @@
     {
       "i": "565839",
       "t": "HU_010_GEWE_Configuración de correos y listas",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "565829",
       "ep": "536643",
       "r": "Alix Fraile"
@@ -7934,7 +7934,7 @@
     "n_feature_con_hu": 88,
     "feature_sin_hu": 1,
     "hu_omitidas": 0,
-    "pct_global": 0.9523,
+    "pct_global": 0.9493,
     "term_global": 548,
     "feature_sin_frente": 2,
     "hu_sin_frente": 21,
@@ -7943,7 +7943,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.9338,
+    "tactico": 0.9307,
     "estrategico": 0.8523,
     "n": 88,
     "d": 75,
@@ -7955,15 +7955,15 @@
     "buckets": {
       "100": 536,
       "75": 0,
-      "50": 12,
-      "20": 16,
+      "50": 3,
+      "20": 25,
       "0": 20
     },
     "hu_buckets": {
       "100": 536,
       "75": 0,
-      "50": 12,
-      "20": 16,
+      "50": 3,
+      "20": 25,
       "0": 20
     },
     "feat_buckets": {

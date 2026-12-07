@@ -1,84 +1,124 @@
 {
   "codigo": "461",
-  "corte": "2026-12-04",
-  "generado": "2026-12-04 08:54",
-  "archivo": "HU_461_20261204.csv",
+  "corte": "2026-12-07",
+  "generado": "2026-12-07 11:12",
+  "archivo": "HU_461_20261207.csv",
   "epics": [
     {
       "i": "457548",
-      "t": "Parametrización y Configuración",
+      "t": "Parametrización y Configuración F1",
       "n_f": 7,
-      "n": 35,
+      "n": 34,
       "term": 9,
-      "pct": 0.7129
-    },
-    {
-      "i": "467870",
-      "t": "Gestión Electoral y Campañas",
-      "n_f": 5,
-      "n": 24,
-      "term": 0,
-      "pct": 0.4312
+      "pct": 0.7297
     },
     {
       "i": "435992",
-      "t": "Acceso e Identidad (IAM)",
-      "n_f": 5,
-      "n": 23,
+      "t": "Acceso e Identidad (IAM) F1",
+      "n_f": 4,
+      "n": 21,
       "term": 15,
-      "pct": 0.8757
+      "pct": 0.9357
+    },
+    {
+      "i": "467870",
+      "t": "Gestión Electoral y Campañas F1",
+      "n_f": 5,
+      "n": 19,
+      "term": 0,
+      "pct": 0.4763
     },
     {
       "i": "487098",
-      "t": "Declaración Anual de Patrimonio",
-      "n_f": 5,
-      "n": 15,
+      "t": "Declaración Anual de Patrimonio F1",
+      "n_f": 4,
+      "n": 12,
       "term": 0,
-      "pct": 0.382
-    },
-    {
-      "i": "487090",
-      "t": "Finanzas y Contabilidad de Campaña",
-      "n_f": 5,
-      "n": 11,
-      "term": 0,
-      "pct": 0.3256
+      "pct": 0.425
     },
     {
       "i": "487094",
-      "t": "Rendición de Cuentas de Campaña",
+      "t": "Rendición de Cuentas de Campaña F2",
       "n_f": 4,
       "n": 10,
       "term": 0,
       "pct": 0.158
     },
     {
+      "i": "487090",
+      "t": "Finanzas y Contabilidad de Campaña F1",
+      "n_f": 3,
+      "n": 6,
+      "term": 0,
+      "pct": 0.366
+    },
+    {
+      "i": "588451",
+      "t": "Gestión Electoral y Campañas F2",
+      "n_f": 1,
+      "n": 5,
+      "term": 0,
+      "pct": 0.29
+    },
+    {
+      "i": "588449",
+      "t": "Finanzas y Contabilidad de Campaña F2",
+      "n_f": 2,
+      "n": 5,
+      "term": 0,
+      "pct": 0.275
+    },
+    {
+      "i": "588417",
+      "t": "Declaración Anual de Patrimonio F2",
+      "n_f": 1,
+      "n": 3,
+      "term": 0,
+      "pct": 0.21
+    },
+    {
       "i": "467406",
-      "t": "Transversales",
+      "t": "Transversales F1",
       "n_f": 1,
       "n": 2,
       "term": 2,
       "pct": 1.0
+    },
+    {
+      "i": "588658",
+      "t": "Acceso e Identidad (IAM) F2",
+      "n_f": 2,
+      "n": 2,
+      "term": 0,
+      "pct": 0.245
+    },
+    {
+      "i": "588608",
+      "t": "Parametrización y Configuración F2",
+      "n_f": 1,
+      "n": 1,
+      "term": 0,
+      "pct": 0.14
     }
   ],
   "features": [
     {
       "i": "487170",
-      "t": "Roles, permisos y segregación de funciones",
+      "t": "Roles, permisos y segregación de funciones F1",
       "e": "2. En Curso",
       "ep": "457548",
-      "ept": "Parametrización y Configuración",
-      "n": 12,
+      "ept": "Parametrización y Configuración F1",
+      "n": 11,
       "term": 4,
-      "pct": 0.7367,
-      "n_pct": 12
+      "pct": 0.7909,
+      "n_pct": 11
     },
     {
       "i": "487224",
       "t": "Onboarding y recuperación",
       "e": "2. En Curso",
       "ep": "435992",
-      "ept": "Acceso e Identidad (IAM)",
+      "ept": "Acceso e Identidad (IAM) F1",
       "n": 9,
       "term": 5,
       "pct": 0.8944,
@@ -89,21 +129,10 @@
       "t": "Autenticación, sesión y MFA",
       "e": "2. En Curso",
       "ep": "435992",
-      "ept": "Acceso e Identidad (IAM)",
+      "ept": "Acceso e Identidad (IAM) F1",
       "n": 7,
       "term": 6,
       "pct": 0.9714,
-      "n_pct": 7
-    },
-    {
-      "i": "487143",
-      "t": "Candidatura, listas y ciclo de designación (incorporación CR-006…010)",
-      "e": "2. En Curso",
-      "ep": "467870",
-      "ept": "Gestión Electoral y Campañas",
-      "n": 7,
-      "term": 0,
-      "pct": 0.35,
       "n_pct": 7
     },
     {
@@ -111,7 +140,7 @@
       "t": "Constitución de campaña",
       "e": "2. En Curso",
       "ep": "467870",
-      "ept": "Gestión Electoral y Campañas",
+      "ept": "Gestión Electoral y Campañas F1",
       "n": 7,
       "term": 0,
       "pct": 0.4143,
@@ -122,10 +151,10 @@
       "t": "Proceso electoral (apertura, topes/plazos y cierre)",
       "e": "2. En Curso",
       "ep": "467870",
-      "ept": "Gestión Electoral y Campañas",
+      "ept": "Gestión Electoral y Campañas F1",
       "n": 6,
       "term": 0,
-      "pct": 0.625,
+      "pct": 0.65,
       "n_pct": 6
     },
     {
@@ -133,7 +162,7 @@
       "t": "Gestion Declaración Anual",
       "e": "2. En Curso",
       "ep": "487098",
-      "ept": "Declaración Anual de Patrimonio",
+      "ept": "Declaración Anual de Patrimonio F1",
       "n": 6,
       "term": 0,
       "pct": 0.4,
@@ -144,7 +173,7 @@
       "t": "Gestión de usuarios",
       "e": "2. En Curso",
       "ep": "457548",
-      "ept": "Parametrización y Configuración",
+      "ept": "Parametrización y Configuración F1",
       "n": 5,
       "term": 3,
       "pct": 0.92,
@@ -155,29 +184,29 @@
       "t": "Parametrización de valores normativos (topes, límites, plazos, umbrales, valor por voto)",
       "e": "2. En Curso",
       "ep": "457548",
-      "ept": "Parametrización y Configuración",
+      "ept": "Parametrización y Configuración F1",
       "n": 5,
       "term": 0,
       "pct": 0.59,
       "n_pct": 5
     },
     {
-      "i": "487223",
-      "t": "Notificaciones IAM y auditoría de acceso",
-      "e": "2. En Curso",
-      "ep": "435992",
-      "ept": "Acceso e Identidad (IAM)",
-      "n": 4,
-      "term": 2,
-      "pct": 0.7875,
-      "n_pct": 4
+      "i": "588458",
+      "t": "Candidatura, listas y ciclo de designación (incorporación CR-006…010) F2",
+      "e": "New",
+      "ep": "588451",
+      "ept": "Gestión Electoral y Campañas F2",
+      "n": 5,
+      "term": 0,
+      "pct": 0.29,
+      "n_pct": 5
     },
     {
       "i": "457549",
       "t": "Marco de parametrización: jurisdicción, moneda, vigencia e índice",
       "e": "2. En Curso",
       "ep": "457548",
-      "ept": "Parametrización y Configuración",
+      "ept": "Parametrización y Configuración F1",
       "n": 4,
       "term": 2,
       "pct": 0.825,
@@ -187,8 +216,8 @@
       "i": "487120",
       "t": "Aportantes y aportes",
       "e": "2. En Curso",
-      "ep": "487090",
-      "ept": "Finanzas y Contabilidad de Campaña",
+      "ep": "588449",
+      "ept": "Finanzas y Contabilidad de Campaña F2",
       "n": 4,
       "term": 0,
       "pct": 0.3,
@@ -199,18 +228,29 @@
       "t": "Subsanación y físico",
       "e": "2. En Curso",
       "ep": "487094",
-      "ept": "Rendición de Cuentas de Campaña",
+      "ept": "Rendición de Cuentas de Campaña F2",
       "n": 4,
       "term": 0,
       "pct": 0.14,
       "n_pct": 4
     },
     {
+      "i": "487223",
+      "t": "Notificaciones IAM y auditoría de acceso F1",
+      "e": "2. En Curso",
+      "ep": "435992",
+      "ept": "Acceso e Identidad (IAM) F1",
+      "n": 3,
+      "term": 2,
+      "pct": 0.9333,
+      "n_pct": 3
+    },
+    {
       "i": "484511",
       "t": "Gestión de catálogos maestros del dominio",
       "e": "2. En Curso",
       "ep": "457548",
-      "ept": "Parametrización y Configuración",
+      "ept": "Parametrización y Configuración F1",
       "n": 3,
       "term": 0,
       "pct": 0.4767,
@@ -221,7 +261,7 @@
       "t": "Catálogo normativo versionado y control de vigencia",
       "e": "2. En Curso",
       "ep": "457548",
-      "ept": "Parametrización y Configuración",
+      "ept": "Parametrización y Configuración F1",
       "n": 3,
       "term": 0,
       "pct": 0.6267,
@@ -232,7 +272,7 @@
       "t": "Trazabilidad y auditoría de la parametrización",
       "e": "2. En Curso",
       "ep": "457548",
-      "ept": "Parametrización y Configuración",
+      "ept": "Parametrización y Configuración F1",
       "n": 3,
       "term": 0,
       "pct": 0.65,
@@ -243,7 +283,7 @@
       "t": "Designación de gerente y contador (núcleo Maestro)",
       "e": "2. En Curso",
       "ep": "467870",
-      "ept": "Gestión Electoral y Campañas",
+      "ept": "Gestión Electoral y Campañas F1",
       "n": 3,
       "term": 0,
       "pct": 0.3,
@@ -254,7 +294,7 @@
       "t": "Gastos y control de topes",
       "e": "2. En Curso",
       "ep": "487090",
-      "ept": "Finanzas y Contabilidad de Campaña",
+      "ept": "Finanzas y Contabilidad de Campaña F1",
       "n": 3,
       "term": 0,
       "pct": 0.39,
@@ -264,8 +304,8 @@
       "i": "487119",
       "t": "Suscripción y eventos a certificación",
       "e": "2. En Curso",
-      "ep": "487098",
-      "ept": "Declaración Anual de Patrimonio",
+      "ep": "588417",
+      "ept": "Declaración Anual de Patrimonio F2",
       "n": 3,
       "term": 0,
       "pct": 0.21,
@@ -276,7 +316,7 @@
       "t": "Transversales",
       "e": "2. En Curso",
       "ep": "467406",
-      "ept": "Transversales",
+      "ept": "Transversales F1",
       "n": 2,
       "term": 2,
       "pct": 1.0,
@@ -287,7 +327,7 @@
       "t": "Bootstrap e identidad semilla",
       "e": "2. En Curso",
       "ep": "435992",
-      "ept": "Acceso e Identidad (IAM)",
+      "ept": "Acceso e Identidad (IAM) F1",
       "n": 2,
       "term": 2,
       "pct": 1.0,
@@ -298,7 +338,7 @@
       "t": "Generación del informe de campaña",
       "e": "2. En Curso",
       "ep": "487094",
-      "ept": "Rendición de Cuentas de Campaña",
+      "ept": "Rendición de Cuentas de Campaña F2",
       "n": 2,
       "term": 0,
       "pct": 0.2,
@@ -309,7 +349,7 @@
       "t": "Suscripción y no repudio",
       "e": "2. En Curso",
       "ep": "487094",
-      "ept": "Rendición de Cuentas de Campaña",
+      "ept": "Rendición de Cuentas de Campaña F2",
       "n": 2,
       "term": 0,
       "pct": 0.14,
@@ -320,7 +360,7 @@
       "t": "Presentación, plazos y bloqueo",
       "e": "2. En Curso",
       "ep": "487094",
-      "ept": "Rendición de Cuentas de Campaña",
+      "ept": "Rendición de Cuentas de Campaña F2",
       "n": 2,
       "term": 0,
       "pct": 0.17,
@@ -331,7 +371,7 @@
       "t": "Ingresos y bancarización",
       "e": "2. En Curso",
       "ep": "487090",
-      "ept": "Finanzas y Contabilidad de Campaña",
+      "ept": "Finanzas y Contabilidad de Campaña F1",
       "n": 2,
       "term": 0,
       "pct": 0.35,
@@ -342,10 +382,21 @@
       "t": "Estructura de la declaración anual",
       "e": "2. En Curso",
       "ep": "487098",
-      "ept": "Declaración Anual de Patrimonio",
+      "ept": "Declaración Anual de Patrimonio F1",
       "n": 2,
       "term": 0,
       "pct": 0.35,
+      "n_pct": 2
+    },
+    {
+      "i": "487143",
+      "t": "Candidatura, listas y ciclo de designación (incorporación CR-006…010) F1",
+      "e": "2. En Curso",
+      "ep": "467870",
+      "ept": "Gestión Electoral y Campañas F1",
+      "n": 2,
+      "term": 0,
+      "pct": 0.5,
       "n_pct": 2
     },
     {
@@ -353,7 +404,7 @@
       "t": "Gestión de Agrupaciones",
       "e": "2. En Curso",
       "ep": "487098",
-      "ept": "Declaración Anual de Patrimonio",
+      "ept": "Declaración Anual de Patrimonio F1",
       "n": 2,
       "term": 0,
       "pct": 0.725,
@@ -364,21 +415,43 @@
       "t": "Presentación y plazos (4 meses)",
       "e": "2. En Curso",
       "ep": "487098",
-      "ept": "Declaración Anual de Patrimonio",
+      "ept": "Declaración Anual de Patrimonio F1",
       "n": 2,
       "term": 0,
       "pct": 0.275,
       "n_pct": 2
     },
     {
-      "i": "487219",
-      "t": "Aprovisionamiento por archivo",
-      "e": "2. En Curso",
-      "ep": "435992",
-      "ept": "Acceso e Identidad (IAM)",
+      "i": "588615",
+      "t": "Roles, permisos y segregación de funciones F2",
+      "e": "New",
+      "ep": "588608",
+      "ept": "Parametrización y Configuración F2",
       "n": 1,
       "term": 0,
       "pct": 0.14,
+      "n_pct": 1
+    },
+    {
+      "i": "487219",
+      "t": "Aprovisionamiento por archivo F2",
+      "e": "2. En Curso",
+      "ep": "588658",
+      "ept": "Acceso e Identidad (IAM) F2",
+      "n": 1,
+      "term": 0,
+      "pct": 0.14,
+      "n_pct": 1
+    },
+    {
+      "i": "589518",
+      "t": "Notificaciones IAM y auditoría de acceso F2",
+      "e": "New",
+      "ep": "588658",
+      "ept": "Acceso e Identidad (IAM) F2",
+      "n": 1,
+      "term": 0,
+      "pct": 0.35,
       "n_pct": 1
     },
     {
@@ -386,7 +459,7 @@
       "t": "Cuenta única y bancarización",
       "e": "2. En Curso",
       "ep": "467870",
-      "ept": "Gestión Electoral y Campañas",
+      "ept": "Gestión Electoral y Campañas F1",
       "n": 1,
       "term": 0,
       "pct": 0.35,
@@ -397,7 +470,7 @@
       "t": "Libro y contabilidad de partida doble",
       "e": "2. En Curso",
       "ep": "487090",
-      "ept": "Finanzas y Contabilidad de Campaña",
+      "ept": "Finanzas y Contabilidad de Campaña F1",
       "n": 1,
       "term": 0,
       "pct": 0.35,
@@ -407,8 +480,8 @@
       "i": "487121",
       "t": "Documento soporte",
       "e": "2. En Curso",
-      "ep": "487090",
-      "ept": "Finanzas y Contabilidad de Campaña",
+      "ep": "588449",
+      "ept": "Finanzas y Contabilidad de Campaña F2",
       "n": 1,
       "term": 0,
       "pct": 0.2,
@@ -929,8 +1002,8 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.14,
-      "f": "487170",
-      "ep": "457548",
+      "f": "588615",
+      "ep": "588608",
       "r": "Alba Yaneth Pinto Pinto"
     },
     {
@@ -984,8 +1057,8 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.35,
-      "f": "487143",
-      "ep": "467870",
+      "f": "588458",
+      "ep": "588451",
       "r": "Sebastian Ocampo Roa"
     },
     {
@@ -1040,7 +1113,7 @@
       "a": 1,
       "v": 0.14,
       "f": "487219",
-      "ep": "435992",
+      "ep": "588658",
       "r": "Alba Yaneth Pinto Pinto"
     },
     {
@@ -1072,8 +1145,8 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.35,
-      "f": "487143",
-      "ep": "467870",
+      "f": "588458",
+      "ep": "588451",
       "r": "Javier Felipe Vasquez Roldan"
     },
     {
@@ -1083,8 +1156,8 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.35,
-      "f": "487143",
-      "ep": "467870",
+      "f": "588458",
+      "ep": "588451",
       "r": "Javier Felipe Vasquez Roldan"
     },
     {
@@ -1094,8 +1167,8 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "487143",
-      "ep": "467870",
+      "f": "588458",
+      "ep": "588451",
       "r": "Elkin Johan Imbachí Sánchez"
     },
     {
@@ -1105,8 +1178,8 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "487143",
-      "ep": "467870",
+      "f": "588458",
+      "ep": "588451",
       "r": "Elkin Johan Imbachí Sánchez"
     },
     {
@@ -1138,8 +1211,8 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.35,
-      "f": "487223",
-      "ep": "435992",
+      "f": "589518",
+      "ep": "588658",
       "r": "Jhon Alexander Rueda Sanchez"
     },
     {
@@ -1216,7 +1289,7 @@
       "a": 1,
       "v": 0.35,
       "f": "487120",
-      "ep": "487090",
+      "ep": "588449",
       "r": "Felipe Andres Lopez"
     },
     {
@@ -1238,7 +1311,7 @@
       "a": 1,
       "v": 0.35,
       "f": "487120",
-      "ep": "487090",
+      "ep": "588449",
       "r": "Jhon Alexander Rueda Sanchez"
     },
     {
@@ -1370,7 +1443,7 @@
       "a": 1,
       "v": null,
       "f": "487120",
-      "ep": "487090",
+      "ep": "588449",
       "r": "Elkin Johan Imbachí Sánchez"
     },
     {
@@ -1381,7 +1454,7 @@
       "a": 1,
       "v": 0.2,
       "f": "487120",
-      "ep": "487090",
+      "ep": "588449",
       "r": "Felipe Andres Lopez"
     },
     {
@@ -1436,7 +1509,7 @@
       "a": 1,
       "v": 0.2,
       "f": "487121",
-      "ep": "487090",
+      "ep": "588449",
       "r": "Ivan Dario Uribe Gonzalez"
     },
     {
@@ -1595,7 +1668,7 @@
     },
     {
       "i": "513952",
-      "t": "Sprint10 - Ivan",
+      "t": "Sprint5 - Ivan",
       "e": "0.0 Transversal",
       "p": "OMITIR",
       "a": 0,
@@ -1667,7 +1740,7 @@
       "a": 1,
       "v": 0.35,
       "f": "487119",
-      "ep": "487098",
+      "ep": "588417",
       "r": "Jhon Alexander Rueda Sanchez"
     },
     {
@@ -1678,7 +1751,7 @@
       "a": 1,
       "v": 0.14,
       "f": "487119",
-      "ep": "487098",
+      "ep": "588417",
       "r": "Ricardo Andres Prieto Callejas"
     },
     {
@@ -1689,7 +1762,7 @@
       "a": 1,
       "v": 0.14,
       "f": "487119",
-      "ep": "487098",
+      "ep": "588417",
       "r": "Ricardo Andres Prieto Callejas"
     },
     {
@@ -2003,13 +2076,13 @@
     {
       "i": "548268",
       "t": "HU_GesPro_102_Motor de carga con vista previa y lote",
-      "e": "6.4 Desplegado QA",
+      "e": "7. Backlog QA",
       "p": "QA",
       "a": 1,
       "v": 0.65,
       "f": "487149",
       "ep": "467870",
-      "r": "Jose Luis Cortes Jerez"
+      "r": "John Sebastian Rincon Pulido"
     },
     {
       "i": "548289",
@@ -2025,10 +2098,10 @@
     {
       "i": "548297",
       "t": "HU_GesPro_103 Gestión individual agrupaciones políticas sujetos obligados",
-      "e": "6. Desarrollo",
+      "e": "6.3 En Espera Despliegue a QA",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.35,
+      "v": 0.5,
       "f": "487149",
       "ep": "467870",
       "r": "Jose Luis Cortes Jerez"
@@ -2373,56 +2446,78 @@
       "f": "467408",
       "ep": "467406",
       "r": "Dario Alejandro Gomez Torres"
+    },
+    {
+      "i": "588623",
+      "t": "Sprint10 - Ivan",
+      "e": "0.0 Transversal",
+      "p": "OMITIR",
+      "a": 0,
+      "v": null,
+      "f": "467408",
+      "ep": "467406",
+      "r": ""
+    },
+    {
+      "i": "588644",
+      "t": "Sprint_10_Lizeth Monsalve",
+      "e": "0.0 Transversal",
+      "p": "OMITIR",
+      "a": 0,
+      "v": null,
+      "f": null,
+      "ep": null,
+      "r": "lizeth paola monsalve"
     }
   ],
   "kpi": {
-    "n_hu": 178,
+    "n_hu": 180,
     "n_hu_activas": 120,
     "hu_sin_feature": 0,
-    "n_feature": 32,
-    "n_epic": 7,
-    "n_feature_con_hu": 32,
+    "n_feature": 35,
+    "n_epic": 12,
+    "n_feature_con_hu": 35,
     "feature_sin_hu": 0,
-    "hu_omitidas": 55,
-    "pct_global": 0.5698,
+    "hu_omitidas": 57,
+    "pct_global": 0.571,
     "term_global": 26,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 2,
-    "feature_estado_ajeno": 0,
+    "feature_estado_ajeno": 3,
     "feature_removido_con_hu": 0
   },
   "homologacion": "Homologación estados Azure proyectos V2.xlsx · hoja 461",
   "cmi": {
-    "tactico": 0.3322,
-    "estrategico": 0.0625,
-    "n": 32,
+    "tactico": 0.3197,
+    "estrategico": 0.0571,
+    "n": 35,
     "d": 2,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 32,
+    "feat_total": 35,
     "feat_ent": 2,
     "hu_total": 120,
     "buckets": {
       "100": 26,
       "75": 15,
-      "50": 1,
-      "20": 55,
+      "50": 0,
+      "20": 56,
       "0": 23
     },
     "hu_buckets": {
       "100": 26,
       "75": 15,
-      "50": 1,
-      "20": 55,
+      "50": 0,
+      "20": 56,
       "0": 23
     },
     "feat_buckets": {
       "100": 2,
-      "75": 3,
-      "50": 4,
-      "20": 10,
-      "0": 13
+      "75": 4,
+      "50": 3,
+      "20": 12,
+      "0": 14
     }
   }
 }

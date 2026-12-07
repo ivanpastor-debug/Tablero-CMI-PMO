@@ -1,8 +1,8 @@
 {
   "codigo": "419-RAMA",
-  "corte": "2026-12-04",
-  "generado": "2026-12-04 08:53",
-  "archivo": "HU_419-RAMA_20261204.csv",
+  "corte": "2026-12-07",
+  "generado": "2026-12-07 11:12",
+  "archivo": "HU_419-RAMA_20261207.csv",
   "epics": [
     {
       "i": "531912",
@@ -10,15 +10,15 @@
       "n_f": 13,
       "n": 63,
       "term": 0,
-      "pct": 0.5492
+      "pct": 0.5952
     },
     {
       "i": "373561",
       "t": "419_EP_RAMA_ PRIORIZACIÓN_3",
       "n_f": 7,
       "n": 57,
-      "term": 35,
-      "pct": 0.9544
+      "term": 39,
+      "pct": 0.9684
     },
     {
       "i": "380257",
@@ -26,7 +26,7 @@
       "n_f": 7,
       "n": 53,
       "term": 10,
-      "pct": 0.7925
+      "pct": 0.9189
     },
     {
       "i": "399880",
@@ -34,7 +34,7 @@
       "n_f": 8,
       "n": 50,
       "term": 0,
-      "pct": 0.846
+      "pct": 0.9
     },
     {
       "i": "407898",
@@ -42,7 +42,7 @@
       "n_f": 5,
       "n": 39,
       "term": 5,
-      "pct": 0.8769
+      "pct": 0.9128
     },
     {
       "i": "360573",
@@ -56,9 +56,9 @@
       "i": "360576",
       "t": "419_EP_RAMA_PRIORIZACIÓN_2",
       "n_f": 9,
-      "n": 29,
+      "n": 30,
       "term": 29,
-      "pct": 1.0
+      "pct": 0.9933
     },
     {
       "i": "417388",
@@ -66,7 +66,7 @@
       "n_f": 3,
       "n": 17,
       "term": 0,
-      "pct": 0.8176
+      "pct": 0.7588
     },
     {
       "i": "585964",
@@ -82,7 +82,7 @@
       "n_f": 2,
       "n": 10,
       "term": 0,
-      "pct": 0.174
+      "pct": 0.23
     }
   ],
   "features": [
@@ -93,8 +93,8 @@
       "ep": "373561",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_3",
       "n": 19,
-      "term": 0,
-      "pct": 0.8789,
+      "term": 4,
+      "pct": 0.9211,
       "n_pct": 19
     },
     {
@@ -116,7 +116,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_4",
       "n": 13,
       "term": 0,
-      "pct": 0.8462,
+      "pct": 0.9,
       "n_pct": 13
     },
     {
@@ -127,7 +127,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_6",
       "n": 13,
       "term": 4,
-      "pct": 0.8769,
+      "pct": 0.9308,
       "n_pct": 13
     },
     {
@@ -138,7 +138,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_6",
       "n": 11,
       "term": 0,
-      "pct": 0.8727,
+      "pct": 0.9,
       "n_pct": 11
     },
     {
@@ -149,7 +149,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_6",
       "n": 10,
       "term": 0,
-      "pct": 0.87,
+      "pct": 0.9,
       "n_pct": 10
     },
     {
@@ -160,7 +160,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_5",
       "n": 10,
       "term": 0,
-      "pct": 0.83,
+      "pct": 0.9,
       "n_pct": 10
     },
     {
@@ -182,7 +182,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_4",
       "n": 9,
       "term": 0,
-      "pct": 0.5667,
+      "pct": 0.9,
       "n_pct": 9
     },
     {
@@ -193,7 +193,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_4",
       "n": 9,
       "term": 0,
-      "pct": 0.6,
+      "pct": 0.9,
       "n_pct": 9
     },
     {
@@ -226,7 +226,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_5",
       "n": 8,
       "term": 0,
-      "pct": 0.8625,
+      "pct": 0.9,
       "n_pct": 8
     },
     {
@@ -248,7 +248,7 @@
       "ept": "419_EP_RAMA_ BACKLOG",
       "n": 7,
       "term": 0,
-      "pct": 0.12,
+      "pct": 0.2,
       "n_pct": 7
     },
     {
@@ -270,7 +270,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_7",
       "n": 7,
       "term": 0,
-      "pct": 0.8571,
+      "pct": 0.7714,
       "n_pct": 7
     },
     {
@@ -314,7 +314,18 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_4",
       "n": 6,
       "term": 0,
-      "pct": 0.85,
+      "pct": 0.9,
+      "n_pct": 6
+    },
+    {
+      "i": "360699",
+      "t": "419_FT_RAMA_ADMINISTRAR_PARAMETROS_HITO_(TIEMPOS_PAMETROS_DE_CLAVES_(INGRESO_Y_FIRMA_ELECTRONICA)_TERMINOS_&_CONDICIONES_Y_SESION)__/_ADMINISTRAR_PARAMETROS_V1V1",
+      "e": "4. Cerrado",
+      "ep": "360576",
+      "ept": "419_EP_RAMA_PRIORIZACIÓN_2",
+      "n": 6,
+      "term": 5,
+      "pct": 0.9667,
       "n_pct": 6
     },
     {
@@ -336,7 +347,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_5",
       "n": 6,
       "term": 0,
-      "pct": 0.85,
+      "pct": 0.9,
       "n_pct": 6
     },
     {
@@ -347,7 +358,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_5",
       "n": 6,
       "term": 0,
-      "pct": 0.75,
+      "pct": 0.9,
       "n_pct": 6
     },
     {
@@ -358,18 +369,18 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_7",
       "n": 6,
       "term": 0,
-      "pct": 0.85,
+      "pct": 0.8167,
       "n_pct": 6
     },
     {
       "i": "532582",
       "t": "419_PR_TRASLADO MASIVO",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "531912",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 6,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.8,
       "n_pct": 6
     },
     {
@@ -395,17 +406,6 @@
       "n_pct": 5
     },
     {
-      "i": "360699",
-      "t": "419_FT_RAMA_ADMINISTRAR_PARAMETROS_HITO_(TIEMPOS_PAMETROS_DE_CLAVES_(INGRESO_Y_FIRMA_ELECTRONICA)_TERMINOS_&_CONDICIONES_Y_SESION)__/_ADMINISTRAR_PARAMETROS_V1V1",
-      "e": "4. Cerrado",
-      "ep": "360576",
-      "ept": "419_EP_RAMA_PRIORIZACIÓN_2",
-      "n": 5,
-      "term": 5,
-      "pct": 1.0,
-      "n_pct": 5
-    },
-    {
       "i": "360726",
       "t": "419_FT_RAMA_ACTUALIZACIÓN_DE_DATOS_DEL_CLIENTE_/_ACTUALIZACION_DATOS_DEL_TERCERO_V1 - R2",
       "e": "3. Entregado",
@@ -413,7 +413,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_5",
       "n": 5,
       "term": 0,
-      "pct": 0.86,
+      "pct": 0.9,
       "n_pct": 5
     },
     {
@@ -452,12 +452,12 @@
     {
       "i": "532569",
       "t": "419_PR_TRASLADO INDIVIDUAL",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "531912",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 5,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.74,
       "n_pct": 5
     },
     {
@@ -545,7 +545,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_5",
       "n": 4,
       "term": 0,
-      "pct": 0.875,
+      "pct": 0.9,
       "n_pct": 4
     },
     {
@@ -556,7 +556,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_6",
       "n": 4,
       "term": 0,
-      "pct": 0.875,
+      "pct": 0.9,
       "n_pct": 4
     },
     {
@@ -567,7 +567,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_7",
       "n": 4,
       "term": 0,
-      "pct": 0.7,
+      "pct": 0.65,
       "n_pct": 4
     },
     {
@@ -578,7 +578,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 4,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.55,
       "n_pct": 4
     },
     {
@@ -611,7 +611,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 4,
       "term": 0,
-      "pct": 0.575,
+      "pct": 0.5,
       "n_pct": 4
     },
     {
@@ -688,7 +688,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_5",
       "n": 3,
       "term": 0,
-      "pct": 0.8333,
+      "pct": 0.9,
       "n_pct": 3
     },
     {
@@ -971,10 +971,10 @@
     {
       "i": "360611",
       "t": "419_PR_HU001_Listar_usuarios_V1",
-      "e": "6.2 Ajustes DDEV",
-      "p": "DESARROLLO",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.45,
+      "v": 0.9,
       "f": "360610",
       "ep": "380257",
       "r": "Johnatan Alonso Ospina Zapata"
@@ -982,10 +982,10 @@
     {
       "i": "360612",
       "t": "419_PR_HU002_Ver_detalles_usuario_V1",
-      "e": "6.2 Ajustes DDEV",
-      "p": "DESARROLLO",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.45,
+      "v": 0.9,
       "f": "360610",
       "ep": "380257",
       "r": "Johnatan Alonso Ospina Zapata"
@@ -993,10 +993,10 @@
     {
       "i": "360613",
       "t": "419_PR_HU004_Solicitud_de_Creación_de_usuarios",
-      "e": "6.2 Ajustes DDEV",
-      "p": "DESARROLLO",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.45,
+      "v": 0.9,
       "f": "360610",
       "ep": "380257",
       "r": "Johnatan Alonso Ospina Zapata"
@@ -1004,10 +1004,10 @@
     {
       "i": "360614",
       "t": "419_PR_HU005_Gestionar_Solicitud_Usuarios",
-      "e": "6.2 Ajustes DDEV",
-      "p": "DESARROLLO",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.45,
+      "v": 0.9,
       "f": "360610",
       "ep": "380257",
       "r": "Johnatan Alonso Ospina Zapata"
@@ -1510,10 +1510,10 @@
     {
       "i": "363665",
       "t": "419_PR_HU003_Descargar_listado_usuarios_V1",
-      "e": "6.2 Ajustes DDEV",
-      "p": "DESARROLLO",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.45,
+      "v": 0.9,
       "f": "360610",
       "ep": "380257",
       "r": "Johnatan Alonso Ospina Zapata"
@@ -1521,10 +1521,10 @@
     {
       "i": "363668",
       "t": "419_PR_HU006_Ver_Detalles_Solicitud_de_Creación_de_usuarios",
-      "e": "6.2 Ajustes DDEV",
-      "p": "DESARROLLO",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.45,
+      "v": 0.9,
       "f": "360610",
       "ep": "380257",
       "r": "Johnatan Alonso Ospina Zapata"
@@ -1554,10 +1554,10 @@
     {
       "i": "363679",
       "t": "419_PR_RE_US_HU001_Reenvio_Email_Bienvenida",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": null,
       "ep": null,
       "r": "Carlos Alberto Osorio"
@@ -1565,10 +1565,10 @@
     {
       "i": "363680",
       "t": "419_PR_RE_US_HU002_Solicitud_Regeneracion_Usuario",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": null,
       "ep": null,
       "r": "Carlos Alberto Osorio"
@@ -1576,10 +1576,10 @@
     {
       "i": "363681",
       "t": "419_PR_RE_US_HU003_Gestion_Regeneracion_Usuario",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": null,
       "ep": null,
       "r": "Carlos Alberto Osorio"
@@ -1631,10 +1631,10 @@
     {
       "i": "372359",
       "t": "419_PR_UX_HU001_Diseño UX/UI RAMA_ATENCIÓN_DE_SOLICITUDES_Y_NOVEDADES",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "360727",
       "ep": "380257",
       "r": "Ricardo Andres Guzman Guzman"
@@ -1642,10 +1642,10 @@
     {
       "i": "372864",
       "t": "419_PR_TEC001_Arquitectura_Tecnológica_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "360727",
       "ep": "380257",
       "r": "Hellen Alejandra Rincon Soler"
@@ -1774,10 +1774,10 @@
     {
       "i": "375889",
       "t": "419_PR_TEC002_Arquitectura_Datos_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "360727",
       "ep": "380257",
       "r": "Sebastian Robayo Cardozo"
@@ -1899,8 +1899,8 @@
       "p": "QA",
       "a": 1,
       "v": 0.8,
-      "f": null,
-      "ep": null,
+      "f": "360699",
+      "ep": "360576",
       "r": "Julio Martín Chipatecua Hernandez"
     },
     {
@@ -1939,10 +1939,10 @@
     {
       "i": "379357",
       "t": "419_PR_HU001_Crear_Mensaje_Home_Rama",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "376204",
       "ep": "380257",
       "r": "Fabio Alexander Ruiz Torrejano"
@@ -1972,10 +1972,10 @@
     {
       "i": "380894",
       "t": "419_PR_TEC001_Arquitectura de Datos",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "360726",
       "ep": "399880",
       "r": "Hellen Alejandra Rincon Soler"
@@ -2236,10 +2236,10 @@
     {
       "i": "385240",
       "t": "419_PR_TEC001_Arquitectura_Datos",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "376244",
       "ep": "399880",
       "r": "Hellen Alejandra Rincon Soler"
@@ -2258,10 +2258,10 @@
     {
       "i": "386368",
       "t": "419_PB_UX_HU004_Diseño_UX/UI_SP3_RAMA_PORCENTAJE_APLICACIÓN_IBR_LIQUIDACIÓN_RENDIMIENTOS",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "376244",
       "ep": "399880",
       "r": "Ricardo Andres Guzman Guzman"
@@ -2324,10 +2324,10 @@
     {
       "i": "387732",
       "t": "419_PR_TEC002_Arquitectura_Tecnologica_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "376244",
       "ep": "399880",
       "r": "Hellen Alejandra Rincon Soler"
@@ -2500,10 +2500,10 @@
     {
       "i": "391291",
       "t": "419_PR_TEC001_Arquitectura_Tecnológica_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "360610",
       "ep": "380257",
       "r": "Hellen Alejandra Rincon Soler"
@@ -2511,10 +2511,10 @@
     {
       "i": "392264",
       "t": "419_PR_LPN_HU001_Listar_Plantillas_Notificacion",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": null,
       "ep": null,
       "r": "Hellen Alejandra Rincon Soler"
@@ -2533,10 +2533,10 @@
     {
       "i": "392781",
       "t": "419_PR_TEC002_Arquitectura_Datos",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "387209",
       "ep": "373561",
       "r": "Hellen Alejandra Rincon Soler"
@@ -2555,10 +2555,10 @@
     {
       "i": "393478",
       "t": "419_PR_TEC002_Arquitectura_Datos",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "360610",
       "ep": "380257",
       "r": "Hellen Alejandra Rincon Soler"
@@ -2566,10 +2566,10 @@
     {
       "i": "393618",
       "t": "419_PR_HU002_Listar_Mensaje_Home_Rama",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "376204",
       "ep": "380257",
       "r": "Fabio Alexander Ruiz Torrejano"
@@ -2577,10 +2577,10 @@
     {
       "i": "393619",
       "t": "419_PR_HU003_Modificar_Mensaje_Home_Rama",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "376204",
       "ep": "380257",
       "r": "Fabio Alexander Ruiz Torrejano"
@@ -2588,10 +2588,10 @@
     {
       "i": "393620",
       "t": "419_PR_HU004_Activar/Inactivar_Mensaje_Home_Rama",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "376204",
       "ep": "380257",
       "r": "Fabio Alexander Ruiz Torrejano"
@@ -2599,10 +2599,10 @@
     {
       "i": "393621",
       "t": "419_PR_HU005_Ver_detalle_Mensaje_Home_Rama",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "376204",
       "ep": "380257",
       "r": "Fabio Alexander Ruiz Torrejano"
@@ -2610,10 +2610,10 @@
     {
       "i": "393622",
       "t": "419_PR_HU006_visualizar_mensajes_Home_Rama",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "376204",
       "ep": "380257",
       "r": "Fabio Alexander Ruiz Torrejano"
@@ -2621,10 +2621,10 @@
     {
       "i": "393623",
       "t": "419_PR_HU007_Priorizar_mensajes_home_Rama",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "376204",
       "ep": "380257",
       "r": "Fabio Alexander Ruiz Torrejano"
@@ -2632,10 +2632,10 @@
     {
       "i": "394882",
       "t": "419_PR_MPN_HU002_Modificar_Plantilla_Notificacion",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": null,
       "ep": null,
       "r": "Hellen Alejandra Rincon Soler"
@@ -2643,10 +2643,10 @@
     {
       "i": "394895",
       "t": "419_PR_VDN_HU003_Ver_Detalle_Plantilla_Notificacion",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": null,
       "ep": null,
       "r": "Hellen Alejandra Rincon Soler"
@@ -2654,10 +2654,10 @@
     {
       "i": "394917",
       "t": "419_PR_ADN_HU004_Activar/Desactivar_Plantilla_Notificacion",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": null,
       "ep": null,
       "r": "Hellen Alejandra Rincon Soler"
@@ -2665,10 +2665,10 @@
     {
       "i": "396419",
       "t": "419_PR_TEC001_Arquitectura de datos",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "376204",
       "ep": "380257",
       "r": "Fabio Alexander Ruiz Torrejano"
@@ -2720,10 +2720,10 @@
     {
       "i": "398489",
       "t": "419_PR_TEC001_Arquitectura_de_datos",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "387125",
       "ep": "399880",
       "r": "Hellen Alejandra Rincon Soler"
@@ -2764,10 +2764,10 @@
     {
       "i": "399128",
       "t": "419_PR_HU001_Solicitud_de_Ingreso_de_Novedad_de_Usuario_Rama_Judicial",
-      "e": "2. Elaboración HU",
+      "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.12,
+      "v": 0.2,
       "f": "399127",
       "ep": "360689",
       "r": "Sandra Johana Romero"
@@ -2819,10 +2819,10 @@
     {
       "i": "400631",
       "t": "419_PR_NOT_HU002_Listar_notificaciones_pendientes_v1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": null,
       "ep": null,
       "r": "Hellen Alejandra Rincon Soler"
@@ -2852,10 +2852,10 @@
     {
       "i": "401322",
       "t": "419_PR_HU002_Consultar_Detalle_de_Solicitudes_y_Novedades_de_Usuario_Rama",
-      "e": "2. Elaboración HU",
+      "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.12,
+      "v": 0.2,
       "f": "399127",
       "ep": "360689",
       "r": "Sandra Johana Romero"
@@ -2863,10 +2863,10 @@
     {
       "i": "401326",
       "t": "419_PR_HU003_Gestionar_Solicitudes_y_Novedades_de_Usuario_Rama",
-      "e": "2. Elaboración HU",
+      "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.12,
+      "v": 0.2,
       "f": "399127",
       "ep": "360689",
       "r": "Sandra Johana Romero"
@@ -2874,10 +2874,10 @@
     {
       "i": "401329",
       "t": "419_PR_HU004_Consultar_Detalle_de_Solicitud_Firmas_Banco",
-      "e": "2. Elaboración HU",
+      "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.12,
+      "v": 0.2,
       "f": "399127",
       "ep": "360689",
       "r": "Sandra Johana Romero"
@@ -2885,10 +2885,10 @@
     {
       "i": "401332",
       "t": "419_PR_HU005_Gestionar_Tarjeta_de_Firmas_Banco",
-      "e": "2. Elaboración HU",
+      "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.12,
+      "v": 0.2,
       "f": "399127",
       "ep": "360689",
       "r": "Sandra Johana Romero"
@@ -2896,10 +2896,10 @@
     {
       "i": "401335",
       "t": "419_PR_HU006_Creacion_de_Novedades_de_Usuarios_Directo",
-      "e": "2. Elaboración HU",
+      "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.12,
+      "v": 0.2,
       "f": "399127",
       "ep": "360689",
       "r": "Sandra Johana Romero"
@@ -2940,10 +2940,10 @@
     {
       "i": "402123",
       "t": "419_PB_UX_HU006_Diseño_UX/UI_SP3_RAMA_ADMINISTRACIÓN_DE_USUARIOS",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "360610",
       "ep": "380257",
       "r": "Ricardo Andres Guzman Guzman"
@@ -3039,10 +3039,10 @@
     {
       "i": "404068",
       "t": "ADR-003 – Arquitectura Tecnologica Feature Policy (MSNavigationService)",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "383789",
       "ep": "380257",
       "r": "Sergio Andres Arias Escandon"
@@ -3050,10 +3050,10 @@
     {
       "i": "404163",
       "t": "ADR-003 – Arquitectura Datos Feature Policy (MSNavigationService)",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "383789",
       "ep": "380257",
       "r": "Oscar Ivan Mosquera Acevedo"
@@ -3061,10 +3061,10 @@
     {
       "i": "404188",
       "t": "ADR-004 – Arquitectura Datos  administracion de horarios catalogo",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "383789",
       "ep": "380257",
       "r": "Sergio Andres Arias Escandon"
@@ -3072,10 +3072,10 @@
     {
       "i": "404308",
       "t": "419_PR_TEC001_Arquitectura_de_Datos_(Feature Policy Projection)",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "387209",
       "ep": "373561",
       "r": "Sergio Andres Arias Escandon"
@@ -3083,10 +3083,10 @@
     {
       "i": "404652",
       "t": "419_PR_TEC002_Arquitectura_Tecnologica",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "360726",
       "ep": "399880",
       "r": "Hellen Alejandra Rincon Soler"
@@ -3160,10 +3160,10 @@
     {
       "i": "405105",
       "t": "419_PB_UX_HU011_Diseño_UX/UI_SP3_RAMA_MENSAJES_HOME_BANCO",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "376204",
       "ep": "380257",
       "r": "Fabio Alexander Ruiz Torrejano"
@@ -3193,10 +3193,10 @@
     {
       "i": "407239",
       "t": "419_PR_TEC003_Arquitectura_Tecnologica",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "387209",
       "ep": "373561",
       "r": "Hellen Alejandra Rincon Soler"
@@ -3237,10 +3237,10 @@
     {
       "i": "408219",
       "t": "- 419_PB_UX_HU001_Diseño_UX/UI_SP4_PREGUNTAS FRECUENTES (CONFIGURACION Y BASE CONOCIMIENTO)",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "387209",
       "ep": "373561",
       "r": "Andres David Silva Merchan"
@@ -3248,10 +3248,10 @@
     {
       "i": "408860",
       "t": "419_PR_TEC002_Arquitectura_Tecnologica",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "387125",
       "ep": "399880",
       "r": "Hellen Alejandra Rincon Soler"
@@ -3314,10 +3314,10 @@
     {
       "i": "409932",
       "t": "419_PR_TEC001_Arquitectura de datos",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "400614",
       "ep": "399880",
       "r": "Fabio Alexander Ruiz Torrejano"
@@ -3336,10 +3336,10 @@
     {
       "i": "410093",
       "t": "419_PR_TEC002_Arquitectura_Tecnologica",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "400614",
       "ep": "399880",
       "r": "Fabio Alexander Ruiz Torrejano"
@@ -3347,10 +3347,10 @@
     {
       "i": "410639",
       "t": "Arquitectura Tecnologica (Integraciones SP1 RAMA)",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "383789",
       "ep": "380257",
       "r": "Sergio Andres Arias Escandon"
@@ -3358,10 +3358,10 @@
     {
       "i": "411078",
       "t": "419_PR_TEC001_Arquitectura_Datos",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "405324",
       "ep": "399880",
       "r": "Hellen Alejandra Rincon Soler"
@@ -3369,10 +3369,10 @@
     {
       "i": "411379",
       "t": "419_PR_TI_Arquitectura_Tecnologica_Control_De_Cambios_HU004_Control_Dual_Tasa_IBR",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "383789",
       "ep": "380257",
       "r": "Brayam Daniel Duque Cortes"
@@ -3380,10 +3380,10 @@
     {
       "i": "411381",
       "t": "419_PR_TI_Arquitectura_Tecnologica_Control_De_Cambios_HU005_Control_Dual_Porcentaje_IBR",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "383789",
       "ep": "380257",
       "r": "Brayam Daniel Duque Cortes"
@@ -3402,10 +3402,10 @@
     {
       "i": "413647",
       "t": "- 419_PB_UX_HU002_Diseño_UX/UI_SP4_CONTROL DE CAMBIOS",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "383789",
       "ep": "380257",
       "r": "Ricardo Andres Guzman Guzman"
@@ -3424,10 +3424,10 @@
     {
       "i": "414209",
       "t": "419_PR_TEC001_arquitectura de datos",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "398805",
       "ep": "399880",
       "r": "Hellen Alejandra Rincon Soler"
@@ -3435,10 +3435,10 @@
     {
       "i": "414549",
       "t": "419_PR_TEC002_Arquitectura_Tecnologica",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "398805",
       "ep": "399880",
       "r": "Hellen Alejandra Rincon Soler"
@@ -3523,10 +3523,10 @@
     {
       "i": "417947",
       "t": "419_PB_UX_HU004_Diseño_UX/UI_SP4_GESTION DE NOTIFICACIONES-RAMA",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "400614",
       "ep": "399880",
       "r": "Fabio Alexander Ruiz Torrejano"
@@ -3545,10 +3545,10 @@
     {
       "i": "422475",
       "t": "419_PB_UX_HU005_Diseño_UX/UI_SP4_REGISTRO Y CONSULTA DE INCIDENTES",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "387125",
       "ep": "399880",
       "r": "Ricardo Andres Guzman Guzman"
@@ -3556,10 +3556,10 @@
     {
       "i": "427749",
       "t": "419_PR_HU003_Marcar_Dependencia_Principal_Usuarios",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "430487",
       "ep": "407898",
       "r": "Jhon Fredy Valencia Naranjo"
@@ -3589,10 +3589,10 @@
     {
       "i": "430363",
       "t": "419_PR_TEC001_Arquitectura_de_Datos_Inactivar_Catalogo",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "427745",
       "ep": "399880",
       "r": "Angela Maria Valbuena Aponte"
@@ -3644,10 +3644,10 @@
     {
       "i": "431512",
       "t": "419_PR_TEC001_Arquitectura_Tecnologica_Ajustar_Inactivar_Catalogo",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "427745",
       "ep": "399880",
       "r": "Sergio Andres Arias Escandon"
@@ -3655,10 +3655,10 @@
     {
       "i": "432178",
       "t": "419_PR_TEC002_Arquitectura_de_Datos_Identificar_Entidad_Portal_Rama",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "427745",
       "ep": "399880",
       "r": "Oscar Ivan Mosquera Acevedo"
@@ -3666,10 +3666,10 @@
     {
       "i": "432644",
       "t": "419_PR_TEC002_Arquitectura_Tecnologica_Identificar_Entidad_Portal_Rama",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "427745",
       "ep": "399880",
       "r": "Hellen Alejandra Rincon Soler"
@@ -3677,10 +3677,10 @@
     {
       "i": "433156",
       "t": "419_PR_TEC003_Arquitectura_de datos_Ajustes_Configuración_Solicitudes",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "427745",
       "ep": "399880",
       "r": "Carlos Andres Lopez"
@@ -3710,10 +3710,10 @@
     {
       "i": "433683",
       "t": "419_PR_TEC003_Arquitectura_Tecnologica_Ajustes_Configuración_Solicitudes",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "427745",
       "ep": "399880",
       "r": "Brayam Daniel Duque Cortes"
@@ -3721,10 +3721,10 @@
     {
       "i": "434375",
       "t": "419_PB_UX_HU001_Diseño_UX/UI_SP4_RAMA_ENROLAMIENTO VINCULACION DE DEPENDENCIAS",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "431395",
       "ep": "407898",
       "r": "Hellen Alejandra Rincon Soler"
@@ -3732,10 +3732,10 @@
     {
       "i": "434378",
       "t": "419_PB_UX_HU001_Diseño_UX/UI_SP5_CONTROLES_CAMBIO_RAMA",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "427745",
       "ep": "399880",
       "r": "Ricardo Andres Guzman Guzman"
@@ -3754,10 +3754,10 @@
     {
       "i": "437615",
       "t": "419_PR_HU002_Generar_Código_Radicación_Solicitudes",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "430487",
       "ep": "407898",
       "r": "Jhon Fredy Valencia Naranjo"
@@ -3842,10 +3842,10 @@
     {
       "i": "456961",
       "t": "419_PB_UX_HU001_Diseño_UX/UI_VINCULACION DE DEPENDENCIAS_RAMA",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "431449",
       "ep": "407898",
       "r": "Hellen Alejandra Rincon Soler"
@@ -3853,10 +3853,10 @@
     {
       "i": "457962",
       "t": "419_PR_HU008_Transversal_Generación_NumeroOficio",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.9,
       "f": "430487",
       "ep": "407898",
       "r": "Jhon Fredy Valencia Naranjo"
@@ -3864,10 +3864,10 @@
     {
       "i": "459293",
       "t": "419_PB_UX_HU001_Diseño_UX/UI_INFORME DE CONSULTAS CHAT VIRTUAL_RAMA",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "400066",
       "ep": "407898",
       "r": "Hellen Alejandra Rincon Soler"
@@ -3930,10 +3930,10 @@
     {
       "i": "462686",
       "t": "419_PR_TEC001_Arquitectura de Datos",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "414050",
       "ep": "417388",
       "r": "Jhon Fredy Valencia Naranjo"
@@ -3941,10 +3941,10 @@
     {
       "i": "462697",
       "t": "419_PR_TEC001_Arquitectura de Datos",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "416773",
       "ep": "417388",
       "r": "Johnatan Alonso Ospina Zapata"
@@ -3963,10 +3963,10 @@
     {
       "i": "463043",
       "t": "419_PR_TEC001_arquitectura_de_datos",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "400066",
       "ep": "407898",
       "r": "Hellen Alejandra Rincon Soler"
@@ -3974,10 +3974,10 @@
     {
       "i": "466196",
       "t": "419_PR_TEC001_Arquitectura_Tecnologica_Vinculacion_Dependencias_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "431449",
       "ep": "407898",
       "r": "Hellen Alejandra Rincon Soler"
@@ -3985,10 +3985,10 @@
     {
       "i": "466480",
       "t": "419_PR_TEC002_Arquitectura_Tecnologica_Codigo_Radicado_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "430487",
       "ep": "407898",
       "r": "Santiago Torifa Manso"
@@ -3996,10 +3996,10 @@
     {
       "i": "466896",
       "t": "419_PR_TEC002_Arquitectura_Tecnologica",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "400066",
       "ep": "407898",
       "r": "Hellen Alejandra Rincon Soler"
@@ -4007,10 +4007,10 @@
     {
       "i": "467575",
       "t": "419_PB_UX_HU001_Diseño_UX/UI_REGISTRO Y LEVANTAMIENTO ORDEN DE NO PAGO MASIVO_RAMA",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "416773",
       "ep": "417388",
       "r": "Hellen Alejandra Rincon Soler"
@@ -4029,10 +4029,10 @@
     {
       "i": "467765",
       "t": "419_PR_TEC002_Arquitectura_Tecnologica",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "416773",
       "ep": "417388",
       "r": "Johnatan Alonso Ospina Zapata"
@@ -4040,10 +4040,10 @@
     {
       "i": "475329",
       "t": "419_PR_TEC002_arquitectura_de_datos",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.8,
+      "v": 0.9,
       "f": "431449",
       "ep": "407898",
       "r": "Hellen Alejandra Rincon Soler"
@@ -4051,10 +4051,10 @@
     {
       "i": "478836",
       "t": "419_PB_UX_HU_NOVEDADES DE PERSONAL_RAMA",
-      "e": "2. Elaboración HU",
+      "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.12,
+      "v": 0.2,
       "f": "399127",
       "ep": "360689",
       "r": "Ricardo Andres Guzman Guzman"
@@ -4150,10 +4150,10 @@
     {
       "i": "504809",
       "t": "419_PR_TEC001_Arquitectura_Tecnologica_Alinear_Mensajes",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "421344",
       "ep": "417388",
       "r": "Hellen Alejandra Rincon Soler"
@@ -4282,35 +4282,35 @@
     {
       "i": "532574",
       "t": "419_PR_TP_HU001_Ingreso de solicitud de Traslado de Proceso Individual",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "532569",
       "ep": "531912",
-      "r": "Juan Jose Oquendo Medina"
+      "r": "Carlos Alberto Valero Peña"
     },
     {
       "i": "532575",
       "t": "419_PR_TP_HU002_Gestionar_Autorización_rechazo_Traslado_Proceso_Individual",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "532569",
       "ep": "531912",
-      "r": "Juan Jose Oquendo Medina"
+      "r": "Carlos Alberto Valero Peña"
     },
     {
       "i": "532577",
       "t": "419_PR_TP_HU003_Procesar_Registros_Traslado_Proceso_Individual",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "532569",
       "ep": "531912",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Carlos Alberto Valero Peña"
     },
     {
       "i": "532580",
@@ -4326,46 +4326,46 @@
     {
       "i": "532588",
       "t": "419_PR_TPM_HU001_Descargar_y_cargar_archivo_Traslado_Procesos_Masivo",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "532582",
       "ep": "531912",
-      "r": "Cristian Andres Marin Durango"
+      "r": "Viki Liseth Cruz Plaza"
     },
     {
       "i": "532590",
       "t": "419_PR_TPM_HU002_Gestionar_Autorizacion_Rechazo_Traslado_Procesos_Masivo",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "532582",
       "ep": "531912",
-      "r": "Cristian Andres Marin Durango"
+      "r": "Viki Liseth Cruz Plaza"
     },
     {
       "i": "532591",
       "t": "419_PR_TPM_HU003_Procesar_Registros_Traslado_Procesos_Masivo",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "532582",
       "ep": "531912",
-      "r": "Cristian Andres Marin Durango"
+      "r": "Viki Liseth Cruz Plaza"
     },
     {
       "i": "532593",
       "t": "419_PR_TPM_HU004_Consultar_Resultado_Traslado_Procesos_Masivo",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "532582",
       "ep": "531912",
-      "r": "Cristian Andres Marin Durango"
+      "r": "Viki Liseth Cruz Plaza"
     },
     {
       "i": "532596",
@@ -4480,10 +4480,10 @@
     {
       "i": "546436",
       "t": "419_PR_H002_Actualizar Partes del Proceso",
-      "e": "3. Entregado",
+      "e": "7. Backlog QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.5,
       "f": "546422",
       "ep": "531912",
       "r": "Johnatan Alonso Ospina Zapata"
@@ -4579,13 +4579,13 @@
     {
       "i": "550383",
       "t": "419_PR_TEC001_Arquitectura_de_Datos",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.5,
       "f": "532415",
       "ep": "531912",
-      "r": "Luisa Fernanda Escobar Marquez"
+      "r": "Juliana Andrea Arroyave Trujillo"
     },
     {
       "i": "550384",
@@ -4601,13 +4601,13 @@
     {
       "i": "550385",
       "t": "419_PR_TEC001_Arquitectura_de_Datos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "546422",
       "ep": "531912",
-      "r": "Luisa Fernanda Escobar Marquez"
+      "r": "Johnatan Alonso Ospina Zapata"
     },
     {
       "i": "550637",
@@ -4634,13 +4634,13 @@
     {
       "i": "551598",
       "t": "419_PR_TEC002_Arquitectura_Tecnologica",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "532415",
       "ep": "531912",
-      "r": "Luisa Fernanda Escobar Marquez"
+      "r": "Juliana Andrea Arroyave Trujillo"
     },
     {
       "i": "551738",
@@ -4678,13 +4678,13 @@
     {
       "i": "551766",
       "t": "419_PR_TEC002_Arquitectura_Tecnologica",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "546422",
       "ep": "531912",
-      "r": "Luisa Fernanda Escobar Marquez"
+      "r": "Johnatan Alonso Ospina Zapata"
     },
     {
       "i": "551773",
@@ -4766,13 +4766,13 @@
     {
       "i": "564086",
       "t": "419_PR_TEC001_Arquitectura_de_Datos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "551764",
       "ep": "531912",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Carlos Alberto Valero Peña"
     },
     {
       "i": "564145",
@@ -4810,13 +4810,13 @@
     {
       "i": "564595",
       "t": "419_PR_TEC002_Arquitectura_Tecnologica",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "551764",
       "ep": "531912",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Carlos Alberto Valero Peña"
     },
     {
       "i": "564928",
@@ -4832,21 +4832,21 @@
     {
       "i": "572526",
       "t": "419_PB_TEC001_Arquitectura_de_Datos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "532569",
       "ep": "531912",
-      "r": "Juan Jose Oquendo Medina"
+      "r": "Carlos Alberto Valero Peña"
     },
     {
       "i": "572527",
       "t": "419_PB_TEC001_Arquitectura_de_Datos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "532582",
       "ep": "531912",
       "r": "Cristian Andres Marin Durango"
@@ -4865,21 +4865,21 @@
     {
       "i": "573082",
       "t": "419_PB_TEC002_Arquitectura_Tecnologica",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "532569",
       "ep": "531912",
-      "r": "Juan Jose Oquendo Medina"
+      "r": "Carlos Alberto Valero Peña"
     },
     {
       "i": "573233",
       "t": "419_PB_TEC002_Arquitectura_Tecnologica",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "532582",
       "ep": "531912",
       "r": "Cristian Andres Marin Durango"
@@ -5020,14 +5020,14 @@
   "kpi": {
     "n_hu": 383,
     "n_hu_activas": 380,
-    "hu_sin_feature": 13,
+    "hu_sin_feature": 12,
     "n_feature": 65,
     "n_epic": 10,
     "n_feature_con_hu": 65,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
-    "pct_global": 0.7904,
-    "term_global": 117,
+    "pct_global": 0.8295,
+    "term_global": 121,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 1,
@@ -5035,35 +5035,35 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.638,
-    "estrategico": 0.3846,
+    "tactico": 0.6838,
+    "estrategico": 0.3692,
     "n": 65,
-    "d": 25,
+    "d": 24,
     "u": "funcionalidades",
     "isEpics": false,
     "feat_total": 65,
-    "feat_ent": 25,
-    "hu_total": 367,
+    "feat_ent": 24,
+    "hu_total": 368,
     "buckets": {
-      "100": 117,
-      "75": 92,
-      "50": 62,
-      "20": 68,
-      "0": 28
+      "100": 121,
+      "75": 152,
+      "50": 22,
+      "20": 52,
+      "0": 21
     },
     "hu_buckets": {
-      "100": 117,
-      "75": 92,
-      "50": 62,
-      "20": 68,
-      "0": 28
+      "100": 121,
+      "75": 152,
+      "50": 22,
+      "20": 52,
+      "0": 21
     },
     "feat_buckets": {
-      "100": 25,
-      "75": 3,
-      "50": 16,
-      "20": 13,
-      "0": 8
+      "100": 24,
+      "75": 20,
+      "50": 4,
+      "20": 11,
+      "0": 6
     }
   }
 }

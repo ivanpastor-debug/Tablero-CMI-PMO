@@ -1,8 +1,8 @@
 {
   "codigo": "420",
-  "corte": "2026-12-04",
-  "generado": "2026-12-04 08:54",
-  "archivo": "HU_420_20261204.csv",
+  "corte": "2026-12-07",
+  "generado": "2026-12-07 11:12",
+  "archivo": "HU_420_20261207.csv",
   "epics": [
     {
       "i": "357078",
@@ -10,7 +10,7 @@
       "n_f": 14,
       "n": 188,
       "term": 153,
-      "pct": 0.9245
+      "pct": 0.9277
     },
     {
       "i": "357729",
@@ -132,7 +132,7 @@
       "ept": "Cuentas médicas",
       "n": 39,
       "term": 31,
-      "pct": 0.9128,
+      "pct": 0.9282,
       "n_pct": 39
     },
     {
@@ -7631,24 +7631,24 @@
     {
       "i": "572370",
       "t": "HU0027_Positiva_Finalizar_Proceso_V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "377082",
       "ep": "357078",
-      "r": "Juan Pablo Prada Ortiz"
+      "r": "Sebastian Bernal"
     },
     {
       "i": "572378",
       "t": "HU0006_Positiva_Ver_Detalle_Factura_V4",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "377082",
       "ep": "357078",
-      "r": "Juan Pablo Prada Ortiz"
+      "r": "Sebastian Bernal"
     },
     {
       "i": "583513",
@@ -7693,7 +7693,7 @@
     "n_feature_con_hu": 57,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
-    "pct_global": 0.9508,
+    "pct_global": 0.9518,
     "term_global": 547,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -7702,7 +7702,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.9005,
+    "tactico": 0.9007,
     "estrategico": 0.6491,
     "n": 57,
     "d": 37,
@@ -7714,15 +7714,15 @@
     "buckets": {
       "100": 547,
       "75": 0,
-      "50": 39,
-      "20": 5,
+      "50": 41,
+      "20": 3,
       "0": 25
     },
     "hu_buckets": {
       "100": 547,
       "75": 0,
-      "50": 39,
-      "20": 5,
+      "50": 41,
+      "20": 3,
       "0": 25
     },
     "feat_buckets": {

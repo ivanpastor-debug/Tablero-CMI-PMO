@@ -1,8 +1,8 @@
 {
   "codigo": "407",
-  "corte": "2026-12-04",
-  "generado": "2026-12-04 08:54",
-  "archivo": "HU_407_20261204.csv",
+  "corte": "2026-12-07",
+  "generado": "2026-12-07 11:12",
+  "archivo": "HU_407_20261207.csv",
   "epics": [
     {
       "i": "188047",
@@ -17,16 +17,16 @@
       "t": "Movimientos y transacciones",
       "n_f": 16,
       "n": 52,
-      "term": 29,
-      "pct": 0.6692
+      "term": 35,
+      "pct": 0.75
     },
     {
       "i": "422214",
       "t": "Reportes",
       "n_f": 5,
       "n": 17,
-      "term": 4,
-      "pct": 0.4941
+      "term": 5,
+      "pct": 0.5412
     },
     {
       "i": "163592",
@@ -73,8 +73,8 @@
       "t": "Portal web",
       "n_f": 2,
       "n": 6,
-      "term": 0,
-      "pct": 0.5
+      "term": 1,
+      "pct": 0.5333
     },
     {
       "i": "163593",
@@ -89,16 +89,16 @@
       "t": "Inventario",
       "n_f": 2,
       "n": 5,
-      "term": 3,
-      "pct": 0.92
+      "term": 5,
+      "pct": 1.0
     },
     {
       "i": "495527",
       "t": "Activos fijos",
       "n_f": 2,
       "n": 4,
-      "term": 0,
-      "pct": 0.5
+      "term": 2,
+      "pct": 0.9
     },
     {
       "i": "524219",
@@ -129,8 +129,8 @@
       "t": "Inicio de Sesión - METRO",
       "n_f": 1,
       "n": 1,
-      "term": 0,
-      "pct": 0.2
+      "term": 1,
+      "pct": 1.0
     }
   ],
   "features": [
@@ -262,8 +262,8 @@
       "ep": "405687",
       "ept": "Movimientos y transacciones",
       "n": 11,
-      "term": 2,
-      "pct": 0.4545,
+      "term": 6,
+      "pct": 0.6909,
       "n_pct": 11
     },
     {
@@ -306,8 +306,8 @@
       "ep": "405687",
       "ept": "Movimientos y transacciones",
       "n": 8,
-      "term": 0,
-      "pct": 0.2,
+      "term": 1,
+      "pct": 0.3,
       "n_pct": 8
     },
     {
@@ -383,8 +383,8 @@
       "ep": "405687",
       "ept": "Movimientos y transacciones",
       "n": 4,
-      "term": 1,
-      "pct": 0.4,
+      "term": 2,
+      "pct": 0.6,
       "n_pct": 4
     },
     {
@@ -405,8 +405,8 @@
       "ep": "510781",
       "ept": "Inventario",
       "n": 4,
-      "term": 2,
-      "pct": 0.9,
+      "term": 4,
+      "pct": 1.0,
       "n_pct": 4
     },
     {
@@ -438,8 +438,8 @@
       "ep": "422214",
       "ept": "Reportes",
       "n": 3,
-      "term": 0,
-      "pct": 0.4,
+      "term": 1,
+      "pct": 0.6667,
       "n_pct": 3
     },
     {
@@ -515,8 +515,8 @@
       "ep": "495527",
       "ept": "Activos fijos",
       "n": 2,
-      "term": 0,
-      "pct": 0.2,
+      "term": 2,
+      "pct": 1.0,
       "n_pct": 2
     },
     {
@@ -691,8 +691,8 @@
       "ep": "429334",
       "ept": "Portal web",
       "n": 1,
-      "term": 0,
-      "pct": 0.8,
+      "term": 1,
+      "pct": 1.0,
       "n_pct": 1
     },
     {
@@ -713,8 +713,8 @@
       "ep": "534629",
       "ept": "Inicio de Sesión - METRO",
       "n": 1,
-      "term": 0,
-      "pct": 0.2,
+      "term": 1,
+      "pct": 1.0,
       "n_pct": 1
     },
     {
@@ -7982,10 +7982,10 @@
     {
       "i": "495534",
       "t": "HU765_FGNV2_ Atributos_Ajustes_transversales_V1",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "495528",
       "ep": "495527",
       "r": "Nelson Ivan Montenegro Carranza"
@@ -8081,10 +8081,10 @@
     {
       "i": "510774",
       "t": "HU773_FGNV2_Activos_360_Carga_Masiva_Atributos_V1",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "495528",
       "ep": "495527",
       "r": "Nelson Ivan Montenegro Carranza"
@@ -8092,10 +8092,10 @@
     {
       "i": "510786",
       "t": "HU774_FGNV2_Activos_360_Bienes_Consumo_Ajustes_Transversales_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "510782",
       "ep": "510781",
       "r": "Nelson Ivan Montenegro Carranza"
@@ -8147,10 +8147,10 @@
     {
       "i": "520997",
       "t": "HU776_FGN_Portal_Web_Mis Solicitudes_Gestión_Firmas_V2",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "520841",
       "ep": "429334",
       "r": "Karen lorena diaz segura"
@@ -8268,10 +8268,10 @@
     {
       "i": "529053",
       "t": "HU738_FGNV2_Activos_360_Excel_Reportes_Activos_Hoja_de_vida_del_activo_V3",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "422992",
       "ep": "422214",
       "r": "Nelson Ivan Montenegro Carranza"
@@ -8290,10 +8290,10 @@
     {
       "i": "534683",
       "t": "HU785_FGNV2_Bienes_Actualización_Automática_Usuarios_Mediante_METRO_V2",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "534632",
       "ep": "534629",
       "r": "Angela Maria Guacheta Ibarra"
@@ -8301,10 +8301,10 @@
     {
       "i": "534958",
       "t": "HU786_FGNV2_Bienes_Remesas_Bienes_Consumo_Configuración_Automática_Bodega_Destino_V2",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "510782",
       "ep": "510781",
       "r": "Angela Maria Guacheta Ibarra"
@@ -8323,10 +8323,10 @@
     {
       "i": "545538",
       "t": "HU788_FGNV2_Movimientos_Transacciones_Tipo_Movimiento_Disposición_Salida_Bienes_Reglas_Añadir_Activos_V2",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "463401",
       "ep": "405687",
       "r": "Nelson Boton"
@@ -8334,10 +8334,10 @@
     {
       "i": "547182",
       "t": "HU789_FGNV2_Movimientos_Transacciones_Tipo_Movimiento_Disposición_Salida_Bienes_Baja de Activos_V2",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "463401",
       "ep": "405687",
       "r": "Nelson Boton"
@@ -8345,10 +8345,10 @@
     {
       "i": "547235",
       "t": "HU790_FGNV2_Movimientos_Transacciones_Tipo_Movimiento_Disposición_Salida_Bienes_Cancelación_Responsabilidad_V2",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "463401",
       "ep": "405687",
       "r": "Angela Maria Guacheta Ibarra"
@@ -8433,10 +8433,10 @@
     {
       "i": "559897",
       "t": "HU796_FGNV2_Movimientos_Transacciones_Entrada_Activos_Campo_Forma_Adquisición_V2",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "532942",
       "ep": "405687",
       "r": ""
@@ -8488,10 +8488,10 @@
     {
       "i": "574613",
       "t": "HU799_FGNV2_Movimientos_Transacciones_Presentar_Dependencia_Solicitante_Movimientos_Comprobantes_V2",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "463401",
       "ep": "405687",
       "r": ""
@@ -8543,10 +8543,10 @@
     {
       "i": "584207",
       "t": "HU0804_FGNV2_Movimientos_BienesConsumo_Entrada_Carga_Masiva_V1",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "435792",
       "ep": "405687",
       "r": "Nelson Ivan Montenegro Carranza"
@@ -8605,44 +8605,44 @@
     "n_feature_con_hu": 54,
     "feature_sin_hu": 4,
     "hu_omitidas": 0,
-    "pct_global": 0.9288,
-    "term_global": 614,
+    "pct_global": 0.9404,
+    "term_global": 627,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
-    "feature_100_sin_cerrar": 14,
+    "feature_100_sin_cerrar": 18,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.6513,
-    "estrategico": 0.5741,
+    "tactico": 0.7213,
+    "estrategico": 0.6481,
     "n": 54,
-    "d": 31,
+    "d": 35,
     "u": "funcionalidades",
     "isEpics": false,
     "feat_total": 54,
-    "feat_ent": 31,
+    "feat_ent": 35,
     "hu_total": 610,
     "buckets": {
-      "100": 536,
+      "100": 549,
       "75": 0,
-      "50": 12,
+      "50": 8,
       "20": 10,
-      "0": 52
+      "0": 43
     },
     "hu_buckets": {
-      "100": 536,
+      "100": 549,
       "75": 0,
-      "50": 12,
+      "50": 8,
       "20": 10,
-      "0": 52
+      "0": 43
     },
     "feat_buckets": {
-      "100": 31,
-      "75": 1,
-      "50": 3,
-      "20": 6,
-      "0": 13
+      "100": 35,
+      "75": 0,
+      "50": 4,
+      "20": 5,
+      "0": 10
     }
   }
 }

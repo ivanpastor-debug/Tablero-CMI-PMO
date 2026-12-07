@@ -1,8 +1,8 @@
 {
   "codigo": "005",
-  "corte": "2026-12-04",
-  "generado": "2026-12-04 08:54",
-  "archivo": "HU_005_20261204.csv",
+  "corte": "2026-12-07",
+  "generado": "2026-12-07 11:12",
+  "archivo": "HU_005_20261207.csv",
   "epics": [
     {
       "i": "2227",
@@ -18,7 +18,7 @@
       "n_f": 15,
       "n": 63,
       "term": 37,
-      "pct": 0.7727
+      "pct": 0.7822
     },
     {
       "i": "578",
@@ -26,7 +26,7 @@
       "n_f": 2,
       "n": 56,
       "term": 8,
-      "pct": 0.5741
+      "pct": 0.5759
     },
     {
       "i": "568",
@@ -54,7 +54,7 @@
       "ept": "Deuda Técnica y Contractual",
       "n": 36,
       "term": 1,
-      "pct": 0.5292,
+      "pct": 0.5319,
       "n_pct": 36
     },
     {
@@ -131,7 +131,7 @@
       "ept": "Evolutivos",
       "n": 8,
       "term": 0,
-      "pct": 0.6625,
+      "pct": 0.6875,
       "n_pct": 8
     },
     {
@@ -230,7 +230,7 @@
       "ept": "Evolutivos",
       "n": 4,
       "term": 0,
-      "pct": 0.4925,
+      "pct": 0.5925,
       "n_pct": 4
     },
     {
@@ -1503,10 +1503,10 @@
     {
       "i": "613",
       "t": "C001-Anexo1-Técnico 5.8.1. Tener mecanismos para controlar el tratamiento de datos personales de acuerdo con la Ley de protección de datos personales de Colombia.",
-      "e": "7. Backlog QA",
+      "e": "7.1 Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "601",
       "ep": "578",
       "r": "Mery Rojas"
@@ -1778,8 +1778,8 @@
     {
       "i": "647",
       "t": "Tareas y Bugs transversales de Docum - Dev",
-      "e": "Active",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "1462",
@@ -2086,10 +2086,10 @@
     {
       "i": "2180",
       "t": "HU-DA-04_Confirmar_el_numero_de_documento_y_vincular_la_cuenta",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "86",
       "ep": "82",
       "r": "Mery Rojas"
@@ -3406,13 +3406,13 @@
     {
       "i": "3396",
       "t": "HU-CUFE-03_Historico_de_cargues",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "3329",
       "ep": "82",
-      "r": "Alvaro Fernando Lopez Bolivar"
+      "r": "Jhonatan Rocha"
     },
     {
       "i": "3399",
@@ -3428,13 +3428,13 @@
     {
       "i": "3403",
       "t": "HU-CUFE-02_Validar_y_enviar_CUFEs",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "3329",
       "ep": "82",
-      "r": "Alvaro Fernando Lopez Bolivar"
+      "r": "Jhonatan Rocha"
     },
     {
       "i": "3688",
@@ -3479,7 +3479,7 @@
     "n_feature_con_hu": 63,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
-    "pct_global": 0.8339,
+    "pct_global": 0.8367,
     "term_global": 167,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -3488,7 +3488,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.8445,
+    "tactico": 0.8499,
     "estrategico": 0.7778,
     "n": 63,
     "d": 49,
@@ -3499,24 +3499,24 @@
     "hu_total": 245,
     "buckets": {
       "100": 167,
-      "75": 21,
+      "75": 24,
       "50": 0,
-      "20": 19,
+      "20": 16,
       "0": 38
     },
     "hu_buckets": {
       "100": 167,
-      "75": 21,
+      "75": 24,
       "50": 0,
-      "20": 19,
+      "20": 16,
       "0": 38
     },
     "feat_buckets": {
       "100": 49,
       "75": 3,
       "50": 1,
-      "20": 4,
-      "0": 6
+      "20": 5,
+      "0": 5
     }
   }
 }
