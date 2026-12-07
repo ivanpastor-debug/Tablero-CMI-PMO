@@ -4121,8 +4121,8 @@ let _funcInitPromise = null;
 function ensureFuncIndex() {
   if (_funcInitPromise) return _funcInitPromise;
   _funcInitPromise = Promise.all([
-    fetch(getJsonUrl("data_func.json")).then(r => r.ok ? r.json() : null).catch(() => null),
-    fetch(getJsonUrl("data_453_cpe.json")).then(r => r.ok ? r.json() : null).catch(() => null)
+    fetch(getJsonUrl("data_func.json"), { cache: "no-cache" }).then(r => r.ok ? r.json() : null).catch(() => null),
+    fetch(getJsonUrl("data_453_cpe.json"), { cache: "no-cache" }).then(r => r.ok ? r.json() : null).catch(() => null)
   ]).then(([jFunc, jCpe]) => {
     if (jFunc) FUNC = jFunc;
     if (jCpe) CPE453 = jCpe;
@@ -4144,7 +4144,7 @@ function getFncCodeForProj(p) {
 
 function fncLoad(cod) {
   if (!cod || FUNC_DET[cod] || _fncPend[cod]) return;
-  _fncPend[cod] = fetch(getJsonUrl(`data_func/${encodeURIComponent(cod)}.json`))
+  _fncPend[cod] = fetch(getJsonUrl(`data_func/${encodeURIComponent(cod)}.json`), { cache: "no-cache" })
     .then(r => r.ok ? r.json() : null)
     .then(j => {
       FUNC_DET[cod] = j || { epics: [], features: [], hus: [], kpi: {} };
@@ -4477,8 +4477,8 @@ function funcCard(cod) {
     FNC_TODAS = new Set();
   }
   fncLoad(cod);
-  const k = M.kpi || {};
   const C = fncDet(cod);
+  const k = (M.kpi && M.kpi.n_epic != null) ? M.kpi : ((C && C.kpi) || {});
   const cmi = (C && C.cmi) ? C.cmi : (M && M.cmi) ? M.cmi : (C && C.features ? calcCmiFromFeatures(C.features, C.hus) : null);
   const stat = (v, l, c) => `<div class="fst"><div class="fstv" style="color:${c}">${v}</div><div class="fstl">${l}</div></div>`;
 
