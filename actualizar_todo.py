@@ -107,7 +107,7 @@ def sync_mirrors(dry_run: bool = False) -> bool:
 
     # Sincronizar también scripts de sincronización/enriquecimiento al repositorio GitHub Pages
     # Sincronizar scripts de automatización al repositorio GitHub Pages
-    for sc in ("sync_funcionalidades.py", "enrich_func_cmi.py", "actualizar_callouts.py", "generate_three_views.py", "actualizar_todo.py", "ACTUALIZAR_TODO.bat", "verify_cmi_architecture.py", "GEMINI.md", "REGLAS_DE_NEGOCIO_CMI.md", "DIRECTORIO_CLAVES_PMO.md", "foco_453_epica.csv"):
+    for sc in ("sync_funcionalidades.py", "enrich_func_cmi.py", "actualizar_callouts.py", "generate_three_views.py", "actualizar_todo.py", "ACTUALIZAR_TODO.bat", "verify_cmi_architecture.py", "GEMINI.md", "REGLAS_DE_NEGOCIO_CMI.md", "DIRECTORIO_CLAVES_PMO.md", "foco_453_epica.csv", "iteracion_origen_453.csv"):
         s_file = DOCS_CMI / sc
         d_file = ROOT_REPO / sc
         if s_file.is_file() and ROOT_REPO.is_dir():

@@ -4743,6 +4743,9 @@ function cpeChipsFoco(C) {
   </div>${hintFechas}`;
 }
 
+// CU transversal dentro de un foco (hoy solo Foco A): se muestra en su subsección pero no suma al avance
+const _cpeTrv = (c, k) => !!(c && Array.isArray(c.trv) && c.trv.includes(k));
+
 function cpeBodyHtml(C) {
   const cuIdx = {};
   C.cus.forEach(c => { cuIdx[c.i] = c; });
@@ -4750,7 +4753,7 @@ function cpeBodyHtml(C) {
   const porFoco = _cpeRamas(C, universo);
   // Focos de mayor a menor % de avance CU; "(sin foco)" siempre al final
   const _pctCuFoco = k => {
-    const v = [...porFoco[k].cus].map(id => cuIdx[id]).filter(c => c && c.pct_cu != null).map(c => c.pct_cu);
+    const v = [...porFoco[k].cus].map(id => cuIdx[id]).filter(c => c && c.pct_cu != null && !_cpeTrv(c, k)).map(c => c.pct_cu);
     return v.length ? v.reduce((a, b) => a + b, 0) / v.length : -1;
   };
   const orden = _cpeOrdenFocos(C, porFoco).filter(k => porFoco[k]).sort((a, b) => {
@@ -4763,9 +4766,12 @@ function cpeBodyHtml(C) {
     : orden.map(k => {
     const R = porFoco[k];
     const F = (C.focos || []).find(f => f.k === k);
-    const vs = R.hus.filter(h => h.v != null).map(h => h.v);
+    const cusTodos = [...R.cus].map(id => cuIdx[id]).filter(Boolean);
+    const cusEnFoco = cusTodos.filter(c => !_cpeTrv(c, k));
+    const nTrv = cusTodos.length - cusEnFoco.length;
+    const husMed = nTrv ? R.hus.filter(h => !_cpeTrv(cuIdx[h.cu], k)) : R.hus;
+    const vs = husMed.filter(h => h.v != null).map(h => h.v);
     const pct = vs.length ? vs.reduce((a, b) => a + b, 0) / vs.length : null;
-    const cusEnFoco = [...R.cus].map(id => cuIdx[id]).filter(Boolean);
     const vsCu = cusEnFoco.filter(c => c.pct_cu != null).map(c => c.pct_cu);
     const pctCu = vsCu.length ? vsCu.reduce((a, b) => a + b, 0) / vsCu.length : null;
 
@@ -4780,15 +4786,16 @@ function cpeBodyHtml(C) {
     }
     const abierto = CPE_FOC.has(k);
     const nota = k === CPE_SIN_FOCO
-      ? ` <span class="hint">· casos de uso sin ninguna HU: no hay foco que heredar</span>` : "";
+      ? ` <span class="hint">· casos de uso sin ninguna HU: no hay foco que heredar</span>`
+      : nTrv ? ` <span class="hint" title="Medido solo con los casos de uso de las 7 iteraciones">· medido en 7 iteraciones · +${nTrv} transversales</span>` : "";
     return `<tr class="rclk fnce" onclick="cpeSelFoco(${_qa(k)})">
         <td><span class="corner">${abierto ? "▾" : "▸"}</span> <b>${esc(_cpeNomFoco(C, k))}</b>${nota}</td>
         <td>${hito}</td>
-        <td class="num">${R.cus.size}</td>
+        <td class="num">${cusEnFoco.length}</td>
         <td class="num">${cpePct(pctCu, vsCu.length, cusEnFoco.length)}</td>
-        <td class="num">${R.hus.length}</td>
-        <td class="num">${cpePct(pct, vs.length, R.hus.length)}</td>
-      </tr>` + (abierto ? cpeDetalleIt({ cus: R.cus, hus: R.hus }, cuIdx, R.hus) : "");
+        <td class="num">${husMed.length}</td>
+        <td class="num">${cpePct(pct, vs.length, husMed.length)}</td>
+      </tr>` + (abierto ? cpeDetalleIt({ cus: R.cus, hus: R.hus, foco: k }, cuIdx, R.hus) : "");
     }).join("");
   return `<div class="dwrap" style="max-height:70vh"><table class="dtbl"><thead><tr>
       <th>Foco</th><th>Hito del foco (Fechas)</th><th class="num">Casos de Uso</th><th class="num">% Avance CU (Interno)</th><th class="num">HUs atadas</th><th class="num">% Avance HUs</th>
@@ -4847,12 +4854,15 @@ function cpeDetalleFoco(C, focoK, R, cuIdx) {
 function cpeDetalleIt(I, cuIdx, ramaHus) {
   const C = CPE453;
   // Casos de uso de mayor a menor % de avance CU (empate: alfabético)
-  const ids = [...I.cus].map(i => cuIdx[i]).filter(Boolean).sort((a, b) =>
-    (b.pct_cu == null ? -1 : b.pct_cu) - (a.pct_cu == null ? -1 : a.pct_cu) || a.t.localeCompare(b.t));
-  if (!ids.length) return `<tr><td colspan="6" class="hint" style="padding-left:26px">Sin casos de uso en este foco.</td></tr>`;
+  const ordenCu = (a, b) =>
+    (b.pct_cu == null ? -1 : b.pct_cu) - (a.pct_cu == null ? -1 : a.pct_cu) || a.t.localeCompare(b.t);
+  const todos = [...I.cus].map(i => cuIdx[i]).filter(Boolean);
+  const ids = todos.filter(c => !_cpeTrv(c, I.foco)).sort(ordenCu);
+  const trv = todos.filter(c => _cpeTrv(c, I.foco)).sort(ordenCu);
+  if (!ids.length && !trv.length) return `<tr><td colspan="6" class="hint" style="padding-left:26px">Sin casos de uso en este foco.</td></tr>`;
   const porCu = {};
   I.hus.forEach(h => { if (h.cu) (porCu[h.cu] = porCu[h.cu] || []).push(h); });
-  const filas = ids.map(c => {
+  const filaCu = (c, esTrv) => {
     const abierto = !CPE_CU.has(c.i);
     const disperso = ""; // 453 se gestiona solo por focos: sin lectura por iteración/sprint
     const aqui = porCu[c.i] || [];
@@ -4870,16 +4880,23 @@ function cpeDetalleIt(I, cuIdx, ramaHus) {
       ? `<span class="abadge" style="background:var(--surface-3);color:var(--ink);border:1px solid var(--line);font-size:11px" title="Release ${esc(c.release || '')} · Iteración: ${esc(c.itn || '')}">📅 ${c.fecha_entrega}${c.release ? ' <small class="muted">(Rel. ' + esc(c.release) + ')</small>' : ''}</span>`
       : (c.itn ? `<span class="muted" style="font-size:11px">${esc(c.itn)}</span>` : `<span class="muted">—</span>`);
 
-    return `<tr class="rclk" onclick="event.stopPropagation();cpeSelCu(${_qa(c.i)})">
+    const origen = c.it_origen_n
+      ? ` <span class="abadge" style="background:var(--surface-3);color:var(--ink);border:1px solid var(--line);font-size:10px" title="Hoy está en un Sprint; en Azure estuvo en ${esc(c.it_origen_n)} antes del cambio a sprints (09-oct)">${esc(c.it_origen_n)} (origen)</span>` : "";
+    return `<tr class="rclk" onclick="event.stopPropagation();cpeSelCu(${_qa(c.i)})"${esTrv ? ' style="opacity:.78"' : ""}>
         <td style="padding-left:26px"><span class="corner">${abierto ? "▾" : "▸"}</span> <code>${esc(c.i)}</code></td>
-        <td>${esc(c.t)}${disperso}${nota}</td>
+        <td>${esc(c.t)}${disperso}${origen}${nota}</td>
         <td>${esc(c.e)}</td>
         <td>${badgeEi}</td>
         <td class="num">${pctCuCell}</td>
         <td class="num">${ag.term} de ${ag.n}</td>
         <td class="num">${cpePct(ag.pct, ag.n_pct, ag.n)}</td>
       </tr>` + (abierto ? cpeDetalleCu(c, aqui) : "");
-  }).join("");
+  };
+  const filas = ids.map(c => filaCu(c, false)).join("")
+    + (trv.length ? `<tr class="fnce"><td colspan="7" style="padding:8px 12px;background:var(--surface-2)">
+        <b>Transversales del Foco ${esc(I.foco)}</b> · ${trv.length} casos de uso
+        <span class="hint">· no estuvieron en ninguna de las 7 iteraciones (gestión, soporte o sprints): se muestran aquí pero no suman al avance del foco</span>
+      </td></tr>` + trv.map(c => filaCu(c, true)).join("") : "");
   return `<tr><td colspan="6" style="padding:0">
     <table class="dtbl" style="margin:0"><thead><tr>
       <th>ID CU</th><th>Caso de uso</th><th>Estado Azure</th><th>Estado interno (estados_453)</th><th class="num">% Avance CU</th><th class="num">HU terminadas</th><th class="num">% Avance HUs</th>

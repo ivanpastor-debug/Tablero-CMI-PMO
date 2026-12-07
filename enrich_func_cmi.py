@@ -636,6 +636,38 @@ def main():
             print(f"[453 focos] Reasignados por épica: {', '.join(movidos) or 'ninguno'}"
                   + (f" | IDs no encontrados en Azure: {', '.join(no_encontrados)}" if no_encontrados else ""))
 
+        # Foco A: se mide SOLO con los CU de las 7 iteraciones (Iteration Path "Iteration/Iteración N",
+        # sin Sprints). Los CU que hoy están en un Sprint pero tuvieron una iteración en Azure antes del
+        # cambio a sprints (09-oct) se recuperan con iteracion_origen_453.csv. El resto (nunca tuvo
+        # iteración, o estado "10. Transversal") queda en la subsección "Transversales" del Foco A:
+        # se muestra en la visual pero no suma al avance del foco. `trv` = focos donde el CU es transversal.
+        it_origen = {}
+        f_orig = os.path.join(base_dir, 'iteracion_origen_453.csv')
+        if os.path.exists(f_orig):
+            with open(f_orig, 'r', encoding='utf-8-sig') as fo:
+                for r in csv.DictReader(fo, delimiter=';'):
+                    cid, itk = (r.get('ID_CU') or '').strip(), (r.get('Iteracion') or '').strip()
+                    if cid and itk:
+                        it_origen[cid] = itk
+        it_nombre = {it.get('k'): it.get('n') for it in cpe_data.get('iteraciones', [])}
+        n_trv_a = 0
+        for cu in cus_list:
+            cu.pop('trv', None)
+            cu.pop('it_origen', None)
+            cu.pop('it_origen_n', None)
+            if not ('A' in (cu.get('fs') or []) or cu.get('fp') == 'A'):
+                continue
+            cid = str(cu.get('i'))
+            en_iteracion = str(cu.get('it') or '').startswith('it-')
+            if cid in it_origen and not en_iteracion:
+                cu['it_origen'] = it_origen[cid]
+                cu['it_origen_n'] = it_nombre.get(it_origen[cid], it_origen[cid])
+                en_iteracion = True
+            if not en_iteracion or (cu.get('ei') or '').startswith('10.'):
+                cu['trv'] = ['A']
+                n_trv_a += 1
+        print(f"[453 Foco A] Transversales (no suman al avance del foco): {n_trv_a} · recuperados por iteración de origen: {sum(1 for c in cus_list if c.get('it_origen'))}")
+
         nombres_foco = {'D': 'Planes e indicadores'}
         hoy_iso = datetime.date.today().isoformat()
         for foc in cpe_data.get('focos', []):
@@ -646,7 +678,9 @@ def main():
                 foc['hito'] = focos_fechas[fk]
                 # D arrancó el 30-oct: deja de estar "sin iniciar" desde su fecha de inicio
                 foc['sem'] = 'en_curso' if (fk in ['A', 'B', 'C'] or hoy_iso >= focos_fechas[fk]['inicio']) else 'sin_iniciar'
-            cus_foco = [c for c in cus_list if fk in (c.get('fs') or []) or c.get('fp') == fk]
+            cus_todos_foco = [c for c in cus_list if fk in (c.get('fs') or []) or c.get('fp') == fk]
+            cus_foco = [c for c in cus_todos_foco if fk not in (c.get('trv') or [])]
+            foc['n_cu_trv'] = len(cus_todos_foco) - len(cus_foco)
             vs_cu = [c['pct_cu'] for c in cus_foco if c.get('pct_cu') is not None]
             foc['n_cu'] = len(cus_foco)
             foc['n_cu_medibles'] = len(vs_cu)
