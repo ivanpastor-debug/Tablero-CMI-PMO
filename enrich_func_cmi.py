@@ -10,6 +10,8 @@ Gobernanza de Entregables:
   - Simultáneamente, se calcula el desglose técnico de FUNCIONALIDADES (Features en Azure) con
     feat_total, feat_ent y porcentaje de cierre para visualización en el contenedor Callout.
 """
+import csv
+import datetime
 import glob
 import json
 import os
@@ -606,11 +608,44 @@ def main():
             'D': {'inicio': '2026-10-30', 'fecha': '2026-12-30', 'fecha_plan': '2026-12-30', 'peso': '15%', 'nota': 'Hito al 30/12/2026'}
         }
 
+        # Foco por épica de Azure (FOCO A..D): el export diario de Features no trae `Parent`, así que la
+        # pertenencia de cada CU a la épica de su foco se fija en foco_453_epica.csv (ID_CU;Foco;Fuente).
+        # Prevalece sobre el foco heredado de las HU o asignado por defecto (A) en build_453_cpe.py.
+        mapa_epica = {}
+        f_epica = os.path.join(base_dir, 'foco_453_epica.csv')
+        if os.path.exists(f_epica):
+            with open(f_epica, 'r', encoding='utf-8-sig') as fe:
+                for r in csv.DictReader(fe, delimiter=';'):
+                    cid, fk_r = (r.get('ID_CU') or '').strip(), (r.get('Foco') or '').strip().upper()
+                    if cid and fk_r:
+                        mapa_epica[cid] = fk_r
+        movidos = []
+        for cu in cus_list:
+            fk_r = mapa_epica.get(str(cu.get('i')))
+            if fk_r and (cu.get('fs') != [fk_r] or cu.get('fp') != fk_r):
+                movidos.append(f"{cu.get('i')} {'/'.join(cu.get('fs') or [])}->{fk_r}")
+                cu['fs'] = [fk_r]
+                cu['fp'] = fk_r
+        if mapa_epica:
+            for h in cpe_data.get('hus', []):
+                fk_r = mapa_epica.get(str(h.get('cu')))
+                if fk_r:
+                    h['f'] = fk_r
+        no_encontrados = sorted(set(mapa_epica) - {str(c.get('i')) for c in cus_list})
+        if movidos or no_encontrados:
+            print(f"[453 focos] Reasignados por épica: {', '.join(movidos) or 'ninguno'}"
+                  + (f" | IDs no encontrados en Azure: {', '.join(no_encontrados)}" if no_encontrados else ""))
+
+        nombres_foco = {'D': 'Planes e indicadores'}
+        hoy_iso = datetime.date.today().isoformat()
         for foc in cpe_data.get('focos', []):
             fk = foc.get('k')
+            if fk in nombres_foco and not foc.get('n'):
+                foc['n'] = nombres_foco[fk]
             if fk in focos_fechas:
                 foc['hito'] = focos_fechas[fk]
-                foc['sem'] = 'en_curso' if fk in ['A', 'B', 'C'] else 'sin_iniciar'
+                # D arrancó el 30-oct: deja de estar "sin iniciar" desde su fecha de inicio
+                foc['sem'] = 'en_curso' if (fk in ['A', 'B', 'C'] or hoy_iso >= focos_fechas[fk]['inicio']) else 'sin_iniciar'
             cus_foco = [c for c in cus_list if fk in (c.get('fs') or []) or c.get('fp') == fk]
             vs_cu = [c['pct_cu'] for c in cus_foco if c.get('pct_cu') is not None]
             foc['n_cu'] = len(cus_foco)
