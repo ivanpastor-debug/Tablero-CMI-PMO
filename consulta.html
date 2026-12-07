@@ -4316,7 +4316,9 @@ function fncBody(C) {
     return (b.pct == null ? -1 : b.pct) - (a.pct == null ? -1 : a.pct) || (b.n || 0) - (a.n || 0);
   });
   const filas = epics.map(e => {
-    const fs = (porEpic[e.i] || []).filter(f => f.n).sort((a, b) => b.n - a.n);
+    // Funcionalidades de mayor a menor % de avance (empate: más HU primero)
+    const fs = (porEpic[e.i] || []).filter(f => f.n).sort((a, b) =>
+      (b.pct == null ? -1 : b.pct) - (a.pct == null ? -1 : a.pct) || b.n - a.n);
     if (!fs.length) return "";
     const abierto = FNC_ABIERTO.has(e.i);
     const sinFrente = e.i === FNC_SIN_FRENTE;
