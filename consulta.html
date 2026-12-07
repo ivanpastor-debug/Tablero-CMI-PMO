@@ -4787,7 +4787,7 @@ function cpeBodyHtml(C) {
         <td class="num">${cpePct(pctCu, vsCu.length, cusEnFoco.length)}</td>
         <td class="num">${R.hus.length}</td>
         <td class="num">${cpePct(pct, vs.length, R.hus.length)}</td>
-      </tr>` + (abierto ? cpeDetalleFoco(C, k, R, cuIdx) : "");
+      </tr>` + (abierto ? cpeDetalleIt({ cus: R.cus, hus: R.hus }, cuIdx, R.hus) : "");
     }).join("");
   return `<div class="dwrap" style="max-height:70vh"><table class="dtbl"><thead><tr>
       <th>Foco</th><th>Hito del foco (Fechas)</th><th class="num">Casos de Uso</th><th class="num">% Avance CU (Interno)</th><th class="num">HUs atadas</th><th class="num">% Avance HUs</th>
@@ -4848,13 +4848,12 @@ function cpeDetalleIt(I, cuIdx, ramaHus) {
   // Casos de uso de mayor a menor % de avance CU (empate: alfabético)
   const ids = [...I.cus].map(i => cuIdx[i]).filter(Boolean).sort((a, b) =>
     (b.pct_cu == null ? -1 : b.pct_cu) - (a.pct_cu == null ? -1 : a.pct_cu) || a.t.localeCompare(b.t));
-  if (!ids.length) return `<tr><td colspan="8" class="hint">Sin casos de uso en esta iteración.</td></tr>`;
+  if (!ids.length) return `<tr><td colspan="6" class="hint" style="padding-left:26px">Sin casos de uso en este foco.</td></tr>`;
   const porCu = {};
   I.hus.forEach(h => { if (h.cu) (porCu[h.cu] = porCu[h.cu] || []).push(h); });
   const filas = ids.map(c => {
     const abierto = !CPE_CU.has(c.i);
-    const disperso = c.its && c.its.length > 1
-      ? ` <span class="abadge" style="background:#f59e0b" title="sus HU se ejecutan en ${c.its.length} iteraciones">${c.its.length} it.</span>` : "";
+    const disperso = ""; // 453 se gestiona solo por focos: sin lectura por iteración/sprint
     const aqui = porCu[c.i] || [];
     const ag = _cpeCuAgg(c, ramaHus || _cpeUniverso(C));
     const otras = ag.n - aqui.length;
@@ -4873,7 +4872,6 @@ function cpeDetalleIt(I, cuIdx, ramaHus) {
     return `<tr class="rclk" onclick="event.stopPropagation();cpeSelCu(${_qa(c.i)})">
         <td style="padding-left:26px"><span class="corner">${abierto ? "▾" : "▸"}</span> <code>${esc(c.i)}</code></td>
         <td>${esc(c.t)}${disperso}${nota}</td>
-        <td>${fechaCol}</td>
         <td>${esc(c.e)}</td>
         <td>${badgeEi}</td>
         <td class="num">${pctCuCell}</td>
@@ -4883,14 +4881,14 @@ function cpeDetalleIt(I, cuIdx, ramaHus) {
   }).join("");
   return `<tr><td colspan="6" style="padding:0">
     <table class="dtbl" style="margin:0"><thead><tr>
-      <th>ID CU</th><th>Caso de uso</th><th>Iteración / Fecha</th><th>Estado Azure</th><th>Estado interno (estados_453)</th><th class="num">% Avance CU</th><th class="num">HU terminadas</th><th class="num">% Avance HUs</th>
+      <th>ID CU</th><th>Caso de uso</th><th>Estado Azure</th><th>Estado interno (estados_453)</th><th class="num">% Avance CU</th><th class="num">HU terminadas</th><th class="num">% Avance HUs</th>
     </tr></thead><tbody>${filas}</tbody></table></td></tr>`;
 }
 
 function cpeDetalleCu(c, hus) {
   const hs = (hus || []).slice().sort((a, b) => (b.v || 0) - (a.v || 0));
   if (!hs.length) return `<tr><td colspan="8" class="hint" style="padding-left:40px">
-      Sin HU de este caso de uso en esta iteración.</td></tr>`;
+      Sin HU asociadas a este caso de uso.</td></tr>`;
   const filas = hs.map(h => `<tr>
       <td style="padding-left:52px"><code>${esc(h.i)}</code></td>
       <td>${esc(h.t || "—")}</td>
@@ -4959,7 +4957,7 @@ function cpe453Card(C) {
           <div style="display:flex;align-items:center;gap:8px">
             <span style="font-size:15px">🎯</span>
             <b style="font-size:13px;color:var(--ink)">Insumo CMI Oficial PMO · Indicadores Táctico y Estratégico (Medición por Casos de Uso)</b>
-            <span class="tag" style="background:var(--surface-2);border:1px solid var(--line);font-size:10px;font-weight:700;color:var(--good)">76 Casos de Uso</span>
+            <span class="tag" style="background:var(--surface-2);border:1px solid var(--line);font-size:10px;font-weight:700;color:var(--good)">${k.n_cu} Casos de Uso</span>
           </div>
           <p class="hint" style="margin:3px 0 0 24px">
             Ponderación de <b>${cmi.n}</b> Casos de Uso evaluados bajo la <b>Escala CMI por entregable</b> (${cmi.d} entregados al 100%)
@@ -4985,10 +4983,9 @@ function cpe453Card(C) {
       ${stat(pctCuG, "% Avance por CU (Estado Interno)", "#38bdf8")}
       ${stat(entregadosCu, "CUs Entregados (19. Entregado)", "#10b981")}
       ${stat(pctHuG, "% Avance por HUs atadas", "#a855f7")}
-      ${stat(k.hu_fuera_de_su_cu, "HU fuera de iteración CU", k.hu_fuera_de_su_cu ? "#f59e0b" : "#10b981")}
+      ${stat(k.n_hu_activas, "HU activas", "var(--ink)")}
     </div>
 
-    ${faltaHito ? `<div class="hint" style="color:#f59e0b;margin:6px 0 0 2px">⚠️ No hay archivo de hitos cargado: las iteraciones salen sin fecha comprometida.</div>` : ""}
     <div id="cpeBody" style="margin-top:10px">${cpeBodyHtml(C)}</div>
   </div>`;
 }
