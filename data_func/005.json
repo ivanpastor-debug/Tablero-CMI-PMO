@@ -1,8 +1,8 @@
 {
   "codigo": "005",
-  "corte": "2026-12-07",
-  "generado": "2026-12-07 11:12",
-  "archivo": "HU_005_20261207.csv",
+  "corte": "2026-12-09",
+  "generado": "2026-12-09 09:03",
+  "archivo": "HU_005_20261209.csv",
   "epics": [
     {
       "i": "2227",
@@ -18,7 +18,7 @@
       "n_f": 15,
       "n": 63,
       "term": 37,
-      "pct": 0.7822
+      "pct": 0.7933
     },
     {
       "i": "578",
@@ -26,7 +26,15 @@
       "n_f": 2,
       "n": 56,
       "term": 8,
-      "pct": 0.5759
+      "pct": 0.5723
+    },
+    {
+      "i": "4468",
+      "t": "Tareas Áreas Transversales",
+      "n_f": 1,
+      "n": 35,
+      "term": 33,
+      "pct": 0.96
     },
     {
       "i": "568",
@@ -54,8 +62,19 @@
       "ept": "Deuda Técnica y Contractual",
       "n": 36,
       "term": 1,
-      "pct": 0.5319,
+      "pct": 0.5264,
       "n_pct": 36
+    },
+    {
+      "i": "4469",
+      "t": "Gestión Ingeniería de datos",
+      "e": "New",
+      "ep": "4468",
+      "ept": "Tareas Áreas Transversales",
+      "n": 35,
+      "term": 33,
+      "pct": 0.96,
+      "n_pct": 35
     },
     {
       "i": "579",
@@ -131,7 +150,7 @@
       "ept": "Evolutivos",
       "n": 8,
       "term": 0,
-      "pct": 0.6875,
+      "pct": 0.775,
       "n_pct": 8
     },
     {
@@ -1503,10 +1522,10 @@
     {
       "i": "613",
       "t": "C001-Anexo1-Técnico 5.8.1. Tener mecanismos para controlar el tratamiento de datos personales de acuerdo con la Ley de protección de datos personales de Colombia.",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.45,
       "f": "601",
       "ep": "578",
       "r": "Mery Rojas"
@@ -1514,10 +1533,10 @@
     {
       "i": "614",
       "t": "C001-Anexo1-Técnico 5.8.4. Permitir mecanismos de rectificación, actualización o supresión de la información registrada en la Solución.",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
+      "v": 0.45,
       "f": "601",
       "ep": "578",
       "r": "Mery Rojas"
@@ -2097,10 +2116,10 @@
     {
       "i": "2184",
       "t": "HU-DA-05_Bloquear_la_confirmacion_de_documento_tras_5_intentos_fallidos",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "86",
       "ep": "82",
       "r": "Esteban Pallares"
@@ -2108,10 +2127,10 @@
     {
       "i": "2187",
       "t": "HU-DA-06_Crear_el_usuario_automaticamente_e_informar_la_cuenta_sin_acceso",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "86",
       "ep": "82",
       "r": "Esteban Pallares"
@@ -2119,10 +2138,10 @@
     {
       "i": "2188",
       "t": "HU-DA-07_Habilitar_al_usuario_creado_por_cuenta_corporativa",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "86",
       "ep": "82",
       "r": "Esteban Pallares"
@@ -3468,54 +3487,439 @@
       "f": "4287",
       "ep": "153",
       "r": "Bryan Chaves"
+    },
+    {
+      "i": "4474",
+      "t": "HU_006_IN_005_DOCUMENTAR CAPAS BIGQUERY",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4477",
+      "t": "HU_006_IN_005_DETECCION AUTOMATICA DE PQRD DUPLICADAS Y GENERACION CON IA DE RESPUESTAS MASIVAS PARA PQRD SIMILARES",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "jonathan.paredes 3tcapital.co"
+    },
+    {
+      "i": "4483",
+      "t": "HU_004_IN_005_GESTIÓN PROYECTO POSITIVA DOCUM",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4491",
+      "t": "HU_004_IN_005_GESTIÓN PROYECTO POSITIVA DOCUM - S05",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4493",
+      "t": "HU_032_AD_005_SOLUCIÓN DE TICKETS MESA DE AYUDA DOCUM",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4504",
+      "t": "HU_080_ID_005_REFACTORIZACION, CAMBIOS Y AJUSTES AGENTES IA DOCUM - S14",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "jonathan.paredes 3tcapital.co"
+    },
+    {
+      "i": "4541",
+      "t": "HU_032_AD_005_SOLUCIÓN DE TICKETS MESA DE AYUDA DOCUM - S14",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4544",
+      "t": "HU_080_ID_005_REFACTORIZACION, CAMBIOS Y AJUSTES AGENTES IA DOCUM - S15",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "jonathan.paredes 3tcapital.co"
+    },
+    {
+      "i": "4547",
+      "t": "HU_005_IN_005_AUTOMATIZACION CORREOS",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4561",
+      "t": "HU_007_IN_005_DESARROLLO IA - PQR Y TUTELAS",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4564",
+      "t": "HU_032_AD_005_SOLUCIÓN DE TICKETS MESA DE AYUDA DOCUM - S16",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4566",
+      "t": "HU_080_ID_005_REFACTORIZACION, CAMBIOS Y AJUSTES AGENTES IA DOCUM - S16",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "jonathan.paredes 3tcapital.co"
+    },
+    {
+      "i": "4568",
+      "t": "HU_005_IN_005_ATENCION SOLICITUDES BIGQUERY",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4573",
+      "t": "HU_005_IN_005_ATENCION SOLICITUDES BIGQUERY - S17",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4580",
+      "t": "HU_006_IN_005_DOCUMENTAR CAPAS BIGQUERY - S17",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4583",
+      "t": "HU_005_IN_005_AUTOMATIZACION CORREOS - S17",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4590",
+      "t": "HU_032_AD_005_SOLUCIÓN DE TICKETS MESA DE AYUDA DOCUM - S17",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4591",
+      "t": "HU_032_AD_005_ATENCION SOLICITUDES DB SGDA",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4601",
+      "t": "HU_007_IN_005_DESARROLLO IA - PQR Y TUTELAS - s18",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4603",
+      "t": "HU_005_IN_005_ATENCION SOLICITUDES BIGQUERY - S18",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4615",
+      "t": "HU_005_IN_005_AUTOMATIZACION CORREOS - S18",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4626",
+      "t": "HU_032_AD_005_ATENCION SOLICITUDES DB SGDA - S18",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4640",
+      "t": "HU_032_AD_005_SOLUCIÓN DE TICKETS MESA DE AYUDA DOCUM - S18",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4643",
+      "t": "HU_007_IN_005_GENERACION AUTOMATICA DE DOCUMENTOS WORD DE RESPUESTA CON IA A PARTIR DE PLANTILLAS",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "jonathan.paredes 3tcapital.co"
+    },
+    {
+      "i": "4645",
+      "t": "HU_005_IN_005_AUTOMATIZACION DE LECTURA OCR DE DOCUMENTOS PDF ESCANEADOS RECIBIDOS POR CORREO EN MEDICINA LABORAL",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "jonathan.paredes 3tcapital.co"
+    },
+    {
+      "i": "4652",
+      "t": "HU_005_IN_005_005_MEJORA DE LA RADICACION AUTOMATICA CON IA DE PQRD RECIBIDAS POR CORREO: CLASIFICACION, DATOS DEL AFECTADO Y CONTROL DE ADJUNTOS",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "jonathan.paredes 3tcapital.co"
+    },
+    {
+      "i": "4665",
+      "t": "HU_005_IN_005_ATENCION SOLICITUDES BIGQUERY - S19",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4675",
+      "t": "HU_005_IN_005_AUTOMATIZACION CORREOS - S19",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4680",
+      "t": "HU_032_AD_005_ATENCION SOLICITUDES DB SGDA - S19",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4695",
+      "t": "HU_032_AD_005_SOLUCIÓN DE TICKETS MESA DE AYUDA DOCUM - S19",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4701",
+      "t": "HU_005_IN_005_ATENCION SOLICITUDES BIGQUERY - S20",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4709",
+      "t": "HU_005_IN_005_AUTOMATIZACION CORREOS - S20",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4711",
+      "t": "HU_032_AD_005_ATENCION SOLICITUDES DB SGDA - S20",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4732",
+      "t": "HU_032_AD_005_SOLUCIÓN DE TICKETS MESA DE AYUDA DOCUM - S20",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "4745",
+      "t": "HU_032_AD_005_SOLUCIÓN DE TICKETS MESA DE AYUDA DOCUM - S21",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "4469",
+      "ep": "4468",
+      "r": "Davis Diaz Mestra"
     }
   ],
   "kpi": {
-    "n_hu": 248,
-    "n_hu_activas": 246,
+    "n_hu": 283,
+    "n_hu_activas": 281,
     "hu_sin_feature": 1,
-    "n_feature": 63,
-    "n_epic": 5,
-    "n_feature_con_hu": 63,
+    "n_feature": 64,
+    "n_epic": 6,
+    "n_feature_con_hu": 64,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
-    "pct_global": 0.8367,
-    "term_global": 167,
+    "pct_global": 0.8538,
+    "term_global": 200,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 1,
-    "feature_estado_ajeno": 10,
+    "feature_estado_ajeno": 11,
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.8499,
-    "estrategico": 0.7778,
-    "n": 63,
+    "tactico": 0.8544,
+    "estrategico": 0.7656,
+    "n": 64,
     "d": 49,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 63,
+    "feat_total": 64,
     "feat_ent": 49,
-    "hu_total": 245,
+    "hu_total": 280,
     "buckets": {
-      "100": 167,
-      "75": 24,
+      "100": 200,
+      "75": 27,
       "50": 0,
-      "20": 16,
-      "0": 38
+      "20": 11,
+      "0": 42
     },
     "hu_buckets": {
-      "100": 167,
-      "75": 24,
+      "100": 200,
+      "75": 27,
       "50": 0,
-      "20": 16,
-      "0": 38
+      "20": 11,
+      "0": 42
     },
     "feat_buckets": {
       "100": 49,
-      "75": 3,
-      "50": 1,
-      "20": 5,
+      "75": 4,
+      "50": 2,
+      "20": 4,
       "0": 5
     }
   }

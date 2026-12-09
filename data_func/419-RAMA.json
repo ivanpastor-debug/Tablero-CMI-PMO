@@ -1,8 +1,8 @@
 {
   "codigo": "419-RAMA",
-  "corte": "2026-12-07",
-  "generado": "2026-12-07 11:12",
-  "archivo": "HU_419-RAMA_20261207.csv",
+  "corte": "2026-12-09",
+  "generado": "2026-12-09 09:03",
+  "archivo": "HU_419-RAMA_20261209.csv",
   "epics": [
     {
       "i": "531912",
@@ -10,7 +10,7 @@
       "n_f": 13,
       "n": 63,
       "term": 0,
-      "pct": 0.5952
+      "pct": 0.5984
     },
     {
       "i": "373561",
@@ -446,7 +446,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 5,
       "term": 0,
-      "pct": 0.46,
+      "pct": 0.5,
       "n_pct": 5
     },
     {
@@ -3763,17 +3763,6 @@
       "r": "Jhon Fredy Valencia Naranjo"
     },
     {
-      "i": "454523",
-      "t": "419_PR_AD_VMDA_HU001",
-      "e": "X. Removido",
-      "p": "EXCLUIR",
-      "a": 0,
-      "v": null,
-      "f": null,
-      "ep": null,
-      "r": ""
-    },
-    {
       "i": "454555",
       "t": "419_PR_HU001_Gestionar_Vinculaciones_Dependencias_de_Usuario",
       "e": "8.2 Aprobación por Cliente UAT",
@@ -4777,13 +4766,13 @@
     {
       "i": "564145",
       "t": "419_PB_TEC001_Arquitectura_de_Datos_Ajuste_Validacion_Codigo_Interno_Solicitud_Apertura_Cuenta",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.5,
       "f": "532409",
       "ep": "531912",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Cristian Marin Gil"
     },
     {
       "i": "564198",
@@ -5018,7 +5007,7 @@
     }
   ],
   "kpi": {
-    "n_hu": 383,
+    "n_hu": 382,
     "n_hu_activas": 380,
     "hu_sin_feature": 12,
     "n_feature": 65,
@@ -5026,7 +5015,7 @@
     "n_feature_con_hu": 65,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
-    "pct_global": 0.8295,
+    "pct_global": 0.83,
     "term_global": 121,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -5035,7 +5024,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.6838,
+    "tactico": 0.6844,
     "estrategico": 0.3692,
     "n": 65,
     "d": 24,
@@ -5048,22 +5037,22 @@
       "100": 121,
       "75": 152,
       "50": 22,
-      "20": 52,
-      "0": 21
+      "20": 53,
+      "0": 20
     },
     "hu_buckets": {
       "100": 121,
       "75": 152,
       "50": 22,
-      "20": 52,
-      "0": 21
+      "20": 53,
+      "0": 20
     },
     "feat_buckets": {
       "100": 24,
       "75": 20,
       "50": 4,
-      "20": 11,
-      "0": 6
+      "20": 12,
+      "0": 5
     }
   }
 }

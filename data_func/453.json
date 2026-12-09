@@ -1,8 +1,8 @@
 {
   "codigo": "453",
-  "corte": "2026-12-07",
-  "generado": "2026-12-07 10:57",
-  "archivo": "snapshot HU + Feature (HU_453_20261207.csv)",
+  "corte": "2026-12-09",
+  "generado": "2026-12-09 08:49",
+  "archivo": "snapshot HU + Feature (HU_453_20261209.csv)",
   "hitos_epoca": "HITOS_453_20260909.csv",
   "hitos_epocas": [
     "HITOS_453_20260909.csv"
@@ -157,11 +157,11 @@
       "n": "Sprint II",
       "hito": null,
       "sem": "sin_hito",
-      "n_hu": 154,
+      "n_hu": 156,
       "term": 3,
-      "pct": 0.2137,
-      "pct_hu": 0.2137,
-      "n_pct": 154,
+      "pct": 0.2148,
+      "pct_hu": 0.2148,
+      "n_pct": 156,
       "n_cu": 20,
       "term_cu": 1,
       "pct_cu": 0.2075,
@@ -217,11 +217,11 @@
       "n": "Sprint V",
       "hito": null,
       "sem": "sin_hito",
-      "n_hu": 66,
+      "n_hu": 68,
       "term": 0,
-      "pct": 0.1755,
-      "pct_hu": 0.1755,
-      "n_pct": 66,
+      "pct": 0.1753,
+      "pct_hu": 0.1753,
+      "n_pct": 68,
       "n_cu": 0,
       "term_cu": 0,
       "pct_cu": null,
@@ -237,10 +237,10 @@
       "pct": 0.7,
       "pct_hu": 0.7,
       "n_pct": 4,
-      "n_cu": 26,
+      "n_cu": 36,
       "term_cu": 0,
-      "pct_cu": 0.1489,
-      "n_cu_pct": 23
+      "pct_cu": 0.1114,
+      "n_cu_pct": 33
     }
   ],
   "focos": [
@@ -267,9 +267,9 @@
       "n_cu_medibles": 32,
       "term_cu": 29,
       "pct_cu": 0.9492,
+      "n_cu_trv": 29,
       "peso_num": 0.4,
-      "aporte_cu": 0.3797,
-      "n_cu_trv": 21
+      "aporte_cu": 0.3797
     },
     {
       "k": "B",
@@ -290,13 +290,13 @@
       "pct_hu": 0.4,
       "n_pct": 1,
       "n_hu_todas": 6,
-      "n_cu": 11,
-      "n_cu_medibles": 10,
+      "n_cu": 12,
+      "n_cu_medibles": 11,
       "term_cu": 0,
-      "pct_cu": 0.04,
+      "pct_cu": 0.0386,
+      "n_cu_trv": 0,
       "peso_num": 0.3,
-      "aporte_cu": 0.012,
-      "n_cu_trv": 0
+      "aporte_cu": 0.0116
     },
     {
       "k": "C",
@@ -309,21 +309,21 @@
         "nota": "Hito reprogramado al 30/10/2026 (base: 27/11/2026)"
       },
       "peso": 0.15,
-      "aporte": 0.0284,
+      "aporte": 0.0285,
       "sem": "en_curso",
-      "n_hu": 382,
+      "n_hu": 386,
       "term": 1,
-      "pct": 0.1896,
-      "pct_hu": 0.1896,
-      "n_pct": 382,
-      "n_hu_todas": 591,
+      "pct": 0.19,
+      "pct_hu": 0.19,
+      "n_pct": 386,
+      "n_hu_todas": 595,
       "n_cu": 32,
       "n_cu_medibles": 31,
       "term_cu": 0,
       "pct_cu": 0.1395,
+      "n_cu_trv": 0,
       "peso_num": 0.15,
-      "aporte_cu": 0.0209,
-      "n_cu_trv": 0
+      "aporte_cu": 0.0209
     },
     {
       "k": "D",
@@ -344,13 +344,13 @@
       "pct_hu": null,
       "n_pct": 0,
       "n_hu_todas": 0,
-      "n_cu": 1,
-      "n_cu_medibles": 1,
+      "n_cu": 2,
+      "n_cu_medibles": 2,
       "term_cu": 0,
       "pct_cu": 0.025,
+      "n_cu_trv": 0,
       "peso_num": 0.15,
-      "aporte_cu": 0.0037,
-      "n_cu_trv": 0
+      "aporte_cu": 0.0037
     }
   ],
   "cus": [
@@ -376,11 +376,11 @@
         "C"
       ],
       "fp": "",
-      "release": "1",
-      "fecha_entrega": "2026-05-03",
       "trv": [
         "A"
-      ]
+      ],
+      "release": "1",
+      "fecha_entrega": "2026-05-03"
     },
     {
       "i": "587228",
@@ -471,7 +471,7 @@
     },
     {
       "i": "545106",
-      "t": "CU_SIMEE_INT_006_Cargar_Archivo_Estructurado",
+      "t": "CU_SME_03_Carga_Archivo_Estructurado",
       "e": "2.1 En refinamiento",
       "ei": "00. En levantamiento/entendimiento",
       "proc_cu": "REQUERIMIENTOS",
@@ -492,7 +492,7 @@
     },
     {
       "i": "557747",
-      "t": "CU_SIMEE_INT_007_Cargar_Archivo_Libre",
+      "t": "CU_SME_04_Carga_Archivo_Libre",
       "e": "2.1 En refinamiento",
       "ei": "00. En levantamiento/entendimiento",
       "proc_cu": "REQUERIMIENTOS",
@@ -1593,14 +1593,15 @@
       "it": "otra:sprint ii",
       "itn": "Sprint II",
       "r": "Cristian Eduardo Lopez bocanegra",
-      "n": 13,
+      "n": 15,
       "term": 0,
       "pct": 0.17,
       "pct_hu": 0.17,
-      "n_pct": 13,
+      "n_pct": 15,
       "its": [
         "otra:sprint iii",
-        "otra:sprint iv"
+        "otra:sprint iv",
+        "otra:sprint v"
       ],
       "fs": [
         "C"
@@ -2060,6 +2061,30 @@
       ]
     },
     {
+      "i": "591694",
+      "t": "Capacitaciones",
+      "e": "1. En Planeación",
+      "ei": "00. En levantamiento/entendimiento",
+      "proc_cu": "REQUERIMIENTOS",
+      "pct_cu": 0.025,
+      "it": "__sin__",
+      "itn": "Sin iteración",
+      "r": "",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "pct_hu": null,
+      "n_pct": 0,
+      "its": [],
+      "fs": [
+        "A"
+      ],
+      "fp": "A",
+      "trv": [
+        "A"
+      ]
+    },
+    {
       "i": "587922",
       "t": "Capacitación",
       "e": "2. En Curso",
@@ -2093,6 +2118,102 @@
       "it": "__sin__",
       "itn": "Sin iteración",
       "r": "Lorena Constanza Bayona Alcantara",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "pct_hu": null,
+      "n_pct": 0,
+      "its": [],
+      "fs": [
+        "A"
+      ],
+      "fp": "A",
+      "trv": [
+        "A"
+      ]
+    },
+    {
+      "i": "591629",
+      "t": "D1- Gestionar indicadores",
+      "e": "1. En Planeación",
+      "ei": "00. En levantamiento/entendimiento",
+      "proc_cu": "REQUERIMIENTOS",
+      "pct_cu": 0.025,
+      "it": "__sin__",
+      "itn": "Sin iteración",
+      "r": "",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "pct_hu": null,
+      "n_pct": 0,
+      "its": [],
+      "fs": [
+        "A"
+      ],
+      "fp": "A",
+      "trv": [
+        "A"
+      ]
+    },
+    {
+      "i": "591649",
+      "t": "D2 Gestionar planes",
+      "e": "1. En Planeación",
+      "ei": "00. En levantamiento/entendimiento",
+      "proc_cu": "REQUERIMIENTOS",
+      "pct_cu": 0.025,
+      "it": "__sin__",
+      "itn": "Sin iteración",
+      "r": "",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "pct_hu": null,
+      "n_pct": 0,
+      "its": [],
+      "fs": [
+        "A"
+      ],
+      "fp": "A",
+      "trv": [
+        "A"
+      ]
+    },
+    {
+      "i": "591681",
+      "t": "D3- Gestionar proyectos",
+      "e": "1. En Planeación",
+      "ei": "00. En levantamiento/entendimiento",
+      "proc_cu": "REQUERIMIENTOS",
+      "pct_cu": 0.025,
+      "it": "__sin__",
+      "itn": "Sin iteración",
+      "r": "",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "pct_hu": null,
+      "n_pct": 0,
+      "its": [],
+      "fs": [
+        "A"
+      ],
+      "fp": "A",
+      "trv": [
+        "A"
+      ]
+    },
+    {
+      "i": "591687",
+      "t": "D4 Gestionar Actividades",
+      "e": "1. En Planeación",
+      "ei": "00. En levantamiento/entendimiento",
+      "proc_cu": "REQUERIMIENTOS",
+      "pct_cu": 0.025,
+      "it": "__sin__",
+      "itn": "Sin iteración",
+      "r": "",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -2274,6 +2395,75 @@
       "trv": [
         "A"
       ]
+    },
+    {
+      "i": "591672",
+      "t": "Estabilización Release I",
+      "e": "1. En Planeación",
+      "ei": "00. En levantamiento/entendimiento",
+      "proc_cu": "REQUERIMIENTOS",
+      "pct_cu": 0.025,
+      "it": "__sin__",
+      "itn": "Sin iteración",
+      "r": "",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "pct_hu": null,
+      "n_pct": 0,
+      "its": [],
+      "fs": [
+        "A"
+      ],
+      "fp": "A",
+      "trv": [
+        "A"
+      ]
+    },
+    {
+      "i": "591688",
+      "t": "Estabilización Release II",
+      "e": "1. En Planeación",
+      "ei": "00. En levantamiento/entendimiento",
+      "proc_cu": "REQUERIMIENTOS",
+      "pct_cu": 0.025,
+      "it": "__sin__",
+      "itn": "Sin iteración",
+      "r": "",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "pct_hu": null,
+      "n_pct": 0,
+      "its": [],
+      "fs": [
+        "A"
+      ],
+      "fp": "A",
+      "trv": [
+        "A"
+      ]
+    },
+    {
+      "i": "591692",
+      "t": "Estabilización y cierre Foco D",
+      "e": "1. En Planeación",
+      "ei": "00. En levantamiento/entendimiento",
+      "proc_cu": "REQUERIMIENTOS",
+      "pct_cu": 0.025,
+      "it": "__sin__",
+      "itn": "Sin iteración",
+      "r": "",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "pct_hu": null,
+      "n_pct": 0,
+      "its": [],
+      "fs": [
+        "D"
+      ],
+      "fp": "D"
     },
     {
       "i": "525835",
@@ -2475,6 +2665,27 @@
       "fp": "B"
     },
     {
+      "i": "591865",
+      "t": "Infraestructura Foco B",
+      "e": "1. En Planeación",
+      "ei": "00. En levantamiento/entendimiento",
+      "proc_cu": "REQUERIMIENTOS",
+      "pct_cu": 0.025,
+      "it": "__sin__",
+      "itn": "Sin iteración",
+      "r": "",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "pct_hu": null,
+      "n_pct": 0,
+      "its": [],
+      "fs": [
+        "B"
+      ],
+      "fp": "B"
+    },
+    {
       "i": "587920",
       "t": "Manuales",
       "e": "2. En aprobacion",
@@ -2640,6 +2851,30 @@
         "B"
       ],
       "fp": "B"
+    },
+    {
+      "i": "591697",
+      "t": "implementación",
+      "e": "1. En Planeación",
+      "ei": "00. En levantamiento/entendimiento",
+      "proc_cu": "REQUERIMIENTOS",
+      "pct_cu": 0.025,
+      "it": "__sin__",
+      "itn": "Sin iteración",
+      "r": "",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "pct_hu": null,
+      "n_pct": 0,
+      "its": [],
+      "fs": [
+        "A"
+      ],
+      "fp": "A",
+      "trv": [
+        "A"
+      ]
     }
   ],
   "hus": [
@@ -15382,65 +15617,119 @@
       "it": "__sin__",
       "itn": "Sin iteración",
       "r": "Jerson Daniel Tovar Parrado"
+    },
+    {
+      "i": "591562",
+      "t": "SME_ENC_012_E13_ReemplazarVersionVigenteAlAprobarLaVersionNueva",
+      "e": "4. Refinamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.17,
+      "f": "C",
+      "cu": "502096",
+      "it": "otra:sprint v",
+      "itn": "Sprint V",
+      "r": ""
+    },
+    {
+      "i": "591573",
+      "t": "SME_ENC_012_E14_ImpedirReactivacionDeVersionConOtraVersionActiva",
+      "e": "4. Refinamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.17,
+      "f": "C",
+      "cu": "502096",
+      "it": "otra:sprint v",
+      "itn": "Sprint V",
+      "r": ""
+    },
+    {
+      "i": "591625",
+      "t": "Actualización del CU_SME_ENC_007 «Agregar pregunta»",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "C",
+      "cu": null,
+      "it": "otra:sprint ii",
+      "itn": "Sprint II",
+      "r": "Johan Sebastian Borda Borda"
+    },
+    {
+      "i": "591626",
+      "t": "Actualización del CU_SME_ENC_008 «Agregar pregunta desde el Banco de Preguntas»",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "C",
+      "cu": null,
+      "it": "otra:sprint ii",
+      "itn": "Sprint II",
+      "r": "Johan Sebastian Borda Borda"
     }
   ],
   "kpi": {
-    "n_cu": 95,
-    "n_cu_medibles": 91,
+    "n_cu": 105,
+    "n_cu_medibles": 101,
     "cu_entregados": 31,
-    "pct_cu_global": 0.4464,
-    "n_hu": 980,
-    "n_hu_activas": 698,
-    "hu_sin_cu": 11,
-    "hu_fuera_de_su_cu": 198,
+    "pct_cu_global": 0.4047,
+    "n_hu": 984,
+    "n_hu_activas": 702,
+    "hu_sin_cu": 13,
+    "hu_fuera_de_su_cu": 200,
     "sin_iteracion": 4,
     "cu_aprobados": 37,
     "hu_omitidas": 179,
     "focos_activas": {
       "A": 315,
       "B": 1,
-      "C": 382
+      "C": 386
     },
     "focos_todas": {
       "A": 383,
       "B": 6,
-      "C": 591
+      "C": 595
     },
     "cus_activas": {
-      "A": 57,
-      "B": 6,
-      "C": 31
+      "A": 65,
+      "B": 7,
+      "C": 31,
+      "D": 1
     },
     "cus_todas": {
-      "A": 58,
-      "B": 7,
-      "C": 32
+      "A": 66,
+      "B": 8,
+      "C": 32,
+      "D": 1
     },
     "cu_sin_foco": 0,
     "cu_multi_foco": 1,
     "hu_sin_pct": 0,
-    "pct_global": 0.5459,
-    "pct_global_hu": 0.5528,
+    "pct_global": 0.546,
+    "pct_global_hu": 0.551,
     "avance_modo": "peso_foco",
     "term_global": 306
   },
   "cmi": {
-    "tactico": 0.3411,
-    "estrategico": 0.3263,
-    "exito": 0.4163,
-    "n": 95,
+    "tactico": 0.3086,
+    "estrategico": 0.2952,
+    "exito": 0.4159,
+    "n": 105,
     "d": 31,
     "u": "casos de uso",
     "isFocos": false,
     "isCus": true,
-    "feat_total": 95,
+    "feat_total": 105,
     "feat_ent": 31,
     "buckets": {
       "100": 31,
       "75": 0,
       "50": 0,
       "20": 7,
-      "0": 57
+      "0": 67
     }
   }
 }

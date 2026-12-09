@@ -1,8 +1,8 @@
 {
   "codigo": "457",
-  "corte": "2026-12-07",
-  "generado": "2026-12-07 11:12",
-  "archivo": "HU_457_20261207.csv",
+  "corte": "2026-12-09",
+  "generado": "2026-12-09 09:03",
+  "archivo": "HU_457_20261209.csv",
   "epics": [
     {
       "i": "292522",
@@ -10,7 +10,7 @@
       "n_f": 5,
       "n": 109,
       "term": 64,
-      "pct": 0.809
+      "pct": 0.8154
     },
     {
       "i": "94588",
@@ -73,7 +73,7 @@
       "ept": "Nuevas Funcionalidades- 2026",
       "n": 29,
       "term": 5,
-      "pct": 0.689,
+      "pct": 0.7028,
       "n_pct": 29
     },
     {
@@ -95,7 +95,7 @@
       "ept": "Nuevas Funcionalidades- 2026",
       "n": 21,
       "term": 8,
-      "pct": 0.5929,
+      "pct": 0.6071,
       "n_pct": 21
     },
     {
@@ -3568,13 +3568,13 @@
     {
       "i": "455156",
       "t": "NPDC_HU0014_Notificaciones",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "295069",
       "ep": "292522",
-      "r": "Fabian Camilo Peralta Gutierrez"
+      "r": "Sergio Andres Rodriguez Toloza"
     },
     {
       "i": "458542",
@@ -3612,10 +3612,10 @@
     {
       "i": "484694",
       "t": "NPDC_HU0013_Card_de_Información_del_Intermediarios",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "295069",
       "ep": "292522",
       "r": "Sergio Andres Rodriguez Toloza"
@@ -3733,10 +3733,10 @@
     {
       "i": "496652",
       "t": "NPDC_HU0011_Información_adicional_Administrador",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "295069",
       "ep": "292522",
       "r": "Sergio Andres Rodriguez Toloza"
@@ -4019,13 +4019,13 @@
     {
       "i": "578794",
       "t": "NPDG_HU0040_Rediseño_Página_Web_Home",
-      "e": "2. En Curso",
+      "e": "8. Esperando Despliegue QA-UAT",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "552608",
       "ep": "292522",
-      "r": "Wilmer Javier Castellanos Martinez"
+      "r": "Sergio Andres Rodriguez Toloza"
     }
   ],
   "kpi": {
@@ -4037,7 +4037,7 @@
     "n_feature_con_hu": 51,
     "feature_sin_hu": 3,
     "hu_omitidas": 0,
-    "pct_global": 0.9252,
+    "pct_global": 0.9276,
     "term_global": 239,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -4046,7 +4046,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.9625,
+    "tactico": 0.9637,
     "estrategico": 0.9216,
     "n": 51,
     "d": 47,
@@ -4057,16 +4057,16 @@
     "hu_total": 284,
     "buckets": {
       "100": 238,
-      "75": 17,
+      "75": 20,
       "50": 0,
-      "20": 16,
+      "20": 13,
       "0": 13
     },
     "hu_buckets": {
       "100": 238,
-      "75": 17,
+      "75": 20,
       "50": 0,
-      "20": 16,
+      "20": 13,
       "0": 13
     },
     "feat_buckets": {

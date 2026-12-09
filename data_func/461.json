@@ -1,24 +1,24 @@
 {
   "codigo": "461",
-  "corte": "2026-12-07",
-  "generado": "2026-12-07 11:12",
-  "archivo": "HU_461_20261207.csv",
+  "corte": "2026-12-09",
+  "generado": "2026-12-09 09:03",
+  "archivo": "HU_461_20261209.csv",
   "epics": [
     {
       "i": "457548",
       "t": "Parametrización y Configuración F1",
       "n_f": 7,
       "n": 34,
-      "term": 9,
-      "pct": 0.7297
+      "term": 10,
+      "pct": 0.7356
     },
     {
       "i": "435992",
       "t": "Acceso e Identidad (IAM) F1",
       "n_f": 4,
       "n": 21,
-      "term": 15,
-      "pct": 0.9357
+      "term": 19,
+      "pct": 0.9738
     },
     {
       "i": "467870",
@@ -26,7 +26,7 @@
       "n_f": 5,
       "n": 19,
       "term": 0,
-      "pct": 0.4763
+      "pct": 0.5
     },
     {
       "i": "487098",
@@ -120,8 +120,8 @@
       "ep": "435992",
       "ept": "Acceso e Identidad (IAM) F1",
       "n": 9,
-      "term": 5,
-      "pct": 0.8944,
+      "term": 7,
+      "pct": 0.9389,
       "n_pct": 9
     },
     {
@@ -131,8 +131,8 @@
       "ep": "435992",
       "ept": "Acceso e Identidad (IAM) F1",
       "n": 7,
-      "term": 6,
-      "pct": 0.9714,
+      "term": 7,
+      "pct": 1.0,
       "n_pct": 7
     },
     {
@@ -143,7 +143,7 @@
       "ept": "Gestión Electoral y Campañas F1",
       "n": 7,
       "term": 0,
-      "pct": 0.4143,
+      "pct": 0.4571,
       "n_pct": 7
     },
     {
@@ -154,7 +154,7 @@
       "ept": "Gestión Electoral y Campañas F1",
       "n": 6,
       "term": 0,
-      "pct": 0.65,
+      "pct": 0.675,
       "n_pct": 6
     },
     {
@@ -175,8 +175,8 @@
       "ep": "457548",
       "ept": "Parametrización y Configuración F1",
       "n": 5,
-      "term": 3,
-      "pct": 0.92,
+      "term": 4,
+      "pct": 0.96,
       "n_pct": 5
     },
     {
@@ -241,8 +241,8 @@
       "ep": "435992",
       "ept": "Acceso e Identidad (IAM) F1",
       "n": 3,
-      "term": 2,
-      "pct": 0.9333,
+      "term": 3,
+      "pct": 1.0,
       "n_pct": 3
     },
     {
@@ -712,10 +712,10 @@
     {
       "i": "474587",
       "t": "HU_ParGes_017_Activar e Inactivar Usuarios",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "487165",
       "ep": "457548",
       "r": "John Sebastian Rincon Pulido"
@@ -2098,13 +2098,13 @@
     {
       "i": "548297",
       "t": "HU_GesPro_103 Gestión individual agrupaciones políticas sujetos obligados",
-      "e": "6.3 En Espera Despliegue a QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.65,
       "f": "487149",
       "ep": "467870",
-      "r": "Jose Luis Cortes Jerez"
+      "r": "John Sebastian Rincon Pulido"
     },
     {
       "i": "548342",
@@ -2153,10 +2153,10 @@
     {
       "i": "551607",
       "t": "HU_GesCam_110_Mis campañas del sujeto obligado: campaña actual",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.35,
+      "v": 0.65,
       "f": "487144",
       "ep": "467870",
       "r": "Javier Felipe Vasquez Roldan"
@@ -2263,10 +2263,10 @@
     {
       "i": "565747",
       "t": "HU_AccNot_115_Plantilla de Correo Confirmación de cuenta activada",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "487223",
       "ep": "435992",
       "r": "John Sebastian Rincon Pulido"
@@ -2351,10 +2351,10 @@
     {
       "i": "567166",
       "t": "HU_AccAut_120_Plantilla de correo Creación de cuenta",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "436526",
       "ep": "435992",
       "r": "John Sebastian Rincon Pulido"
@@ -2362,10 +2362,10 @@
     {
       "i": "567168",
       "t": "HU_AccOnb_121_Plantilla de correo Restablecimiento de contraseña",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "487224",
       "ep": "435992",
       "r": "John Sebastian Rincon Pulido"
@@ -2373,10 +2373,10 @@
     {
       "i": "567171",
       "t": "HU_AccOnb_122_Plantilla de correo Notificación de actualización de contraseña",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "487224",
       "ep": "435992",
       "r": "John Sebastian Rincon Pulido"
@@ -2479,42 +2479,42 @@
     "n_feature_con_hu": 35,
     "feature_sin_hu": 0,
     "hu_omitidas": 57,
-    "pct_global": 0.571,
-    "term_global": 26,
+    "pct_global": 0.5831,
+    "term_global": 31,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
-    "feature_100_sin_cerrar": 2,
+    "feature_100_sin_cerrar": 4,
     "feature_estado_ajeno": 3,
     "feature_removido_con_hu": 0
   },
   "homologacion": "Homologación estados Azure proyectos V2.xlsx · hoja 461",
   "cmi": {
-    "tactico": 0.3197,
-    "estrategico": 0.0571,
+    "tactico": 0.3262,
+    "estrategico": 0.1143,
     "n": 35,
-    "d": 2,
+    "d": 4,
     "u": "funcionalidades",
     "isEpics": false,
     "feat_total": 35,
-    "feat_ent": 2,
+    "feat_ent": 4,
     "hu_total": 120,
     "buckets": {
-      "100": 26,
-      "75": 15,
+      "100": 31,
+      "75": 10,
       "50": 0,
       "20": 56,
       "0": 23
     },
     "hu_buckets": {
-      "100": 26,
-      "75": 15,
+      "100": 31,
+      "75": 10,
       "50": 0,
       "20": 56,
       "0": 23
     },
     "feat_buckets": {
-      "100": 2,
-      "75": 4,
+      "100": 4,
+      "75": 2,
       "50": 3,
       "20": 12,
       "0": 14

@@ -1,8 +1,8 @@
 {
   "codigo": "019",
-  "corte": "2026-12-07",
-  "generado": "2026-12-07 11:12",
-  "archivo": "HU_019_20261207.csv",
+  "corte": "2026-12-09",
+  "generado": "2026-12-09 09:03",
+  "archivo": "HU_019_20261209.csv",
   "epics": [
     {
       "i": "388889",
@@ -10,7 +10,7 @@
       "n_f": 3,
       "n": 62,
       "term": 23,
-      "pct": 0.8189
+      "pct": 0.8205
     },
     {
       "i": "392869",
@@ -38,7 +38,7 @@
     },
     {
       "i": "413565",
-      "t": "019_Transversales",
+      "t": "019 Épica de Gestión",
       "n_f": 1,
       "n": 6,
       "term": 1,
@@ -62,7 +62,7 @@
     },
     {
       "i": "406865",
-      "t": "019_Soporte_N3",
+      "t": "019 Soporte N3",
       "n_f": 1,
       "n": 1,
       "term": 1,
@@ -70,7 +70,7 @@
     },
     {
       "i": "388892",
-      "t": "019_Novedades - Pruebas Unitarias",
+      "t": "019_Novedades",
       "n_f": 1,
       "n": 1,
       "term": 1,
@@ -130,12 +130,12 @@
       "ept": "019_Cotización Fase II",
       "n": 11,
       "term": 6,
-      "pct": 0.8591,
+      "pct": 0.8682,
       "n_pct": 11
     },
     {
       "i": "392772",
-      "t": "019_Intermediarios_Intermediarios y pago de comisiones",
+      "t": "019_Pago de comisiones",
       "e": "1. En Planeacion",
       "ep": "388890",
       "ept": "019_Intermediarios",
@@ -149,7 +149,7 @@
       "t": "019_Transversales",
       "e": "1. En Planeacion",
       "ep": "413565",
-      "ept": "019_Transversales",
+      "ept": "019 Épica de Gestión",
       "n": 6,
       "term": 1,
       "pct": 0.2,
@@ -193,7 +193,7 @@
       "t": "019_Soporte_N3",
       "e": "1. En Planeacion",
       "ep": "406865",
-      "ept": "019_Soporte_N3",
+      "ept": "019 Soporte N3",
       "n": 1,
       "term": 1,
       "pct": 1.0,
@@ -204,7 +204,7 @@
       "t": "019_Novedades - Pruebas Unitarias_Novedades - Pruebas Unitarias",
       "e": "4. Cerrado",
       "ep": "388892",
-      "ept": "019_Novedades - Pruebas Unitarias",
+      "ept": "019_Novedades",
       "n": 1,
       "term": 1,
       "pct": 1.0,
@@ -212,7 +212,7 @@
     },
     {
       "i": "509339",
-      "t": "019_Intermediarios_Exclusividades",
+      "t": "019_Exclusividades",
       "e": "1. En Planeacion",
       "ep": "388890",
       "ept": "019_Intermediarios",
@@ -2107,10 +2107,10 @@
     {
       "i": "478900",
       "t": "HU348 – Gestionar Departamento, Ciudad y Sucursal del Tomador en cotizaciones creadas desde los servicios web",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": "392762",
       "ep": "388889",
       "r": "tania.goenaga wimbu.co"
@@ -2389,7 +2389,7 @@
     "n_feature_con_hu": 13,
     "feature_sin_hu": 0,
     "hu_omitidas": 0,
-    "pct_global": 0.6507,
+    "pct_global": 0.6513,
     "term_global": 35,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
