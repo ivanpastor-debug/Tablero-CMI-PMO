@@ -5,7 +5,7 @@ Script de Verificación y Auditoría de Arquitectura del Tablero CMI PMO.
 Valida exhaustivamente:
 1. Integridad estructural y de regex de Tablero_CMI_PMO.html.
 2. Certificación de indicadores tácticos y estratégicos de todos los proyectos alineados con data_func.json.
-3. Reglas de negocio y filtros estrictos (348: 20 func, 421: 56 func sin transversales, 419: 466 func, 456: 2 columnas).
+3. Reglas de negocio y filtros estrictos (348: 20 func; 421 sin transversales; 419, 456 y 397 en vivo por funcionalidades desde 09-dic-2026).
 4. Integridad de los archivos JSON de Azure DevOps (data_func.json, data_453_cpe.json, data_rqc.json, data_func/*.json).
 5. Sincronía exacta entre las 3 visuales (Libre, Master PMO, Vista por Clave) y las 4 rutas espejo maestras.
 """
@@ -111,21 +111,16 @@ def test_business_rules(errors: list[str]):
         if expected_tag_421 not in content:
             errors.append(f"421: El callout no muestra '{expected_tag_421}'")
 
-    # 2.4 Proyecto 419 (Depósitos Judiciales): 466 funcionalidades locales
-    if 'Local · 466 Func.' not in content:
-        errors.append("419: El callout o badge no muestra 'Local · 466 Func.'")
-    if 'n:466' not in content:
-        errors.append("419: El objeto P[419].op no contiene n:466")
-
-    # 2.5 Proyecto 456 (Aeronáutica): 2 columnas en ficha operativa y 6 hitos
+    # 2.4 Proyectos 419, 456 y 397: desde el 09-dic-2026 (decisión PMO) se miden EN VIVO desde Azure con la
+    #     regla general por funcionalidades (antes: 466 func. fijas, 6 hitos y 57 épicas fijas).
+    for k in ("419", "456", "397"):
+        ck = projs.get(k, {}).get("cmi", {})
+        if ck.get("u") != "funcionalidades" or not ck.get("n"):
+            errors.append(f"{k}: data_func.json debe medirse por funcionalidades en vivo (u={ck.get('u')}, n={ck.get('n')})")
+        elif f"Azure · {ck.get('n')} Func." not in content:
+            errors.append(f"{k}: El callout no muestra 'Azure · {ck.get('n')} Func.'")
     if 'tbl-crono-456' not in content:
         errors.append("456: No se encontró la clase de tabla cronograma 'tbl-crono-456'")
-    if 'Contractual · 6 Hitos' not in content:
-        errors.append("456: El callout no muestra 'Contractual · 6 Hitos'")
-
-    # 2.6 Proyecto 397 (Core Andina): 57 épicas
-    if 'Azure · 57 Épicas' not in content and 'Azure · 57 Epicas' not in content:
-        errors.append("397: El callout o badge no muestra 'Azure · 57 Épicas'")
 
 
 def test_json_pipeline(errors: list[str]):

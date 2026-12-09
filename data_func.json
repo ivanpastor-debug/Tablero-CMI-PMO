@@ -67,7 +67,7 @@
         "n_feature_con_hu": 593,
         "feature_sin_hu": 115,
         "hu_omitidas": 0,
-        "pct_global": 0.858,
+        "pct_global": 0.8581,
         "term_global": 3390,
         "feature_sin_frente": 5,
         "hu_sin_frente": 1,
@@ -91,15 +91,15 @@
           "100": 3388,
           "75": 0,
           "50": 2252,
-          "20": 367,
-          "0": 333
+          "20": 369,
+          "0": 331
         },
         "hu_buckets": {
           "100": 3388,
           "75": 0,
           "50": 2252,
-          "20": 367,
-          "0": 333
+          "20": 369,
+          "0": 331
         },
         "feat_buckets": {
           "100": 155,
@@ -132,20 +132,35 @@
         "hu_desde_api_azure": 233
       },
       "cmi": {
-        "tactico": 0.9706,
-        "estrategico": 0.9118,
-        "n": 57,
-        "d": 52,
-        "u": "épicas",
-        "isEpics": true,
-        "feat_total": 233,
-        "feat_ent": 228,
+        "tactico": 0.8483,
+        "estrategico": 0.7854,
+        "n": 205,
+        "d": 161,
+        "u": "funcionalidades",
+        "isEpics": false,
+        "feat_total": 205,
+        "feat_ent": 161,
+        "hu_total": 453,
         "buckets": {
-          "100": 52,
-          "75": 2,
-          "50": 2,
-          "20": 1,
-          "0": 0
+          "100": 361,
+          "75": 8,
+          "50": 0,
+          "20": 10,
+          "0": 74
+        },
+        "hu_buckets": {
+          "100": 361,
+          "75": 8,
+          "50": 0,
+          "20": 10,
+          "0": 74
+        },
+        "feat_buckets": {
+          "100": 161,
+          "75": 8,
+          "50": 7,
+          "20": 7,
+          "0": 22
         }
       }
     },
@@ -700,23 +715,35 @@
         "feature_removido_con_hu": 0
       },
       "cmi": {
-        "tactico": 0.24,
-        "estrategico": 0.1667,
-        "n": 6,
-        "d": 1,
-        "u": "entregables",
+        "tactico": 0.1579,
+        "estrategico": 0.0,
+        "n": 19,
+        "d": 0,
+        "u": "funcionalidades",
         "isEpics": false,
         "feat_total": 19,
         "feat_ent": 0,
-        "epic_total": 4,
         "hu_total": 13,
-        "pct_azure": 0.95,
         "buckets": {
-          "100": 1,
-          "75": 0,
-          "50": 1,
+          "100": 0,
+          "75": 13,
+          "50": 0,
           "20": 0,
-          "0": 4
+          "0": 0
+        },
+        "hu_buckets": {
+          "100": 0,
+          "75": 13,
+          "50": 0,
+          "20": 0,
+          "0": 0
+        },
+        "feat_buckets": {
+          "100": 0,
+          "75": 4,
+          "50": 0,
+          "20": 0,
+          "0": 15
         }
       }
     },
@@ -1014,20 +1041,35 @@
         "feature_removidas_excluidas": 21
       },
       "cmi": {
-        "tactico": 0.1195777351,
-        "estrategico": 0.18454935622317598,
-        "n": 466,
+        "tactico": 0.6546,
+        "estrategico": 0.3675,
+        "n": 234,
         "d": 86,
         "u": "funcionalidades",
         "isEpics": false,
         "feat_total": 234,
         "feat_ent": 86,
+        "hu_total": 1403,
         "buckets": {
+          "100": 541,
+          "75": 468,
+          "50": 67,
+          "20": 287,
+          "0": 40
+        },
+        "hu_buckets": {
+          "100": 541,
+          "75": 468,
+          "50": 67,
+          "20": 287,
+          "0": 40
+        },
+        "feat_buckets": {
           "100": 86,
-          "75": 0,
-          "50": 32,
-          "20": 73,
-          "0": 275
+          "75": 60,
+          "50": 16,
+          "20": 44,
+          "0": 28
         }
       }
     },

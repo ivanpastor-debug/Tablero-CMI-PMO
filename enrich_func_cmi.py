@@ -442,21 +442,10 @@ def calc_cmi_project(epics, features, cod, hus=None):
     feat_tot = len(feats)
     feat_ent = sum(1 for f in feats if (f.get('pct') or 0) >= 0.999)
 
-    # 1. 397: Medición oficial acordada sobre 57 Épicas globales (52 al 100%) con desglose de 233 Features
-    if cod == '397':
-        return {
-            'tactico': 0.9706,
-            'estrategico': 0.9118,
-            'n': 57,
-            'd': 52,
-            'u': 'épicas',
-            'isEpics': True,
-            'feat_total': 233,
-            'feat_ent': 228,
-            'buckets': {'100': 52, '75': 2, '50': 2, '20': 1, '0': 0}
-        }
+    # 1. 397: desde el 09-dic-2026 (decisión PMO) se mide en vivo con la regla general por funcionalidades.
+    #    Antes: valores fijos del Excel (97,06% / 91,18% sobre 34 frentes, rotulados como 57 épicas).
 
-    # 2. 348 / 419: Excepciones
+    # 2. 348: alcance recortado a las 2 épicas de certificación
     if cod == '348':
         target_epics = ['539569', '539200']
         valid_epics = [e for e in (epics or []) if str(e.get('i') or '') in target_epics]
@@ -467,21 +456,8 @@ def calc_cmi_project(epics, features, cod, hus=None):
         feat_tot = len(feats)
         feat_ent = sum(1 for f in feats if (f.get('pct') or 0) >= 0.999)
 
-    if cod == '419':
-        d_val = feat_ent  # Funcionalidades actualmente en producción en Azure DevOps (87 al corte actual)
-        n_val = 466       # Constante contractual de las 466 funcionalidades que en realidad componen el proyecto
-        strat_val = d_val / n_val if n_val else 0.0
-        return {
-            'tactico': 0.1195777351,
-            'estrategico': strat_val,
-            'n': n_val,
-            'd': d_val,
-            'u': 'funcionalidades',
-            'isEpics': False,
-            'feat_total': feat_tot,
-            'feat_ent': feat_ent,
-            'buckets': {'100': d_val, '75': 0, '50': 32, '20': 73, '0': max(0, n_val - (d_val + 32 + 73))}
-        }
+    # 419: desde el 09-dic-2026 (decisión PMO) se mide en vivo con la regla general sobre DEP + RAMA.
+    #    Antes: táctico fijo 11,96% (hoja CMI) y estratégico = en producción / 466 contractuales.
 
     # 3. 421: BALÚ - Filtrar frentes de producto (Afiliaciones y Recaudo; excluir Transversales y Automatización QA)
     if cod == '421':
@@ -495,24 +471,8 @@ def calc_cmi_project(epics, features, cod, hus=None):
     # 4. 416: desde el 09-dic-2026 (decisión PMO) se mide por FUNCIONALIDADES con la regla general, en vivo
     #    desde las HU. Antes: 2 "ramos" (épicas) con táctico fijo 29% y estratégico 0%.
 
-    # 5. 456: Innovación Aeronáutica Civil - Supervisión contractual (6 hitos: 1 al 100%, 1 al 50% -> 24% táctico, 16,67% estratégico)
-    if cod == '456':
-        hu_tot = sum((f.get('n', 0) or 0) for f in feats)
-        pct_az = round(sum((f.get('pct', 0) or 0) * (f.get('n', 0) or 0) for f in feats) / hu_tot, 4) if hu_tot else 0.0
-        return {
-            'tactico': 0.2400,
-            'estrategico': round(1 / 6, 4),
-            'n': 6,
-            'd': 1,
-            'u': 'entregables',
-            'isEpics': False,
-            'feat_total': feat_tot,
-            'feat_ent': feat_ent,
-            'epic_total': len(valid_epics),
-            'hu_total': hu_tot,
-            'pct_azure': pct_az,
-            'buckets': {'100': 1, '75': 0, '50': 1, '20': 0, '0': 4}
-        }
+    # 5. 456: desde el 09-dic-2026 (decisión PMO) se mide en vivo con la regla general por funcionalidades.
+    #    Antes: valores fijos de la hoja CMI (24,00% / 1 de 6 entregables). Los hitos contractuales siguen en el indicador de éxito.
 
     # 6. Regla General PMO:
     #    - Distribución en Escala PMO (buckets): se mide sobre las HISTORIAS DE USUARIO (HU) activas.

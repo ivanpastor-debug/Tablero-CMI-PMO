@@ -44,14 +44,11 @@ def main():
         km = re.match(r'\s*"([0-9A-Z]+)":', ln)
         k = km.group(1) if km else None
         c = (P.get(k) or {}).get("cmi") if k else None
-        if k in ("397", "456") or not c:
+        if not c:
             out.append(ln)
             continue
-        if k == "419":
-            ft, fe = c.get("feat_total"), c.get("feat_ent")
-            ln = set_field(ln, "sub", f"{ft} Funcionalidades en Azure")
-            ln = set_field(ln, "ent", f"{fe} en prod.")
-            ln = set_field(ln, "pct", f"{fmt_pct(fe / ft)} cerrado")
+        if False:
+            pass
         elif k == "POS":
             # POS se mide por funcionalidades (decisión PMO 09-dic-2026): 355 + 416 con HU
             n355, n416 = P["355"]["cmi"]["n"], P["416"]["cmi"]["n"]
@@ -63,6 +60,8 @@ def main():
             n, d = c["n"], c["d"]
             ln = set_field(ln, "tag", f"Azure · {n} Func.")
             ln = re.sub(r'(sub: ")\d+( Funcionalidades)', lambda m: f"{m.group(1)}{n}{m.group(2)}", ln, count=1)
+            if k in ("397", "419", "456"):   # en vivo desde el 09-dic-2026 (antes valores fijos)
+                ln = set_field(ln, "sub", f"{n} Funcionalidades en Azure")
             # 461 es interno y no llega a producción: su estado final es "7.2 Aprobación por cliente a QA"
             ln = set_field(ln, "ent", f"{d} terminadas" if k in SIN_PRODUCCION else f"{d} en prod.")
             ln = set_field(ln, "pct", f"{fmt_pct(c['estrategico'])} cerrado")
@@ -91,7 +90,7 @@ def main():
     # Respaldo estático del op en ALL (se usa si no carga data_func.json)
     for k, pr in P.items():
         c = pr.get("cmi")
-        if not c or k in ("419", "456", "397"):
+        if not c:
             continue
         pat = re.compile(rf'(id:"{re.escape(k)}",[^\n]*?op:\{{)av:[0-9.]+,ent:[0-9./]+,n:\d+,d:\d+')
         html = pat.sub(lambda m: f"{m.group(1)}av:{c['tactico']:.4f},ent:{c['d']}/{c['n']},n:{c['n']},d:{c['d']}", html, count=1)
