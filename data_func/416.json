@@ -8,17 +8,17 @@
       "i": "345822",
       "t": "416_Vida Individual",
       "n_f": 3,
-      "n": 171,
+      "n": 174,
       "term": 0,
-      "pct": 0.2598
+      "pct": 0.2583
     },
     {
       "i": "345824",
       "t": "416_Accidentes Personales",
       "n_f": 4,
-      "n": 95,
+      "n": 108,
       "term": 0,
-      "pct": 0.3664
+      "pct": 0.3458
     }
   ],
   "features": [
@@ -72,10 +72,10 @@
       "e": "1. En Planeación",
       "ep": "345824",
       "ept": "416_Accidentes Personales",
-      "n": 11,
+      "n": 21,
       "term": 0,
-      "pct": 0.2773,
-      "n_pct": 11
+      "pct": 0.2405,
+      "n_pct": 21
     },
     {
       "i": "345798",
@@ -83,10 +83,10 @@
       "e": "1. En Planeación",
       "ep": "345824",
       "ept": "416_Accidentes Personales",
-      "n": 4,
+      "n": 7,
       "term": 0,
-      "pct": 0.2025,
-      "n_pct": 4
+      "pct": 0.2014,
+      "n_pct": 7
     },
     {
       "i": "346275",
@@ -94,10 +94,10 @@
       "e": "1. En Planeación",
       "ep": "345822",
       "ept": "416_Vida Individual",
-      "n": 4,
+      "n": 7,
       "term": 0,
-      "pct": 0.2,
-      "n_pct": 4
+      "pct": 0.1871,
+      "n_pct": 7
     },
     {
       "i": "346277",
@@ -3038,24 +3038,217 @@
       "f": "345798",
       "ep": "345824",
       "r": ""
+    },
+    {
+      "i": "575565",
+      "t": "416_REFACT_AP_RES_HU640_LIBERACIÓN DE RESERVA",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345798",
+      "ep": "345824",
+      "r": "Diego Fernando Gil Gomez",
+      "az": 1
+    },
+    {
+      "i": "575714",
+      "t": "416_REFACT_AP_SIN_HU507_CONSULTAR INFORMACIÓN POR ASEGURADO  DE CUIDA2 A GAIA",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345652",
+      "ep": "345824",
+      "r": "Miguel Daniel Arturo Ariza Quintero",
+      "az": 1
+    },
+    {
+      "i": "575715",
+      "t": "416_REFACT_AP_SIN_HU508_TRANSFERENCIA DE INFORMACIÓN DE LA AUTORIZACIÓN GAIA A CUIDA2",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345652",
+      "ep": "345824",
+      "r": "Miguel Daniel Arturo Ariza Quintero",
+      "az": 1
+    },
+    {
+      "i": "575716",
+      "t": "416_REFACT_AP_SIN_HU632_TRANSFERENCIA DE RESULTADOS DE RADICACIÓN Y AUDITORÍA",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345652",
+      "ep": "345824",
+      "r": "Andres Esteban Saldarriaga Ramirez",
+      "az": 1
+    },
+    {
+      "i": "575717",
+      "t": "416_REFACT_AP_SIN_HU633_TRANSFERENCIA DE AUDITORÍA Y SUSTENTACIÓN DE GLOSES",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345652",
+      "ep": "345824",
+      "r": "Andres Esteban Saldarriaga Ramirez",
+      "az": 1
+    },
+    {
+      "i": "575718",
+      "t": "416_REFACT_AP_SIN_HU634_PAGOS SERVICIO ENVIAR SOPORTE DE PAGO",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345652",
+      "ep": "345824",
+      "r": "Andres Esteban Saldarriaga Ramirez",
+      "az": 1
+    },
+    {
+      "i": "575719",
+      "t": "416_REFACT_AP_SIN_HU635_TRANSFERENCIA DE INFORMACIÓN DE PROPUESTAS DE PAGO",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345652",
+      "ep": "345824",
+      "r": "Andres Esteban Saldarriaga Ramirez",
+      "az": 1
+    },
+    {
+      "i": "575720",
+      "t": "416_REFACT_AP_SIN_HU636_SINIESTROS AJUSTES PARA AP",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345652",
+      "ep": "345824",
+      "r": "Diego Fernando Gil Gomez",
+      "az": 1
+    },
+    {
+      "i": "575721",
+      "t": "416_REFACT_AP_SIN_HU638_SINIESTROS AJUSTES DE PAGOS",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345652",
+      "ep": "345824",
+      "r": "Diego Fernando Gil Gomez",
+      "az": 1
+    },
+    {
+      "i": "575722",
+      "t": "416_REFACT_AP_RES_HU639_CONSTITUCIÓN DE RESERVA",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345798",
+      "ep": "345824",
+      "r": "Diego Fernando Gil Gomez",
+      "az": 1
+    },
+    {
+      "i": "575723",
+      "t": "416_REFACT_AP_RES_HU641_AJUSTE DE RESERVAS",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345798",
+      "ep": "345824",
+      "r": "Andres Esteban Saldarriaga Ramirez",
+      "az": 1
+    },
+    {
+      "i": "575724",
+      "t": "416_REFACT_AP_SIN_HU792_INTEGRACIÓN ISARL-GAIA CUENTAS MÉDICAS-FACTURAS DEVUELTAS",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345652",
+      "ep": "345824",
+      "r": "Diego Fernando Gil Gomez",
+      "az": 1
+    },
+    {
+      "i": "575725",
+      "t": "416_REFACT_AP_SIN_HU833_PARÁMETROS DE FILTROS PARA EL PROCESO DE RED ASISTENCIA Y RECLAMACIONES VIDA",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345652",
+      "ep": "345824",
+      "r": "Diego Fernando Gil Gomez",
+      "az": 1
+    },
+    {
+      "i": "575731",
+      "t": "416_REFACT_VI_SIN_HU595_MIGRACIÓN DE LOS SINIESTROS PRESENTADOS EN LOS ÚLTIMOS 5 AÑOS",
+      "e": "4. Refinamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.17,
+      "f": "346275",
+      "ep": "345822",
+      "r": "Diego Fernando Gil Gomez",
+      "az": 1
+    },
+    {
+      "i": "575732",
+      "t": "416_REFACT_VI_SIN_HU598_ANÁLISIS DEL MODELO DE AMPAROS QUE SE TIENEN VI",
+      "e": "4. Refinamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.17,
+      "f": "346275",
+      "ep": "345822",
+      "r": "Diego Fernando Gil Gomez",
+      "az": 1
+    },
+    {
+      "i": "575733",
+      "t": "416_REFACT_VI_SIN_HU600_PAGOS A BENEFICIARIOS (HONEROSOS, A TITULO VALOR, ETC)",
+      "e": "4. Refinamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.17,
+      "f": "346275",
+      "ep": "345822",
+      "r": "Diego Fernando Gil Gomez",
+      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 266,
-    "n_hu_activas": 266,
+    "n_hu": 282,
+    "n_hu_activas": 282,
     "hu_sin_feature": 0,
     "n_feature": 8,
     "n_epic": 2,
     "n_feature_con_hu": 7,
     "feature_sin_hu": 1,
     "hu_omitidas": 0,
-    "pct_global": 0.2971,
+    "pct_global": 0.2943,
     "term_global": 0,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 0,
     "feature_estado_ajeno": 0,
-    "feature_removido_con_hu": 0
+    "feature_removido_con_hu": 0,
+    "hu_desde_api_azure": 16
   },
   "cmi": {
     "tactico": 0.29,

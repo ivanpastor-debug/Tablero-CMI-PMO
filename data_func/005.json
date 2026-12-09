@@ -8,9 +8,9 @@
       "i": "2227",
       "t": "Garantía - En producción",
       "n_f": 44,
-      "n": 123,
+      "n": 124,
       "term": 122,
-      "pct": 0.9959
+      "pct": 0.9879
     },
     {
       "i": "82",
@@ -24,9 +24,9 @@
       "i": "578",
       "t": "Deuda Técnica y Contractual",
       "n_f": 2,
-      "n": 56,
+      "n": 72,
       "term": 8,
-      "pct": 0.5723
+      "pct": 0.534
     },
     {
       "i": "4468",
@@ -496,10 +496,10 @@
       "e": "Active",
       "ep": "2227",
       "ept": "Garantía - En producción",
-      "n": 1,
+      "n": 2,
       "term": 0,
-      "pct": 0.5,
-      "n_pct": 1
+      "pct": 0.25,
+      "n_pct": 2
     },
     {
       "i": "120",
@@ -1035,11 +1035,10 @@
       "e": "3. Entregado",
       "ep": "578",
       "ept": "Deuda Técnica y Contractual",
-      "n": 0,
+      "n": 16,
       "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1
+      "pct": 0.4,
+      "n_pct": 16
     },
     {
       "i": "3467",
@@ -4181,56 +4180,261 @@
       "f": "4469",
       "ep": "4468",
       "r": "Davis Diaz Mestra"
+    },
+    {
+      "i": "3285",
+      "t": "NEG 002 Análisis Cronograma Proyecto Cifrado De Datos",
+      "e": "New",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.0,
+      "f": "3275",
+      "ep": "578",
+      "r": "Jhonatan Rocha",
+      "az": 1
+    },
+    {
+      "i": "3323",
+      "t": "TEC 007 Actualización de librerias y frameworks microservicios",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "3275",
+      "ep": "578",
+      "r": "Brayan Correa",
+      "az": 1
+    },
+    {
+      "i": "3324",
+      "t": "TEC 003 Documentacion Arquitectura Positiva",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "3275",
+      "ep": "578",
+      "r": "Jhonatan Rocha",
+      "az": 1
+    },
+    {
+      "i": "3341",
+      "t": "NEG 001 Similitud Camunda",
+      "e": "9. Esperando Despliegue UAT-PROD",
+      "p": "PENDIENTE POR DESPLEGAR EN PRODUCCIÓN",
+      "a": 1,
+      "v": 0.95,
+      "f": "3275",
+      "ep": "578",
+      "r": "Jhonatan Rocha",
+      "az": 1
+    },
+    {
+      "i": "3346",
+      "t": "TEC 001 Implementacion Mix Panel SGDEA Front End",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "3275",
+      "ep": "578",
+      "r": "Yessica Mendoza",
+      "az": 1
+    },
+    {
+      "i": "3357",
+      "t": "VUL 001 Reporte Positiva CRIXO",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "3275",
+      "ep": "578",
+      "r": "Cristian Roa",
+      "az": 1
+    },
+    {
+      "i": "3362",
+      "t": "SONAR 001 Gobierno y calidad de código mediante SonarQube",
+      "e": "New",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.0,
+      "f": "3275",
+      "ep": "578",
+      "r": "Jhonatan Rocha",
+      "az": 1
+    },
+    {
+      "i": "3365",
+      "t": "TEC 004 Gobierno y mantenimiento de repositorios de código fuente – SGDEA",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "3275",
+      "ep": "578",
+      "r": "Carlos Lozano",
+      "az": 1
+    },
+    {
+      "i": "3368",
+      "t": "FIN 001 Optimización de costos mediante migración de Cloud Run Services",
+      "e": "New",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.0,
+      "f": "3275",
+      "ep": "578",
+      "r": "brian.correa 3tcapital.co",
+      "az": 1
+    },
+    {
+      "i": "3374",
+      "t": "TEC 002 Optimización de tiempos de migración de datos desde Alfresco hacia Google Cloud Storage",
+      "e": "9. Esperando Despliegue UAT-PROD",
+      "p": "PENDIENTE POR DESPLEGAR EN PRODUCCIÓN",
+      "a": 1,
+      "v": 0.95,
+      "f": "3275",
+      "ep": "578",
+      "r": "Jhonatan Rocha",
+      "az": 1
+    },
+    {
+      "i": "3379",
+      "t": "VUL 002 Superficie De Ataque SGDEA Interno",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "3275",
+      "ep": "578",
+      "r": "Jhonatan Rocha",
+      "az": 1
+    },
+    {
+      "i": "3421",
+      "t": "VUL 003 Pen Testing Interno",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.8,
+      "f": "3275",
+      "ep": "578",
+      "r": "Jhonatan Rocha",
+      "az": 1
+    },
+    {
+      "i": "3451",
+      "t": "TEC 005 Ambientación QA",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "3275",
+      "ep": "578",
+      "r": "Jhonatan Rocha",
+      "az": 1
+    },
+    {
+      "i": "3585",
+      "t": "TEC 006 Estrategia Seguridad",
+      "e": "7. Backlog QA",
+      "p": "QA",
+      "a": 1,
+      "v": 0.5,
+      "f": "3275",
+      "ep": "578",
+      "r": "Angie Hernandez",
+      "az": 1
+    },
+    {
+      "i": "3598",
+      "t": "EVO 005 Correccion de docuementos para ms_integraciones",
+      "e": "New",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.0,
+      "f": "646",
+      "ep": "2227",
+      "r": "Bryan Chaves",
+      "az": 1
+    },
+    {
+      "i": "3796",
+      "t": "VUL 004 Autenticacion De Integraciones",
+      "e": "7. Backlog QA",
+      "p": "QA",
+      "a": 1,
+      "v": 0.5,
+      "f": "3275",
+      "ep": "578",
+      "r": "Angie Hernandez",
+      "az": 1
+    },
+    {
+      "i": "4342",
+      "t": "TEC 008 Tableros Docum BI embebidos en el SGDEA",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
+      "a": 1,
+      "v": 0.6,
+      "f": "3275",
+      "ep": "578",
+      "r": "Alvaro Fernando Lopez Bolivar",
+      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 281,
-    "n_hu_activas": 281,
+    "n_hu": 298,
+    "n_hu_activas": 298,
     "hu_sin_feature": 1,
     "n_feature": 91,
     "n_epic": 6,
-    "n_feature_con_hu": 64,
-    "feature_sin_hu": 27,
+    "n_feature_con_hu": 65,
+    "feature_sin_hu": 26,
     "hu_omitidas": 0,
-    "pct_global": 0.8551,
+    "pct_global": 0.8277,
     "term_global": 200,
     "feature_sin_frente": 10,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 1,
     "feature_estado_ajeno": 11,
     "feature_removido_con_hu": 0,
-    "feature_removidas_excluidas": 0
+    "feature_removidas_excluidas": 0,
+    "hu_desde_api_azure": 17
   },
   "cmi": {
-    "tactico": 0.8544,
-    "estrategico": 0.7656,
-    "n": 64,
+    "tactico": 0.8425,
+    "estrategico": 0.7538,
+    "n": 65,
     "d": 49,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 64,
+    "feat_total": 65,
     "feat_ent": 49,
-    "hu_total": 280,
+    "hu_total": 297,
     "buckets": {
       "100": 200,
-      "75": 27,
+      "75": 30,
       "50": 0,
-      "20": 11,
-      "0": 42
+      "20": 14,
+      "0": 53
     },
     "hu_buckets": {
       "100": 200,
-      "75": 27,
+      "75": 30,
       "50": 0,
-      "20": 11,
-      "0": 42
+      "20": 14,
+      "0": 53
     },
     "feat_buckets": {
       "100": 49,
       "75": 4,
       "50": 2,
-      "20": 4,
-      "0": 5
+      "20": 3,
+      "0": 7
     }
   }
 }

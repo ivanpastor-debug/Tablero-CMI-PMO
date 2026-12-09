@@ -261,6 +261,71 @@ def alinear_estructura(data, cod, estructura):
     return n_ep, n_f, n_par
 
 
+TIPOS_HU_AZURE = ("User Story", "Product Backlog Item", "Historia Técnica", "Entregable Documental")
+
+
+def incorporar_hus_azure(data, cod, estructura):
+    """Agrega las HU VIGENTES de Azure (leídas por API) que no trae el export de Tableros y que cuelgan
+    directamente de una funcionalidad del árbol (decisión PMO 09-dic-2026). Etapa/avance/activa se toman de
+    las HU del mismo proyecto con el mismo estado (misma homologación del export). Recalcula solo las
+    funcionalidades y épicas tocadas. Devuelve (n_hu_agregadas, n_funcionalidades_tocadas)."""
+    cods = ['419-DEP', '419-RAMA'] if cod == '419' else [cod]
+    az = [x for c in cods for x in (estructura.get(c) or []) if x.get('w') in TIPOS_HU_AZURE]
+    if not az:
+        return 0, 0
+    hus = data.setdefault('hus', [])
+    ya = {str(h.get('i')) for h in hus}
+    feats = {str(f.get('i')): f for f in data.get('features') or []}
+    por_estado = {}
+    for h in hus:
+        por_estado.setdefault(str(h.get('e') or '').strip().lower(), h)
+    nuevas, tocadas = 0, set()
+    for x in az:
+        if x['i'] in ya or es_removido(x['e']) or x['p'] not in feats:
+            continue
+        f = feats[x['p']]
+        ref = por_estado.get(str(x['e']).strip().lower()) or {}
+        hus.append({'i': x['i'], 't': x['t'], 'e': x['e'], 'p': ref.get('p', ''), 'a': ref.get('a', 1),
+                    'v': ref.get('v'), 'f': x['p'], 'ep': f.get('ep'), 'r': x.get('r', ''), 'az': 1})
+        ya.add(x['i']); nuevas += 1; tocadas.add(x['p'])
+    if not nuevas:
+        return 0, 0
+
+    def _agg(items):
+        act = [h for h in items if h.get('a') != 0]
+        vs = [h['v'] for h in act if h.get('v') is not None]
+        return len(act), len(vs), (round(sum(vs) / len(vs), 4) if vs else None), sum(1 for v in vs if v >= 0.999)
+
+    por_f, por_ep = {}, {}
+    for h in hus:
+        por_f.setdefault(str(h.get('f') or ''), []).append(h)
+        por_ep.setdefault(str(h.get('ep') or ''), []).append(h)
+    eps = set()
+    for fid in tocadas:
+        f = feats[fid]
+        n, n_pct, pct, term = _agg(por_f.get(fid, []))
+        f.update({'n': n, 'n_pct': n_pct, 'pct': pct if pct is not None else f.get('pct'), 'term': term})
+        f.pop('az', None) if n else None
+        eps.add(str(f.get('ep')))
+    for e in data.get('epics') or []:
+        if str(e.get('i')) in eps:
+            n, _, pct, term = _agg(por_ep.get(str(e.get('i')), []))
+            e.update({'n': n, 'pct': pct, 'term': term})
+    kpi = data.get('kpi')
+    if isinstance(kpi, dict):
+        fs = list(feats.values())
+        tot_n = sum(f.get('n', 0) or 0 for f in fs)
+        kpi.update({
+            'n_hu': len(hus), 'n_hu_activas': sum(1 for h in hus if h.get('a') != 0),
+            'n_feature_con_hu': sum(1 for f in fs if (f.get('n') or 0) > 0),
+            'feature_sin_hu': sum(1 for f in fs if not (f.get('n') or 0)),
+            'pct_global': round(sum((f.get('pct') or 0) * (f.get('n') or 0) for f in fs) / tot_n, 4) if tot_n else 0.0,
+            'term_global': sum(1 for h in hus if h.get('a') != 0 and h.get('v') is not None and h['v'] >= 0.999),
+            'hu_desde_api_azure': sum(1 for h in hus if h.get('az')),
+        })
+    return nuevas, len(tocadas)
+
+
 def hu_escala_item(h):
     if not h or h.get('a') == 0:
         return None
@@ -602,6 +667,9 @@ def main():
         n_ep_az, n_f_az, n_par_az = alinear_estructura(data, cod, estructura_az)
         if n_ep_az or n_f_az or n_par_az:
             print(f"  [{cod}] Alineado a Azure: +{n_ep_az} épicas, +{n_f_az} funcionalidades sin HU, {n_par_az} frentes corregidos")
+        n_hu_az, n_f_hu_az = incorporar_hus_azure(data, cod, estructura_az)
+        if n_hu_az:
+            print(f"  [{cod}] HU incorporadas desde la API de Azure: {n_hu_az} en {n_f_hu_az} funcionalidades")
         if cod in index_data.get('proyectos', {}) and data.get('kpi'):
             index_data['proyectos'][cod]['kpi'] = data['kpi']
 

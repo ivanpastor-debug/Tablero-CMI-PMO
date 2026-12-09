@@ -23,7 +23,9 @@ from datetime import datetime
 
 CMI_DIR = os.path.dirname(os.path.abspath(__file__))
 SALIDA = os.path.join(CMI_DIR, "estructura_azure.json")
-CAMPOS = ["System.Id", "System.Title", "System.State", "System.WorkItemType", "System.Parent"]
+CAMPOS = ["System.Id", "System.Title", "System.State", "System.WorkItemType", "System.Parent", "System.AssignedTo"]
+# Tipos que el CMI cuenta como HU (decisión PMO 09-dic-2026: incorporar las HU vigentes que no trae el export)
+TIPOS_HU = ("User Story", "Product Backlog Item", "Historia Técnica", "Entregable Documental")
 
 
 def _env():
@@ -76,8 +78,24 @@ def main():
             for i in range(0, len(ids), 200):
                 items += [w["fields"] for w in _req(f"{base}/_apis/wit/workitemsbatch?api-version=7.1", pat,
                                                     {"ids": ids[i:i + 200], "fields": CAMPOS, "errorPolicy": "omit"})["value"]]
+            tipos = ",".join("'" + t + "'" for t in TIPOS_HU)
+            wiql = (f"SELECT [System.Id] FROM WorkItems WHERE [System.TeamProject] = '{proj.replace(chr(39), chr(39) * 2)}' "
+                    f"AND [System.WorkItemType] IN ({tipos}) AND [System.Parent] <> ''")
+            try:
+                ids = [w["id"] for w in _req(f"{base}/{p}/_apis/wit/wiql?api-version=7.1", pat, {"query": wiql})["workItems"]]
+            except Exception:   # algunos procesos no aceptan el filtro por Parent vacío
+                ids = [w["id"] for w in _req(f"{base}/{p}/_apis/wit/wiql?api-version=7.1", pat,
+                                             {"query": wiql.split(" AND [System.Parent]")[0]})["workItems"]]
+            for i in range(0, len(ids), 200):
+                items += [w["fields"] for w in _req(f"{base}/_apis/wit/workitemsbatch?api-version=7.1", pat,
+                                                    {"ids": ids[i:i + 200], "fields": CAMPOS, "errorPolicy": "omit"})["value"]]
+
+            def _quien(v):
+                return (v.get("displayName") if isinstance(v, dict) else str(v or "").split("<")[0].strip()) or ""
             out[cod] = [{"i": str(x["System.Id"]), "t": x.get("System.Title", ""), "e": x.get("System.State", ""),
-                         "w": x["System.WorkItemType"], "p": str(x.get("System.Parent") or "")} for x in items]
+                         "w": x["System.WorkItemType"], "p": str(x.get("System.Parent") or ""),
+                         **({"r": _quien(x.get("System.AssignedTo"))} if x["System.WorkItemType"] in TIPOS_HU else {})}
+                        for x in items]
         except Exception as e:
             print(f"  [{cod}] Aviso: no se pudo leer la estructura de Azure ({type(e).__name__}); se usa la anterior")
             if cod in previo:
@@ -85,7 +103,8 @@ def main():
     json.dump({"generado": datetime.now().strftime("%Y-%m-%d %H:%M"), "proyectos": out},
               open(SALIDA, "w", encoding="utf-8"), ensure_ascii=False)
     print(f"Estructura Azure: {len(out)} proyectos · "
-          + " · ".join(f"{c} {sum(1 for x in v if x['w'] == 'Epic')}E/{sum(1 for x in v if x['w'] == 'Feature')}F"
+          + " · ".join(f"{c} {sum(1 for x in v if x['w'] == 'Epic')}E/{sum(1 for x in v if x['w'] == 'Feature')}F/"
+                       f"{sum(1 for x in v if x['w'] in TIPOS_HU)}HU"
                        for c, v in sorted(out.items())))
 
 
