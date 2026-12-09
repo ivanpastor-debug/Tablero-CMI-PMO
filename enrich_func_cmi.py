@@ -128,6 +128,63 @@ def aplicar_homologacion(data, cod):
     data['homologacion'] = 'Homologación estados Azure proyectos V2.xlsx · hoja ' + cod
 
 
+def es_removido(estado):
+    """Estado de Azure 'X. Removido' / 'x. Removido' / 'Removed' (decisión PMO 09-dic-2026: fuera de visual y métricas)."""
+    st = str(estado or '').strip().lower()
+    return st.startswith('x') or st.startswith('removed') or st.startswith('removido')
+
+
+def quitar_removidas(data, cod):
+    """Quita del detalle las Features en estado removido y las HU que cuelgan de ellas, y recalcula
+    los agregados de las épicas y los KPI del árbol. Devuelve (n_features_quitadas, n_hu_quitadas)."""
+    feats = data.get('features') or []
+    fuera = {str(f.get('i')) for f in feats if es_removido(f.get('e'))}
+    epics_rm = {str(e.get('i')) for e in (data.get('epics') or []) if es_removido(e.get('e'))}
+    if not fuera and not epics_rm:
+        return 0, 0
+    hus0 = data.get('hus') or []
+    fuera |= {str(f.get('i')) for f in feats if str(f.get('ep')) in epics_rm}
+    ep_antes = {str(f.get('ep')) for f in feats}
+    data['features'] = [f for f in feats if str(f.get('i')) not in fuera]
+    hus = [h for h in hus0 if str(h.get('f') or '') not in fuera and str(h.get('ep') or '') not in epics_rm]
+    data['hus'] = hus
+    ep_despues = {str(f.get('ep')) for f in data['features']}
+    vacias = (ep_antes - ep_despues) | epics_rm   # épicas que solo tenían funcionalidades removidas
+    data['epics'] = [e for e in (data.get('epics') or []) if str(e.get('i')) not in vacias]
+
+    def _agg(items):
+        act = [h for h in items if h.get('a') != 0]
+        vs = [h['v'] for h in act if h.get('v') is not None]
+        return len(act), (round(sum(vs) / len(vs), 4) if vs else 0.0), sum(1 for v in vs if v >= 0.999)
+
+    por_ep = {}
+    for h in hus:
+        por_ep.setdefault(str(h.get('ep') or ''), []).append(h)
+    for e in data['epics']:
+        n, pct, term = _agg(por_ep.get(str(e.get('i')), []))
+        e.update({'n': n, 'pct': pct, 'term': term})
+
+    kpi = data.get('kpi')
+    if isinstance(kpi, dict):
+        fs = data['features']
+        tot_n = sum(f.get('n', 0) or 0 for f in fs)
+        kpi.update({
+            'n_hu': len(hus),
+            'n_hu_activas': sum(1 for h in hus if h.get('a') != 0),
+            'hu_omitidas': sum(1 for h in hus if h.get('a') == 0),
+            'n_feature': len(fs),
+            'n_epic': len([e for e in data['epics'] if e.get('i') != '_sin_frente']),
+            'n_feature_con_hu': sum(1 for f in fs if (f.get('n') or 0) > 0),
+            'feature_sin_hu': sum(1 for f in fs if not (f.get('n') or 0)),
+            'pct_global': round(sum((f.get('pct') or 0) * (f.get('n') or 0) for f in fs) / tot_n, 4) if tot_n else 0.0,
+            'term_global': sum(1 for h in hus if h.get('a') != 0 and h.get('v') is not None and h['v'] >= 0.999),
+            'feature_100_sin_cerrar': sum(1 for f in fs if (f.get('pct') or 0) >= 0.999 and not str(f.get('e', '')).startswith('4')),
+            'feature_removido_con_hu': 0,
+            'feature_removidas_excluidas': len(fuera),
+        })
+    return len(fuera), len(hus0) - len(hus)
+
+
 def hu_escala_item(h):
     if not h or h.get('a') == 0:
         return None
@@ -456,6 +513,13 @@ def main():
         if cod in ('453', 'POS'):  # POS.json es derivado: se regenera abajo desde 355 + 416
             continue
 
+        # Funcionalidades removidas en Azure: fuera de la visual y de las métricas (PMO 09-dic-2026)
+        n_rm, n_hu_rm = quitar_removidas(data, cod)
+        if n_rm:
+            print(f"  [{cod}] Removidas excluidas: {n_rm} funcionalidades y {n_hu_rm} HU")
+        if cod in index_data.get('proyectos', {}) and data.get('kpi'):
+            index_data['proyectos'][cod]['kpi'] = data['kpi']
+
         if cod == '421':
             excluded_epics = ["funcionalidades transversales", "automatización_qa balu", "automatizacion_qa balu"]
             valid_epics = [
@@ -585,6 +649,16 @@ def main():
             cpe_data = json.load(f)
 
         # Aplicar homologación completa de estados_453 a cada Caso de Uso
+        # Casos de uso removidos en Azure: fuera de la visual y de las métricas (PMO 09-dic-2026)
+        cu_rm = {str(c.get('i')) for c in cpe_data.get('cus', []) if es_removido(c.get('e'))}
+        if cu_rm:
+            cpe_data['cus'] = [c for c in cpe_data['cus'] if str(c.get('i')) not in cu_rm]
+            cpe_data['hus'] = [h for h in cpe_data.get('hus', []) if str(h.get('cu') or '') not in cu_rm]
+            for grupo in ('focos', 'iteraciones'):
+                for g in cpe_data.get(grupo) or []:
+                    if isinstance(g.get('cus'), list):
+                        g['cus'] = [x for x in g['cus'] if str(x) not in cu_rm]
+            print(f"  [453] Casos de uso removidos excluidos: {sorted(cu_rm)}")
         cus_list = cpe_data.get('cus', [])
         for cu in cus_list:
             ei_raw = (cu.get('ei') or '').strip().lower()
