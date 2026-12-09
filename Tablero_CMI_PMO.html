@@ -4355,7 +4355,7 @@ function fncBody(C) {
           : "");
 
       return `<tr style="cursor:pointer" onclick="fncToggleHu('${f.i}')">
-        ${fncTd(0, `<span style="padding-left:26px">${verHu ? "▾" : "▸"} ${esc(f.t)}</span>${f.n ? "" : ` <span class="hint" title="Funcionalidad vigente en Azure sin HU activas en el corte de Tableros: se muestra para reflejar la estructura de Azure, pero no suma al táctico ni al estratégico">· sin HU en el corte</span>`}`,
+        ${fncTd(0, `<span style="padding-left:26px">${verHu ? "▾" : "▸"} ${esc(f.t)}</span>${f.n ? "" : ` <span class="hint" title="Funcionalidad vigente en Azure sin HU activas (validado contra la API de Azure): se muestra para reflejar la estructura de Azure, pero no suma al táctico ni al estratégico">· sin HU</span>`}`,
     ` title="${esc(f.t)}"`)}
         ${fncTd(1, "")}
         ${fncTd(2, "")}
