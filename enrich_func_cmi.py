@@ -1,3 +1,4 @@
+import re
 """
 Enriquece data_func.json, cada data_func/*.json y data_453_cpe.json con el cálculo oficial del
 Indicador Táctico y Estratégico de la PMO bajo la Escala CMI por entregable.
@@ -819,11 +820,28 @@ def main():
                     cid, fk_r = (r.get('ID_CU') or '').strip(), (r.get('Foco') or '').strip().upper()
                     if cid and fk_r:
                         mapa_epica[cid] = fk_r
+        # Base: la épica padre de cada CU en Azure (estructura_azure.json · "FOCO X: ..."). El CSV queda
+        # solo para excepciones confirmadas por la PMO y prevalece sobre Azure.
+        ep_foco = {}
+        az453 = estructura_az.get('453') or []
+        for x in az453:
+            if x.get('w') == 'Epic':
+                m_f = re.match(r'\s*FOCO\s*([A-D])', str(x.get('t') or ''), re.I)
+                if m_f:
+                    ep_foco[str(x.get('i'))] = m_f.group(1).upper()
+        n_por_azure = 0
+        for x in az453:
+            if x.get('w') == 'Feature' and str(x.get('p')) in ep_foco and str(x.get('i')) not in mapa_epica:
+                mapa_epica[str(x.get('i'))] = ep_foco[str(x.get('p'))]
+                n_por_azure += 1
+        if ep_foco:
+            print(f"[453 focos] Foco por épica de Azure: {n_por_azure} CU · excepciones CSV: {len(mapa_epica) - n_por_azure}")
         movidos = []
         for cu in cus_list:
             fk_r = mapa_epica.get(str(cu.get('i')))
             if fk_r and (cu.get('fs') != [fk_r] or cu.get('fp') != fk_r):
-                movidos.append(f"{cu.get('i')} {'/'.join(cu.get('fs') or [])}->{fk_r}")
+                if cu.get('fs') != [fk_r]:
+                    movidos.append(f"{cu.get('i')} {'/'.join(cu.get('fs') or [])}->{fk_r}")
                 cu['fs'] = [fk_r]
                 cu['fp'] = fk_r
         if mapa_epica:
