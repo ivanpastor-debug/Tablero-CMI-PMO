@@ -837,7 +837,7 @@ const P=[
  {id:"POS",code:"355 / 416",name:"416 - PROYECTO DE DESARROLLO Y SOPORTE CORE POSITIVA",sub:"Positiva Compañía de Seguros · Subproyectos 355 y 416",subs:["355","416"],op:{av:0.3112,ent:0/64,n:64,d:0,u:"funcionalidades",isAzure:true},
   ...BOOK416,
   diag:["crit","Contrato por $6.067,2 M con avance de facturación de 34,13% ($2.070,5 M con IVA) y recaudo al día en 100% ($1.959,9 M recaudados sobre esperado neto). Presupuesto plurianual consolidado de $2.695,4 M vs Forecast de $9.425,7 M y Costo Real Acumulado de $7.762,0 M (CPI forecast 0,59 e ICFF 2,89; CPI presupuesto 0,17). Pagos 4 y 5 ($4.090 M) pendientes de facturación."]},
- {id:"384",name:"384 - PROYECTO CORE FIDUPREVISORA",sub:"Fiduprevisora S.A. · Core Fiduciario",margin:{dir:[.089,-.394,-5.208],net:[-.102,-.634,-5.929],gap:{f_p:[-48.3,-53.2],r_p:[-529.7,-582.7],r_f:[-481.4,-529.5]}},op:{av:0.5818,ent:155/699,n:699,d:155,u:"funcionalidades",isAzure:true},
+ {id:"384",name:"384 - PROYECTO CORE FIDUPREVISORA",sub:"Fiduprevisora S.A. · Core Fiduciario",margin:{dir:[.089,-.394,-5.208],net:[-.102,-.634,-5.929],gap:{f_p:[-48.3,-53.2],r_p:[-529.7,-582.7],r_f:[-481.4,-529.5]}},op:{av:0.5812,ent:155/699,n:699,d:155,u:"funcionalidades",isAzure:true},
   m:[[261.0,1233.6,874.5],[261.0,1215.1,851.5],[261.0,1206.5,942.4],[261.0,1198.6,803.0],[261.0,1141.8,835.7],[261.0,1133.0,831.2],[261.0,1169.6,822.9],[261.0,1197.9,842.4],[261.0,1276.0,0],[261.0,1254.4,0],[261.0,1070.1,0],[261.0,1061.3,0]],
   cpiP:0.6760,cpiF:0.8568,icff:1.5037,avFin:0.6671,ppto:19145.7,fcst:24264.5,
   contrato:21016.7,factPlan:6669.0,fact:2380.8,cumplFact:.30,recaudo:2231.9,cumplRec:1.0,brechaRec:0,
@@ -4424,7 +4424,7 @@ const FNC_COLS = [
   { t: "Frente → Funcionalidad → HU", w: null, ay: "El árbol tal como cuelga en Azure: Frente (Epic) → Funcionalidad (Feature) → HU. Clic en una fila para desplegar el nivel de abajo." },
   { t: "Estado / Etapa", w: "168px", ay: "En las filas de HU, la ETAPA en que está la HU en Azure DevOps." },
   { t: "Responsable", w: "172px", ay: "Solo en las filas de HU: a quién está asignada." },
-  { t: "Func.", w: "58px", n: 1, ay: "Cuántas funcionalidades tiene el frente con HU." },
+  { t: "Func.", w: "96px", n: 1, ay: "Funcionalidades vigentes del frente; entre paréntesis, cuántas aún no tienen HU." },
   { t: "HU", w: "52px", n: 1, ay: "HU activas que componen la fila." },
   { t: "En prod.", w: "76px", n: 1, ay: "De esas HU, cuántas están EN PRODUCCIÓN." },
   { t: "Avance", w: "110px", ay: "Avance de entrega." },
@@ -4536,7 +4536,7 @@ function fncBody(C) {
     ` title="${esc(e.t)}"`)}
       ${fncTd(1, "")}
       ${fncTd(2, "")}
-      ${fncTd(3, fs.length ? `${fs.filter(f => f.n).length}${fs.some(f => !f.n) ? `<span class="hint" title="funcionalidades sin HU"> +${fs.filter(f => !f.n).length}</span>` : ""}` : "0")}
+      ${fncTd(3, fs.length ? `${fs.length}${fs.some(f => !f.n) ? `<span class="hint" title="${fs.filter(f => !f.n && !_fncCerradaSinHu(f)).length} sin HU (cuentan con 0%) · ${fs.filter(f => _fncCerradaSinHu(f)).length} cerradas sin HU (no cuentan)"> (${fs.filter(f => !f.n).length} sin HU)</span>` : ""}` : "0")}
       ${fncTd(4, e.n)}
       ${fncTd(5, e.term)}
       ${fncTd(6, fncBarra(e.pct))}
@@ -4620,6 +4620,40 @@ function fncCsv(cod) {
     "Funcionalidades_por_frente_" + (C.codigo || cod) + "_" + (C.corte || "") + ".csv");
 }
 
+// Resumen único de la sección de funcionalidades (reemplaza "📅 Fechas de compromiso" + "🎯 Insumo CMI" + franja de conteos).
+// Todos los conteos salen del mismo cálculo del CMI (enrich_func_cmi.py) para que cuadren con los indicadores.
+function fncResumenHtml(cod, cmi, k) {
+  const st = (v, l, c, t) => `<div class="fst" title="${esc(t || "")}"><div class="fstv" style="color:${c}">${v}</div><div class="fstl">${l}</div></div>`;
+  const P = FECHAS && FECHAS.proyectos ? FECHAS.proyectos[cod] : null;
+  const c = cmi || {};
+  const cuentan = c.n != null ? c.n : k.n_feature_con_hu;
+  const conHu = c.n_con_hu != null ? c.n_con_hu : k.n_feature_con_hu;
+  const sinHu = c.n_sin_hu != null ? c.n_sin_hu : null;
+  const cerr = c.n_cerr_sin_hu || 0;
+  const vig = c.n_vigentes != null ? c.n_vigentes : (k.n_feature != null ? k.n_feature : cuentan);
+  const gris = "var(--ink)", ok = "var(--good)", wr = "var(--warn)", cr = "var(--crit)";
+  const t1 = [
+    st(k.n_epic != null ? k.n_epic : "—", "Frentes", gris),
+    st(vig, "Funcionalidades vigentes", gris, "Funcionalidades vigentes del proyecto en Azure DevOps (sin removidas)"),
+    st(cuentan, "Cuentan en el CMI", "var(--accent)", `Denominador del táctico y del estratégico${cerr ? ` (= ${vig} vigentes − ${cerr} cerradas sin HU)` : ""}`),
+    st(c.d != null ? c.d : "—", "Entregadas (100% HU)", ok, "Funcionalidades con todas sus HU terminadas: numerador del estratégico"),
+    sinHu != null ? st(sinHu, "Sin HU · cuentan con 0%", sinHu ? wr : ok, "Vigentes sin historias de usuario: aún no inician su gestión y entran al denominador con 0%") : "",
+    cerr ? st(cerr, "Cerradas sin HU · no cuentan", wr, "Cerradas o entregadas en Azure sin ninguna HU: no entran al CMI. Pedir al equipo cargar sus HU") : "",
+    st(k.term_global != null ? k.term_global : "—", "HU en producción", ok),
+  ].join("");
+  const t2 = P && P.n != null ? [
+    st(`${P.abiertas - P.sin_comp}<span style="font-size:11px;font-weight:normal;opacity:.8"> de ${P.abiertas}</span>`, "Abiertas con fecha de compromiso", P.sin_comp ? wr : ok, "Funcionalidades abiertas con Target Date en Azure"),
+    st(P.vencidas, "Vencidas", P.vencidas ? cr : ok, "Abiertas con compromiso anterior a la foto"),
+    st(P.por_vencer, "Por vencer (≤7 días)", P.por_vencer ? wr : gris),
+    st(P.reprog, "🔔 Reprogramadas", P.reprog ? cr : ok, `Cambiaron su compromiso después de la línea base (${fchFmt(FECHAS.linea_base)})`),
+    k.feature_100_sin_cerrar ? st(k.feature_100_sin_cerrar, "Al 100% sin cerrar", wr, "Todas sus HU en producción pero la Feature sigue abierta en Azure") : "",
+  ].join("") : "";
+  return `<div style="margin:12px 0 4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 16px">
+    <div class="hint" style="margin:0 0 8px">Alcance y medición · Azure DevOps en vivo${P ? ` · foto ${fchFmt(P.foto)}` : ""} · táctico ${pct(c.tactico || 0)} · estratégico ${pct(c.estrategico || 0)}</div>
+    <div class="fstrip" style="margin:0">${t1}</div>
+    ${t2 ? `<div class="fstrip" style="margin:8px 0 0;padding-top:8px;border-top:1px dashed var(--line)">${t2}</div>` : ""}
+  </div>`;
+}
 function funcCard(cod) {
   const M = fncMeta(cod);
   if (!M) {
@@ -4675,54 +4709,7 @@ function funcCard(cod) {
     </div>
     ${subSelector}
     <div class="hint">Cada <b>frente (Épica)</b> con sus <b>funcionalidades (Features)</b> y las <b>HU que las componen</b> · corte ${M.corte || "01-Oct-2026"}. Clic en cualquier fila para desplegar.</div>
-    ${fchResumen(cod)}
-
-    ${cmi ? `
-    <div style="margin:14px 0 10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
-        <div>
-          <div style="display:flex;align-items:center;gap:8px">
-            <span style="font-size:15px">🎯</span>
-            <b style="font-size:13px;color:var(--ink)">Insumo CMI Oficial PMO · ${cod==="POS"?`Consolidado 416 · ${cmi.n} funcionalidades (355 + 416)`:(cmi.isEpics||cmi.u==="épicas"||cmi.u==="frentes")?`Medición por Épicas / Frentes (${cmi.n} ${cmi.u})`:"Indicadores Táctico y Estratégico"}</b>
-            <span class="tag" style="background:var(--surface-2);border:1px solid var(--line);font-size:10px;font-weight:700;color:var(--good)">Azure DevOps en vivo</span>
-          </div>
-          <p class="hint" style="margin:3px 0 0 24px">
-            ${cod==="POS"?`Medición por <b>${cmi.n} funcionalidades</b> vigentes (355 + 416, sin HU = 0%; ${cmi.d} al 100%) calculadas en vivo desde las HU con la Escala CMI, sobre el árbol unificado de Azure DevOps`:(cmi.isEpics||cmi.u==="épicas"||cmi.u==="frentes")?`Ponderación de <b>${cmi.n}</b> ${cmi.u} evaluadas bajo la <b>Escala CMI por entregable</b> con desglose de <b>${cmi.feat_total} funcionalidades</b> en Azure`:`Ponderación de <b>${cmi.n}</b> ${cmi.u||"funcionalidades"} evaluadas bajo la <b>Escala CMI por entregable</b> (${cmi.d} cerradas al 100%)`}
-          </p>
-        </div>
-        
-      </div>
-      <div style="margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-        <span style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase">${cod==="POS"?`Distribución en Escala (${cmi.hu_total || ""} HU activas 355 + 416):`:(cmi.isEpics||cmi.u==="épicas"||cmi.u==="frentes")?`Distribución de las ${cmi.n} ${cmi.u}:`:cod==="419"?"Distribución base contractual (466):":`Distribución en Escala (${cmi.hu_total ? `${cmi.hu_total} HU activas` : `${cmi.n} ${cmi.u||"funcionalidades"}`}):`}</span>
-        <div style="display:flex;gap:6px;flex-wrap:wrap;flex:1">
-          <div style="background:color-mix(in srgb,var(--good) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--good) 30%,transparent);padding:3px 8px;border-radius:6px;font-size:11px">
-            <b style="color:var(--good)">100% ✓</b> ${cod==="419"?"En producción":"En prod"}: <b>${cmi.buckets["100"]}</b> <small style="color:var(--muted)">(${pct(cmi.buckets["100"]/(cod==="POS"?Object.values(cmi.buckets).reduce((x,y)=>x+y,0):(cmi.hu_total||cmi.n)))})</small>
-          </div>
-          <div style="background:color-mix(in srgb,#38bdf8 12%,var(--surface));border:1px solid color-mix(in srgb,#38bdf8 30%,transparent);padding:3px 8px;border-radius:6px;font-size:11px">
-            <b style="color:#0284c7">75%</b> En UAT: <b>${cmi.buckets["75"]}</b> <small style="color:var(--muted)">(${pct(cmi.buckets["75"]/(cod==="POS"?Object.values(cmi.buckets).reduce((x,y)=>x+y,0):(cmi.hu_total||cmi.n)))})</small>
-          </div>
-          <div style="background:color-mix(in srgb,var(--warn) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--warn) 30%,transparent);padding:3px 8px;border-radius:6px;font-size:11px">
-            <b style="color:var(--warn)">50%</b> Pre-UAT / QA concl.: <b>${cmi.buckets["50"]}</b> <small style="color:var(--muted)">(${pct(cmi.buckets["50"]/(cod==="POS"?Object.values(cmi.buckets).reduce((x,y)=>x+y,0):(cmi.hu_total||cmi.n)))})</small>
-          </div>
-          <div style="background:color-mix(in srgb,var(--warn) 8%,var(--surface));border:1px solid color-mix(in srgb,var(--warn) 20%,transparent);padding:3px 8px;border-radius:6px;font-size:11px">
-            <b style="color:var(--warn)">20%</b> QA en curso: <b>${cmi.buckets["20"]}</b> <small style="color:var(--muted)">(${pct(cmi.buckets["20"]/(cod==="POS"?Object.values(cmi.buckets).reduce((x,y)=>x+y,0):(cmi.hu_total||cmi.n)))})</small>
-          </div>
-          <div style="background:color-mix(in srgb,var(--crit) 10%,var(--surface));border:1px solid color-mix(in srgb,var(--crit) 25%,transparent);padding:3px 8px;border-radius:6px;font-size:11px">
-            <b style="color:var(--crit)">0%</b> Dev / Req: <b>${cmi.buckets["0"]}</b> <small style="color:var(--muted)">(${pct(cmi.buckets["0"]/(cod==="POS"?Object.values(cmi.buckets).reduce((x,y)=>x+y,0):(cmi.hu_total||cmi.n)))})</small>
-          </div>
-        </div>
-      </div>
-      ${cod==="397"?`<div style="margin-top:8px;padding:6px 10px;background:var(--surface-2);border-radius:6px;font-size:11px;color:var(--ink-2)">
-        <b>Aclaración Metodológica PMO:</b> Para el proyecto <b>397 - PROYECTO CORE ANDINA</b>, el CMI se gobierna a nivel de <b>57 Épicas / Frentes contractuales</b>, con seguimiento interno complementario a sus <b>233 funcionalidades</b> en Azure DevOps.
-      </div>`:""}
-    </div>` : ""}
-
-    <div class="fstrip">
-      ${stat(k.n_epic, "Frentes", "var(--ink)")}
-      ${stat(k.n_feature_con_hu, "Funcionalidades", "var(--ink)")}
-      ${stat(k.term_global, "HU en producción", "#10b981")}
-      ${stat(k.feature_100_sin_cerrar, "Al 100% sin cerrar", k.feature_100_sin_cerrar ? "#f59e0b" : "#10b981")}
-    </div>
+    ${fncResumenHtml(cod, cmi, k)}
     <div id="fncBody" style="margin-top:14px;overflow-x:auto">${C ? fncBody(C) : `<div class="hint" style="text-align:center;padding:20px">Cargando el detalle de ${esc(cod)}...</div>`}</div>
     <div class="hint" style="margin-top:12px;padding:8px 12px;background:var(--surface-2);border-radius:8px;border:1px solid var(--line)">
       ${k.feature_100_sin_cerrar ? `<b>${k.feature_100_sin_cerrar}</b> funcionalidades tienen todas sus HU en producción pero <b>no figuran cerradas</b> en Azure. ` : ""}

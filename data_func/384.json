@@ -32,9 +32,9 @@
       "i": "83563",
       "t": "16 FIC_FONDOS DE INVERSIÓN COLECTIVA",
       "n_f": 53,
-      "n": 367,
+      "n": 369,
       "term": 202,
-      "pct": 0.8921
+      "pct": 0.8883
     },
     {
       "i": "83566",
@@ -88,9 +88,9 @@
       "i": "331836",
       "t": "Portal FIC's_Clientes",
       "n_f": 16,
-      "n": 187,
+      "n": 188,
       "term": 46,
-      "pct": 0.8123
+      "pct": 0.809
     },
     {
       "i": "88344",
@@ -1037,11 +1037,11 @@
       "e": "2. En Curso",
       "ep": "331836",
       "ept": "Portal FIC's_Clientes",
-      "n": 26,
+      "n": 27,
       "term": 13,
-      "pct": 0.8077,
-      "n_pct": 26,
-      "tac": 0.6654
+      "pct": 0.7852,
+      "n_pct": 27,
+      "tac": 0.6407
     },
     {
       "i": "85722",
@@ -4505,11 +4505,11 @@
       "e": "2. En Curso",
       "ep": "83563",
       "ept": "16 FIC_FONDOS DE INVERSIÓN COLECTIVA",
-      "n": 4,
+      "n": 5,
       "term": 3,
-      "pct": 0.95,
-      "n_pct": 4,
-      "tac": 0.875
+      "pct": 0.8,
+      "n_pct": 5,
+      "tac": 0.7
     },
     {
       "i": "253624",
@@ -5741,11 +5741,11 @@
       "e": "2. En Curso",
       "ep": "83563",
       "ept": "16 FIC_FONDOS DE INVERSIÓN COLECTIVA",
-      "n": 2,
+      "n": 3,
       "term": 1,
-      "pct": 0.9,
-      "n_pct": 2,
-      "tac": 0.75
+      "pct": 0.6667,
+      "n_pct": 3,
+      "tac": 0.5
     },
     {
       "i": "104381",
@@ -79282,7 +79282,7 @@
     },
     {
       "i": "592386",
-      "t": "TES_HU0077_P5/9_Cierre_Tesorería_Manual_Deshacer_V3",
+      "t": "TES_HU0077_P10/9_Cierre_Tesorería_A_Demanda_Ver_V3",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -79531,18 +79531,54 @@
       "ep": "83563",
       "r": "Nicol Steeven Gomez Marin",
       "az": 1
+    },
+    {
+      "i": "593188",
+      "t": "FIC_HU0049_Legalización_recursos_Crear_V4",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "99449",
+      "ep": "83563",
+      "r": "William Eduardo Salazar Orellana",
+      "az": 1
+    },
+    {
+      "i": "593189",
+      "t": "FIC_HU0052_Anulación_legalización_recursos_Crear_V3",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "100363",
+      "ep": "83563",
+      "r": "William Eduardo Salazar Orellana",
+      "az": 1
+    },
+    {
+      "i": "593192",
+      "t": "PFIC_HU008_Portal_FICs_Operaciones_Ver_V1.1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "331922",
+      "ep": "331836",
+      "r": "Dayana Gomez Valencia",
+      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 6359,
-    "n_hu_activas": 6359,
+    "n_hu": 6362,
+    "n_hu_activas": 6362,
     "hu_sin_feature": 19,
     "n_feature": 708,
     "n_epic": 49,
     "n_feature_con_hu": 593,
     "feature_sin_hu": 115,
     "hu_omitidas": 0,
-    "pct_global": 0.8581,
+    "pct_global": 0.8578,
     "term_global": 3390,
     "feature_sin_frente": 5,
     "hu_sin_frente": 1,
@@ -79550,10 +79586,10 @@
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 43,
-    "hu_desde_api_azure": 612
+    "hu_desde_api_azure": 615
   },
   "cmi": {
-    "tactico": 0.5818,
+    "tactico": 0.5812,
     "estrategico": 0.2217,
     "n": 699,
     "d": 155,
@@ -79561,27 +79597,31 @@
     "isEpics": false,
     "feat_total": 699,
     "feat_ent": 155,
-    "hu_total": 6340,
+    "hu_total": 6343,
     "buckets": {
       "100": 3388,
       "75": 0,
       "50": 2252,
       "20": 369,
-      "0": 331
+      "0": 334
     },
     "hu_buckets": {
       "100": 3388,
       "75": 0,
       "50": 2252,
       "20": 369,
-      "0": 331
+      "0": 334
     },
     "feat_buckets": {
       "100": 155,
-      "75": 141,
-      "50": 195,
+      "75": 139,
+      "50": 197,
       "20": 58,
       "0": 150
-    }
+    },
+    "n_con_hu": 593,
+    "n_sin_hu": 106,
+    "n_cerr_sin_hu": 9,
+    "n_vigentes": 708
   }
 }

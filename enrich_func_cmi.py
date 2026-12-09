@@ -536,6 +536,19 @@ def calc_cmi_project(epics, features, cod, hus=None):
     av = sum(scores) / n if n else 0.0
     ent = d / n if n else 0.0
 
+    # Conteos de alcance para la sección de funcionalidades (mismos filtros del cálculo)
+    def _base(f):
+        if es_removido(f.get('e')) or 'seguimiento_transversal_linktic' in str(f.get('ept') or '').lower()                 or str(f.get('ep') or '') == '327682':
+            return False
+        if cod == '348' and str(f.get('ep') or '') not in ('539569', '539200'):
+            return False
+        if cod == '421' and any(x in str(f.get('ept') or '').strip().lower()
+                                for x in ('funcionalidades transversales', 'automatización_qa balu', 'automatizacion_qa balu')):
+            return False
+        return True
+    n_sin_hu = sum(1 for f in feats if not (f.get('n') or 0))
+    n_cerr_sin_hu = sum(1 for f in (features or []) if _base(f) and cerrada_sin_hu(f))
+
     return {
         'tactico': round(av, 4),
         'estrategico': round(ent, 4),
@@ -548,7 +561,11 @@ def calc_cmi_project(epics, features, cod, hus=None):
         'hu_total': total_hus_eval,
         'buckets': hu_buckets,
         'hu_buckets': hu_buckets,
-        'feat_buckets': feat_buckets
+        'feat_buckets': feat_buckets,
+        'n_con_hu': n - n_sin_hu,
+        'n_sin_hu': n_sin_hu,
+        'n_cerr_sin_hu': n_cerr_sin_hu,
+        'n_vigentes': n + n_cerr_sin_hu,
     }
 
 def write_consolidated_pos(data_func_dir, d355, d416, cmi_pos):
