@@ -8,9 +8,9 @@
       "i": "83564",
       "t": "13 TES_TESORERIA",
       "n_f": 68,
-      "n": 1017,
+      "n": 1018,
       "term": 504,
-      "pct": 0.8422
+      "pct": 0.8416
     },
     {
       "i": "83562",
@@ -24,9 +24,9 @@
       "i": "88338",
       "t": "11 NOR_NORMATIVO",
       "n_f": 70,
-      "n": 386,
+      "n": 387,
       "term": 149,
-      "pct": 0.7855
+      "pct": 0.784
     },
     {
       "i": "83563",
@@ -144,9 +144,9 @@
       "i": "88339",
       "t": "12 PRE_PRESUPUESTO",
       "n_f": 13,
-      "n": 83,
+      "n": 85,
       "term": 3,
-      "pct": 0.7964
+      "pct": 0.7824
     },
     {
       "i": "88329",
@@ -184,9 +184,9 @@
       "i": "159753",
       "t": "27. PPA_PORTAL PAGOS",
       "n_f": 1,
-      "n": 55,
+      "n": 56,
       "term": 11,
-      "pct": 0.78
+      "pct": 0.7589
     },
     {
       "i": "88340",
@@ -593,11 +593,11 @@
       "e": "2. En Curso",
       "ep": "159753",
       "ept": "27. PPA_PORTAL PAGOS",
-      "n": 55,
+      "n": 56,
       "term": 11,
-      "pct": 0.78,
-      "n_pct": 55,
-      "tac": 0.5455
+      "pct": 0.7589,
+      "n_pct": 56,
+      "tac": 0.5268
     },
     {
       "i": "346766",
@@ -1157,11 +1157,11 @@
       "e": "2. En Curso",
       "ep": "83564",
       "ept": "13 TES_TESORERIA",
-      "n": 21,
+      "n": 18,
       "term": 8,
-      "pct": 0.7476,
-      "n_pct": 21,
-      "tac": 0.581
+      "pct": 0.8389,
+      "n_pct": 18,
+      "tac": 0.6778
     },
     {
       "i": "114288",
@@ -1277,11 +1277,11 @@
       "e": "1. En Planeacion",
       "ep": "83564",
       "ept": "13 TES_TESORERIA",
-      "n": 19,
+      "n": 20,
       "term": 1,
-      "pct": 0.7632,
-      "n_pct": 19,
-      "tac": 0.4842
+      "pct": 0.735,
+      "n_pct": 20,
+      "tac": 0.46
     },
     {
       "i": "124058",
@@ -2753,11 +2753,11 @@
       "e": "1. En Planeacion",
       "ep": "88338",
       "ept": "11 NOR_NORMATIVO",
-      "n": 8,
+      "n": 9,
       "term": 3,
-      "pct": 0.875,
-      "n_pct": 8,
-      "tac": 0.6875
+      "pct": 0.8,
+      "n_pct": 9,
+      "tac": 0.6111
     },
     {
       "i": "376445",
@@ -8845,6 +8845,18 @@
       "e": "1. En Planeacion",
       "ep": "83564",
       "ept": "13 TES_TESORERIA",
+      "n": 5,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 5,
+      "tac": 0.0
+    },
+    {
+      "i": "592653",
+      "t": "PRE_Consulta_de_Operaciones",
+      "e": "1. En Planeacion",
+      "ep": "88339",
+      "ept": "12 PRE_PRESUPUESTO",
       "n": 2,
       "term": 0,
       "pct": 0.2,
@@ -48102,17 +48114,6 @@
       "r": "Santiago Osorio Pulgarin"
     },
     {
-      "i": "471289",
-      "t": "PPA_HU0012_Radicar_Factura_Autorizar_Rechazar_V1",
-      "e": "3. Entregado",
-      "p": "QA",
-      "a": 1,
-      "v": 0.8,
-      "f": "337365",
-      "ep": "159753",
-      "r": "Santiago Osorio Pulgarin"
-    },
-    {
       "i": "471339",
       "t": "UAS_HU_0004_Usuarios_Desbloquear_V1",
       "e": "3. Entregado",
@@ -71010,7 +71011,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "109116",
+      "f": "592409",
       "ep": "83564",
       "r": "Danna Paola Riaño"
     },
@@ -71021,7 +71022,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "109116",
+      "f": "592409",
       "ep": "83564",
       "r": "Danna Paola Riaño"
     },
@@ -71032,7 +71033,7 @@
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "109116",
+      "f": "592409",
       "ep": "83564",
       "r": "Danna Paola Riaño"
     },
@@ -79280,18 +79281,90 @@
       "ep": "83564",
       "r": "Danna Paola Riaño",
       "az": 1
+    },
+    {
+      "i": "592626",
+      "t": "TES_HU0028_Proceso_De_Reexpresiones_NF_V2",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "94707",
+      "ep": "83564",
+      "r": "Danna Paola Riaño",
+      "az": 1
+    },
+    {
+      "i": "592634",
+      "t": "PPA_HU0012_Radicar_Factura_Ver_V2",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "337365",
+      "ep": "159753",
+      "r": "Joan Sebastián Santos Rincón",
+      "az": 1
+    },
+    {
+      "i": "592660",
+      "t": "PRE_HU0041_P1/7_Consulta_de_Operaciones_Listado_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "592653",
+      "ep": "88339",
+      "r": "Angel Arturo Rosas Correa",
+      "az": 1
+    },
+    {
+      "i": "592705",
+      "t": "PRE_HU0041_P2/7_Consulta_de_Operaciones_Descargar_Excel_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "592653",
+      "ep": "88339",
+      "r": "Angel Arturo Rosas Correa",
+      "az": 1
+    },
+    {
+      "i": "592731",
+      "t": "PPA_HU0012_Radicar_Factura_Descargar_Excel_V2",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "337365",
+      "ep": "159753",
+      "r": "Joan Sebastián Santos Rincón",
+      "az": 1
+    },
+    {
+      "i": "592759",
+      "t": "NOR_NFI_HU0050_P3/5_Generación_Certificados_de_Pagos_Realizados_Generar_PDF_V3",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "375065",
+      "ep": "88338",
+      "r": "Yennifer Andrea Gutierez Ospina",
+      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 6348,
-    "n_hu_activas": 6348,
+    "n_hu": 6353,
+    "n_hu_activas": 6353,
     "hu_sin_feature": 19,
-    "n_feature": 707,
+    "n_feature": 708,
     "n_epic": 49,
-    "n_feature_con_hu": 593,
+    "n_feature_con_hu": 594,
     "feature_sin_hu": 114,
     "hu_omitidas": 0,
-    "pct_global": 0.8592,
+    "pct_global": 0.8586,
     "term_global": 3390,
     "feature_sin_frente": 4,
     "hu_sin_frente": 1,
@@ -79299,38 +79372,38 @@
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 43,
-    "hu_desde_api_azure": 600
+    "hu_desde_api_azure": 606
   },
   "cmi": {
-    "tactico": 0.6864,
-    "estrategico": 0.2614,
-    "n": 593,
+    "tactico": 0.6852,
+    "estrategico": 0.2609,
+    "n": 594,
     "d": 155,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 593,
+    "feat_total": 594,
     "feat_ent": 155,
-    "hu_total": 6329,
+    "hu_total": 6334,
     "buckets": {
       "100": 3388,
       "75": 0,
-      "50": 2253,
+      "50": 2252,
       "20": 367,
-      "0": 321
+      "0": 327
     },
     "hu_buckets": {
       "100": 3388,
       "75": 0,
-      "50": 2253,
+      "50": 2252,
       "20": 367,
-      "0": 321
+      "0": 327
     },
     "feat_buckets": {
       "100": 155,
       "75": 142,
       "50": 194,
       "20": 58,
-      "0": 44
+      "0": 45
     }
   }
 }

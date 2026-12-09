@@ -281,6 +281,26 @@ def incorporar_hus_azure(data, cod, estructura):
     for h in hus:
         por_estado.setdefault(str(h.get('e') or '').strip().lower(), h)
     nuevas, tocadas = 0, set()
+    # a) HU del export que HOY están removidas en Azure: salen del árbol y de las métricas
+    # b) HU del export que HOY cuelgan de otra funcionalidad del árbol en Azure: se mueven a esa funcionalidad
+    az_i = {x['i']: x for x in az}
+    quitar, n_mov = set(), 0
+    for h in hus:
+        x = az_i.get(str(h.get('i')))
+        if not x:
+            continue
+        if es_removido(x['e']):
+            quitar.add(str(h.get('i'))); tocadas.add(str(h.get('f') or ''))
+        elif x['p'] in feats and x['p'] != str(h.get('f') or ''):
+            tocadas.update({str(h.get('f') or ''), x['p']})
+            h['f'], h['ep'] = x['p'], feats[x['p']].get('ep')
+            n_mov += 1
+    if quitar:
+        hus[:] = [h for h in hus if str(h.get('i')) not in quitar]
+    tocadas.discard('')
+    tocadas &= set(feats)
+    if quitar or n_mov:
+        print(f"  [{cod}] HU alineadas a Azure: {len(quitar)} removidas hoy en Azure, {n_mov} movidas de funcionalidad")
     for x in az:
         if x['i'] in ya or es_removido(x['e']) or x['p'] not in feats:
             continue
@@ -289,7 +309,7 @@ def incorporar_hus_azure(data, cod, estructura):
         hus.append({'i': x['i'], 't': x['t'], 'e': x['e'], 'p': ref.get('p', ''), 'a': ref.get('a', 1),
                     'v': ref.get('v'), 'f': x['p'], 'ep': f.get('ep'), 'r': x.get('r', ''), 'az': 1})
         ya.add(x['i']); nuevas += 1; tocadas.add(x['p'])
-    if not nuevas:
+    if not nuevas and not tocadas:
         return 0, 0
 
     def _agg(items):
@@ -787,6 +807,47 @@ def main():
         if n_hu_rm453:
             cpe_data['hus'] = [h for h in cpe_data['hus'] if not es_removido(h.get('e'))]
             print(f"  [453] HU removidas excluidas: {n_hu_rm453} (sus casos de uso se conservan)")
+        # HU del 453 alineadas a Azure (como incorporar_hus_azure en los demás proyectos): fuera las removidas
+        # hoy en Azure, movidas las que cambiaron de CU y agregadas las vigentes que no trae el export.
+        az_hu453 = {x['i']: x for x in (estructura_az.get('453') or []) if x.get('w') in TIPOS_HU_AZURE}
+        if az_hu453:
+            cus_i = {str(c.get('i')): c for c in cpe_data.get('cus', [])}
+            hus453 = cpe_data.setdefault('hus', [])
+            ya453 = {str(h.get('i')) for h in hus453}
+            tocados, rm453, mv453, nv453 = set(), 0, 0, 0
+            keep = []
+            for h in hus453:
+                x = az_hu453.get(str(h.get('i')))
+                if x and es_removido(x['e']):
+                    rm453 += 1; tocados.add(str(h.get('cu') or '')); continue
+                if x and x['p'] in cus_i and x['p'] != str(h.get('cu') or ''):
+                    tocados.update({str(h.get('cu') or ''), x['p']}); h['cu'] = x['p']; mv453 += 1
+                keep.append(h)
+            hus453[:] = keep
+            por_estado453 = {}
+            for h in hus453:
+                por_estado453.setdefault(str(h.get('e') or '').strip().lower(), h)
+            for i, x in az_hu453.items():
+                if i in ya453 or es_removido(x['e']) or x['p'] not in cus_i:
+                    continue
+                ref = por_estado453.get(str(x['e']).strip().lower()) or {}
+                cu_p = cus_i[x['p']]
+                hus453.append({'i': i, 't': x['t'], 'e': x['e'], 'p': ref.get('p', ''), 'a': ref.get('a', 1),
+                               'v': ref.get('v'), 'f': (cu_p.get('fs') or [''])[0], 'cu': x['p'],
+                               'it': cu_p.get('it'), 'itn': cu_p.get('itn'), 'r': x.get('r', ''), 'az': 1})
+                tocados.add(x['p']); nv453 += 1
+            for cid in tocados:
+                cu = cus_i.get(cid)
+                if not cu:
+                    continue
+                act = [h for h in hus453 if str(h.get('cu')) == cid and h.get('a') != 0]
+                vs = [h['v'] for h in act if h.get('v') is not None]
+                cu.update({'n': len(act), 'n_pct': len(vs), 'term': sum(1 for v in vs if v >= 0.999),
+                           'pct': round(sum(vs) / len(vs), 4) if vs else None,
+                           'pct_hu': round(sum(vs) / len(vs), 4) if vs else None})
+            if rm453 or mv453 or nv453:
+                print(f"  [453] HU alineadas a Azure: {nv453} agregadas, {rm453} removidas hoy, {mv453} movidas de CU")
+
         cus_list = cpe_data.get('cus', [])
         for cu in cus_list:
             ei_raw = (cu.get('ei') or '').strip().lower()
