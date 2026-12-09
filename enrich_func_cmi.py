@@ -189,6 +189,78 @@ def quitar_removidas(data, cod):
     return len(fuera), hu_rm + len(hus0) - len(hus)
 
 
+# Proyectos cuyo alcance en el CMI lo recortó la PMO (solo se completan Features dentro de sus épicas medidas)
+ALCANCE_RECORTADO = {'348', '421'}
+
+
+def alinear_estructura(data, cod, estructura):
+    """Completa el árbol con las Épicas y Features VIGENTES de Azure que no traen HU (el export de Tableros
+    arma el árbol desde las HU y las omite) y corrige el frente de cada Feature según su Parent en Azure.
+    Las Features agregadas llegan con n=0: se ven en el árbol pero no mueven táctico ni estratégico.
+    Devuelve (épicas_agregadas, features_agregadas, frentes_corregidos)."""
+    cods = ['419-DEP', '419-RAMA'] if cod == '419' else [cod]
+    az = [x for c in cods for x in (estructura.get(c) or [])]
+    if not az:
+        return 0, 0, 0
+    epics_az = {x['i']: x for x in az if x['w'] == 'Epic' and not es_removido(x['e'])}
+    feats_az = [x for x in az if x['w'] == 'Feature' and not es_removido(x['e'])]
+    epics = data.setdefault('epics', [])
+    feats = data.setdefault('features', [])
+    ce = {str(e.get('i')): e for e in epics}
+    cf = {str(f.get('i')): f for f in feats}
+    recortado = cod in ALCANCE_RECORTADO
+    n_ep = n_f = n_par = 0
+
+    def frente(fid_parent):
+        return fid_parent if fid_parent in epics_az else '_sin_frente'
+
+    # frentes corregidos (Feature que en Azure cuelga de otra épica vigente)
+    for f in feats:
+        a = next((x for x in feats_az if x['i'] == str(f.get('i'))), None)
+        if a and a['p'] in epics_az and a['p'] != str(f.get('ep')) and (not recortado or a['p'] in ce):
+            if a['p'] not in ce:
+                e = epics_az[a['p']]
+                ce[a['p']] = {'i': e['i'], 't': e['t'], 'e': e['e'], 'n': 0, 'pct': None, 'term': 0, 'az': 1}
+                epics.append(ce[a['p']]); n_ep += 1
+            f['ep'], f['ept'] = a['p'], ce[a['p']].get('t')
+            for h in data.get('hus') or []:
+                if str(h.get('f')) == str(f.get('i')):
+                    h['ep'] = a['p']
+            n_par += 1
+
+    for a in feats_az:
+        if a['i'] in cf:
+            continue
+        ep = frente(a['p'])
+        if recortado and ep not in ce:
+            continue
+        if ep not in ce:
+            if ep == '_sin_frente':
+                ce[ep] = {'i': '_sin_frente', 't': '(sin frente)', 'n': 0, 'pct': None, 'term': 0}
+            else:
+                e = epics_az[ep]
+                ce[ep] = {'i': e['i'], 't': e['t'], 'e': e['e'], 'n': 0, 'pct': None, 'term': 0, 'az': 1}
+                n_ep += 1
+            epics.append(ce[ep])
+        f = {'i': a['i'], 't': a['t'], 'e': a['e'], 'ep': ep, 'ept': ce[ep].get('t'),
+             'n': 0, 'term': 0, 'pct': None, 'n_pct': 0, 'az': 1}
+        feats.append(f); cf[a['i']] = f; n_f += 1
+
+    if not recortado:
+        for i, e in epics_az.items():   # épicas vigentes sin ninguna Feature
+            if i not in ce:
+                ce[i] = {'i': e['i'], 't': e['t'], 'e': e['e'], 'n': 0, 'pct': None, 'term': 0, 'az': 1}
+                epics.append(ce[i]); n_ep += 1
+
+    kpi = data.get('kpi')
+    if isinstance(kpi, dict) and (n_ep or n_f):
+        kpi['n_feature'] = len(feats)
+        kpi['n_epic'] = len([e for e in epics if e.get('i') != '_sin_frente'])
+        kpi['feature_sin_hu'] = sum(1 for f in feats if not (f.get('n') or 0))
+        kpi['feature_sin_frente'] = sum(1 for f in feats if f.get('ep') == '_sin_frente')
+    return n_ep, n_f, n_par
+
+
 def hu_escala_item(h):
     if not h or h.get('a') == 0:
         return None
@@ -485,6 +557,11 @@ def main():
 
     cmi_por_cod = {}
     kpi_pos_arbol = None
+    estructura_az = {}
+    p_est = os.path.join(base_dir, 'estructura_azure.json')
+    if os.path.exists(p_est):
+        with open(p_est, 'r', encoding='utf-8') as f:
+            estructura_az = json.load(f).get('proyectos', {})
 
     # 0. Cargar data_rqc.json si existe para Proyecto 421 (Balú)
     rqc_file = os.path.join(base_dir, 'data_rqc.json')
@@ -521,6 +598,10 @@ def main():
         n_rm, n_hu_rm = quitar_removidas(data, cod)
         if n_rm or n_hu_rm:
             print(f"  [{cod}] Removidas excluidas: {n_rm} funcionalidades y {n_hu_rm} HU")
+        # Estructura vigente de Azure: épicas y funcionalidades sin HU, frente según Parent (PMO 09-dic-2026)
+        n_ep_az, n_f_az, n_par_az = alinear_estructura(data, cod, estructura_az)
+        if n_ep_az or n_f_az or n_par_az:
+            print(f"  [{cod}] Alineado a Azure: +{n_ep_az} épicas, +{n_f_az} funcionalidades sin HU, {n_par_az} frentes corregidos")
         if cod in index_data.get('proyectos', {}) and data.get('kpi'):
             index_data['proyectos'][cod]['kpi'] = data['kpi']
 

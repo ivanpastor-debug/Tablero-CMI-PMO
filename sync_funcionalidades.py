@@ -323,6 +323,12 @@ def main():
         shutil.rmtree(tmp_dir, ignore_errors=True)
 
     print("Sincronización completada con éxito.")
+    # Estructura vigente de Azure (épicas y funcionalidades sin HU) para alinear el árbol (PMO 09-dic-2026)
+    try:
+        import pull_estructura_azure
+        pull_estructura_azure.main()
+    except Exception as e:
+        print(f"Aviso: No se pudo leer la estructura de Azure DevOps: {e}")
     try:
         import enrich_func_cmi
         print("Ejecutando enriquecimiento CMI de indicadores...")

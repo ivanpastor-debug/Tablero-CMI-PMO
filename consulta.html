@@ -4389,9 +4389,11 @@ function fncBody(C) {
   });
   const filas = epics.map(e => {
     // Funcionalidades de mayor a menor % de avance (empate: más HU primero)
-    const fs = (porEpic[e.i] || []).filter(f => f.n).sort((a, b) =>
-      (b.pct == null ? -1 : b.pct) - (a.pct == null ? -1 : a.pct) || b.n - a.n);
-    if (!fs.length) return "";
+    // Todas las funcionalidades vigentes de Azure (las sin HU al final: se ven, pero no miden)
+    const fs = (porEpic[e.i] || []).sort((a, b) =>
+      ((b.n ? 1 : 0) - (a.n ? 1 : 0))
+      || (b.pct == null ? -1 : b.pct) - (a.pct == null ? -1 : a.pct) || (b.n || 0) - (a.n || 0));
+    if (!fs.length && e.i === FNC_SIN_FRENTE) return "";
     const abierto = FNC_ABIERTO.has(e.i);
     const sinFrente = e.i === FNC_SIN_FRENTE;
 
@@ -4434,7 +4436,7 @@ function fncBody(C) {
           : "");
 
       return `<tr style="cursor:pointer" onclick="fncToggleHu('${f.i}')">
-        ${fncTd(0, `<span style="padding-left:26px">${verHu ? "▾" : "▸"} ${esc(f.t)}</span>`,
+        ${fncTd(0, `<span style="padding-left:26px">${verHu ? "▾" : "▸"} ${esc(f.t)}</span>${f.n ? "" : ` <span class="hint" title="Funcionalidad vigente en Azure sin HU activas en el corte de Tableros: se muestra para reflejar la estructura de Azure, pero no suma al táctico ni al estratégico">· sin HU en el corte</span>`}`,
     ` title="${esc(f.t)}"`)}
         ${fncTd(1, "")}
         ${fncTd(2, "")}
@@ -4453,11 +4455,13 @@ function fncBody(C) {
 
     return `<tr class="fnce" style="cursor:pointer" onclick="fncToggle('${e.i}')">
       ${fncTd(0, `<b>${abierto ? "▾" : "▸"} ${esc(e.t)}</b>${sinFrente
-      ? ` <span class="hint">· funcionalidades que no cuelgan de ningún frente en Azure</span>` : ""}`,
+      ? ` <span class="hint">· funcionalidades que no cuelgan de ningún frente en Azure</span>` : ""}${!fs.length
+      ? ` <span class="hint">· épica vigente en Azure sin funcionalidades</span>`
+      : (!e.n ? ` <span class="hint">· sin HU</span>` : "")}`,
     ` title="${esc(e.t)}"`)}
       ${fncTd(1, "")}
       ${fncTd(2, "")}
-      ${fncTd(3, fs.length)}
+      ${fncTd(3, fs.length ? `${fs.filter(f => f.n).length}${fs.some(f => !f.n) ? `<span class="hint" title="funcionalidades sin HU"> +${fs.filter(f => !f.n).length}</span>` : ""}` : "0")}
       ${fncTd(4, e.n)}
       ${fncTd(5, e.term)}
       ${fncTd(6, fncBarra(e.pct))}
