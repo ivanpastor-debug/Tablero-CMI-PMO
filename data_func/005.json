@@ -26,7 +26,7 @@
       "n_f": 2,
       "n": 72,
       "term": 8,
-      "pct": 0.534
+      "pct": 0.5354
     },
     {
       "i": "4468",
@@ -923,7 +923,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "122",
@@ -935,7 +936,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "123",
@@ -947,7 +949,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "126",
@@ -959,7 +962,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "127",
@@ -971,7 +975,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "128",
@@ -983,7 +988,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "129",
@@ -995,7 +1001,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "131",
@@ -1007,7 +1014,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "132",
@@ -1019,7 +1027,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "2851",
@@ -1101,7 +1110,7 @@
       "ept": "Deuda Técnica y Contractual",
       "n": 16,
       "term": 0,
-      "pct": 0.4,
+      "pct": 0.4062,
       "n_pct": 16,
       "tac": 0.1781
     },
@@ -1127,7 +1136,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "4472",
@@ -1139,7 +1149,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "4473",
@@ -1151,7 +1162,21 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
+    },
+    {
+      "i": "4801",
+      "t": "Ajustes Consulta General – nuevos filtros y mejoras",
+      "e": "Active",
+      "ep": "_sin_frente",
+      "ept": "(sin frente)",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "n_pct": 0,
+      "az": 1,
+      "tac": 0.0
     }
   ],
   "hus": [
@@ -4429,13 +4454,13 @@
     {
       "i": "3796",
       "t": "VUL 004 Autenticacion De Integraciones",
-      "e": "7. Backlog QA",
+      "e": "7.1 Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "3275",
       "ep": "578",
-      "r": "Angie Hernandez",
+      "r": "Alvaro Fernando Lopez Bolivar",
       "az": 1
     },
     {
@@ -4455,14 +4480,14 @@
     "n_hu": 298,
     "n_hu_activas": 298,
     "hu_sin_feature": 1,
-    "n_feature": 91,
+    "n_feature": 92,
     "n_epic": 6,
     "n_feature_con_hu": 65,
-    "feature_sin_hu": 26,
+    "feature_sin_hu": 27,
     "hu_omitidas": 0,
-    "pct_global": 0.8277,
+    "pct_global": 0.828,
     "term_global": 200,
-    "feature_sin_frente": 10,
+    "feature_sin_frente": 11,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 1,
     "feature_estado_ajeno": 11,
@@ -4471,13 +4496,13 @@
     "hu_desde_api_azure": 17
   },
   "cmi": {
-    "tactico": 0.8425,
-    "estrategico": 0.7538,
-    "n": 65,
+    "tactico": 0.7021,
+    "estrategico": 0.6282,
+    "n": 78,
     "d": 49,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 65,
+    "feat_total": 78,
     "feat_ent": 49,
     "hu_total": 297,
     "buckets": {
@@ -4499,7 +4524,7 @@
       "75": 4,
       "50": 2,
       "20": 3,
-      "0": 7
+      "0": 20
     }
   }
 }

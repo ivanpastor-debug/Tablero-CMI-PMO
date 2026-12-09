@@ -413,6 +413,15 @@ def escala_pmo(pct, estado=''):
     return 0.0
 
 
+def cerrada_sin_hu(f):
+    """Feature cerrada/entregada en Azure que nunca tuvo HU: no es gestión pendiente ni hay evidencia de entrega.
+    Decisión PMO 09-dic-2026: no entra al denominador (se reporta como hallazgo)."""
+    if (f.get('n') or 0) > 0:
+        return False
+    e = str(f.get('e') or '').strip().lower()
+    return e[:2] in ('3.', '4.') or any(x in e for x in ('cerrad', 'entregad', 'closed', 'done', 'resolved'))
+
+
 def calc_cmi_project(epics, features, cod, hus=None):
     valid_epics = [
         e for e in (epics or [])
@@ -421,9 +430,12 @@ def calc_cmi_project(epics, features, cod, hus=None):
         and 'seguimiento_transversal_linktic' not in str(e.get('t') or '').lower()
         and str(e.get('i') or '') != '327682'
     ]
+    # Denominador (decisión PMO 09-dic-2026): TODAS las funcionalidades vigentes del proyecto, tengan o no HU.
+    # Las que aún no tienen HU (gestión no iniciada) entran con 0%, igual que los CU sin HU del 453.
+    # Excepción: cerradas/entregadas en Azure sin HU no entran (cerrada_sin_hu).
     feats = [
         f for f in (features or [])
-        if (f.get('n', 0) or 0) > 0
+        if not es_removido(f.get('e')) and not cerrada_sin_hu(f)
         and 'seguimiento_transversal_linktic' not in str(f.get('ept') or '').lower()
         and str(f.get('ep') or '') != '327682'
     ]
@@ -450,7 +462,7 @@ def calc_cmi_project(epics, features, cod, hus=None):
         valid_epics = [e for e in (epics or []) if str(e.get('i') or '') in target_epics]
         feats = [
             f for f in (features or [])
-            if str(f.get('ep') or '') in target_epics and (f.get('n', 0) or 0) > 0
+            if str(f.get('ep') or '') in target_epics and not es_removido(f.get('e')) and not cerrada_sin_hu(f)
         ]
         feat_tot = len(feats)
         feat_ent = sum(1 for f in feats if (f.get('pct') or 0) >= 0.999)
@@ -782,7 +794,7 @@ def main():
                 d421 = json.load(rf)
             if 'kpi' in d421:
                 index_data['proyectos']['421']['kpi'] = d421['kpi']
-                index_data['proyectos']['421']['archivo'] = "Azure DevOps · 56 Funcionalidades de Producto (2 Frentes)"
+                index_data['proyectos']['421']['archivo'] = f"Azure DevOps · {(d421.get('cmi') or {}).get('n', len(d421.get('features') or []))} Funcionalidades de Producto (2 Frentes)"
 
     with open(index_file, 'w', encoding='utf-8') as f:
         json.dump(index_data, f, ensure_ascii=False, indent=2)

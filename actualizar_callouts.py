@@ -81,6 +81,12 @@ def main():
     if "421" in P:
         html = re.sub(r"Medición oficial sobre \d+ Funcionalidades de Producto",
                       f"Medición oficial sobre {P['421']['cmi']['n']} Funcionalidades de Producto", html)
+        c421 = P['421']['cmi']
+        html = re.sub(r'"421":\{src:"[^"]*",av:\[true,"[^"]*"\],ent:\[true,"[^"]*"\]\}',
+                      lambda m: ('"421":{src:"Azure DevOps · %d Funcionalidades de Producto (2 frentes)",'
+                                 'av:[true,"Promedio CMI de las %d funcionalidades de producto (las que aún no tienen HU cuentan con 0%%)."],'
+                                 'ent:[true,"%d de %d funcionalidades de producto al 100%% formal en producción."]}'
+                                 % (c421['n'], c421['n'], c421['d'], c421['n'])), html, count=1)
 
     # Respaldo estático del op en ALL (se usa si no carga data_func.json)
     for k, pr in P.items():
