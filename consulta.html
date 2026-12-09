@@ -498,6 +498,7 @@ svg .lbl-ink{fill:var(--ink-2)}
    DESGLOSE FUNCIONAL Y HUs (AZURE DEVOPS) & MONITOREO CPE (453)
    ========================================================================== */
 .fstrip{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 14px}
+.tbl-crono-az .crz-hijas{display:none}.tbl-crono-az .crz-abierto + .crz-hijas{display:table-row-group}.tbl-crono-az .crz-abierto .crz-fl{display:inline-block;transform:rotate(90deg)}.tbl-crono-az td.col-ent{max-width:420px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tbl-crono-az .col-date,.tbl-crono-az .col-desv,.tbl-crono-az .col-pct{text-align:center;white-space:nowrap}
 .fst{flex:1;min-width:130px;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-align:center;box-shadow:var(--shadow)}
 .fstv{font-size:22px;font-weight:700;line-height:1.1;font-family:"Plus Jakarta Sans","JetBrains Mono",sans-serif}
 .fstl{font-size:11.5px;color:var(--muted);margin-top:4px;font-weight:500}
@@ -4334,6 +4335,125 @@ function fchResumen(cod) {
     </div>
   </div>`;
 }
+// ── Desviación del cronograma con las fechas comprometidas en Azure (Start/Target Date · línea base 09-dic-2026) ──
+function fchHabiles(a, b) {           // días hábiles (lun-vie) de a hasta b; negativo si b < a
+  if (!a || !b) return null;
+  const d0 = new Date(a + "T00:00:00"), d1 = new Date(b + "T00:00:00");
+  const sg = d1 >= d0 ? 1 : -1;
+  let x = new Date(Math.min(d0, d1)), fin = new Date(Math.max(d0, d1)), n = 0;
+  while (x < fin) { x.setDate(x.getDate() + 1); const w = x.getDay(); if (w !== 0 && w !== 6) n++; }
+  return sg * n;
+}
+function fchCal(a, b) { return a && b ? Math.round((new Date(b + "T00:00:00") - new Date(a + "T00:00:00")) / 864e5) : null; }
+function fchDesvTxt(n, u) {
+  if (n == null) return `<span class="muted">—</span>`;
+  if (n === 0) return `<span class="st good">0 ${u}</span>`;
+  return `<span class="st ${n > 0 ? "crit" : "good"}"><b>${n > 0 ? "+" : ""}${n} ${u}</b></span>`;
+}
+function fchEstadoTxt(r) {
+  if (!r) return `<span class="muted">—</span>`;
+  const E = FCH_EST[r.est] || { t: r.est, c: "var(--muted)" };
+  const cls = r.est === "vencida" ? "crit" : r.est === "por_vencer" || r.est === "sin_compromiso" ? "warn" : r.est === "cerrada" || r.est === "en_plazo" ? "good" : "";
+  const extra = r.est === "vencida" ? ` +${r.dias} d` : (r.est === "por_vencer" || r.est === "en_plazo") && r.dias != null ? ` (${r.dias} d)` : "";
+  return `<span class="st ${cls}" title="${esc(E.t)}">${esc(E.t)}${extra}</span>`;
+}
+// grupos: [{t, items:[{i, t}]}] ; devuelve la sección completa
+function cronoAzureHtml(cod, grupos, nombreGrupo) {
+  if (!FECHAS || !FECHAS.f || !grupos || !grupos.length) return "";
+  const P = (FECHAS.proyectos || {})[cod] || {};
+  const pctTxt = v => v == null ? `<span class="muted">—</span>` : `<b style="color:${fncCol(v)}">${Math.round(v * 1000) / 10}%</b>`;
+  const minD = a => a.filter(Boolean).sort()[0] || null, maxD = a => a.filter(Boolean).sort().slice(-1)[0] || null;
+  const todos = [];
+  const filasGrupo = grupos.map(g => {
+    const regs = g.items.map(f => ({ f, r: fchReg(f.i) })).filter(x => x.r && x.r.est !== "removida");
+    if (!regs.length) return "";
+    todos.push(...regs);
+    regs.sort((a, b) => (a.r.comp ? 0 : 1) - (b.r.comp ? 0 : 1) || String(a.r.comp).localeCompare(String(b.r.comp)));
+    const conF = regs.filter(x => x.r.comp);
+    const ini = minD(regs.map(x => x.r.ini)), lb = maxD(regs.map(x => x.r.lb_comp)), act = maxD(regs.map(x => x.r.comp));
+    const tv = regs.map(x => x.r.tact).filter(v => v != null);
+    const tac = tv.length ? tv.reduce((s, v) => s + v, 0) / tv.length : null;
+    const nV = regs.filter(x => x.r.est === "vencida").length, nC = regs.filter(x => x.r.est === "cerrada").length;
+    const nS = regs.filter(x => x.r.est === "sin_compromiso").length, nR = regs.filter(x => x.r.rp || x.r.rpi).length;
+    const est = [nC ? `<span class="st good">${nC} cerrada${nC > 1 ? "s" : ""}</span>` : "",
+      nV ? `<span class="st crit">${nV} vencida${nV > 1 ? "s" : ""}</span>` : "",
+      nS ? `<span class="st warn">${nS} sin fecha</span>` : "", nR ? `<span class="st crit">🔁 ${nR}</span>` : ""].filter(Boolean).join(" ");
+    const hijas = regs.map(({ f, r }) => `<tr>
+        <td class="col-ent" style="padding-left:26px" title="${esc(f.t)}">${esc(f.t)}${(r.rp || r.rpi) ? ` <span title="reprogramada">🔁</span>` : ""}</td>
+        <td class="col-date">${fchFmt(r.ini)}</td>
+        <td class="col-date">${fchFmt(r.lb_comp)}</td>
+        <td class="col-date"${r.est === "vencida" ? ' style="color:var(--crit);font-weight:700"' : ""}>${fchFmt(r.comp)}</td>
+        <td class="col-desv">${fchDesvTxt(r.lb_comp && r.comp ? fchHabiles(r.lb_comp, r.comp) : null, "d háb.")}</td>
+        <td class="col-desv">${fchDesvTxt(r.gap, "d cal")}</td>
+        <td class="col-pct">${pctTxt(r.tact)}</td>
+        <td class="col-st">${fchEstadoTxt(r)}</td>
+      </tr>`).join("");
+    return `<tbody><tr class="tot" style="background:var(--surface-2);cursor:pointer" onclick="this.parentNode.classList.toggle('crz-abierto')">
+        <td class="col-ent"><span class="crz-fl">▸</span> <b>${esc(g.t)}</b> <span class="hint">· ${regs.length} funcionalidades · ${conF.length} con compromiso</span></td>
+        <td class="col-date">${fchFmt(ini)}</td>
+        <td class="col-date">${fchFmt(lb)}</td>
+        <td class="col-date">${fchFmt(act)}</td>
+        <td class="col-desv">${fchDesvTxt(lb && act ? fchHabiles(lb, act) : null, "d háb.")}</td>
+        <td class="col-desv">${fchDesvTxt(lb && act ? fchCal(lb, act) : null, "d cal")}</td>
+        <td class="col-pct">${pctTxt(tac)}</td>
+        <td class="col-st">${est || `<span class="st good">en plazo</span>`}</td>
+      </tr></tbody><tbody class="crz-hijas">${hijas}</tbody>`;
+  }).join("");
+  if (!todos.length) return "";
+  const ini = minD(todos.map(x => x.r.ini)), lb = maxD(todos.map(x => x.r.lb_comp)), act = maxD(todos.map(x => x.r.comp));
+  const tv = todos.map(x => x.r.tact).filter(v => v != null);
+  const tac = tv.length ? tv.reduce((s, v) => s + v, 0) / tv.length : null;
+  const nV = todos.filter(x => x.r.est === "vencida").length, nS = todos.filter(x => x.r.est === "sin_compromiso").length;
+  const nR = todos.filter(x => x.r.rp || x.r.rpi).length;
+  const lbTxt = P.lb_disponible === false ? " (pendiente)" : "";
+  return `<div class="section panel" style="margin-top:16px">
+    <details class="cmi-accordion" open>
+      <summary style="padding:12px 16px;background:var(--surface);border-radius:8px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+          <h2 style="margin:0;font-size:16px;font-weight:700">🗓️ Desviación del cronograma · fechas comprometidas en Azure DevOps</h2>
+          <span class="tag" style="font-weight:700">${nV} vencidas · ${nS} sin fecha · 🔁 ${nR} reprogramadas</span>
+        </div>
+        <span class="cmi-acc-tag" style="font-size:11px;font-weight:700">Pestaña desplegable ▾</span>
+      </summary>
+      <p class="hint" style="margin:8px 4px">Por ${esc(nombreGrupo)} → funcionalidad. <b>Inicio</b> y <b>Compromiso</b> = Start Date y Target Date de la Feature en Azure (foto ${fchFmt(P.foto || FECHAS.foto_vigente)}). <b>Desviación</b> = compromiso actual vs <b>línea base ${fchFmt(FECHAS.linea_base)}${lbTxt}</b> (hábiles lun-vie y calendario). Cerrada = todas sus HU al 100%. Clic en una fila para ver sus funcionalidades.</p>
+      <div class="tbl-wrap">
+        <table class="xl tbl-crono-az">
+          <thead><tr>
+            <th class="col-ent">${esc(nombreGrupo.charAt(0).toUpperCase() + nombreGrupo.slice(1))} / Funcionalidad</th>
+            <th class="col-date">Inicio</th><th class="col-date">Compromiso línea base</th><th class="col-date">Compromiso actual</th>
+            <th class="col-desv">Desviación hábiles</th><th class="col-desv">Desviación cal</th>
+            <th class="col-pct">% Táctico</th><th class="col-st">Estado</th>
+          </tr></thead>
+          ${filasGrupo}
+          <tbody><tr class="tot" style="border-top:2px solid var(--line)">
+            <td class="col-ent"><b>Total proyecto</b> <span class="hint">· ${todos.length} funcionalidades</span></td>
+            <td class="col-date"><b>${fchFmt(ini)}</b></td><td class="col-date"><b>${fchFmt(lb)}</b></td><td class="col-date"><b>${fchFmt(act)}</b></td>
+            <td class="col-desv">${fchDesvTxt(lb && act ? fchHabiles(lb, act) : null, "d háb.")}</td>
+            <td class="col-desv">${fchDesvTxt(lb && act ? fchCal(lb, act) : null, "d cal")}</td>
+            <td class="col-pct">${pctTxt(tac)}</td>
+            <td class="col-st"><span class="st ${nV ? "crit" : "good"}">${nV} vencidas</span></td>
+          </tr></tbody>
+        </table>
+      </div>
+    </details>
+  </div>`;
+}
+function cronoAzureFnc(cod, C) {
+  if (!C || !C.features) return "";
+  const porEp = {};
+  (C.features || []).forEach(f => { (porEp[f.ep] = porEp[f.ep] || []).push(f); });
+  let eps = (C.epics || []).filter(e => porEp[e.i]);
+  if (cur === "421") eps = eps.filter(e => { const t = String(e.t || "").toLowerCase(); return !t.includes("transversal") && !t.includes("automatizaci"); });
+  return cronoAzureHtml(cod, eps.map(e => ({ t: e.t, items: porEp[e.i] })), "épica");
+}
+function cronoAzure453(C) {
+  if (!C || !C.cus) return "";
+  const g = {};
+  C.cus.forEach(c => { const k = (c.fs && c.fs[0]) || "Sin foco"; (g[k] = g[k] || []).push(c); });
+  const nom = {}; (C.focos || []).forEach(f => nom[f.k] = f.n);
+  return cronoAzureHtml("453", Object.keys(g).sort().map(k => ({ t: `Foco ${k}${nom[k] ? " · " + nom[k] : ""}`, items: g[k] })), "foco");
+}
+
 function fchEpica(fs) {
   const v = fs.filter(f => { const r = fchReg(f.i); return r && r.est === "vencida"; }).length;
   const rp = fs.filter(f => { const r = fchReg(f.i); return r && (r.rp || r.rpi); }).length;
@@ -4588,7 +4708,7 @@ function funcCard(cod) {
 
   const esV2_419 = (cod === "419" || cod === "419-DEP" || cod === "419-RAMA");
 
-  return `<div class="card fade" style="margin-top:18px">
+  return cronoAzureFnc(cod, C) + `<div class="card fade" style="margin-top:18px">
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:8px">
       <div style="display:flex;align-items:center;gap:10px">
         <h3 style="margin:0;font-size:16px;font-weight:700">🗂 Funcionalidades por frente · qué HU componen cada una</h3>
@@ -5047,7 +5167,7 @@ function cpe453Card(C) {
   const pctHuG = k.pct_hu_global == null ? (k.pct_global == null ? "—" : Math.round(k.pct_global * 100) + "%") : Math.round(k.pct_hu_global * 100) + "%";
   const entregadosCu = (k.cu_entregados != null ? k.cu_entregados : 0) + " / " + (k.n_cu_medibles || k.n_cu);
   const faltaHito = C.iteraciones && C.iteraciones.every(i => !i.hito);
-  return `<div class="card fade" style="margin-top:18px">
+  return cronoAzure453(C) + `<div class="card fade" style="margin-top:18px">
     ${cmi ? `
     <div style="margin:14px 0 10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
