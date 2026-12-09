@@ -139,6 +139,13 @@ def build(repo=None, cmi_dir=CMI_DIR, fetch=False):
     except Exception:
         foco_cu = {}
 
+    # Historial completo de Start/Target Date desde Azure (pull_estructura_azure.py · revisiones de la Feature)
+    historial = {}
+    p_hist = os.path.join(cmi_dir, "historial_fechas.json")
+    if os.path.exists(p_hist):
+        for c_h, feats_h in json.load(open(p_hist, encoding="utf-8")).get("proyectos", {}).items():
+            historial.update(feats_h)
+
     salida = {"generado": datetime.now().strftime("%Y-%m-%d %H:%M"), "linea_base": _iso(LINEA_BASE),
               "reglas": {"relleno": f">= {int(UMBRAL_RELLENO*100)}% de las Features con el mismo compromiso (min {MIN_RELLENO})",
                          "por_vencer_dias": POR_VENCER_DIAS},
@@ -238,12 +245,23 @@ def build(repo=None, cmi_dir=CMI_DIR, fetch=False):
                     casos.append("SIN_EPICA")
                 if rp_comp or rp_ini:
                     casos.append("REPROGRAMADA")
+                if any(x[1] == "Compromiso" for x in movs):
+                    casos.append("COMPROMISO_MOVIDO_HISTORICO")
                 if cerrada and not comp:
                     casos.append("CERRADA_SIN_FECHAS")
             if fid not in en_cmi:
                 casos.append("FUERA_MEDICION_CMI")
 
+            # compromiso ORIGINAL (primera fecha que tuvo en Azure) y movimientos de fechas ya asignadas
+            hh = historial.get(fid, [])
+            o_comp = next((x[3] for x in hh if x[1] == "Compromiso" and x[3]), None) or comp or None
+            o_ini = next((x[3] for x in hh if x[1] == "Inicio" and x[3]), None) or ini or None
+            movs = [x for x in hh if x[2]]          # cambio de una fecha que ya existía (incluye borrarla)
+            gap_o = (_d(comp) - _d(o_comp)).days if (comp and o_comp and _d(comp) and _d(o_comp)) else None
             reg = {"c": cod, "ini": ini, "comp": comp, "real": real, "lb_ini": lb_ini, "lb_comp": lb_comp,
+                   "o_ini": o_ini, "o_comp": o_comp, "gap_o": gap_o,
+                   "mov": sum(1 for x in movs if x[1] == "Compromiso"), "movi": sum(1 for x in movs if x[1] == "Inicio"),
+                   "h": movs[-12:],
                    "gap": gap, "rp": rp_comp, "rpi": rp_ini, "est": estado, "dias": dias,
                    "hu": n_hu, "hut": n_term, "tact": tact, "casos": casos}
             salida["f"][fid] = reg
@@ -255,6 +273,8 @@ def build(repo=None, cmi_dir=CMI_DIR, fetch=False):
                 "Iteracion": r["Iteration Path"].split("\\")[-1] if r["Iteration Path"] else "",
                 "Asignado": re.sub(r"\s*<.*?>", "", r["Asignado"]), "Inicio": _d(ini), "Compromiso": dc,
                 "Entrega Real": _d(real), "LB Compromiso": _d(lb_comp), "Reprog": rp_comp, "Reprog Inicio": rp_ini,
+                "Original Compromiso": _d(o_comp), "Original Inicio": _d(o_ini),
+                "Movidas Compromiso": sum(1 for x in movs if x[1] == "Compromiso"), "Historial": movs,
                 "HU": n_hu, "HU 100%": n_term, "Tactico": tact, "Estado compromiso": estado,
                 "En CMI": fid in en_cmi, "Casos": casos, "Modificada por": re.sub(r"\s*<.*?>", "", r["Modificada por"]),
             })
@@ -277,6 +297,7 @@ def build(repo=None, cmi_dir=CMI_DIR, fetch=False):
                 "con_fechas": sum(1 for r in abiertas if r["ini"] and r["comp"]),
                 "sin_comp": c["sin_compromiso"], "vencidas": c["vencida"], "por_vencer": c["por_vencer"],
                 "en_plazo": c["en_plazo"], "reprog": sum(1 for r in vig if r["rp"] or r["rpi"]),
+                "movidas": sum(1 for r in vig if r.get("mov")),
                 "relleno": sum(1 for r in abiertas if "POSIBLE_FECHA_RELLENO" in r["casos"]),
                 "foto": max((salida["proyectos"][x]["foto"] for x in cods if x in salida["proyectos"]), default=""),
                 "lb_disponible": all(salida["proyectos"].get(x, {}).get("lb_disponible") for x in cods)}

@@ -38,6 +38,7 @@ CASOS = {
     "INICIO_FUTURO_CON_AVANCE": ("Inicio futuro con avance", "La fecha de inicio es posterior al corte pero ya tiene HU con avance."),
     "REPROGRAMADA": ("Reprogramada", "Cambió su inicio o compromiso después de la línea base (09-dic-2026)."),
     "CERRADA_SIN_FECHAS": ("Cerrada sin fechas", "Cerrada por HU pero sin fecha de compromiso registrada (histórico)."),
+    "COMPROMISO_MOVIDO_HISTORICO": ("Compromiso movido (histórico)", "Su fecha de compromiso se cambió al menos una vez en Azure desde que se asignó (historial de revisiones), antes o después de la línea base."),
     "REMOVIDA": ("Removida", "Estado X. Removido en Azure: no cuenta en la medición."),
     "FUERA_MEDICION_CMI": ("Fuera de la medición CMI", "La Feature existe en Azure pero el tablero CMI no la mide (épicas excluidas en 348/421, Features de otro modelo)."),
 }
@@ -84,8 +85,9 @@ def main(salida=None):
             "Foco (453)", "Iteración", "Asignado", "Fecha inicio", "Fecha compromiso", "Entrega real",
             "Duración planeada (días)", "HU activas", "HU al 100%", "% Táctico HU", "Cerrada por HU",
             "Estado compromiso", "Días vencida (+) / faltantes", "Línea base compromiso", "Reprog. compromiso",
-            "Reprog. inicio", "En medición CMI", "Casuísticas", "Modificada por (Azure)"]
-    WID = [11, 48, 22, 12, 28, 9, 22, 26, 11, 12, 11, 11, 8, 8, 9, 9, 15, 12, 12, 9, 9, 9, 48, 24]
+            "Reprog. inicio", "En medición CMI", "Casuísticas", "Modificada por (Azure)",
+            "Compromiso original (Azure)", "Desviación vs original (días cal)", "Veces movido (histórico)"]
+    WID = [11, 48, 22, 12, 28, 9, 22, 26, 11, 12, 11, 11, 8, 8, 9, 9, 15, 12, 12, 9, 9, 9, 48, 24, 13, 13, 11]
     CORTE = "Resumen!$C$4"
     rango = {}
     for cod in cods:
@@ -125,10 +127,13 @@ def main(salida=None):
             ws.cell(row=i, column=22, value="Sí" if r["En CMI"] else "No")
             ws.cell(row=i, column=23, value="; ".join(CASOS[c][0] for c in r["Casos"] if c in CASOS))
             ws.cell(row=i, column=24, value=r["Modificada por"])
+            ws.cell(row=i, column=25, value=r["Original Compromiso"])
+            ws.cell(row=i, column=26, value=f'=IF(AND(ISNUMBER(J{i}),ISNUMBER(Y{i})),J{i}-Y{i},"")')
+            ws.cell(row=i, column=27, value=r["Movidas Compromiso"])
             for j in range(1, len(COLS) + 1):
                 c = ws.cell(row=i, column=j)
                 c.font, c.border = BODY, THIN
-            for j in (9, 10, 11, 19):
+            for j in (9, 10, 11, 19, 25):
                 ws.cell(row=i, column=j).number_format = FMT_D
             ws.cell(row=i, column=15).number_format = FMT_P
             ws.cell(row=i, column=2).alignment = Alignment(wrap_text=False)
@@ -142,6 +147,9 @@ def main(salida=None):
         ws.cell(row=4, column=16).comment = Comment(
             "Regla PMO 07-dic-2026: la Feature se cierra cuando TODAS sus HU activas están al 100% "
             "(terminada / entregada / en producción), no por el estado de la Feature en Azure.", "PMO")
+        ws.cell(row=4, column=25).comment = Comment(
+            "Primera Target Date que tuvo la Feature en Azure, según su historial de revisiones "
+            "(reporting/workitemrevisions). Permite ver cuánto se ha movido el compromiso desde que se fijó.", "PMO")
         ws.cell(row=4, column=19).comment = Comment(
             "Primer compromiso registrado desde el 09-dic-2026. Si la Feature no tenía fecha ese día, "
             "la línea base es la primera que se le asigne después.", "PMO")
@@ -233,6 +241,32 @@ def main(salida=None):
         wp["A5"].font = NOTE
     wp.freeze_panes = "A5"
 
+    # ── Historial Azure: todos los movimientos de fechas ya asignadas, desde que se creó cada Feature ──
+    wh = wb.create_sheet("Historial Azure")
+    wh["A1"] = "Historial de movimientos de fechas en Azure DevOps (desde la creación de cada funcionalidad)"
+    wh["A1"].font = TITLE
+    wh["A2"] = ("Fuente: revisiones de cada Feature en Azure (reporting/workitemrevisions). Solo cambios de una fecha que ya "
+                "existía; la primera asignación no se lista.")
+    wh["A2"].font = NOTE
+    chh = ["Proyecto", "ID Feature", "Funcionalidad", "Campo", "Fecha anterior", "Fecha nueva", "Días corridos",
+           "Fecha del cambio", "Autor", "¿Antes o después de la línea base?"]
+    header(wh, 4, chh, [12, 11, 48, 12, 12, 12, 10, 14, 28, 16])
+    i = 5
+    for cod in cods:
+        for r in filas[cod]:
+            for x in r["Historial"]:
+                vals = [cod, int(r["ID"]) if r["ID"].isdigit() else r["ID"], r["Titulo"], x[1], B._d(x[2]), B._d(x[3]),
+                        None, B._d(x[0]), x[4], "Después" if x[0] >= data["linea_base"] else "Antes"]
+                for j, v in enumerate(vals, 1):
+                    c = wh.cell(row=i, column=j, value=v)
+                    c.font, c.border = BODY, THIN
+                wh.cell(row=i, column=7, value=f'=IF(AND(ISNUMBER(E{i}),ISNUMBER(F{i})),F{i}-E{i},"")').font = BODY
+                for j in (5, 6, 8):
+                    wh.cell(row=i, column=j).number_format = FMT_D
+                i += 1
+    wh.freeze_panes = "D5"
+    wh.auto_filter.ref = f"A4:J{max(i - 1, 4)}"
+
     # ── Resumen ──
     wr["A1"] = "Fechas de compromiso de las funcionalidades · consolidado PMO"
     wr["A1"].font = TITLE
@@ -251,8 +285,9 @@ def main(salida=None):
 
     RC = ["Proyecto", "Nombre", "Features totales", "Removidas", "Vigentes", "Cerradas por HU", "Abiertas",
           "Abiertas con inicio y compromiso", "% abiertas con fechas", "Sin compromiso", "Vencidas", "Por vencer (≤7 d)",
-          "En plazo", "Reprogramadas", "Posible fecha de relleno", "Sin HU (vigentes)", "Fuera medición CMI"]
-    header(wr, 6, RC, [11, 26, 10, 10, 10, 11, 10, 13, 11, 11, 10, 10, 10, 13, 11, 11, 11])
+          "En plazo", "Reprogramadas", "Posible fecha de relleno", "Sin HU (vigentes)", "Fuera medición CMI",
+          "Compromiso movido (histórico)"]
+    header(wr, 6, RC, [11, 26, 10, 10, 10, 11, 10, 13, 11, 11, 10, 10, 10, 13, 11, 11, 11, 13])
     i = 7
     for cod in cods:
         a, z = rango[cod]
@@ -275,6 +310,7 @@ def main(salida=None):
             15: f'=COUNTIFS({q},"<>Removida",{q},"<>Cerrada",{s}$W${a}:$W${z},"*relleno*")',
             16: f'=COUNTIFS({q},"<>Removida",{s}$M${a}:$M${z},0)',
             17: f'=COUNTIF({s}$V${a}:$V${z},"No")',
+            18: f'=COUNTIFS({q},"<>Removida",{s}$AA${a}:$AA${z},">0")',
         }
         for j, v in f.items():
             c = wr.cell(row=i, column=j, value=v)
@@ -283,13 +319,13 @@ def main(salida=None):
         i += 1
     tot = i
     wr.cell(row=tot, column=1, value="TOTAL").font = BOLD
-    for j in range(3, 18):
+    for j in range(3, 19):
         col = get_column_letter(j)
         v = f"=SUM({col}7:{col}{tot - 1})" if j != 9 else f'=IF(G{tot}=0,"",H{tot}/G{tot})'
         c = wr.cell(row=tot, column=j, value=v)
         c.font = BOLD
     wr.cell(row=tot, column=9).number_format = FMT_P
-    for j in range(1, 18):
+    for j in range(1, 19):
         wr.cell(row=tot, column=j).fill = PatternFill("solid", fgColor="D9E1F2")
     wr.freeze_panes = "C7"
 
@@ -334,6 +370,7 @@ def main(salida=None):
         ("453", "Las Features del 453 son los casos de uso (CU); la columna Épica muestra el estado interno del CU y Foco el foco asignado en el CMI."),
         ("Valores fijos", "HU activas, HU al 100% y % Táctico se calculan en Python con la escala del CMI (hu_escala_item) sobre el último corte de HU de Tableros; "
          "las columnas de estado, días, duración y todo el Resumen son fórmulas."),
+        ("Compromiso original", "Primera Target Date que tuvo la Feature según el historial de revisiones de Azure. La hoja Historial Azure lista cada movimiento: de cuánto a cuánto, quién y cuándo."),
         ("Casuísticas", "Se calculan con la foto de Azure; las que dependen de la fecha (Vencida abierta) usan la fecha de la foto."),
     ]
     for k, (a, b) in enumerate(notas, 3):
@@ -353,7 +390,7 @@ def main(salida=None):
     wl.column_dimensions["B"].width = 120
 
     # orden de hojas: Resumen, Sin fechas, Casuísticas, Reprogramaciones, proyectos..., Leyenda
-    orden = ["Resumen", "Sin fechas", "Casuísticas", "Reprogramaciones"] + cods + ["Leyenda"]
+    orden = ["Resumen", "Sin fechas", "Casuísticas", "Reprogramaciones", "Historial Azure"] + cods + ["Leyenda"]
     wb._sheets = [wb[n] for n in orden]
     wb.save(salida)
     print(salida)
