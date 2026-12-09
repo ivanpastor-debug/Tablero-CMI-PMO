@@ -4380,7 +4380,7 @@ function cronoAzureHtml(cod, grupos, nombreGrupo) {
   const filasGrupo = grupos.map(g => {
     const regs = g.items.map(f => ({ f, r: fchReg(f.i) })).filter(x => x.r && x.r.est !== "removida");
     if (!regs.length) return "";
-    todos.push(...regs);
+    if (!g.trv) todos.push(...regs);       // los transversales se ven, pero no entran al total
     regs.sort((a, b) => (a.r.comp ? 0 : 1) - (b.r.comp ? 0 : 1) || String(a.r.comp).localeCompare(String(b.r.comp)));
     const conF = regs.filter(x => x.r.comp);
     const ini = minD(regs.map(x => x.r.ini)), org = maxD(regs.map(x => x.r.o_comp)), lb = maxD(regs.map(x => x.r.lb_comp)), act = maxD(regs.map(x => x.r.comp));
@@ -4414,10 +4414,10 @@ function cronoAzureHtml(cod, grupos, nombreGrupo) {
         <td class="col-desv"><span class="muted">—</span></td>
         <td class="col-desv"><span class="muted">—</span></td>
         <td class="col-pct"><span class="muted">—</span></td>
-        <td class="col-st">${act && H.actual ? `<span class="st ${act > H.actual ? "crit" : "good"}" title="Último compromiso de Azure vs hito reprogramado del Excel">Azure ${fchDesvPar(H.actual, act).replace(/<[^>]+>/g, "")}</span>` : ""}</td>
+        <td class="col-st">${act && H.actual ? `<span class="st ${act > H.actual ? "crit" : "good"}" title="Último compromiso de los CU medidos en Azure (${fchFmt(act)}) vs hito reprogramado del Excel (${fchFmt(H.actual)})">Azure vs Excel: ${fchDesvPar(H.actual, act).replace(/<[^>]+>/g, "")}</span>` : ""}</td>
       </tr>` : "";
-    return `<tbody><tr class="tot" style="background:var(--surface-2);cursor:pointer" onclick="this.parentNode.classList.toggle('crz-abierto')">
-        <td class="col-ent"><span class="crz-fl">▸</span> <b>${esc(g.t)}</b> <span class="hint">· ${regs.length} funcionalidades · ${conF.length} con compromiso${nM ? ` · ${nM} movidas` : ""}</span></td>
+    return `<tbody><tr class="tot" style="background:var(--surface-2);cursor:pointer${g.trv ? ";opacity:.8" : ""}" onclick="this.parentNode.classList.toggle('crz-abierto')">
+        <td class="col-ent"${g.trv ? ' style="padding-left:26px"' : ""}><span class="crz-fl">▸</span> <b>${esc(g.t)}</b> <span class="hint">· ${regs.length} ${g.trv ? "transversales: no suman a las fechas del foco ni al total" : "funcionalidades"} · ${conF.length} con compromiso${nM ? ` · ${nM} movidas` : ""}</span></td>
         <td class="col-date">${fchFmt(ini)}</td>
         <td class="col-date">${fchFmt(org)}</td>
         <td class="col-date">${fchFmt(lb)}</td>
@@ -4482,11 +4482,16 @@ function cronoAzure453(C) {
   const g = {};
   C.cus.forEach(c => { const k = (c.fs && c.fs[0]) || "Sin foco"; (g[k] = g[k] || []).push(c); });
   const F = {}; (C.focos || []).forEach(f => F[f.k] = f);
-  return cronoAzureHtml("453", Object.keys(g).sort().map(k => {
+  // Igual que el árbol del 453: el foco se mide con sus CU medidos; los "Transversales del Foco X" van aparte
+  const grupos = [];
+  Object.keys(g).sort().forEach(k => {
     const f = F[k] || {}, h = f.hito || null;
-    return { t: `Foco ${k}${f.n ? " · " + f.n : ""}`, items: g[k],
-      hito: h ? { plan: h.fecha_plan || h.fecha, actual: h.fecha || h.fecha_plan, ini: h.inicio, peso: h.peso } : null };
-  }), "foco");
+    const med = g[k].filter(c => !_cpeTrv(c, k)), trv = g[k].filter(c => _cpeTrv(c, k));
+    grupos.push({ t: `Foco ${k}${f.n ? " · " + f.n : ""}`, items: med,
+      hito: h ? { plan: h.fecha_plan || h.fecha, actual: h.fecha || h.fecha_plan, ini: h.inicio, peso: h.peso } : null });
+    if (trv.length) grupos.push({ t: `Transversales del Foco ${k}`, items: trv, trv: true });
+  });
+  return cronoAzureHtml("453", grupos, "foco");
 }
 
 function fchEpica(fs) {
