@@ -4172,7 +4172,9 @@ function cronoTablaHtml(titulo, etiqueta, filas, total, nota) {
   const pc = v => v == null ? "—" : (Math.round(v * 10000) / 100).toFixed(2).replace(".", ",") + "%";
   const col = v => v == null ? "var(--muted)" : v >= 0.999 ? "var(--good)" : v >= 0.5 ? "#b45309" : "var(--crit)";
   const fd = d => d ? d.split("-").reverse().join("/") : "—";
-  const estado = f => {
+  const alerta = f => f.nRp ? ` <span class="st crit" style="margin-left:4px" title="${esc(`Alerta: ${f.nRp} funcionalidad(es) cambiaron su fecha de compromiso después de la línea base (${fchFmt(FECHAS.linea_base)})${f.gapMax ? ` · mayor corrimiento ${f.gapMax > 0 ? "+" : ""}${f.gapMax} días` : ""}`)}">🔔 ${f.nRp}</span>` : "";
+  const estado = f => _estado(f) + alerta(f);
+  const _estado = f => {
     if (f.entregado) return `<span class="st good">Entregado</span>`;
     if (!f.reprog) return `<span class="st warn">Sin fecha</span>`;
     const desv = f.plan ? fchCal(f.plan, f.reprog) : 0;
@@ -4218,6 +4220,12 @@ function cronoTablaHtml(titulo, etiqueta, filas, total, nota) {
   </div>`;
 }
 const _minD = a => a.filter(Boolean).sort()[0] || null, _maxD = a => a.filter(Boolean).sort().slice(-1)[0] || null;
+// Alerta de reprogramación: funcionalidades que cambiaron su compromiso después de la línea base (09-dic-2026)
+function _cronoAlerta(regs) {
+  const m = (regs || []).filter(r => r && r.rp && r.est !== "removida" && r.est !== "cerrada");
+  const g = m.map(r => r.gap).filter(v => v != null);
+  return { nRp: m.length, gapMax: g.length ? g.reduce((a, b) => Math.abs(b) > Math.abs(a) ? b : a, 0) : null };
+}
 // ── Cronogramas contractuales (Excel) que se combinan con las fechas de Azure ──
 // ids = Features de Azure del entregable; eps/epRe = épicas de Azure. Sin vínculo → se mantiene la fecha del Excel.
 const CRONO_CONTRATO = {
@@ -4282,7 +4290,7 @@ function cronoContrato(cod, C, K) {
     const reprog = ent ? (d.xr || d.plan || az) : (az || d.xr || d.plan || null);   // entregado: fecha contractual
     return { t: d.t, sub: d.sub + (regs.length ? ` (${regs.length} funcionalidades en Azure)` : ""), peso: d.peso,
       ini: d.ini || _minD(regs.map(r => r.ini)), plan: d.plan, reprog, avance: ent && !tv.length ? 1 : av,
-      aporte: (ent && !tv.length ? 1 : (av || 0)) * d.peso, entregado: ent,
+      aporte: (ent && !tv.length ? 1 : (av || 0)) * d.peso, entregado: ent, ..._cronoAlerta(regs),
       tipPlan: `Cierre planeado del cronograma contractual (Excel)${d.m2 ? ` · Momento 2 (certificación cliente): ${fchFmt(d.m2)}` : ""}`,
       tipReprog: ent && d.plan ? `Entregado según el cronograma contractual${az ? ` · último compromiso en Azure: ${fchFmt(az)}` : ""}` : az ? `Azure: último compromiso de ${regs.length} funcionalidades${d.xr ? ` · Excel reprogramado: ${fchFmt(d.xr)}` : ""}`
                     : (d.xr ? "Sin compromiso en Azure: reprogramado del Excel" : "Sin vínculo / compromiso en Azure: se mantiene la fecha del Excel") };
@@ -4291,7 +4299,7 @@ function cronoContrato(cod, C, K) {
     plan: _maxD(filas.map(f => f.plan)), reprog: _maxD(filas.map(f => f.reprog)), aporte: filas.reduce((a, f) => a + (f.aporte || 0), 0) };
   tot.estadoTot = `Avance: ${(Math.round(tot.aporte * 10000) / 100).toFixed(2).replace(".", ",")}%`;
   return cronoTablaHtml(K.titulo, K.etiqueta, filas, tot,
-    `Peso, inicio y cierre planeado del cronograma contractual (Excel); cierre reprogramado y % avance desde Azure DevOps (foto ${fchFmt(FECHAS.foto_vigente)}) cuando el entregable está vinculado a funcionalidades de Azure. Pase el cursor por las fechas para ver el origen.`);
+    `Peso, inicio y cierre planeado del cronograma contractual (Excel); cierre reprogramado y % avance desde Azure DevOps (foto ${fchFmt(FECHAS.foto_vigente)}) cuando el entregable está vinculado a funcionalidades de Azure (se actualiza a diario); 🔔 = funcionalidades que cambiaron su compromiso después de la línea base ${fchFmt(FECHAS.linea_base)}. Pase el cursor por las fechas para ver el origen.`);
 }
 // Proyectos que se agrupan por FASE según el sufijo de la épica (p. ej. 461: "... F1" / "... F2").
 // Finalización homologada: todas las épicas de la fase cierran con la fecha más tardía de la fase.
@@ -4314,10 +4322,10 @@ function cronoFases(cod, C, K) {
     const peso = nMedTot ? med.length / nMedTot : null;
     const nMov = regs.filter(r => r.mov || r.movi).length;
     return { t: K.nombre(k), sub: `${g[k].eps.size} épicas · ${fs.length} funcionalidades (${med.length} medidas)`, peso,
-      ini: _minD(regs.map(r => r.ini)), plan: _maxD(regs.map(r => r.o_comp)), reprog: _maxD(regs.map(r => r.comp)),
-      avance: av, aporte: av != null && peso != null ? av * peso : null,
+      ini: _minD(regs.map(r => r.ini)), plan: _maxD(regs.map(r => r.lb_comp || r.comp)), reprog: _maxD(regs.map(r => r.comp)),
+      avance: av, aporte: av != null && peso != null ? av * peso : null, ..._cronoAlerta(regs),
       entregado: med.length > 0 && med.every(f => f.tac >= 0.999) && med.length === fs.length,
-      tipPlan: "Finalización planeada de la fase: compromiso original más tardío de sus épicas en Azure",
+      tipPlan: `Finalización planeada de la fase: compromiso de línea base (${fchFmt(FECHAS.linea_base)}) más tardío de sus funcionalidades · fija`,
       tipReprog: `Finalización de la fase (homologada para todas sus épicas): compromiso actual más tardío en Azure${nMov ? ` · ${nMov} funcionalidades movieron su fecha` : ""}` };
   });
   if (!filas.length) return "";
@@ -4325,7 +4333,7 @@ function cronoFases(cod, C, K) {
     plan: _maxD(filas.map(f => f.plan)), reprog: _maxD(filas.map(f => f.reprog)), aporte: filas.reduce((a, f) => a + (f.aporte || 0), 0) };
   tot.estadoTot = `Avance: ${(Math.round(tot.aporte * 10000) / 100).toFixed(2).replace(".", ",")}%`;
   return cronoTablaHtml("🗓️ Desviación del Cronograma · Fases", "Fase", filas, tot,
-    `Fases según el sufijo de cada épica en Azure (F1, F2). Cierre de la fase homologado para todas sus épicas = compromiso más tardío de sus funcionalidades (planeado = original, reprogramado = actual · foto ${fchFmt(FECHAS.foto_vigente)}). Peso = participación de la fase en las funcionalidades medidas; % avance = promedio del táctico CMI de sus funcionalidades, por eso el total coincide con el táctico del proyecto.`);
+    `Fases según el sufijo de cada épica en Azure (F1, F2). Cierre de la fase homologado para todas sus épicas = compromiso más tardío de sus funcionalidades. Cierre planeado = compromiso de la línea base ${fchFmt(FECHAS.linea_base)} (fijo); cierre reprogramado = compromiso actual en Azure (se actualiza a diario, foto ${fchFmt(FECHAS.foto_vigente)}); 🔔 = funcionalidades que cambiaron su compromiso después de la línea base. Peso = participación de la fase en las funcionalidades medidas; % avance = promedio del táctico CMI de sus funcionalidades, por eso el total coincide con el táctico del proyecto.`);
 }
 // Proyectos con árbol Épica → Funcionalidad: una fila por épica con fechas de Azure
 function cronoAzureFnc(cod, C) {
@@ -4348,10 +4356,10 @@ function cronoAzureFnc(cod, C) {
     const peso = nMed ? med.length / nMed : null;
     const nMov = regs.filter(r => r.mov || r.movi).length;
     return { t: e.t, sub: `${regs.length} funcionalidades`, peso, ini: _minD(regs.map(r => r.ini)),
-      plan: _maxD(regs.map(r => r.o_comp)), reprog: _maxD(regs.map(r => r.comp)), avance: av,
+      plan: _maxD(regs.map(r => r.lb_comp || r.comp)), reprog: _maxD(regs.map(r => r.comp)), avance: av, ..._cronoAlerta(regs),
       aporte: av != null && peso != null ? av * peso : null,
       entregado: regs.length > 0 && regs.every(r => r.est === "cerrada"),
-      tipPlan: "Compromiso original: la primera fecha de compromiso que tuvieron sus funcionalidades en Azure",
+      tipPlan: `Línea base (${fchFmt(FECHAS.linea_base)}): compromiso de sus funcionalidades capturado en esa fecha · fijo (las creadas después toman su primer compromiso)`,
       tipReprog: `Compromiso actual en Azure${nMov ? ` · ${nMov} funcionalidades movieron su fecha` : ""}` };
   }).sort((a, b) => String(a.reprog || "9").localeCompare(String(b.reprog || "9")));
   const tot = { t: `Total Proyecto ${cod} (Peso por funcionalidades medidas × % Avance)`, ini: _minD(filas.map(f => f.ini)),
@@ -4359,7 +4367,7 @@ function cronoAzureFnc(cod, C) {
     aporte: filas.reduce((s, f) => s + (f.aporte || 0), 0) };
   tot.estadoTot = `Avance: ${(Math.round(tot.aporte * 10000) / 100).toFixed(2).replace(".", ",")}%`;
   return cronoTablaHtml("🗓️ Desviación del Cronograma", "Épica / Frente", filas, tot,
-    `Fechas de Azure DevOps (foto ${fchFmt(FECHAS.foto_vigente)}). Cierre planeado = compromiso original de las funcionalidades; cierre reprogramado = compromiso actual. Peso = participación de la épica en las funcionalidades medidas.`);
+    `Fechas de Azure DevOps (foto ${fchFmt(FECHAS.foto_vigente)}). Cierre planeado = compromiso de la línea base ${fchFmt(FECHAS.linea_base)} (fijo); cierre reprogramado = compromiso actual en Azure (se actualiza a diario); 🔔 = funcionalidades que cambiaron su compromiso después de la línea base. Peso = participación de la épica en las funcionalidades medidas.`);
 }
 // 453: los 4 focos contractuales (peso y plan del contrato · cierre reprogramado desde Azure)
 function cronoAzure453(C) {
@@ -4375,7 +4383,7 @@ function cronoAzure453(C) {
       peso: f.peso_num != null ? f.peso_num : f.peso, ini: h.inicio || _minD(regs.map(r => r.ini)),
       plan: h.fecha_plan || h.fecha || null, reprog: az || h.fecha || null,
       avance: f.pct_cu, aporte: f.aporte_cu != null ? f.aporte_cu : f.aporte,
-      entregado: nMed > 0 && f.term_cu === nMed,
+      entregado: nMed > 0 && f.term_cu === nMed, ..._cronoAlerta(regs),
       tipPlan: "Cierre planeado del cronograma contractual (Excel)",
       tipReprog: `Azure: último compromiso de los ${regs.length} CU medidos del foco${h.fecha ? ` · Excel reprogramado: ${fchFmt(h.fecha)}` : ""}` };
   });
@@ -4385,7 +4393,7 @@ function cronoAzure453(C) {
   tot.estadoTot = `Éxito: ${(Math.round(ex * 10000) / 100).toFixed(2).replace(".", ",")}%`;
   return cronoTablaHtml("⏱️ Desviación del Cronograma · 4 Focos Contractuales (Peso en Cronograma × % Avance CU)",
     "Foco / Entregable Contractual", filas, tot,
-    `Peso, inicio y cierre planeado del cronograma contractual; cierre reprogramado = último compromiso en Azure DevOps de los CU medidos de cada foco (foto ${fchFmt(FECHAS.foto_vigente)}).`);
+    `Peso, inicio y cierre planeado del cronograma contractual; cierre reprogramado = último compromiso en Azure DevOps de los CU medidos de cada foco (se actualiza a diario, foto ${fchFmt(FECHAS.foto_vigente)}); 🔔 = CU que cambiaron su compromiso después de la línea base ${fchFmt(FECHAS.linea_base)}.`);
 }
 
 function fchEpica(fs) {
