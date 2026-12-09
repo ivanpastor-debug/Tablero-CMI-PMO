@@ -831,7 +831,8 @@ def main():
                     ep_foco[str(x.get('i'))] = m_f.group(1).upper()
         n_por_azure = 0
         for x in az453:
-            if x.get('w') == 'Feature' and str(x.get('p')) in ep_foco and str(x.get('i')) not in mapa_epica:
+            if (x.get('w') == 'Feature' and str(x.get('p')) in ep_foco and str(x.get('i')) not in mapa_epica
+                    and not es_removido(x.get('e'))):
                 mapa_epica[str(x.get('i'))] = ep_foco[str(x.get('p'))]
                 n_por_azure += 1
         if ep_foco:
