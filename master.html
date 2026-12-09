@@ -2642,199 +2642,9 @@ function renderOpBody(p,g,el){
   let h = "";
   if(p.opParts)h+=`<div class="section panel"><div class="sec-h"><h2>Consolidado 355 + 416</h2></div><div class="tbl-wrap"><table class="xl"><thead><tr><th>Subproyecto</th><th class="n">Entregables</th><th class="n">Entregados</th><th class="n">% avance funcionalidad</th><th class="n">% cumplimiento entregables</th></tr></thead><tbody>${p.opParts.map(x=>`<tr><td>${x.id}</td><td class="n">${x.op.n} <small style="color:var(--muted)">${x.op.u}</small></td><td class="n">${x.op.d}</td><td class="n">${pct(x.op.av)}</td><td class="n">${pct(x.op.ent)}</td></tr>`).join("")}<tr class="tot"><td>Total</td><td class="n">${p.op.n}</td><td class="n">${p.op.d}</td><td class="n">${pct(p.op.av)}</td><td class="n">${pct(p.op.ent)}</td></tr></tbody></table></div></div>`;
   
-  if(p.id==="421"){
-    h+=renderCrono421Collapsible();
-  }
+  // 421: cronograma de releases combinado Excel + Azure (cronoContrato) dentro de la sección de funcionalidades
   // 453: la tabla de cronograma por focos se arma en vivo (cronoAzure453) dentro de la tarjeta CPE
-if(p.id==="456"){
-    h+=`<div class="section panel">
-      <div class="sec-h"><h2>Estatus por fase</h2></div>
-      <div class="tbl-wrap">
-        <table class="xl tbl-estatus-456">
-          <thead>
-            <tr>
-              <th class="col-ent">Fase / Entregable Contractual</th>
-              <th class="col-peso">Peso</th>
-              <th class="col-date">Cierre Proyectado</th>
-              <th class="col-pct">% Avance</th>
-              <th class="col-bar"></th>
-              <th class="col-st">Estado</th>
-              <th class="col-desv">Desviación a la fecha</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="tot" style="background:var(--surface-2)"><td colspan="7"><b>Fase I</b> · Estructuración y Metodología (Peso Fase: 30% · Avance CMI: 80,00%)</td></tr>
-            <tr>
-              <td class="col-ent">&nbsp;&nbsp;<b>Entregable I</b> · Propuesta metodológica para el laboratorio e indicadores</td>
-              <td class="col-peso">18%</td>
-              <td class="col-date">15/07/2026</td>
-              <td class="col-pct" style="font-weight:700;color:var(--good)">100%</td>
-              <td class="col-bar"><div class="bars" style="width:100%"><div style="height:7px;background:var(--line);border-radius:4px;overflow:hidden"><i style="display:block;height:100%;width:100%;background:var(--good)"></i></div></div></td>
-              <td class="col-st"><span class="st good">100% Producción</span></td>
-              <td class="col-desv"><span class="st good">0 d hábiles</span></td>
-            </tr>
-            <tr style="background:rgba(245,158,11,0.05)">
-              <td class="col-ent">&nbsp;&nbsp;<b>Entregable II</b> · Transferencia de conocimiento y hoja de ruta a PMV</td>
-              <td class="col-peso">12%</td>
-              <td class="col-date" style="color:#b45309;font-weight:700">23/09/2026</td>
-              <td class="col-pct" style="font-weight:700;color:#b45309">50%</td>
-              <td class="col-bar"><div class="bars" style="width:100%"><div style="height:7px;background:var(--line);border-radius:4px;overflow:hidden"><i style="display:block;height:100%;width:50%;background:#f59e0b"></i></div></div></td>
-              <td class="col-st"><span class="st warn">50% &gt;80% (Gate 1)</span></td>
-              <td class="col-desv"><span class="st crit"><b>+29 d hábiles</b></span></td>
-            </tr>
-
-            <tr class="tot" style="background:var(--surface-2)"><td colspan="7"><b>Fase II parte I</b> · Experimento 1: UX y Resultados (Peso Fase: 40% · Avance CMI: 0,00%)</td></tr>
-            <tr>
-              <td class="col-ent">&nbsp;&nbsp;<b>Entregable I</b> · Experimento testeo UX sobre problemas priorizados (MVP 1)</td>
-              <td class="col-peso">20%</td>
-              <td class="col-date">19/11/2026</td>
-              <td class="col-pct">0%</td>
-              <td class="col-bar"><div class="bars" style="width:100%"><div style="height:7px;background:var(--line);border-radius:4px;overflow:hidden"><i style="display:block;height:100%;width:0%;background:var(--line)"></i></div></div></td>
-              <td class="col-st"><span class="st crit">0% &lt;50% (En curso)</span></td>
-              <td class="col-desv"><span class="st good">0 d hábiles</span></td>
-            </tr>
-            <tr>
-              <td class="col-ent">&nbsp;&nbsp;<b>Entregable II</b> · Informes de resultados detallados e individualizados</td>
-              <td class="col-peso">12%</td>
-              <td class="col-date">04/12/2026</td>
-              <td class="col-pct">0%</td>
-              <td class="col-bar"><div class="bars" style="width:100%"><div style="height:7px;background:var(--line);border-radius:4px;overflow:hidden"><i style="display:block;height:100%;width:0%;background:var(--line)"></i></div></div></td>
-              <td class="col-st"><span class="st crit">0% &lt;50% (Pendiente)</span></td>
-              <td class="col-desv"><span class="st good">0 d hábiles</span></td>
-            </tr>
-            <tr>
-              <td class="col-ent">&nbsp;&nbsp;<b>Entregable III</b> · Transferencia de conocimiento del experimento y PMV</td>
-              <td class="col-peso">8%</td>
-              <td class="col-date">02/12/2026</td>
-              <td class="col-pct">0%</td>
-              <td class="col-bar"><div class="bars" style="width:100%"><div style="height:7px;background:var(--line);border-radius:4px;overflow:hidden"><i style="display:block;height:100%;width:0%;background:var(--line)"></i></div></div></td>
-              <td class="col-st"><span class="st crit">0% &lt;50% (Pendiente)</span></td>
-              <td class="col-desv"><span class="st good">0 d hábiles</span></td>
-            </tr>
-
-            <tr class="tot" style="background:var(--surface-2)"><td colspan="7"><b>Fase II parte II</b> · Experimento 2: Procesos Objetivo (Peso Fase: 30% · Avance CMI: 0,00%)</td></tr>
-            <tr style="background:rgba(239,68,68,0.06)">
-              <td class="col-ent">&nbsp;&nbsp;<b>Entregable Único</b> · Experimento 2 para al menos dos procesos objetivo</td>
-              <td class="col-peso">30%</td>
-              <td class="col-date" style="color:var(--crit);font-weight:700">26/01/2027</td>
-              <td class="col-pct">0%</td>
-              <td class="col-bar"><div class="bars" style="width:100%"><div style="height:7px;background:var(--line);border-radius:4px;overflow:hidden"><i style="display:block;height:100%;width:0%;background:var(--line)"></i></div></div></td>
-              <td class="col-st"><span class="st crit">0% &lt;50% (Cruza 2027)</span></td>
-              <td class="col-desv"><span class="st warn">0 d (Vence 2027)</span></td>
-            </tr>
-
-            <tr class="tot" style="border-top:2px solid var(--line)">
-              <td class="col-ent"><b>Total Proyecto 456 (Avance Táctico Ponderado CMI)</b></td>
-              <td class="col-peso"><b>100%</b></td>
-              <td class="col-date"><b>28/01/2027</b></td>
-              <td class="col-pct" style="font-weight:800;color:var(--ink)"><b>24,00%</b></td>
-              <td class="col-bar"><div class="bars" style="width:100%"><div style="height:8px;background:var(--line);border-radius:4px;overflow:hidden"><i style="display:block;height:100%;width:24%;background:#8a69c7"></i></div></div></td>
-              <td class="col-st"><span class="st crit"><b>Avance Táctico: 24%</b></span></td>
-              <td class="col-desv"><span class="st crit"><b>+29 d hábiles</b></span></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-    <div class="section panel" style="margin-top:16px">
-      <div class="sec-h"><h2>Desviación del Cronograma</h2></div>
-      <div class="tbl-wrap">
-        <table class="xl tbl-crono-456">
-          <thead>
-            <tr>
-              <th class="col-ent">Fase / Entregable Contractual</th>
-              <th class="col-peso">Peso</th>
-              <th class="col-date">Inicio</th>
-              <th class="col-date">Cierre planeado</th>
-              <th class="col-date">Cierre reprogramado</th>
-              <th class="col-desv">Ajuste en días hábiles</th>
-              <th class="col-desv">Desviación</th>
-              <th class="col-st">Estado</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="tot" style="background:var(--surface-2)"><td colspan="8"><b>Fase I</b> · Estructuración y Metodología (Peso Fase: 30% · Avance CMI: 80,00%)</td></tr>
-            <tr>
-              <td class="col-ent">&nbsp;&nbsp;<b>Entregable I</b> · Propuesta metodológica e indicadores</td>
-              <td class="col-peso">18%</td>
-              <td class="col-date">20/04/2026</td>
-              <td class="col-date">15/07/2026</td>
-              <td class="col-date">15/07/2026</td>
-              <td class="col-desv"><span class="st good">0 d</span></td>
-              <td class="col-desv"><span class="st good">0 d</span></td>
-              <td class="col-st"><span class="st good">Entregado</span></td>
-            </tr>
-            <tr style="background:rgba(245,158,11,0.05)">
-              <td class="col-ent">&nbsp;&nbsp;<b>Entregable II</b> · Transferencia metodológica y hoja de ruta</td>
-              <td class="col-peso">12%</td>
-              <td class="col-date">20/04/2026</td>
-              <td class="col-date">23/09/2026</td>
-              <td class="col-date" style="color:#b45309;font-weight:700">23/09/2026</td>
-              <td class="col-desv"><span class="st good">0 d</span></td>
-              <td class="col-desv"><span class="st crit"><b>+29 d hábiles</b></span></td>
-              <td class="col-st"><span class="st warn">En curso (Gate 1)</span></td>
-            </tr>
-
-            <tr class="tot" style="background:var(--surface-2)"><td colspan="8"><b>Fase II parte I</b> · Experimento 1: UX y Resultados (Peso Fase: 40% · Avance CMI: 0,00%)</td></tr>
-            <tr>
-              <td class="col-ent">&nbsp;&nbsp;<b>Entregable I</b> · Experimento testeo UX sobre 2 problemas (MVP 1)</td>
-              <td class="col-peso">20%</td>
-              <td class="col-date">28/09/2026</td>
-              <td class="col-date">11/11/2026</td>
-              <td class="col-date">19/11/2026</td>
-              <td class="col-desv"><span class="st warn">+6 d hábiles</span></td>
-              <td class="col-desv"><span class="st good">0 d</span></td>
-              <td class="col-st"><span class="st warn">En curso</span></td>
-            </tr>
-            <tr>
-              <td class="col-ent">&nbsp;&nbsp;<b>Entregable II</b> · Informes de resultados e informe entidad</td>
-              <td class="col-peso">12%</td>
-              <td class="col-date">10/11/2026</td>
-              <td class="col-date">19/11/2026</td>
-              <td class="col-date">04/12/2026</td>
-              <td class="col-desv"><span class="st crit">+10 d hábiles</span></td>
-              <td class="col-desv"><span class="st good">0 d</span></td>
-              <td class="col-st"><span class="st crit">Pendiente</span></td>
-            </tr>
-            <tr>
-              <td class="col-ent">&nbsp;&nbsp;<b>Entregable III</b> · Transferencia conocimiento y PMV</td>
-              <td class="col-peso">8%</td>
-              <td class="col-date">10/11/2026</td>
-              <td class="col-date">20/11/2026</td>
-              <td class="col-date">02/12/2026</td>
-              <td class="col-desv"><span class="st crit">+8 d hábiles</span></td>
-              <td class="col-desv"><span class="st good">0 d</span></td>
-              <td class="col-st"><span class="st crit">Pendiente</span></td>
-            </tr>
-
-            <tr class="tot" style="background:var(--surface-2)"><td colspan="8"><b>Fase II parte II</b> · Experimento 2: Procesos Objetivo (Peso Fase: 30% · Avance CMI: 0,00%)</td></tr>
-            <tr style="background:rgba(239,68,68,0.06)">
-              <td class="col-ent">&nbsp;&nbsp;<b>Entregable Único</b> · Experimento 2 procesos objetivo</td>
-              <td class="col-peso">30%</td>
-              <td class="col-date">27/07/2026</td>
-              <td class="col-date">09/12/2026</td>
-              <td class="col-date" style="color:var(--crit);font-weight:700">26/01/2027</td>
-              <td class="col-desv"><span class="st crit"><b>+32 d hábiles</b></span></td>
-              <td class="col-desv"><span class="st warn">0 d</span></td>
-              <td class="col-st"><span class="st crit"><b>Cruza 2027</b></span></td>
-            </tr>
-
-            <tr class="tot" style="border-top:2px solid var(--line)">
-              <td class="col-ent"><b>Cierre General del Proyecto AC</b></td>
-              <td class="col-peso"><b>100%</b></td>
-              <td class="col-date"><b>20/04/2026</b></td>
-              <td class="col-date"><b>30/12/2026</b></td>
-              <td class="col-date" style="color:var(--crit)"><b>28/01/2027</b></td>
-              <td class="col-desv"><span class="st crit"><b>+19 d hábiles</b></span></td>
-              <td class="col-desv"><span class="st crit"><b>+29 d hábiles</b></span></td>
-              <td class="col-st"><span class="st crit"><b>Desborde fiscal 2027</b></span></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>`;
-  }
+// 456: fases contractuales combinadas Excel + Azure (cronoContrato) dentro de la sección de funcionalidades
   // Gobierno del proyecto: sección oculta a pedido de la PMO (24-sep); datos y renderGov se conservan
   const SHOW_GOV=false;
   if(SHOW_GOV){ h+=`<div class="gov-h"><h2>Gobierno del proyecto</h2><p>${g?"Fuente: "+g.fuente:"Cronograma, riesgos, observaciones, calidad, próximos pasos y capacidad"}</p></div>`;
@@ -2855,7 +2665,6 @@ if(p.id==="456"){
   }
   h += renderFncSection(p);
   if(p.id==="419"){
-    h+=renderCrono419Collapsible();
     h+=renderBugs419Section();
     
   }
@@ -4405,9 +4214,85 @@ function cronoTablaHtml(titulo, etiqueta, filas, total, nota) {
   </div>`;
 }
 const _minD = a => a.filter(Boolean).sort()[0] || null, _maxD = a => a.filter(Boolean).sort().slice(-1)[0] || null;
+// ── Cronogramas contractuales (Excel) que se combinan con las fechas de Azure ──
+// ids = Features de Azure del entregable; eps/epRe = épicas de Azure. Sin vínculo → se mantiene la fecha del Excel.
+const CRONO_CONTRATO = {
+  "421": { titulo: "🗓️ Desviación del Cronograma · 20 Releases + 2 bolsas sin fecha (Excel + Azure)", etiqueta: "Release / Entregable Contractual", filas: [
+    {t:"Release 1 (Histórico)",sub:"Novedades Independiente, Afiliación Indep., Gestión Funcionario",peso:0.04,ini:"2025-10-06",plan:"2025-10-27",ids:[],av:1,ent:true},
+    {t:"Release 2 (Histórico)",sub:"Afiliación masivo, Gestión Comercial V1, Certificados, Liquidación, Retiros",peso:0.04,ini:"2025-10-06",plan:"2026-01-26",ids:[],av:1,ent:true},
+    {t:"Release 3 (Histórico)",sub:"Prórrogas, Cambio de riesgo, Cambio de fechas, Retiros retroactivos masivos",peso:0.04,ini:"2026-06-01",plan:"2026-07-25",ids:[],av:1,ent:true},
+    {t:"Release 4 AyN",sub:"Independientes (Medicina ind/masivo), Certificados esp. ind, Normalización I1",peso:0.04,ini:"2026-02-24",plan:"2026-10-10",ids:[],av:0.741,ent:false},
+    {t:"Release 5 AyN",sub:"Certificados masivos (Funcionario - Empleador)",peso:0.04,ini:"2026-09-02",plan:"2026-10-24",ids:[],av:0.795,ent:false},
+    {t:"Release 6 AyN",sub:"Actualizaciones sedes masivas (Funcionario - Empleador)",peso:0.04,ini:"2026-07-16",plan:"2026-11-07",ids:[],av:0.795,ent:false},
+    {t:"Release 7 AyN",sub:"Independientes (Voluntarios, Recicladores), Normaliz. Y1/E1, Tipos doc.",peso:0.04,ini:"2026-08-21",plan:"2026-11-14",ids:[],av:0.772,ent:false},
+    {t:"Release 8 AyN",sub:"Carnés masivos (Funcionario - Empleador)",peso:0.04,ini:"2026-08-31",plan:"2026-11-28",ids:[],av:0.795,ent:false},
+    {t:"Release 9 AyN",sub:"PPL, Gestores de paz, Cotizante 76, Norma 1641 formularios",peso:0.04,ini:"2026-09-01",plan:"2026-12-12",ids:[],av:0.764,ent:false},
+    {t:"Release 10 AyN",sub:"Afiliaciones y Retiros retroactivas, Param. excepciones, Liquidación, Pólizas, E2, E3",peso:0.04,ini:"2026-09-21",plan:"2027-01-23",ids:[],av:0.76,ent:false},
+    {t:"Release 11 AyN",sub:"Histórico de actualizaciones, Permanencias, Retiro empleador",peso:0.04,ini:"2026-09-21",plan:"2027-02-20",ids:[],av:0.772,ent:false},
+    {t:"Release 12 AyN",sub:"Novedades PILA permanentes y transitorias",peso:0.04,ini:"2026-11-17",plan:"2027-03-06",ids:[],av:0.741,ent:false},
+    {t:"Release 13 AyN",sub:"Retiro independiente y análisis finalización contratos",peso:0.04,ini:"2026-10-05",plan:"2027-03-20",ids:[],av:0.756,ent:false},
+    {t:"AyN sin fecha pactada",sub:"14 funcionalidades (notificaciones, reportes, módulos admin, portales)",peso:0.1,ini:null,plan:null,ids:[],av:0.812,ent:false},
+    {t:"Release 14 (RyC 1)",sub:"Mejoras Consulta Cotizantes y Aportantes",peso:0.04,ini:"2026-06-19",plan:"2026-10-16",ids:["459471"],av:0.95,ent:false},
+    {t:"Release 15 (RyC 2)",sub:"Cartera preventiva",peso:0.04,ini:"2026-07-16",plan:"2026-11-14",ids:["307833"],av:0.9,ent:false},
+    {t:"Release 16 (RyC 3)",sub:"Recobros [Marcación] + Conciliación PILA LOG",peso:0.04,ini:"2026-08-31",plan:"2027-01-23",ids:["308714","485086"],av:0.316,ent:false},
+    {t:"Release 17 (RyC 4)",sub:"Procesamiento del 1% · Fase 2",peso:0.04,ini:"2026-08-03",plan:"2027-02-20",ids:["481244"],av:0.486,ent:false},
+    {t:"Release 18 (RyC 5)",sub:"No vinculados, Constitución de mora, Estado de cuenta",peso:0.04,ini:"2025-09-01",plan:"2027-03-20",ids:["307836","307852","88254"],av:0.679,ent:false},
+    {t:"Release 19 (RyC 6)",sub:"Recobros [Reportes, dashboard y WS OTI]",peso:0.04,ini:"2026-08-28",plan:"2027-04-03",ids:["511781"],av:0.048,ent:false},
+    {t:"Release 20 (RyC 7)",sub:"Definición RQC por cumplir",peso:0.04,ini:"2027-01-18",plan:"2027-05-22",ids:["579800"],av:0,ent:false},
+    {t:"RyC sin fecha pactada",sub:"5 funcionalidades (Transferencias a Recaudo 2, archivos SISE Fase 2)",peso:0.1,ini:null,plan:null,ids:["457292","307827"],av:0.534,ent:false}] },
+  "419": { titulo: "🗓️ Desviación del Cronograma · 16 Sprints (Excel + Azure)", etiqueta: "Sprint", filas: [
+    {t:"Sprint 1",sub:"Épicas PRIORIZACIÓN_1 (BAC / RAMA)",peso:0.0625,plan:"2025-12-31",m2:"2026-07-31",epRe:/PRIORIZACI[ÓO]N_1$/,ent:true},
+    {t:"Sprint 2",sub:"Épicas PRIORIZACIÓN_2 (BAC / RAMA)",peso:0.0625,plan:"2026-03-13",m2:"2026-07-31",epRe:/PRIORIZACI[ÓO]N_2$/,ent:true},
+    {t:"Sprint 3",sub:"Épicas PRIORIZACIÓN_3 (BAC / RAMA)",peso:0.0625,plan:"2026-04-13",m2:"2026-08-26",epRe:/PRIORIZACI[ÓO]N_3$/,ent:true},
+    {t:"Sprint 4",sub:"Épicas PRIORIZACIÓN_4 (BAC / RAMA)",peso:0.0625,plan:"2026-05-29",m2:"2026-08-25",epRe:/PRIORIZACI[ÓO]N_4$/,ent:true},
+    {t:"Sprint 5",sub:"Épicas PRIORIZACIÓN_5 (BAC / RAMA)",peso:0.0625,plan:"2026-07-10",m2:"2026-06-26",epRe:/PRIORIZACI[ÓO]N_5$/,ent:true},
+    {t:"Sprint 6",sub:"Épicas PRIORIZACIÓN_6 (BAC / RAMA)",peso:0.0625,plan:"2026-09-21",m2:"2026-12-07",epRe:/PRIORIZACI[ÓO]N_6$/,ent:true},
+    {t:"Sprint 7",sub:"Épicas PRIORIZACIÓN_7 (BAC / RAMA)",peso:0.0625,plan:"2026-12-07",m2:"2027-01-06",epRe:/PRIORIZACI[ÓO]N_7$/,ent:false},
+    {t:"Sprint 8",sub:"Épicas PRIORIZACIÓN_8 (BAC / RAMA)",peso:0.0625,plan:"2027-01-06",m2:"2027-02-05",epRe:/PRIORIZACI[ÓO]N_8$/,ent:false},
+    {t:"Sprint 9",sub:"Épicas PRIORIZACIÓN_9 (BAC / RAMA)",peso:0.0625,plan:"2027-02-02",m2:"2027-03-02",epRe:/PRIORIZACI[ÓO]N_9$/,ent:false},
+    {t:"Sprint 10",sub:"Épicas PRIORIZACIÓN_10 (BAC / RAMA)",peso:0.0625,plan:"2027-03-02",m2:"2027-04-01",epRe:/PRIORIZACI[ÓO]N_10$/,ent:false},
+    {t:"Sprint 11",sub:"Épicas PRIORIZACIÓN_11 (BAC / RAMA)",peso:0.0625,plan:"2027-04-01",m2:"2027-04-28",epRe:/PRIORIZACI[ÓO]N_11$/,ent:false},
+    {t:"Sprint 12",sub:"Épicas PRIORIZACIÓN_12 (BAC / RAMA)",peso:0.0625,plan:"2027-04-28",m2:"2027-05-26",epRe:/PRIORIZACI[ÓO]N_12$/,ent:false},
+    {t:"Sprint 13",sub:"Épicas PRIORIZACIÓN_13 (BAC / RAMA)",peso:0.0625,plan:"2027-05-26",m2:"2027-06-24",epRe:/PRIORIZACI[ÓO]N_13$/,ent:false},
+    {t:"Sprint 14",sub:"Épicas PRIORIZACIÓN_14 (BAC / RAMA)",peso:0.0625,plan:"2027-06-24",m2:"2027-07-23",epRe:/PRIORIZACI[ÓO]N_14$/,ent:false},
+    {t:"Sprint 15",sub:"Épicas PRIORIZACIÓN_15 (BAC / RAMA)",peso:0.0625,plan:"2027-07-23",m2:"2027-08-20",epRe:/PRIORIZACI[ÓO]N_15$/,ent:false},
+    {t:"Sprint 16",sub:"Épicas PRIORIZACIÓN_16 (BAC / RAMA)",peso:0.0625,plan:"2027-08-20",m2:"2027-09-10",epRe:/PRIORIZACI[ÓO]N_16$/,ent:false}] },
+  "456": { titulo: "🗓️ Desviación del Cronograma · Fases Contractuales (Excel + Azure)", etiqueta: "Fase / Entregable Contractual", filas: [
+    {t:"Fase I",sub:"Estructuración y metodología",peso:0.30,ini:"2026-04-20",plan:"2026-09-23",xr:"2026-09-23",eps:["578863"],av:0.80},
+    {t:"Fase II parte I",sub:"Experimento 1: UX y resultados (MVP 1)",peso:0.40,ini:"2026-09-28",plan:"2026-11-20",xr:"2026-12-04",eps:["578890"],av:0},
+    {t:"Fase II parte II",sub:"Experimento 2: procesos objetivo (MVP 2)",peso:0.30,ini:"2026-07-27",plan:"2026-12-09",xr:"2027-01-26",eps:["578895"],av:0}] }
+};
+CRONO_CONTRATO["419-DEP"] = CRONO_CONTRATO["419-RAMA"] = CRONO_CONTRATO["419"];
+function cronoContrato(cod, C, K) {
+  const feats = (C && C.features) || [];
+  const filas = K.filas.map(d => {
+    let fs = [];
+    if (d.ids && d.ids.length) fs = d.ids;
+    else if (d.eps) fs = feats.filter(f => d.eps.includes(f.ep)).map(f => f.i);
+    else if (d.epRe) { const eps = (C.epics || []).filter(e => d.epRe.test(String(e.t || "").trim())).map(e => e.i); fs = feats.filter(f => eps.includes(f.ep)).map(f => f.i); }
+    const regs = fs.map(i => fchReg(i)).filter(r => r && r.est !== "removida");
+    const az = _maxD(regs.map(r => r.comp));
+    const tv = regs.map(r => r.tact).filter(v => v != null);
+    const av = tv.length ? tv.reduce((a, b) => a + b, 0) / tv.length : (d.av != null ? d.av : null);
+    const ent = !!d.ent || (regs.length > 0 && regs.every(r => r.est === "cerrada"));
+    const reprog = ent ? (d.xr || d.plan || az) : (az || d.xr || d.plan || null);   // entregado: fecha contractual
+    return { t: d.t, sub: d.sub + (regs.length ? ` (${regs.length} funcionalidades en Azure)` : ""), peso: d.peso,
+      ini: d.ini || _minD(regs.map(r => r.ini)), plan: d.plan, reprog, avance: ent && !tv.length ? 1 : av,
+      aporte: (ent && !tv.length ? 1 : (av || 0)) * d.peso, entregado: ent,
+      tipPlan: `Cierre planeado del cronograma contractual (Excel)${d.m2 ? ` · Momento 2 (certificación cliente): ${fchFmt(d.m2)}` : ""}`,
+      tipReprog: ent && d.plan ? `Entregado según el cronograma contractual${az ? ` · último compromiso en Azure: ${fchFmt(az)}` : ""}` : az ? `Azure: último compromiso de ${regs.length} funcionalidades${d.xr ? ` · Excel reprogramado: ${fchFmt(d.xr)}` : ""}`
+                    : (d.xr ? "Sin compromiso en Azure: reprogramado del Excel" : "Sin vínculo / compromiso en Azure: se mantiene la fecha del Excel") };
+  });
+  const tot = { t: `Total Proyecto ${cod} (Peso contractual × % Avance)`, ini: _minD(filas.map(f => f.ini)),
+    plan: _maxD(filas.map(f => f.plan)), reprog: _maxD(filas.map(f => f.reprog)), aporte: filas.reduce((a, f) => a + (f.aporte || 0), 0) };
+  tot.estadoTot = `Avance: ${(Math.round(tot.aporte * 10000) / 100).toFixed(2).replace(".", ",")}%`;
+  return cronoTablaHtml(K.titulo, K.etiqueta, filas, tot,
+    `Peso, inicio y cierre planeado del cronograma contractual (Excel); cierre reprogramado y % avance desde Azure DevOps (foto ${fchFmt(FECHAS.foto_vigente)}) cuando el entregable está vinculado a funcionalidades de Azure. Pase el cursor por las fechas para ver el origen.`);
+}
 // Proyectos con árbol Épica → Funcionalidad: una fila por épica con fechas de Azure
 function cronoAzureFnc(cod, C) {
   if (!C || !C.features || !FECHAS || !FECHAS.f) return "";
+  if (CRONO_CONTRATO[cod]) return cronoContrato(cod, C, CRONO_CONTRATO[cod]);
   const porEp = {};
   (C.features || []).forEach(f => { (porEp[f.ep] = porEp[f.ep] || []).push(f); });
   let eps = (C.epics || []).filter(e => porEp[e.i] && e.i !== FNC_SIN_FRENTE);
