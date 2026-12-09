@@ -135,14 +135,18 @@ def es_removido(estado):
 
 
 def quitar_removidas(data, cod):
-    """Quita del detalle las Features en estado removido y las HU que cuelgan de ellas, y recalcula
+    """Quita del detalle las Features en estado removido con sus HU, y las HU removidas de Features
+    vigentes (la Feature se conserva); recalcula
     los agregados de las épicas y los KPI del árbol. Devuelve (n_features_quitadas, n_hu_quitadas)."""
     feats = data.get('features') or []
     fuera = {str(f.get('i')) for f in feats if es_removido(f.get('e'))}
     epics_rm = {str(e.get('i')) for e in (data.get('epics') or []) if es_removido(e.get('e'))}
-    if not fuera and not epics_rm:
-        return 0, 0
     hus0 = data.get('hus') or []
+    # HU removidas: salen siempre, pero su funcionalidad se mantiene si sigue vigente (PMO 09-dic-2026)
+    hu_rm = sum(1 for h in hus0 if es_removido(h.get('e')))
+    if not fuera and not epics_rm and not hu_rm:
+        return 0, 0
+    hus0 = [h for h in hus0 if not es_removido(h.get('e'))]
     fuera |= {str(f.get('i')) for f in feats if str(f.get('ep')) in epics_rm}
     ep_antes = {str(f.get('ep')) for f in feats}
     data['features'] = [f for f in feats if str(f.get('i')) not in fuera]
@@ -182,7 +186,7 @@ def quitar_removidas(data, cod):
             'feature_removido_con_hu': 0,
             'feature_removidas_excluidas': len(fuera),
         })
-    return len(fuera), len(hus0) - len(hus)
+    return len(fuera), hu_rm + len(hus0) - len(hus)
 
 
 def hu_escala_item(h):
@@ -515,7 +519,7 @@ def main():
 
         # Funcionalidades removidas en Azure: fuera de la visual y de las métricas (PMO 09-dic-2026)
         n_rm, n_hu_rm = quitar_removidas(data, cod)
-        if n_rm:
+        if n_rm or n_hu_rm:
             print(f"  [{cod}] Removidas excluidas: {n_rm} funcionalidades y {n_hu_rm} HU")
         if cod in index_data.get('proyectos', {}) and data.get('kpi'):
             index_data['proyectos'][cod]['kpi'] = data['kpi']
@@ -659,6 +663,10 @@ def main():
                     if isinstance(g.get('cus'), list):
                         g['cus'] = [x for x in g['cus'] if str(x) not in cu_rm]
             print(f"  [453] Casos de uso removidos excluidos: {sorted(cu_rm)}")
+        n_hu_rm453 = sum(1 for h in cpe_data.get('hus', []) if es_removido(h.get('e')))
+        if n_hu_rm453:
+            cpe_data['hus'] = [h for h in cpe_data['hus'] if not es_removido(h.get('e'))]
+            print(f"  [453] HU removidas excluidas: {n_hu_rm453} (sus casos de uso se conservan)")
         cus_list = cpe_data.get('cus', [])
         for cu in cus_list:
             ei_raw = (cu.get('ei') or '').strip().lower()
