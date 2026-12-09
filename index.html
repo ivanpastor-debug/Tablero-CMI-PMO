@@ -752,10 +752,10 @@ const P=[
   hitosNote:"Facturación mensual estimada $333 M · soporte y funcionalidades",
   hitos:[["Ene","Soporte, operador FE, funcionalidades",579.4,579.4,"Facturado"],["Feb","Soporte, operador FE, funcionalidades",333.1,333.1,"Facturado"],["Mar","Mensualidad",333.1,333.1,"Facturado"],["Abr","Mensualidad",333.1,333.1,"Facturado"],["May","Mensualidad",333.1,333.1,"Facturado"],["Jun","Mensualidad",333.1,333.1,"Facturado"],["Jul","Mensualidad",333.1,0,"Atrasada"],["Ago","Mensualidad + implementación 2 IA",583.1,0,"Pendiente"]],
   diag:["crit","Presupuesto 2026 $3.501,2 M vs Forecast $6.177,0 M (+76,4% de desviación): Costo real acumulado Ene–Oct de $3.623,8 M supera ya el presupuesto total del año. EVM con avance táctico calibrado de 32,56% refleja CPI forecast de 0,56 y CPI presupuesto de 0,31. Facturación acumulada con IVA de $2.828,1 M (59,62% de avance) y recaudo en $1.714,2 M (63,17% de cumplimiento sobre $2.713,6 M esperados netos, brecha -$999,4 M)."]},
- {id:"POS",code:"355 / 416",name:"416 - PROYECTO DE DESARROLLO Y SOPORTE CORE POSITIVA",sub:"Positiva Compañía de Seguros · Subproyectos 355 y 416",subs:["355","416"],op:{av:0.4305,ent:6/96,n:96,d:6,u:"épicas",isAzure:true},
+ {id:"POS",code:"355 / 416",name:"416 - PROYECTO DE DESARROLLO Y SOPORTE CORE POSITIVA",sub:"Positiva Compañía de Seguros · Subproyectos 355 y 416",subs:["355","416"],op:{av:0.3494,ent:0/57,n:57,d:0,u:"funcionalidades",isAzure:true},
   ...BOOK416,
   diag:["crit","Contrato por $6.067,2 M con avance de facturación de 34,13% ($2.070,5 M con IVA) y recaudo al día en 100% ($1.959,9 M recaudados sobre esperado neto). Presupuesto plurianual consolidado de $2.695,4 M vs Forecast de $9.425,7 M y Costo Real Acumulado de $7.762,0 M (CPI forecast 0,59 e ICFF 2,89; CPI presupuesto 0,17). Pagos 4 y 5 ($4.090 M) pendientes de facturación."]},
- {id:"384",name:"384 - PROYECTO CORE FIDUPREVISORA",sub:"Fiduprevisora S.A. · Core Fiduciario",margin:{dir:[.089,-.394,-5.208],net:[-.102,-.634,-5.929],gap:{f_p:[-48.3,-53.2],r_p:[-529.7,-582.7],r_f:[-481.4,-529.5]}},op:{av:0.6876,ent:155/592,n:592,d:155,u:"funcionalidades",isAzure:true},
+ {id:"384",name:"384 - PROYECTO CORE FIDUPREVISORA",sub:"Fiduprevisora S.A. · Core Fiduciario",margin:{dir:[.089,-.394,-5.208],net:[-.102,-.634,-5.929],gap:{f_p:[-48.3,-53.2],r_p:[-529.7,-582.7],r_f:[-481.4,-529.5]}},op:{av:0.6864,ent:155/593,n:593,d:155,u:"funcionalidades",isAzure:true},
   m:[[261.0,1233.6,874.5],[261.0,1215.1,851.5],[261.0,1206.5,942.4],[261.0,1198.6,803.0],[261.0,1141.8,835.7],[261.0,1133.0,831.2],[261.0,1169.6,822.9],[261.0,1197.9,842.4],[261.0,1276.0,0],[261.0,1254.4,0],[261.0,1070.1,0],[261.0,1061.3,0]],
   cpiP:0.6760,cpiF:0.8568,icff:1.5037,avFin:0.6671,ppto:19145.7,fcst:24264.5,
   contrato:21016.7,factPlan:6669.0,fact:2380.8,cumplFact:.30,recaudo:2231.9,cumplRec:1.0,brechaRec:0,
@@ -878,8 +878,8 @@ function rebuildProjectIndex(){
   SUBS = [
    {id:"355",parent:"POS",name:"Positiva Core",sub:"Positiva Compañía de Seguros · Subproyecto 355",opOnly:true,finNote:"La información financiera de Positiva Core está consolidada en el libro 416 CORE (carpeta 416 - Positiva Core); se muestra en la vista general y en el subproyecto 416.",op:{av:0.3770,ent:0/50,n:50,d:0,u:"funcionalidades",isAzure:true},
     diag:["warn","Ninguna de las 18 funcionalidades está al 100%: 2 en curso >80% (migración a microservicios y Soporte Salud fase 1), 14 entre 50–80% y 2 por debajo del 50%. Avance CMI 21,05% (hoja CMI)."]},
-   {id:"416",parent:"POS",name:"416 - PROYECTO DE DESARROLLO Y SOPORTE CORE POSITIVA",sub:"Positiva Compañía de Seguros · Subproyecto 416 (Evolutivos)",op:{av:0.2900,ent:0,n:2,d:0,u:"ramos",isRamos:true,isEpics:true},...BOOK416,
-    diag:["crit","Los dos ramos (Vida Individual y Accidentes Personales) están por debajo del 50% en la escala CMI (0), aunque el consolidado reporta 29,00% de avance CMI. Son el alcance del pago 5 ($2.574 M), aún sin facturar. El libro financiero 416 CORE cubre todo Positiva Core."]}
+   {id:"416",parent:"POS",name:"416 - PROYECTO DE DESARROLLO Y SOPORTE CORE POSITIVA",sub:"Positiva Compañía de Seguros · Subproyecto 416 (Evolutivos)",op:{av:0.1522,ent:0/7,n:7,d:0,u:"funcionalidades"},...BOOK416,
+    diag:["crit","Desde el 09-dic-2026 se mide por funcionalidades en vivo desde Azure (épicas Vida Individual y Accidentes Personales); ninguna está al 100%. Son el alcance del pago 5 ($2.574 M), aún sin facturar. El libro financiero 416 CORE cubre todo Positiva Core."]}
   ];
   ALL=[...P,...SUBS];
   getP=id=>ALL.find(x=>x.id===id);
@@ -1070,10 +1070,10 @@ const PROJ_CALLOUT_META = {
   "407": { tag: "Azure · 54 Func.", title: "407 - PROYECTO FISCALÍA ERP", sub: "54 Funcionalidades en Azure", ent: "35 en prod.", pct: "64,8% cerrado", icon: "🏛️" },
   "414": { tag: "Azure · 88 Func.", title: "414 – PROYECTO DESARROLLO Y SOPORTE PAGINA WEB POSITIVA", sub: "88 Funcionalidades en Azure", ent: "75 en prod.", pct: "85,2% cerrado", icon: "🌐" },
   "019": { tag: "Azure · 13 Func.", title: "019 - PROYECTO CRM ÁGORA", sub: "13 Funcionalidades en Azure", ent: "4 en prod.", pct: "30,8% cerrado", icon: "👥" },
-  "POS": { tag: "Azure · 52 Entregables", title: "416 - PROYECTO DE DESARROLLO Y SOPORTE CORE POSITIVA", sub: "52 Entregables (50 Func. 355 + 2 Ramos 416)", ent: "0 en prod.", pct: "0,0% cerrado", icon: "🗂" },
+  "POS": { tag: "Azure · 57 Func.", title: "416 - PROYECTO DE DESARROLLO Y SOPORTE CORE POSITIVA", sub: "57 Funcionalidades (50 del 355 + 7 del 416)", ent: "0 en prod.", pct: "0,0% cerrado", icon: "🗂" },
   "355": { tag: "Azure · 50 Func.", title: "Subproyecto 355 · Positiva Core", sub: "50 Funcionalidades en Azure", ent: "0 en prod.", pct: "0,0% cerrado", icon: "🗂" },
-  "416": { tag: "Azure · 2 Ramos", title: "416 - PROYECTO DE DESARROLLO Y SOPORTE CORE POSITIVA", sub: "2 Ramos (Vida Individual y Accidentes Personales)", ent: "0 en prod.", pct: "0,0% cerrado", icon: "🗂" },
-  "384": { tag: "Azure · 592 Func.", title: "384 - PROYECTO CORE FIDUPREVISORA", sub: "592 Funcionalidades en Azure", ent: "155 en prod.", pct: "26,2% cerrado", icon: "🗂" },
+  "416": { tag: "Azure · 7 Func.", title: "416 - PROYECTO DE DESARROLLO Y SOPORTE CORE POSITIVA", sub: "7 Funcionalidades en Azure", ent: "0 en prod.", pct: "0,0% cerrado", icon: "🗂" },
+  "384": { tag: "Azure · 593 Func.", title: "384 - PROYECTO CORE FIDUPREVISORA", sub: "593 Funcionalidades en Azure", ent: "155 en prod.", pct: "26,1% cerrado", icon: "🗂" },
   "419": { tag: "Local · 466 Func.", title: "419- DEPOSITOS JUDICIALES", sub: "217 Funcionalidades en Azure", ent: "86 en prod.", pct: "39,6% cerrado", icon: "🗂" },
   "453": { tag: "Azure · 104 CUs", title: "453 - PROYECTO MONITOREO DE EQUIPOS CPE 2026", sub: "104 Casos de Uso en Azure DevOps · 623 HUs activas", ent: "31 CUs al 100%", pct: "29,8% cerrado · 31,1% táctico", icon: "🎯" },
   "421": { tag: "Azure · 94 Func.", title: "421 - PROYECTO BALÚ", sub: "94 Funcionalidades de Producto (2 Frentes)", ent: "20 en prod.", pct: "21,3% cerrado", icon: "🗂" },
@@ -1349,7 +1349,7 @@ function cmiOverviewHTML(p){
   const o=p.op||{}, tactical=o.av, strategic=o.ent;
   const n=o.n||0, d=o.d||0, unit=o.u||"entregables";
   const isCU=(p.id==="453"||o.isCU);
-  const isRamos=(p.id==="416"||unit==="ramos"||o.isRamos);
+  const isRamos=(unit==="ramos"||o.isRamos);
   const isEpic=!isRamos&&(o.isEpics||unit==="épicas"||unit==="frentes");
   const itemName=isCU?"casos de uso":isRamos?"ramos":isEpic?(unit==="frentes"?"frentes":"épicas"):unit;
   const cls=v=>v==null||isNaN(v)?"na":v>=.7?"good":v>=.4?"warn":"crit";
@@ -2558,7 +2558,7 @@ function renderCrono453Collapsible(){
 function renderOpBody(p,g,el){
   const o=p.op;
   const isCU = p.id === "453" || o.isCU;
-  const isRamos = p.id === "416" || o.u === "ramos" || o.isRamos;
+  const isRamos = o.u === "ramos" || o.isRamos;
   const isEpics = !isRamos && (o.u === "épicas" || o.u === "frentes" || (o.cmi && o.cmi.isEpics));
   const is419 = p.id === "419";
   let h = "";
@@ -4527,17 +4527,17 @@ function funcCard(cod) {
         <div>
           <div style="display:flex;align-items:center;gap:8px">
             <span style="font-size:15px">🎯</span>
-            <b style="font-size:13px;color:var(--ink)">Insumo CMI Oficial PMO · ${cod==="POS"?`Consolidado 416 · ${cmi.n} entregables (355 + 416)`:cod==="419"?"Medición sobre 466 Entregables (87 en producción Azure)":cod==="456"?"Supervisión Contractual (6 Hitos) + Captura Azure DevOps":(cmi.isEpics||cmi.u==="épicas"||cmi.u==="frentes")?`Medición por Épicas / Frentes (${cmi.n} ${cmi.u})`:"Indicadores Táctico y Estratégico"}</b>
+            <b style="font-size:13px;color:var(--ink)">Insumo CMI Oficial PMO · ${cod==="POS"?`Consolidado 416 · ${cmi.n} funcionalidades (355 + 416)`:cod==="419"?"Medición sobre 466 Entregables (87 en producción Azure)":cod==="456"?"Supervisión Contractual (6 Hitos) + Captura Azure DevOps":(cmi.isEpics||cmi.u==="épicas"||cmi.u==="frentes")?`Medición por Épicas / Frentes (${cmi.n} ${cmi.u})`:"Indicadores Táctico y Estratégico"}</b>
             <span class="tag" style="background:var(--surface-2);border:1px solid var(--line);font-size:10px;font-weight:700;color:var(--good)">${cod==="419"?"Azure DevOps en vivo":cod==="456"?"Contractual + Azure DevOps":"Azure DevOps en vivo"}</span>
           </div>
           <p class="hint" style="margin:3px 0 0 24px">
-            ${cod==="POS"?`Consolidado de <b>${cmi.n} entregables</b> (funcionalidades del 355 + ramos del 416; ${cmi.d} al 100%) con el árbol unificado de <b>${cmi.feat_total} funcionalidades</b> en Azure DevOps`:cod==="419"?`Medición contractual sobre <b>466 entregables</b> (${cmi.d} en producción) con desglose en Azure de <b>${cmi.feat_total||203} funcionalidades</b>`:cod==="456"?`Medición contractual sobre <b>6 entregables</b> (1 al 100%, 1 al 50%) con captura en vivo de <b>${cmi.epic_total||1} épica</b>, <b>${cmi.feat_total||4} funcionalidades</b> y <b>${cmi.hu_total||16} HU</b> en Azure DevOps`:(cmi.isEpics||cmi.u==="épicas"||cmi.u==="frentes")?`Ponderación de <b>${cmi.n}</b> ${cmi.u} evaluadas bajo la <b>Escala CMI por entregable</b> con desglose de <b>${cmi.feat_total} funcionalidades</b> en Azure`:`Ponderación de <b>${cmi.n}</b> ${cmi.u||"funcionalidades"} evaluadas bajo la <b>Escala CMI por entregable</b> (${cmi.d} cerradas al 100%)`}
+            ${cod==="POS"?`Medición por <b>${cmi.n} funcionalidades</b> con HU (355 + 416; ${cmi.d} al 100%) calculadas en vivo desde las HU con la Escala CMI, sobre el árbol unificado de Azure DevOps`:cod==="419"?`Medición contractual sobre <b>466 entregables</b> (${cmi.d} en producción) con desglose en Azure de <b>${cmi.feat_total||203} funcionalidades</b>`:cod==="456"?`Medición contractual sobre <b>6 entregables</b> (1 al 100%, 1 al 50%) con captura en vivo de <b>${cmi.epic_total||1} épica</b>, <b>${cmi.feat_total||4} funcionalidades</b> y <b>${cmi.hu_total||16} HU</b> en Azure DevOps`:(cmi.isEpics||cmi.u==="épicas"||cmi.u==="frentes")?`Ponderación de <b>${cmi.n}</b> ${cmi.u} evaluadas bajo la <b>Escala CMI por entregable</b> con desglose de <b>${cmi.feat_total} funcionalidades</b> en Azure`:`Ponderación de <b>${cmi.n}</b> ${cmi.u||"funcionalidades"} evaluadas bajo la <b>Escala CMI por entregable</b> (${cmi.d} cerradas al 100%)`}
           </p>
         </div>
         
       </div>
       <div style="margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-        <span style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase">${cod==="POS"?"Distribución en Escala (HU 355 + ramos 416):":(cmi.isEpics||cmi.u==="épicas"||cmi.u==="frentes")?`Distribución de las ${cmi.n} ${cmi.u}:`:cod==="419"?"Distribución base contractual (466):":`Distribución en Escala (${cmi.hu_total ? `${cmi.hu_total} HU activas` : `${cmi.n} ${cmi.u||"funcionalidades"}`}):`}</span>
+        <span style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase">${cod==="POS"?`Distribución en Escala (${cmi.hu_total || ""} HU activas 355 + 416):`:(cmi.isEpics||cmi.u==="épicas"||cmi.u==="frentes")?`Distribución de las ${cmi.n} ${cmi.u}:`:cod==="419"?"Distribución base contractual (466):":`Distribución en Escala (${cmi.hu_total ? `${cmi.hu_total} HU activas` : `${cmi.n} ${cmi.u||"funcionalidades"}`}):`}</span>
         <div style="display:flex;gap:6px;flex-wrap:wrap;flex:1">
           <div style="background:color-mix(in srgb,var(--good) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--good) 30%,transparent);padding:3px 8px;border-radius:6px;font-size:11px">
             <b style="color:var(--good)">100% ✓</b> ${cod==="419"?"En producción":"En prod"}: <b>${cmi.buckets["100"]}</b> <small style="color:var(--muted)">(${pct(cmi.buckets["100"]/(cod==="POS"?Object.values(cmi.buckets).reduce((x,y)=>x+y,0):(cmi.hu_total||cmi.n)))})</small>

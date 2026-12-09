@@ -8,9 +8,9 @@
       "i": "83564",
       "t": "13 TES_TESORERIA",
       "n_f": 68,
-      "n": 1015,
+      "n": 1017,
       "term": 504,
-      "pct": 0.8434
+      "pct": 0.8422
     },
     {
       "i": "83562",
@@ -8253,11 +8253,10 @@
       "e": "1. En Planeacion",
       "ep": "83564",
       "ept": "13 TES_TESORERIA",
-      "n": 0,
+      "n": 2,
       "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1
+      "pct": 0.2,
+      "n_pct": 2
     }
   ],
   "hus": [
@@ -78664,18 +78663,42 @@
       "ep": "83564",
       "r": "Danna Paola Riaño",
       "az": 1
+    },
+    {
+      "i": "592415",
+      "t": "TES_HU142_P4/5_Programación_Cierre_Tesorería_Ver_V5",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "592409",
+      "ep": "83564",
+      "r": "Danna Paola Riaño",
+      "az": 1
+    },
+    {
+      "i": "592416",
+      "t": "TES_HU142_P5/5_Programación_Cierre_Tesorería_Descargar_Excel_V5",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "592409",
+      "ep": "83564",
+      "r": "Danna Paola Riaño",
+      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 6346,
-    "n_hu_activas": 6346,
+    "n_hu": 6348,
+    "n_hu_activas": 6348,
     "hu_sin_feature": 19,
     "n_feature": 707,
     "n_epic": 49,
-    "n_feature_con_hu": 592,
-    "feature_sin_hu": 115,
+    "n_feature_con_hu": 593,
+    "feature_sin_hu": 114,
     "hu_omitidas": 0,
-    "pct_global": 0.8594,
+    "pct_global": 0.8592,
     "term_global": 3390,
     "feature_sin_frente": 4,
     "hu_sin_frente": 1,
@@ -78683,38 +78706,38 @@
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 43,
-    "hu_desde_api_azure": 598
+    "hu_desde_api_azure": 600
   },
   "cmi": {
-    "tactico": 0.6876,
-    "estrategico": 0.2618,
-    "n": 592,
+    "tactico": 0.6864,
+    "estrategico": 0.2614,
+    "n": 593,
     "d": 155,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 592,
+    "feat_total": 593,
     "feat_ent": 155,
-    "hu_total": 6327,
+    "hu_total": 6329,
     "buckets": {
       "100": 3388,
       "75": 0,
       "50": 2253,
       "20": 367,
-      "0": 319
+      "0": 321
     },
     "hu_buckets": {
       "100": 3388,
       "75": 0,
       "50": 2253,
       "20": 367,
-      "0": 319
+      "0": 321
     },
     "feat_buckets": {
       "100": 155,
       "75": 142,
       "50": 194,
       "20": 58,
-      "0": 43
+      "0": 44
     }
   }
 }

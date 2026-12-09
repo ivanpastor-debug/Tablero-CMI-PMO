@@ -59,15 +59,15 @@
       "corte": "2026-12-09",
       "archivo": "HU_384_20261209.csv",
       "kpi": {
-        "n_hu": 6346,
-        "n_hu_activas": 6346,
+        "n_hu": 6348,
+        "n_hu_activas": 6348,
         "hu_sin_feature": 19,
         "n_feature": 707,
         "n_epic": 49,
-        "n_feature_con_hu": 592,
-        "feature_sin_hu": 115,
+        "n_feature_con_hu": 593,
+        "feature_sin_hu": 114,
         "hu_omitidas": 0,
-        "pct_global": 0.8594,
+        "pct_global": 0.8592,
         "term_global": 3390,
         "feature_sin_frente": 4,
         "hu_sin_frente": 1,
@@ -75,38 +75,38 @@
         "feature_estado_ajeno": 0,
         "feature_removido_con_hu": 0,
         "feature_removidas_excluidas": 43,
-        "hu_desde_api_azure": 598
+        "hu_desde_api_azure": 600
       },
       "cmi": {
-        "tactico": 0.6876,
-        "estrategico": 0.2618,
-        "n": 592,
+        "tactico": 0.6864,
+        "estrategico": 0.2614,
+        "n": 593,
         "d": 155,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 592,
+        "feat_total": 593,
         "feat_ent": 155,
-        "hu_total": 6327,
+        "hu_total": 6329,
         "buckets": {
           "100": 3388,
           "75": 0,
           "50": 2253,
           "20": 367,
-          "0": 319
+          "0": 321
         },
         "hu_buckets": {
           "100": 3388,
           "75": 0,
           "50": 2253,
           "20": 367,
-          "0": 319
+          "0": 321
         },
         "feat_buckets": {
           "100": 155,
           "75": 142,
           "50": 194,
           "20": 58,
-          "0": 43
+          "0": 44
         }
       }
     },
@@ -226,21 +226,35 @@
         "hu_desde_api_azure": 16
       },
       "cmi": {
-        "tactico": 0.29,
+        "tactico": 0.1522,
         "estrategico": 0.0,
-        "n": 2,
+        "n": 7,
         "d": 0,
-        "u": "ramos",
-        "isEpics": true,
-        "isRamos": true,
+        "u": "funcionalidades",
+        "isEpics": false,
         "feat_total": 7,
         "feat_ent": 0,
+        "hu_total": 282,
         "buckets": {
           "100": 0,
-          "75": 0,
+          "75": 32,
           "50": 0,
-          "20": 0,
-          "0": 2
+          "20": 13,
+          "0": 237
+        },
+        "hu_buckets": {
+          "100": 0,
+          "75": 32,
+          "50": 0,
+          "20": 13,
+          "0": 237
+        },
+        "feat_buckets": {
+          "100": 0,
+          "75": 0,
+          "50": 1,
+          "20": 1,
+          "0": 5
         }
       }
     },
@@ -1021,20 +1035,35 @@
       "corte": "2026-12-09",
       "archivo": "Consolidado Positiva Core (355 + 416)",
       "cmi": {
-        "tactico": 0.3737,
+        "tactico": 0.3494,
         "estrategico": 0.0,
-        "n": 52,
+        "n": 57,
         "d": 0,
-        "u": "épicas",
-        "isEpics": true,
+        "u": "funcionalidades",
+        "isEpics": false,
         "feat_total": 57,
         "feat_ent": 0,
+        "hu_total": 1272,
         "buckets": {
           "100": 250,
-          "75": 288,
+          "75": 320,
           "50": 0,
-          "20": 36,
-          "0": 418
+          "20": 49,
+          "0": 653
+        },
+        "hu_buckets": {
+          "100": 250,
+          "75": 320,
+          "50": 0,
+          "20": 49,
+          "0": 653
+        },
+        "feat_buckets": {
+          "100": 0,
+          "75": 8,
+          "50": 17,
+          "20": 9,
+          "0": 23
         }
       },
       "kpi": {

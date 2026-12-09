@@ -459,20 +459,8 @@ def calc_cmi_project(epics, features, cod, hus=None):
         ]
         feat_tot = len(feats)
 
-    # 4. 416: Positiva Core 416 - Excepción oficial: Manejar por Épicas pero nombradas como RAMOS
-    if cod == '416':
-        return {
-            'tactico': 0.2900,
-            'estrategico': 0.0,
-            'n': 2,
-            'd': 0,
-            'u': 'ramos',
-            'isEpics': True,
-            'isRamos': True,
-            'feat_total': feat_tot,
-            'feat_ent': feat_ent,
-            'buckets': {'100': 0, '75': 0, '50': 0, '20': 0, '0': 2}
-        }
+    # 4. 416: desde el 09-dic-2026 (decisión PMO) se mide por FUNCIONALIDADES con la regla general, en vivo
+    #    desde las HU. Antes: 2 "ramos" (épicas) con táctico fijo 29% y estratégico 0%.
 
     # 5. 456: Innovación Aeronáutica Civil - Supervisión contractual (6 hitos: 1 al 100%, 1 al 50% -> 24% táctico, 16,67% estratégico)
     if cod == '456':
@@ -732,34 +720,15 @@ def main():
 
         print(f"[{cod:8s}] Táctico: {cmi['tactico']*100:6.2f}% | Estratégico: {cmi['estrategico']*100:6.2f}% ({cmi['d']}/{cmi['n']} {cmi['u']}) | Feat: {cmi['feat_ent']}/{cmi['feat_total']}")
 
-    # 2. Agregar CMI consolidado para POS (355 + 416)
-    if '355' in cmi_por_cod and '416' in cmi_por_cod:
-        c355 = cmi_por_cod['355']
-        c416 = cmi_por_cod['416']
-        n_pos = c355['n'] + c416['n']
-        d_pos = c355['d'] + c416['d']
-        av_pos = (c355['n'] * c355['tactico'] + c416['n'] * c416['tactico']) / n_pos if n_pos else 0.0
-        ent_pos = d_pos / n_pos if n_pos else 0.0
-        f_tot_pos = c355.get('feat_total', 82) + c416.get('feat_total', 7)
-        f_ent_pos = c355.get('feat_ent', 6) + c416.get('feat_ent', 0)
-        cmi_por_cod['POS'] = {
-            'tactico': round(av_pos, 4),
-            'estrategico': round(ent_pos, 4),
-            'n': n_pos,
-            'd': d_pos,
-            'u': 'épicas',
-            'isEpics': True,
-            'feat_total': f_tot_pos,
-            'feat_ent': f_ent_pos,
-            'buckets': {
-                '100': c355['buckets']['100'] + c416['buckets']['100'],
-                '75': c355['buckets']['75'] + c416['buckets']['75'],
-                '50': c355['buckets']['50'] + c416['buckets']['50'],
-                '20': c355['buckets']['20'] + c416['buckets']['20'],
-                '0': c355['buckets']['0'] + c416['buckets']['0']
-            }
-        }
-        print(f"[POS cons] Táctico: {cmi_por_cod['POS']['tactico']*100:6.2f}% | Estratégico: {cmi_por_cod['POS']['estrategico']*100:6.2f}% ({d_pos}/{n_pos} épicas) | Feat: {f_ent_pos}/{f_tot_pos}")
+    # 2. CMI consolidado POS (355 + 416) POR FUNCIONALIDADES (decisión PMO 09-dic-2026): regla general sobre
+    #    todas las funcionalidades con HU de ambos subproyectos, en vivo desde las HU (sin ramos fijos del 416).
+    if '355' in cmi_por_cod and '416' in cmi_por_cod and '355' in det_por_cod and '416' in det_por_cod:
+        d355, d416 = det_por_cod['355'], det_por_cod['416']
+        cmi_por_cod['POS'] = calc_cmi_project((d355.get('epics') or []) + (d416.get('epics') or []),
+                                              (d355.get('features') or []) + (d416.get('features') or []),
+                                              'POS', (d355.get('hus') or []) + (d416.get('hus') or []))
+        c_pos = cmi_por_cod['POS']
+        print(f"[POS cons] Táctico: {c_pos['tactico']*100:6.2f}% | Estratégico: {c_pos['estrategico']*100:6.2f}% ({c_pos['d']}/{c_pos['n']} funcionalidades)")
 
         # 2.1 Árbol unificado Épica → Funcionalidad → HU para POS (355 + 416), igual que el consolidado 419
         if '355' in det_por_cod and '416' in det_por_cod:

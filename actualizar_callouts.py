@@ -4,7 +4,7 @@ PROJ_DATES_META y cabecera) a partir de data_func.json / data_453_cpe.json.
 
 Uso:  python actualizar_callouts.py   (se ejecuta solo al final de sync_funcionalidades.py)
 Respeta las reglas especiales: 419 (Local 466), 456 (6 hitos), 397 (57 épicas),
-416 (2 ramos) y 453 (CUs) no cambian su etiqueta, solo sus cifras vivas cuando aplica.
+453 (CUs) no cambia su etiqueta (416 y POS se miden por funcionalidades desde el 09-dic-2026), solo sus cifras vivas cuando aplica.
 """
 import json
 import re
@@ -44,7 +44,7 @@ def main():
         km = re.match(r'\s*"([0-9A-Z]+)":', ln)
         k = km.group(1) if km else None
         c = (P.get(k) or {}).get("cmi") if k else None
-        if k in ("397", "416", "456") or not c:
+        if k in ("397", "456") or not c:
             out.append(ln)
             continue
         if k == "419":
@@ -53,9 +53,10 @@ def main():
             ln = set_field(ln, "ent", f"{fe} en prod.")
             ln = set_field(ln, "pct", f"{fmt_pct(fe / ft)} cerrado")
         elif k == "POS":
-            n355 = P["355"]["cmi"]["n"]
-            ln = set_field(ln, "tag", f"Azure · {c['n']} Entregables")
-            ln = set_field(ln, "sub", f"{c['n']} Entregables ({n355} Func. 355 + 2 Ramos 416)")
+            # POS se mide por funcionalidades (decisión PMO 09-dic-2026): 355 + 416 con HU
+            n355, n416 = P["355"]["cmi"]["n"], P["416"]["cmi"]["n"]
+            ln = set_field(ln, "tag", f"Azure · {c['n']} Func.")
+            ln = set_field(ln, "sub", f"{c['n']} Funcionalidades ({n355} del 355 + {n416} del 416)")
             ln = set_field(ln, "ent", f"{c['d']} en prod.")
             ln = set_field(ln, "pct", f"{fmt_pct(c['estrategico'])} cerrado")
         else:
@@ -84,7 +85,7 @@ def main():
     # Respaldo estático del op en ALL (se usa si no carga data_func.json)
     for k, pr in P.items():
         c = pr.get("cmi")
-        if not c or k in ("419", "456", "397", "416", "POS"):
+        if not c or k in ("419", "456", "397"):
             continue
         pat = re.compile(rf'(id:"{re.escape(k)}",[^\n]*?op:\{{)av:[0-9.]+,ent:[0-9./]+,n:\d+,d:\d+')
         html = pat.sub(lambda m: f"{m.group(1)}av:{c['tactico']:.4f},ent:{c['d']}/{c['n']},n:{c['n']},d:{c['d']}", html, count=1)
