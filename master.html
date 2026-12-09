@@ -4289,10 +4289,45 @@ function cronoContrato(cod, C, K) {
   return cronoTablaHtml(K.titulo, K.etiqueta, filas, tot,
     `Peso, inicio y cierre planeado del cronograma contractual (Excel); cierre reprogramado y % avance desde Azure DevOps (foto ${fchFmt(FECHAS.foto_vigente)}) cuando el entregable está vinculado a funcionalidades de Azure. Pase el cursor por las fechas para ver el origen.`);
 }
+// Proyectos que se agrupan por FASE según el sufijo de la épica (p. ej. 461: "... F1" / "... F2").
+// Finalización homologada: todas las épicas de la fase cierran con la fecha más tardía de la fase.
+// Peso = funcionalidades medidas de la fase / total medidas; % avance = promedio del táctico CMI (f.tac).
+const CRONO_FASES = { "461": { re: /\bF(\d+)\s*$/i, nombre: k => `Fase ${k}` } };
+function cronoFases(cod, C, K) {
+  const ep = {}; (C.epics || []).forEach(e => ep[e.i] = e);
+  const g = {};
+  (C.features || []).forEach(f => {
+    const m = String((ep[f.ep] || {}).t || f.ept || "").trim().match(K.re);
+    if (!m) return;
+    (g[m[1]] = g[m[1]] || { eps: new Set(), fs: [] }).fs.push(f);
+    g[m[1]].eps.add(f.ep);
+  });
+  const nMedTot = (C.features || []).filter(f => f.tac != null).length;
+  const filas = Object.keys(g).sort((a, b) => a - b).map(k => {
+    const fs = g[k].fs, med = fs.filter(f => f.tac != null);
+    const regs = fs.map(f => fchReg(f.i)).filter(r => r && r.est !== "removida");
+    const av = med.length ? med.reduce((a, f) => a + f.tac, 0) / med.length : null;
+    const peso = nMedTot ? med.length / nMedTot : null;
+    const nMov = regs.filter(r => r.mov || r.movi).length;
+    return { t: K.nombre(k), sub: `${g[k].eps.size} épicas · ${fs.length} funcionalidades (${med.length} medidas)`, peso,
+      ini: _minD(regs.map(r => r.ini)), plan: _maxD(regs.map(r => r.o_comp)), reprog: _maxD(regs.map(r => r.comp)),
+      avance: av, aporte: av != null && peso != null ? av * peso : null,
+      entregado: med.length > 0 && med.every(f => f.tac >= 0.999) && med.length === fs.length,
+      tipPlan: "Finalización planeada de la fase: compromiso original más tardío de sus épicas en Azure",
+      tipReprog: `Finalización de la fase (homologada para todas sus épicas): compromiso actual más tardío en Azure${nMov ? ` · ${nMov} funcionalidades movieron su fecha` : ""}` };
+  });
+  if (!filas.length) return "";
+  const tot = { t: `Total Proyecto ${cod} (Peso por funcionalidades medidas × % Avance)`, ini: _minD(filas.map(f => f.ini)),
+    plan: _maxD(filas.map(f => f.plan)), reprog: _maxD(filas.map(f => f.reprog)), aporte: filas.reduce((a, f) => a + (f.aporte || 0), 0) };
+  tot.estadoTot = `Avance: ${(Math.round(tot.aporte * 10000) / 100).toFixed(2).replace(".", ",")}%`;
+  return cronoTablaHtml("🗓️ Desviación del Cronograma · Fases", "Fase", filas, tot,
+    `Fases según el sufijo de cada épica en Azure (F1, F2). Cierre de la fase homologado para todas sus épicas = compromiso más tardío de sus funcionalidades (planeado = original, reprogramado = actual · foto ${fchFmt(FECHAS.foto_vigente)}). Peso = participación de la fase en las funcionalidades medidas; % avance = promedio del táctico CMI de sus funcionalidades, por eso el total coincide con el táctico del proyecto.`);
+}
 // Proyectos con árbol Épica → Funcionalidad: una fila por épica con fechas de Azure
 function cronoAzureFnc(cod, C) {
   if (!C || !C.features || !FECHAS || !FECHAS.f) return "";
   if (CRONO_CONTRATO[cod]) return cronoContrato(cod, C, CRONO_CONTRATO[cod]);
+  if (CRONO_FASES[cod]) return cronoFases(cod, C, CRONO_FASES[cod]);
   const porEp = {};
   (C.features || []).forEach(f => { (porEp[f.ep] = porEp[f.ep] || []).push(f); });
   let eps = (C.epics || []).filter(e => porEp[e.i] && e.i !== FNC_SIN_FRENTE);

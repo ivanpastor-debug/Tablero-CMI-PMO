@@ -526,6 +526,7 @@ def calc_cmi_project(epics, features, cod, hus=None):
             avg_f = escala_pmo(f.get('pct', 0.0), f.get('e', ''))
 
         scores.append(avg_f)
+        f['tac'] = round(avg_f, 4)   # % táctico CMI de la funcionalidad (lo usa la sección de desviación por fases)
 
         if avg_f >= 0.999:
             feat_buckets['100'] += 1
