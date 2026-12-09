@@ -1087,6 +1087,18 @@ const PROJ_CALLOUT_META = {
   "461": { tag: "Azure · 56 Func.", title: "461 - PROYECTO OpenRendix-e", sub: "56 Funcionalidades en Azure", ent: "4 terminadas", pct: "7,1% cerrado", icon: "🗂" }
 };
 
+// 419: alerta de alcance — el CMI se mide sobre lo cargado en Azure, que no cubre el total contractual (466 funcionalidades)
+const CONTRATO_419 = 466;
+function alerta419HTML(p, compacto) {
+  if (!p || p.id !== "419") return "";
+  const n = (p.op && p.op.n) || 0;
+  if (!n || n >= CONTRATO_419) return "";
+  const falta = CONTRATO_419 - n, cob = n / CONTRATO_419;
+  const txt = `Alcance incompleto: el CMI se calcula sobre ${n} funcionalidades cargadas en Azure, pero el contrato tiene ${CONTRATO_419} (cobertura ${pct(cob)}). Faltan ${falta} funcionalidades por crear en Azure; los indicadores no reflejan la totalidad del proyecto.`;
+  return compacto
+    ? `<div title="${esc(txt)}" style="margin:6px 0 0;padding:5px 8px;border-radius:6px;background:#fef2f2;border:1px solid #fecaca;color:#b91c1c;font-size:11px;font-weight:700">⚠️ Alcance incompleto: ${n} de ${CONTRATO_419} funcionalidades en Azure (${pct(cob)})</div>`
+    : `<div role="alert" style="margin:0 0 12px;padding:10px 14px;border-radius:10px;background:#fef2f2;border:1px solid #fecaca;border-left:4px solid #dc2626;color:#7f1d1d;font-size:12.5px;line-height:1.45">⚠️ <b>Alerta · ${txt.replace("Alcance incompleto: ", "Alcance incompleto</b>: ")}</div>`;
+}
 function getBadgeTag(p, o) {
   const meta = PROJ_CALLOUT_META[p.id];
   const tagText = meta ? meta.tag : (o.isAzure ? `Azure · ${o.n} ${o.u}` : "");
@@ -1201,6 +1213,7 @@ function opCard(p,isSub){
     <div class="kpis">${kpi("Indicador táctico",subTac,o.av,st1)}${kpi("Indicador estratégico",subEst,o.ent,st2)}</div>
     <div class="counts"><div><span>Entregables</span><b>${nf0.format(o.n)}</b></div><div><span>Entregados</span><b>${nf0.format(o.d)}</b></div><em>* ${u}</em></div>
     ${callout}
+    ${alerta419HTML(p, true)}
     ${finMini(p)}
     ${(()=>{const d=getProjDates(p);return `<div class="oc-dates"><span title="Fuente operativa: ${d.opSrc}"><i style="width:6px;height:6px;border-radius:50%;background:var(--good);display:inline-block"></i>Act. Operativa: <b>${d.opDate}</b></span><span title="Archivo financiero local: ${d.finFile}"><i style="width:6px;height:6px;border-radius:50%;background:${p.m?'var(--accent)':'var(--none)'};display:inline-block"></i>Act. Financiera: <b>${d.finDate}</b></span></div>`})()}
     <footer>${p.subs?`<button class="linkbtn tog" aria-expanded="false">Ver subproyectos 355 y 416 ▾</button>`:""}<button class="linkbtn" data-open="${p.id}">Ver detalle →</button></footer>
@@ -1589,6 +1602,7 @@ function cmiOverviewHTML(p){
       </div>
       <span class="tag">Vista CMI Oficial</span>
     </div>
+    ${alerta419HTML(p, false)}
     <div class="cmi-hero-grid grid-2">
       ${false ? `
       <article class="cmi-hero-card">
