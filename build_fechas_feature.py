@@ -31,6 +31,11 @@ LINEA_BASE = "20261209"
 UMBRAL_RELLENO = 0.60      # un mismo compromiso en >= 60% de las Features del proyecto ...
 MIN_RELLENO = 5            # ... y en al menos 5 de ellas -> posible fecha de relleno
 POR_VENCER_DIAS = 7
+# Alertas de fechas de compromiso (decisión PMO 10-dic-2026, bitácora 103-105)
+UMBRAL_ALTO, UMBRAL_CRITICO = 7, 15     # días calendario: aviso < 7 · alto 7-15 · crítico > 15
+REPROG_CRITICO = 2                      # 2 o más reprogramaciones = crítico sin importar los días
+CIERRES_FILE = "cierres_features.json"  # primera fecha en que el CMI vio cada Feature cerrada (todas sus HU al 100%)
+HIST_ALERTAS_FILE = "alertas_historial.json"  # resumen diario por proyecto (alimenta el consolidado semanal)
 
 HOME = str(Path.home())
 CMI_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -151,6 +156,7 @@ def build(repo=None, cmi_dir=CMI_DIR, fetch=False):
                          "por_vencer_dias": POR_VENCER_DIAS},
               "proyectos": {}, "f": {}, "cambios": []}
     filas_excel = defaultdict(list)
+    titulos = {}
 
     for cod, lista in sorted(fotos.items()):
         vig_ymd, vig_path = lista[-1]
@@ -201,6 +207,17 @@ def build(repo=None, cmi_dir=CMI_DIR, fetch=False):
                     rp_ini += 1
                 prev_c, prev_i = c_, i_   # borrar una fecha cuenta; volver a llenarla desde vacío no
             gap = (_d(comp) - _d(lb_comp)).days if (comp and lb_comp and _d(comp) and _d(lb_comp)) else None
+            # eventos de reprogramación del compromiso (foto a foto) y fecha en que se fijó su línea base
+            evs, prev_c2, lb_y = [], None, None
+            for y, i_, c_ in hist.get(fid, []):
+                if lb_y is None and c_:
+                    lb_y = y
+                if prev_c2 and c_ != prev_c2:
+                    dlt = (_d(c_) - _d(prev_c2)).days if (_d(c_) and _d(prev_c2)) else None
+                    evs.append([_iso(y), prev_c2, c_ or "", dlt])
+                prev_c2 = c_
+            primera_foto = posteriores[0][0] if posteriores else None
+            titulos[fid] = r["Titulo"]
 
             dc = _d(comp)
             if removida:
@@ -263,7 +280,8 @@ def build(repo=None, cmi_dir=CMI_DIR, fetch=False):
                    "mov": sum(1 for x in movs if x[1] == "Compromiso"), "movi": sum(1 for x in movs if x[1] == "Inicio"),
                    "h": movs[-12:],
                    "gap": gap, "rp": rp_comp, "rpi": rp_ini, "est": estado, "dias": dias,
-                   "hu": n_hu, "hut": n_term, "tact": tact, "casos": casos}
+                   "hu": n_hu, "hut": n_term, "tact": tact, "casos": casos,
+                   "ev": evs, "lb_post": bool(lb_y and primera_foto and lb_y > primera_foto), "foto": _iso(vig_ymd)}
             salida["f"][fid] = reg
             parent = r["Parent"].strip()
             filas_excel[cod].append({
@@ -309,9 +327,115 @@ def build(repo=None, cmi_dir=CMI_DIR, fetch=False):
         res[g] = resumen(cods)
     for cod, r in res.items():
         salida["proyectos"].setdefault(cod, {}).update(r)
+    alertas(salida, en_cmi, titulos, cmi_dir)
     salida["foto_vigente"] = max((p["foto"] for p in salida["proyectos"].values() if p.get("foto")), default="")
     salida["lb_disponible"] = any(p.get("lb_disponible") for p in salida["proyectos"].values())
     return salida, filas_excel
+
+
+def nivel_alerta(gap, rp):
+    """Nivel por corrimiento frente a la línea base (bitácora 104)."""
+    if rp and rp >= REPROG_CRITICO:
+        return "critico"
+    if gap is None or gap <= 0:
+        return None
+    if gap > UMBRAL_CRITICO:
+        return "critico"
+    if gap >= UMBRAL_ALTO:
+        return "alto"
+    return "aviso"
+
+
+def _lunes(iso):
+    d = _d(iso)
+    return date.fromordinal(d.toordinal() - d.weekday()).isoformat() if d else None
+
+
+def alertas(salida, en_cmi, titulos, cmi_dir):
+    """GAP, niveles, eventos del día y consolidado semanal por proyecto (decisión PMO 10-dic-2026, bitácora 103-105).
+
+    GAP (días calendario contra la línea base = primera fecha de compromiso registrada desde el 09-dic):
+      - cerrada después del registro inicial: fecha en que el CMI la vio cerrada - línea base;
+      - abierta con compromiso: max(compromiso actual, fecha de la foto) - línea base.
+    Las cerradas antes del registro inicial (10-dic) no tienen GAP.
+    """
+    p_cierres = os.path.join(cmi_dir, CIERRES_FILE)
+    sembrar = not os.path.exists(p_cierres)
+    cierres = {} if sembrar else json.load(open(p_cierres, encoding="utf-8"))
+    for fid, r in salida["f"].items():
+        if r["est"] == "cerrada":
+            cierres.setdefault(fid, "previa" if sembrar else r["foto"])
+        elif fid in cierres and r["est"] != "removida":
+            del cierres[fid]                       # se reabrió: si vuelve a cerrar toma la nueva fecha
+    json.dump(cierres, open(p_cierres, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+
+    for fid, r in salida["f"].items():
+        lb, g, cierre = _d(r["lb_comp"]), None, None
+        if r["est"] == "removida" or not lb:
+            pass
+        elif r["est"] == "cerrada":
+            cierre = cierres.get(fid)
+            if cierre and cierre != "previa":
+                g = (_d(cierre) - lb).days
+        elif r["comp"] and _d(r["comp"]):
+            g = (max(_d(r["comp"]), _d(r["foto"])) - lb).days
+        r["gapf"] = g
+        r["cierre"] = cierre
+        r["niv"] = nivel_alerta(g, r["rp"]) if r["est"] not in ("cerrada", "removida") else None
+
+    def item(fid, r):
+        return {"i": fid, "t": titulos.get(fid, ""), "c": r["c"], "niv": r["niv"], "gap": r["gapf"],
+                "lb": r["lb_comp"], "comp": r["comp"], "rp": r["rp"], "est": r["est"], "dias": r["dias"],
+                "lbp": r.get("lb_post", False)}
+
+    out = {}
+    grupos = {c: [c] for c in salida["proyectos"]}
+    grupos.update(GRUPOS_CMI)
+    for cod, cods in grupos.items():
+        regs = [(fid, r) for fid, r in salida["f"].items() if r["c"] in cods and fid in en_cmi and r["est"] != "removida"]
+        if not regs:
+            continue
+        foto = max(r["foto"] for _, r in regs)
+        con_gap = [(fid, r) for fid, r in regs if r["gapf"] is not None]
+        niv = Counter(r["niv"] for _, r in regs if r["niv"])
+        peor = max(con_gap, key=lambda x: x[1]["gapf"]) if con_gap else None
+        ev_hoy = [{"i": fid, "t": titulos.get(fid, ""), "c": r["c"], "de": e[1], "a": e[2], "d": e[3], "niv": r["niv"]}
+                  for fid, r in regs for e in r["ev"] if e[0] == foto]
+        alert = sorted((item(fid, r) for fid, r in regs if r["niv"]),
+                       key=lambda x: ({"critico": 0, "alto": 1, "aviso": 2}[x["niv"]], -(x["gap"] or 0)))
+        semanas = defaultdict(int)
+        for _, r in regs:
+            for e in r["ev"]:
+                semanas[_lunes(e[0])] += 1
+        out[cod] = {"foto": foto, "critico": niv["critico"], "alto": niv["alto"], "aviso": niv["aviso"],
+                    "con_gap": len(con_gap),
+                    "gap_prom": round(sum(r["gapf"] for _, r in con_gap) / len(con_gap), 1) if con_gap else None,
+                    "gap_peor": peor[1]["gapf"] if peor else None,
+                    "peor": item(*peor) if peor else None,
+                    "lb_post": sum(1 for _, r in regs if r.get("lb_post")),
+                    "ev_hoy": ev_hoy, "reprog_hoy": len(ev_hoy),
+                    "vencen_hoy": sum(1 for _, r in regs if r["est"] == "vencida" and r["dias"] == 1),
+                    "ev_semana": dict(semanas), "items": alert}
+
+    # historial diario (una entrada por fecha de foto; se sobrescribe si se corre varias veces el mismo día)
+    p_hist = os.path.join(cmi_dir, HIST_ALERTAS_FILE)
+    hist = json.load(open(p_hist, encoding="utf-8")) if os.path.exists(p_hist) else {}
+    foto_g = max((a["foto"] for a in out.values()), default=None)
+    if foto_g:
+        hist[foto_g] = {c: {k: a[k] for k in ("critico", "alto", "aviso", "gap_prom", "gap_peor", "reprog_hoy", "con_gap")}
+                        for c, a in out.items()}
+        json.dump(hist, open(p_hist, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # consolidado semanal: última foto de cada semana (lunes) + reprogramaciones detectadas en la semana
+    for cod, a in out.items():
+        sem = {}
+        for f_ in sorted(hist):
+            if cod in hist[f_]:
+                sem[_lunes(f_)] = dict(hist[f_][cod], foto=f_)
+        a["semanal"] = [dict(v, semana=k, reprog=a["ev_semana"].get(k, 0)) for k, v in sorted(sem.items(), reverse=True)][:12]
+        del a["ev_semana"]
+    salida["alertas"] = out
+    salida["reglas"]["alertas"] = {"alto_desde": UMBRAL_ALTO, "critico_mas_de": UMBRAL_CRITICO,
+                                   "reprog_critico": REPROG_CRITICO}
 
 
 def main():

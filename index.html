@@ -4541,6 +4541,61 @@ function fncCsv(cod) {
 
 // Resumen único de la sección de funcionalidades (reemplaza "📅 Fechas de compromiso" + "🎯 Insumo CMI" + franja de conteos).
 // Todos los conteos salen del mismo cálculo del CMI (enrich_func_cmi.py) para que cuadren con los indicadores.
+// ── Alertas de fechas de compromiso: vista diaria + consolidado semanal (decisión PMO 10-dic-2026, bitácora 103-105) ──
+// Solo en el tablero (sin correo/Teams). Nivel por corrimiento contra la línea base: aviso < 7 d · alto 7-15 d · crítico > 15 d;
+// 2+ reprogramaciones = crítico. GAP: cerrada = cierre real − línea base; abierta = máx(compromiso, foto) − línea base.
+const NIV_ALERTA = { critico: { t: "🔴 Crítico", c: "var(--crit)", cls: "crit" }, alto: { t: "🟠 Alto", c: "#c2410c", cls: "warn" }, aviso: { t: "🟡 Aviso", c: "#b45309", cls: "warn" } };
+function alertasFechasHtml(cod) {
+  const A = FECHAS && FECHAS.alertas ? FECHAS.alertas[cod] : null;
+  if (!A) return "";
+  const R = (FECHAS.reglas && FECHAS.reglas.alertas) || { alto_desde: 7, critico_mas_de: 15, reprog_critico: 2 };
+  const fd = d => d ? d.split("-").reverse().join("/") : "—";
+  const dd = n => n == null ? "—" : `${n > 0 ? "+" : ""}${n} d`;
+  const st = (v, l, c, t) => `<div class="fst" title="${esc(t || "")}"><div class="fstv" style="color:${c}">${v}</div><div class="fstl">${l}</div></div>`;
+  const ok = "var(--good)", gris = "var(--ink)";
+  const badge = n => n ? `<span class="st ${NIV_ALERTA[n].cls}" style="white-space:nowrap">${NIV_ALERTA[n].t}</span>` : "";
+  const sub = c => c !== cod ? ` <span class="muted" style="font-size:11px">${esc(c)}</span>` : "";
+  const kpis = [
+    st(A.critico, "🔴 Críticas", A.critico ? NIV_ALERTA.critico.c : ok, `Funcionalidades abiertas con corrimiento > ${R.critico_mas_de} días frente a su línea base, o con ${R.reprog_critico}+ reprogramaciones`),
+    st(A.alto, "🟠 Altas", A.alto ? NIV_ALERTA.alto.c : ok, `Corrimiento de ${R.alto_desde} a ${R.critico_mas_de} días frente a su línea base`),
+    st(A.aviso, "🟡 Aviso", A.aviso ? NIV_ALERTA.aviso.c : ok, `Corrimiento de 1 a ${R.alto_desde - 1} días frente a su línea base`),
+    st(dd(A.gap_prom), "GAP promedio", A.gap_prom > 0 ? NIV_ALERTA.alto.c : ok, `Promedio en días calendario de ${A.con_gap} funcionalidades con línea base. Cerradas: cierre real − línea base; abiertas: máx(compromiso, foto) − línea base`),
+    st(dd(A.gap_peor), "Peor caso", A.gap_peor > R.critico_mas_de ? NIV_ALERTA.critico.c : A.gap_peor > 0 ? NIV_ALERTA.alto.c : ok, A.peor ? `${A.peor.i} · ${A.peor.t}${A.peor.c !== cod ? ` (${A.peor.c})` : ""} · línea base ${fd(A.peor.lb)} · compromiso ${fd(A.peor.comp)}` : "Sin funcionalidades con línea base"),
+    st(A.reprog_hoy, "🔔 Reprogramadas hoy", A.reprog_hoy ? NIV_ALERTA.critico.c : ok, `Cambios de fecha de compromiso detectados en la foto del ${fd(A.foto)}`),
+    A.lb_post ? st(A.lb_post, "Línea base posterior", gris, `Sin fecha el ${fd(FECHAS.linea_base)}: su línea base es la primera fecha de compromiso registrada después`) : "",
+  ].join("");
+  const evs = A.ev_hoy || [];
+  const tablaEv = evs.length ? `<table class="xl" style="margin:6px 0 0"><thead><tr><th>Funcionalidad</th><th style="text-align:center">Compromiso anterior</th><th style="text-align:center">Nuevo compromiso</th><th style="text-align:center">Corrimiento</th><th style="text-align:center">Nivel</th></tr></thead><tbody>${
+      evs.map(e => `<tr><td><b>${esc(e.i)}</b> · ${esc(e.t)}${sub(e.c)}</td><td style="text-align:center">${fd(e.de)}</td><td style="text-align:center">${e.a ? fd(e.a) : `<span class="st warn">Borrada</span>`}</td><td style="text-align:center">${dd(e.d)}</td><td style="text-align:center">${badge(e.niv)}</td></tr>`).join("")}</tbody></table>`
+    : `<p class="hint" style="margin:4px 0 0">✅ Sin reprogramaciones en la foto del ${fd(A.foto)}.${A.vencen_hoy ? ` ${A.vencen_hoy} funcionalidad(es) vencieron desde el corte anterior.` : ""}</p>`;
+  const items = A.items || [];
+  const filaIt = x => `<tr><td><b>${esc(x.i)}</b> · ${esc(x.t)}${sub(x.c)}${x.lbp ? ` <span class="muted" style="font-size:11px" title="Línea base posterior al ${fd(FECHAS.linea_base)}">· LB posterior</span>` : ""}</td><td style="text-align:center">${fd(x.lb)}</td><td style="text-align:center">${fd(x.comp)}</td><td style="text-align:center">${x.est === "vencida" ? `<span class="st crit">Vencida +${x.dias} d</span>` : esc((FCH_EST[x.est] || { t: x.est }).t)}</td><td style="text-align:center">${x.rp || "—"}</td><td style="text-align:center;font-weight:700">${dd(x.gap)}</td><td style="text-align:center">${badge(x.niv)}</td></tr>`;
+  const tablaIt = items.length ? `<details style="margin-top:10px"${items.length <= 15 ? " open" : ""}><summary style="cursor:pointer;font-weight:700;font-size:13px">Funcionalidades en alerta (${items.length}) · ordenadas por nivel y GAP</summary>
+      <div class="tbl-wrap"><table class="xl" style="margin:6px 0 0"><thead><tr><th>Funcionalidad</th><th style="text-align:center">Línea base</th><th style="text-align:center">Compromiso actual</th><th style="text-align:center">Estado</th><th style="text-align:center">Reprog.</th><th style="text-align:center">GAP</th><th style="text-align:center">Nivel</th></tr></thead>
+      <tbody>${items.map(filaIt).join("")}</tbody></table></div></details>`
+    : `<p class="hint" style="margin:10px 0 0">✅ Ninguna funcionalidad abierta con corrimiento frente a su línea base.</p>`;
+  const sem = A.semanal || [];
+  const tablaSem = sem.length ? `<table class="xl" style="margin:6px 0 0"><thead><tr><th>Semana (lunes)</th><th style="text-align:center">Foto</th><th style="text-align:center">🔔 Reprogramaciones</th><th style="text-align:center">🔴 Críticas</th><th style="text-align:center">🟠 Altas</th><th style="text-align:center">🟡 Aviso</th><th style="text-align:center">GAP promedio</th><th style="text-align:center">Peor caso</th></tr></thead><tbody>${
+      sem.map((w, i) => { const pv = sem[i + 1]; const tr = (a, b) => pv && b != null && a != null && a !== b ? ` <span style="font-size:11px;color:${a > b ? "var(--crit)" : "var(--good)"}">${a > b ? "▲" : "▼"}</span>` : "";
+        return `<tr><td><b>${fd(w.semana)}</b></td><td style="text-align:center">${fd(w.foto)}</td><td style="text-align:center">${w.reprog}</td><td style="text-align:center">${w.critico}${tr(w.critico, pv && pv.critico)}</td><td style="text-align:center">${w.alto}${tr(w.alto, pv && pv.alto)}</td><td style="text-align:center">${w.aviso}${tr(w.aviso, pv && pv.aviso)}</td><td style="text-align:center">${dd(w.gap_prom)}${tr(w.gap_prom, pv && pv.gap_prom)}</td><td style="text-align:center">${dd(w.gap_peor)}</td></tr>`; }).join("")}</tbody></table>` : "";
+  return `<div class="section panel" style="margin-top:16px">
+    <details class="cmi-accordion" open>
+      <summary style="padding:12px 16px;background:var(--surface);border-radius:8px;cursor:pointer;display:flex;justify-content:space-between;align-items:center">
+        <div style="display:flex;align-items:center;gap:10px"><h2 style="margin:0;font-size:16px;font-weight:700">🚨 Alertas de fechas de compromiso · foto ${fd(A.foto)}</h2></div>
+        <span class="cmi-acc-tag" style="font-size:11px;font-weight:700">Pestaña desplegable ▾</span>
+      </summary>
+      <div style="padding:10px 4px 0">
+        <div class="fstrip" style="margin:0">${kpis}</div>
+        <h3 style="margin:14px 0 2px;font-size:14px">📆 Hoy · cambios detectados en la foto del ${fd(A.foto)}</h3>
+        ${tablaEv}
+        ${tablaIt}
+        <h3 style="margin:16px 0 2px;font-size:14px">🗓️ Consolidado semanal</h3>
+        ${tablaSem}
+        <p class="hint" style="margin:8px 4px 0">Línea base = compromiso en Azure del ${fd(FECHAS.linea_base)}; si la funcionalidad no tenía fecha ese día, la primera que se registre después. Nivel por corrimiento frente a la línea base (días calendario): 🟡 aviso &lt; ${R.alto_desde} · 🟠 alto ${R.alto_desde}–${R.critico_mas_de} · 🔴 crítico &gt; ${R.critico_mas_de}; ${R.reprog_critico} o más reprogramaciones = crítico. Las vencidas abiertas se miden con la misma escala por días de atraso. GAP: cerrada = fecha en que el tablero la detectó cerrada (todas sus HU terminadas) − línea base; abierta = máx(compromiso actual, foto) − línea base. Las cerradas antes del 10-dic no tienen GAP. La semana muestra la última foto de cada semana y las reprogramaciones detectadas en ella. Alertas solo en el tablero (decisión PMO 10-dic).</p>
+      </div>
+    </details>
+  </div>`;
+}
 function fncResumenHtml(cod, cmi, k) {
   const st = (v, l, c, t) => `<div class="fst" title="${esc(t || "")}"><div class="fstv" style="color:${c}">${v}</div><div class="fstl">${l}</div></div>`;
   const P = FECHAS && FECHAS.proyectos ? FECHAS.proyectos[cod] : null;
@@ -4616,7 +4671,7 @@ function funcCard(cod) {
 
   const esV2_419 = (cod === "419" || cod === "419-DEP" || cod === "419-RAMA");
 
-  return cronoAzureFnc(cod, C) + `<div class="card fade" style="margin-top:18px">
+  return cronoAzureFnc(cod, C) + alertasFechasHtml(cod) + `<div class="card fade" style="margin-top:18px">
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:8px">
       <div style="display:flex;align-items:center;gap:10px">
         <h3 style="margin:0;font-size:16px;font-weight:700">🗂 Funcionalidades por frente · qué HU componen cada una</h3>
@@ -5028,7 +5083,7 @@ function cpe453Card(C) {
   const pctHuG = k.pct_hu_global == null ? (k.pct_global == null ? "—" : Math.round(k.pct_global * 100) + "%") : Math.round(k.pct_hu_global * 100) + "%";
   const entregadosCu = (k.cu_entregados != null ? k.cu_entregados : 0) + " / " + (k.n_cu_medibles || k.n_cu);
   const faltaHito = C.iteraciones && C.iteraciones.every(i => !i.hito);
-  return cronoAzure453(C) + `<div class="card fade" style="margin-top:18px">
+  return cronoAzure453(C) + alertasFechasHtml("453") + `<div class="card fade" style="margin-top:18px">
     ${cmi ? `
     <div style="margin:14px 0 10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
