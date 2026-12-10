@@ -8,9 +8,9 @@
       "i": "357078",
       "t": "Cuentas médicas",
       "n_f": 14,
-      "n": 190,
+      "n": 192,
       "term": 153,
-      "pct": 0.92
+      "pct": 0.9125
     },
     {
       "i": "357729",
@@ -168,11 +168,11 @@
       "e": "1. En Planeacion",
       "ep": "357078",
       "ept": "Cuentas médicas",
-      "n": 39,
+      "n": 40,
       "term": 31,
-      "pct": 0.9282,
-      "n_pct": 39,
-      "tac": 0.8718
+      "pct": 0.91,
+      "n_pct": 40,
+      "tac": 0.85
     },
     {
       "i": "358673",
@@ -360,11 +360,11 @@
       "e": "1. En Planeacion",
       "ep": "357078",
       "ept": "Cuentas médicas",
-      "n": 12,
+      "n": 13,
       "term": 12,
-      "pct": 1.0,
-      "n_pct": 12,
-      "tac": 1.0
+      "pct": 0.9385,
+      "n_pct": 13,
+      "tac": 0.9231
     },
     {
       "i": "382991",
@@ -7700,18 +7700,42 @@
       "ep": "358672",
       "r": "Alba Lucero Tangarife Camargo",
       "az": 1
+    },
+    {
+      "i": "594566",
+      "t": "HU0009_Positiva_Modal_Reapertura_V3",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "377082",
+      "ep": "357078",
+      "r": "Alba Lucero Tangarife Camargo",
+      "az": 1
+    },
+    {
+      "i": "594571",
+      "t": "HU0089_Positiva_Correo_Notificación_Glosas_V2",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "391351",
+      "ep": "357078",
+      "r": "Alba Lucero Tangarife Camargo",
+      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 619,
-    "n_hu_activas": 619,
+    "n_hu": 621,
+    "n_hu_activas": 621,
     "hu_sin_feature": 0,
     "n_feature": 62,
     "n_epic": 16,
     "n_feature_con_hu": 57,
     "feature_sin_hu": 5,
     "hu_omitidas": 0,
-    "pct_global": 0.9481,
+    "pct_global": 0.9457,
     "term_global": 547,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -7719,35 +7743,35 @@
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 0,
-    "hu_desde_api_azure": 3
+    "hu_desde_api_azure": 5
   },
   "cmi": {
-    "tactico": 0.8262,
-    "estrategico": 0.5968,
+    "tactico": 0.8246,
+    "estrategico": 0.5806,
     "n": 62,
-    "d": 37,
+    "d": 36,
     "u": "funcionalidades",
     "isEpics": false,
     "feat_total": 62,
-    "feat_ent": 37,
-    "hu_total": 619,
+    "feat_ent": 36,
+    "hu_total": 621,
     "buckets": {
       "100": 547,
       "75": 0,
       "50": 41,
       "20": 3,
-      "0": 28
+      "0": 30
     },
     "hu_buckets": {
       "100": 547,
       "75": 0,
       "50": 41,
       "20": 3,
-      "0": 28
+      "0": 30
     },
     "feat_buckets": {
-      "100": 37,
-      "75": 13,
+      "100": 36,
+      "75": 14,
       "50": 4,
       "20": 2,
       "0": 6
