@@ -1,16 +1,16 @@
 {
   "codigo": "420",
-  "corte": "2026-12-09",
-  "generado": "2026-12-09 09:03",
-  "archivo": "HU_420_20261209.csv",
+  "corte": "2026-12-10",
+  "generado": "2026-12-10 08:52",
+  "archivo": "HU_420_20261210.csv",
   "epics": [
     {
       "i": "357078",
       "t": "Cuentas médicas",
       "n_f": 14,
-      "n": 188,
+      "n": 190,
       "term": 153,
-      "pct": 0.9277
+      "pct": 0.92
     },
     {
       "i": "357729",
@@ -48,9 +48,9 @@
       "i": "358672",
       "t": "Configuración",
       "n_f": 4,
-      "n": 41,
+      "n": 42,
       "term": 38,
-      "pct": 0.9707
+      "pct": 0.9524
     },
     {
       "i": "357080",
@@ -180,11 +180,11 @@
       "e": "1. En Planeacion",
       "ep": "358672",
       "ept": "Configuración",
-      "n": 32,
+      "n": 33,
       "term": 30,
-      "pct": 0.9688,
-      "n_pct": 32,
-      "tac": 0.9531
+      "pct": 0.9455,
+      "n_pct": 33,
+      "tac": 0.9242
     },
     {
       "i": "356476",
@@ -252,11 +252,11 @@
       "e": "1. En Planeacion",
       "ep": "357078",
       "ept": "Cuentas médicas",
-      "n": 18,
+      "n": 20,
       "term": 14,
-      "pct": 0.9556,
-      "n_pct": 18,
-      "tac": 0.8889
+      "pct": 0.88,
+      "n_pct": 20,
+      "tac": 0.8
     },
     {
       "i": "358140",
@@ -7664,28 +7664,65 @@
       "f": "356481",
       "ep": "356469",
       "r": "Tilson Fernandez"
+    },
+    {
+      "i": "594197",
+      "t": "HU0055_Positiva_Conciliación_Ver_Respuesta_Glosa_V4",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "382413",
+      "ep": "357078",
+      "r": "Alba Lucero Tangarife Camargo",
+      "az": 1
+    },
+    {
+      "i": "594202",
+      "t": "HU0062_Positiva_Conciliación_Factura_Ver_Detalle_V4",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "382413",
+      "ep": "357078",
+      "r": "Alba Lucero Tangarife Camargo",
+      "az": 1
+    },
+    {
+      "i": "594214",
+      "t": "HU0701_Positiva_Crear_Carga_Masiva_V2",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "358673",
+      "ep": "358672",
+      "r": "Alba Lucero Tangarife Camargo",
+      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 616,
-    "n_hu_activas": 616,
+    "n_hu": 619,
+    "n_hu_activas": 619,
     "hu_sin_feature": 0,
     "n_feature": 62,
     "n_epic": 16,
     "n_feature_con_hu": 57,
     "feature_sin_hu": 5,
     "hu_omitidas": 0,
-    "pct_global": 0.9518,
+    "pct_global": 0.9481,
     "term_global": 547,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 36,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
-    "feature_removidas_excluidas": 0
+    "feature_removidas_excluidas": 0,
+    "hu_desde_api_azure": 3
   },
   "cmi": {
-    "tactico": 0.8281,
+    "tactico": 0.8262,
     "estrategico": 0.5968,
     "n": 62,
     "d": 37,
@@ -7693,20 +7730,20 @@
     "isEpics": false,
     "feat_total": 62,
     "feat_ent": 37,
-    "hu_total": 616,
+    "hu_total": 619,
     "buckets": {
       "100": 547,
       "75": 0,
       "50": 41,
       "20": 3,
-      "0": 25
+      "0": 28
     },
     "hu_buckets": {
       "100": 547,
       "75": 0,
       "50": 41,
       "20": 3,
-      "0": 25
+      "0": 28
     },
     "feat_buckets": {
       "100": 37,

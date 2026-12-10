@@ -1,24 +1,24 @@
 {
   "codigo": "461",
-  "corte": "2026-12-09",
-  "generado": "2026-12-09 09:03",
-  "archivo": "HU_461_20261209.csv",
+  "corte": "2026-12-10",
+  "generado": "2026-12-10 08:52",
+  "archivo": "HU_461_20261210.csv",
   "epics": [
     {
       "i": "457548",
       "t": "Parametrización y Configuración F1",
       "n_f": 7,
       "n": 34,
-      "term": 10,
-      "pct": 0.7356
+      "term": 11,
+      "pct": 0.7415
     },
     {
       "i": "435992",
       "t": "Acceso e Identidad (IAM) F1",
       "n_f": 4,
       "n": 21,
-      "term": 19,
-      "pct": 0.9738
+      "term": 20,
+      "pct": 0.9833
     },
     {
       "i": "467870",
@@ -26,7 +26,7 @@
       "n_f": 5,
       "n": 19,
       "term": 0,
-      "pct": 0.5
+      "pct": 0.5237
     },
     {
       "i": "487098",
@@ -34,7 +34,7 @@
       "n_f": 4,
       "n": 12,
       "term": 0,
-      "pct": 0.425
+      "pct": 0.4817
     },
     {
       "i": "487094",
@@ -154,10 +154,10 @@
       "ep": "457548",
       "ept": "Parametrización y Configuración F1",
       "n": 11,
-      "term": 4,
-      "pct": 0.7909,
+      "term": 5,
+      "pct": 0.8091,
       "n_pct": 11,
-      "tac": 0.6409
+      "tac": 0.6636
     },
     {
       "i": "487224",
@@ -166,10 +166,10 @@
       "ep": "435992",
       "ept": "Acceso e Identidad (IAM) F1",
       "n": 9,
-      "term": 7,
-      "pct": 0.9389,
+      "term": 8,
+      "pct": 0.9611,
       "n_pct": 9,
-      "tac": 0.8833
+      "tac": 0.9111
     },
     {
       "i": "436526",
@@ -215,7 +215,7 @@
       "ept": "Declaración Anual de Patrimonio F1",
       "n": 6,
       "term": 0,
-      "pct": 0.4,
+      "pct": 0.4633,
       "n_pct": 6,
       "tac": 0.2
     },
@@ -347,9 +347,9 @@
       "ept": "Gestión Electoral y Campañas F1",
       "n": 3,
       "term": 0,
-      "pct": 0.3,
+      "pct": 0.45,
       "n_pct": 3,
-      "tac": 0.1333
+      "tac": 0.2
     },
     {
       "i": "487123",
@@ -491,7 +491,7 @@
       "ept": "Declaración Anual de Patrimonio F1",
       "n": 2,
       "term": 0,
-      "pct": 0.275,
+      "pct": 0.425,
       "n_pct": 2,
       "tac": 0.1
     },
@@ -510,7 +510,7 @@
     {
       "i": "487219",
       "t": "Aprovisionamiento por archivo F2",
-      "e": "2. En Curso",
+      "e": "1. En Planeación",
       "ep": "588658",
       "ept": "Acceso e Identidad (IAM) F2",
       "n": 1,
@@ -1384,13 +1384,13 @@
     {
       "i": "487812",
       "t": "HU_GesDes_055_Designar contador titulado que suscribe",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.65,
       "f": "487148",
       "ep": "467870",
-      "r": "Javier Felipe Vasquez Roldan"
+      "r": "John Sebastian Rincon Pulido"
     },
     {
       "i": "487922",
@@ -1830,7 +1830,7 @@
       "v": 0.2,
       "f": "487121",
       "ep": "588449",
-      "r": "Ivan Dario Uribe Gonzalez"
+      "r": "Jhon Alexander Rueda Sanchez"
     },
     {
       "i": "502914",
@@ -1890,10 +1890,10 @@
     {
       "i": "503958",
       "t": "HU_ParRol_88_Inactivación de Permisos",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "487170",
       "ep": "457548",
       "r": "Osmar Peña González"
@@ -1912,10 +1912,10 @@
     {
       "i": "506344",
       "t": "HU_AccOnb_042_Gestión del catálogo de preguntas de seguridad",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "487224",
       "ep": "435992",
       "r": "Nancy Natalie Valverde Morantes"
@@ -2022,10 +2022,10 @@
     {
       "i": "514067",
       "t": "HU_DecGes_093_Registrar patrimonio de la declaración anual",
-      "e": "6. Desarrollo",
+      "e": "6.2 Ajustes DEV",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.35,
+      "v": 0.43,
       "f": "565767",
       "ep": "487098",
       "r": "Elkin Johan Imbachí Sánchez"
@@ -2479,7 +2479,7 @@
       "v": 0.65,
       "f": "487144",
       "ep": "467870",
-      "r": "Javier Felipe Vasquez Roldan"
+      "r": "John Sebastian Rincon Pulido"
     },
     {
       "i": "551608",
@@ -2600,18 +2600,18 @@
       "v": 0.65,
       "f": "565767",
       "ep": "487098",
-      "r": "Javier Felipe Vasquez Roldan"
+      "r": "John Sebastian Rincon Pulido"
     },
     {
       "i": "565771",
       "t": "HU_DecGes_117_Consultar reportes de ingresos y gastos",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.35,
+      "v": 0.65,
       "f": "565767",
       "ep": "487098",
-      "r": "Javier Felipe Vasquez Roldan"
+      "r": "John Sebastian Rincon Pulido"
     },
     {
       "i": "565772",
@@ -2627,13 +2627,13 @@
     {
       "i": "565773",
       "t": "HU_DecPre_119_Presentar declaración anual",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.35,
+      "v": 0.65,
       "f": "487116",
       "ep": "487098",
-      "r": "Javier Felipe Vasquez Roldan"
+      "r": "John Sebastian Rincon Pulido"
     },
     {
       "i": "566702",
@@ -2776,7 +2776,7 @@
       "v": null,
       "f": "467408",
       "ep": "467406",
-      "r": ""
+      "r": "Ivan Dario Uribe Gonzalez"
     },
     {
       "i": "588644",
@@ -2798,8 +2798,7 @@
       "v": null,
       "f": "467408",
       "ep": "467406",
-      "r": "Sergio Senestrari Castro",
-      "az": 1
+      "r": "Sergio Senestrari Castro"
     }
   ],
   "kpi": {
@@ -2810,20 +2809,19 @@
     "n_epic": 17,
     "n_feature_con_hu": 35,
     "feature_sin_hu": 21,
-    "hu_omitidas": 57,
-    "pct_global": 0.5831,
-    "term_global": 31,
+    "hu_omitidas": 58,
+    "pct_global": 0.5958,
+    "term_global": 33,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 4,
     "feature_estado_ajeno": 3,
     "feature_removido_con_hu": 0,
-    "feature_removidas_excluidas": 0,
-    "hu_desde_api_azure": 1
+    "feature_removidas_excluidas": 0
   },
   "homologacion": "Homologación estados Azure proyectos V2.xlsx · hoja 461",
   "cmi": {
-    "tactico": 0.2039,
+    "tactico": 0.2059,
     "estrategico": 0.0714,
     "n": 56,
     "d": 4,
@@ -2833,25 +2831,25 @@
     "feat_ent": 4,
     "hu_total": 120,
     "buckets": {
-      "100": 31,
-      "75": 10,
+      "100": 33,
+      "75": 8,
       "50": 0,
-      "20": 56,
-      "0": 23
+      "20": 57,
+      "0": 22
     },
     "hu_buckets": {
-      "100": 31,
-      "75": 10,
+      "100": 33,
+      "75": 8,
       "50": 0,
-      "20": 56,
-      "0": 23
+      "20": 57,
+      "0": 22
     },
     "feat_buckets": {
       "100": 4,
       "75": 2,
       "50": 3,
-      "20": 12,
-      "0": 35
+      "20": 13,
+      "0": 34
     },
     "n_con_hu": 35,
     "n_sin_hu": 21,

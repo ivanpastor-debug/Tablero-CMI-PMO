@@ -1,8 +1,8 @@
 {
   "codigo": "421",
-  "corte": "2026-12-09",
-  "generado": "2026-12-09 09:03",
-  "archivo": "HU_421_20261209.csv",
+  "corte": "2026-12-10",
+  "generado": "2026-12-10 08:51",
+  "archivo": "HU_421_20261210.csv",
   "epics": [
     {
       "i": "83469",
@@ -10,7 +10,7 @@
       "n_f": 66,
       "n": 471,
       "term": 280,
-      "pct": 0.8683
+      "pct": 0.8721
     },
     {
       "i": "83437",
@@ -18,7 +18,7 @@
       "n_f": 29,
       "n": 415,
       "term": 189,
-      "pct": 0.8168
+      "pct": 0.8186
     }
   ],
   "features": [
@@ -78,9 +78,9 @@
       "ept": "Afiliaciones y Novedades",
       "n": 27,
       "term": 22,
-      "pct": 0.9611,
+      "pct": 0.9722,
       "n_pct": 27,
-      "tac": 0.9333
+      "tac": 0.9537
     },
     {
       "i": "96139",
@@ -126,9 +126,9 @@
       "ept": "Sistema de Recaudo y Cartera",
       "n": 23,
       "term": 0,
-      "pct": 0.7848,
+      "pct": 0.8022,
       "n_pct": 23,
-      "tac": 0.6783
+      "tac": 0.7261
     },
     {
       "i": "307799",
@@ -174,7 +174,7 @@
       "ept": "Sistema de Recaudo y Cartera",
       "n": 20,
       "term": 7,
-      "pct": 0.8015,
+      "pct": 0.8065,
       "n_pct": 20,
       "tac": 0.735
     },
@@ -186,7 +186,7 @@
       "ept": "Sistema de Recaudo y Cartera",
       "n": 20,
       "term": 0,
-      "pct": 0.4571,
+      "pct": 0.4714,
       "n_pct": 14,
       "tac": 0.155
     },
@@ -539,6 +539,18 @@
       "tac": 0.8929
     },
     {
+      "i": "574057",
+      "t": "068_Actualizar datos contratante por independiente 723",
+      "e": "2. En Curso",
+      "ep": "83469",
+      "ept": "Afiliaciones y Novedades",
+      "n": 7,
+      "term": 0,
+      "pct": 0.5857,
+      "n_pct": 7,
+      "tac": 0.3286
+    },
+    {
       "i": "573868",
       "t": "035_Modulo_funcionario_para_parametrizar_las_excepciones",
       "e": "2. En Curso",
@@ -561,18 +573,6 @@
       "pct": 1.0,
       "n_pct": 6,
       "tac": 1.0
-    },
-    {
-      "i": "574057",
-      "t": "068_Actualizar datos contratante por independiente 723",
-      "e": "2. En Curso",
-      "ep": "83469",
-      "ept": "Afiliaciones y Novedades",
-      "n": 7,
-      "term": 0,
-      "pct": 0.5143,
-      "n_pct": 7,
-      "tac": 0.3286
     },
     {
       "i": "434003",
@@ -654,7 +654,7 @@
       "ept": "Afiliaciones y Novedades",
       "n": 5,
       "term": 0,
-      "pct": 0.26,
+      "pct": 0.28,
       "n_pct": 5,
       "tac": 0.04
     },
@@ -738,9 +738,9 @@
       "ept": "Afiliaciones y Novedades",
       "n": 4,
       "term": 0,
-      "pct": 0.3075,
+      "pct": 0.34,
       "n_pct": 4,
-      "tac": 0.05
+      "tac": 0.1
     },
     {
       "i": "314156",
@@ -786,9 +786,9 @@
       "ept": "Afiliaciones y Novedades",
       "n": 3,
       "term": 0,
-      "pct": 0.7667,
+      "pct": 0.8333,
       "n_pct": 3,
-      "tac": 0.5667
+      "tac": 0.75
     },
     {
       "i": "579982",
@@ -858,7 +858,7 @@
       "ept": "Afiliaciones y Novedades",
       "n": 3,
       "term": 0,
-      "pct": 0.7,
+      "pct": 0.7333,
       "n_pct": 3,
       "tac": 0.5667
     },
@@ -942,9 +942,9 @@
       "ept": "Afiliaciones y Novedades",
       "n": 2,
       "term": 0,
-      "pct": 0.75,
+      "pct": 0.85,
       "n_pct": 2,
-      "tac": 0.475
+      "tac": 0.75
     },
     {
       "i": "573959",
@@ -978,9 +978,9 @@
       "ept": "Afiliaciones y Novedades",
       "n": 2,
       "term": 0,
-      "pct": 0.7,
+      "pct": 0.8,
       "n_pct": 2,
-      "tac": 0.475
+      "tac": 0.75
     },
     {
       "i": "85123",
@@ -3866,10 +3866,10 @@
     {
       "i": "231384",
       "t": "308714_HU009_F3_Consultar_Ventana_Historica_11_Mas_1",
-      "e": "6.3 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "308714",
       "ep": "83437",
       "r": "Jose Luis Monasterio Yeguez"
@@ -10092,10 +10092,10 @@
     {
       "i": "519618",
       "t": "100219_HU_137_Generar carnés de varios trabajadores en un único archivo PDF (hasta 100)_por_funcionario_(opción «Agrupado o individuales»)",
-      "e": "7. Backlog QA",
+      "e": "7.1. Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "573899",
       "ep": "83469",
       "r": "Maria Victoria Martins Souza"
@@ -10455,13 +10455,13 @@
     {
       "i": "524748",
       "t": "485086_HU015_Identificar_Pagos_Otras_Administradoras_Consulta_Cotizantes",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "485086",
       "ep": "83437",
-      "r": "Carlos Andres Romero Benitez"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "524751",
@@ -10477,13 +10477,13 @@
     {
       "i": "524754",
       "t": "485086_HU017_Generar_Archivo_SISE_Cargue",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "485086",
       "ep": "83437",
-      "r": "Maralis Villadiego Gasabon"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "524770",
@@ -10543,10 +10543,10 @@
     {
       "i": "530473",
       "t": "307836_HU012_Envío de Notificación de NO VINCULADO al Aportante",
-      "e": "7. Backlog QA",
+      "e": "7.1. Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "307836",
       "ep": "83437",
       "r": "Carlos Andres Romero Benitez"
@@ -10609,10 +10609,10 @@
     {
       "i": "534596",
       "t": "308714_HU015_F5_Configurar_Alertas_de_Recobro_en_Notificaciones_Internas",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": "308714",
       "ep": "83437",
       "r": "Carlos Andres Diaz De Felipe"
@@ -10774,13 +10774,13 @@
     {
       "i": "546213",
       "t": "313436_HU008 Diligenciamiento integral del formulario de afiliación individual",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "574120",
       "ep": "83469",
-      "r": "Nain Grande Ortiz"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "546287",
@@ -11027,32 +11027,32 @@
     {
       "i": "552594",
       "t": "84186_HU0011_Acceso a la actualización de datos contratante",
-      "e": "6.3 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7.1. Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.6,
       "f": "574057",
       "ep": "83469",
-      "r": "Jose Luis Monasterio Yeguez"
+      "r": "Nain Grande Ortiz"
     },
     {
       "i": "556282",
       "t": "84186_HU0012_Consultar los datos del contratante del contrato",
-      "e": "6.3 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "574057",
       "ep": "83469",
-      "r": "Jose Luis Monasterio Yeguez"
+      "r": "Nain Grande Ortiz"
     },
     {
       "i": "556286",
       "t": "84186_HU0013_Enviar correo semanal de solicitud de actualización del contratante",
-      "e": "6.3 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "574057",
       "ep": "83469",
       "r": "Jose Luis Monasterio Yeguez"
@@ -11060,13 +11060,13 @@
     {
       "i": "556290",
       "t": "84186_HU0014_Guardar la actualización del contratante de mi contrato.",
-      "e": "6.3 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "574057",
       "ep": "83469",
-      "r": "Jose Luis Monasterio Yeguez"
+      "r": "Nain Grande Ortiz"
     },
     {
       "i": "559890",
@@ -11126,24 +11126,24 @@
     {
       "i": "560296",
       "t": "96139_HU_21_CC1_Descargar_certificados_individual_masivo_empleador_trabajador",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "573873",
       "ep": "83469",
-      "r": "Maria Victoria Martins Souza"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "560303",
       "t": "100219_HU_101_CC1_Descargar_certificados_individual_masivo_empleador y trabajador_por_funcionario",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "573888",
       "ep": "83469",
-      "r": "Maria Victoria Martins Souza"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "565740",
@@ -11214,10 +11214,10 @@
     {
       "i": "575557",
       "t": "574123_HU047_Cotizante_76_Autogestion_Portal_Transaccional",
-      "e": "6.1 Backlog Frontend",
+      "e": "6.3 Esperando Despliegue DEV-QA",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.33,
+      "v": 0.4,
       "f": "574123",
       "ep": "83469",
       "r": "sofia sepulveda"
@@ -11231,7 +11231,7 @@
       "v": 0.5,
       "f": "573893",
       "ep": "83469",
-      "r": "sofia sepulveda"
+      "r": "Nestor Camilo Camacho García"
     },
     {
       "i": "576795",
@@ -11247,13 +11247,13 @@
     {
       "i": "582071",
       "t": "574123_HU048_Cotizante_76_Autogestion_Peligros_Soportes_Afiliación",
-      "e": "6. Desarrollo Backend",
+      "e": "6.2 Desarrollo Frontend",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.3,
+      "v": 0.36,
       "f": "574123",
       "ep": "83469",
-      "r": "Paola Peña"
+      "r": "sofia sepulveda"
     },
     {
       "i": "582072",
@@ -11269,10 +11269,10 @@
     {
       "i": "582073",
       "t": "574124_HU049_Cotizante_76_Afiliación_Individual_Funcionario",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": "574124",
       "ep": "83469",
       "r": "Paola Peña"
@@ -11357,13 +11357,13 @@
     {
       "i": "586093",
       "t": "98062_HU305_Mensaje_advertencia_para_seleccionar_NIT_cuando_empleador_o_contratante_es_persona_jurídica",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "98062",
       "ep": "83469",
-      "r": "Nain Grande Ortiz"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "592428",
@@ -11374,8 +11374,7 @@
       "v": 0.2,
       "f": "574057",
       "ep": "83469",
-      "r": "César Alejandro Garcia Tous",
-      "az": 1
+      "r": "César Alejandro Garcia Tous"
     }
   ],
   "kpi": {
@@ -11387,7 +11386,7 @@
     "n_feature_con_hu": 94,
     "feature_sin_hu": 37,
     "hu_omitidas": 0,
-    "pct_global": 0.8419,
+    "pct_global": 0.8447,
     "term_global": 469,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -11396,7 +11395,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.5376,
+    "tactico": 0.5442,
     "estrategico": 0.1562,
     "n": 128,
     "d": 20,
@@ -11407,23 +11406,23 @@
     "hu_total": 886,
     "buckets": {
       "100": 469,
-      "75": 258,
+      "75": 264,
       "50": 0,
-      "20": 35,
-      "0": 124
+      "20": 30,
+      "0": 123
     },
     "hu_buckets": {
       "100": 469,
-      "75": 258,
+      "75": 264,
       "50": 0,
-      "20": 35,
-      "0": 124
+      "20": 30,
+      "0": 123
     },
     "feat_buckets": {
       "100": 20,
-      "75": 43,
-      "50": 11,
-      "20": 12,
+      "75": 46,
+      "50": 10,
+      "20": 10,
       "0": 42
     },
     "n_con_hu": 94,
@@ -11432,7 +11431,7 @@
     "n_vigentes": 131
   },
   "rqc": {
-    "corte": "2026-12-09",
+    "corte": "2026-12-10",
     "total": 913,
     "removidos": 283,
     "activos": 630,

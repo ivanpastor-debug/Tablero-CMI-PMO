@@ -1,16 +1,16 @@
 {
   "codigo": "419-RAMA",
-  "corte": "2026-12-09",
-  "generado": "2026-12-09 09:03",
-  "archivo": "HU_419-RAMA_20261209.csv",
+  "corte": "2026-12-10",
+  "generado": "2026-12-10 08:52",
+  "archivo": "HU_419-RAMA_20261210.csv",
   "epics": [
     {
       "i": "531912",
       "t": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n_f": 13,
       "n": 63,
-      "term": 0,
-      "pct": 0.5984
+      "term": 2,
+      "pct": 0.6048
     },
     {
       "i": "373561",
@@ -475,10 +475,10 @@
       "ep": "531912",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 6,
-      "term": 0,
-      "pct": 0.8,
+      "term": 2,
+      "pct": 0.8667,
       "n_pct": 6,
-      "tac": 0.5
+      "tac": 0.6667
     },
     {
       "i": "546349",
@@ -711,7 +711,7 @@
     {
       "i": "532627",
       "t": "419_PR_TRASLADO AUTOMÁTICO DE PROCESO - SISTEMAS PROCESALES",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "531912",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 4,
@@ -4610,24 +4610,24 @@
     {
       "i": "532630",
       "t": "419_PR_HU001_DetectarTraslado_ActualizarCódigoInterno_AsociarCuentaDestino",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "532627",
       "ep": "531912",
-      "r": "Guillermo Peñaranda Hernandez"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "532634",
       "t": "419_PR_HU002_ConvertirDepósitosDelProcesoTrasladado_NotificarTraslado",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "532627",
       "ep": "531912",
-      "r": "Guillermo Peñaranda Hernandez"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "546312",
@@ -5072,10 +5072,10 @@
     {
       "i": "572527",
       "t": "419_PB_TEC001_Arquitectura_de_Datos",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "532582",
       "ep": "531912",
       "r": "Cristian Andres Marin Durango"
@@ -5083,13 +5083,13 @@
     {
       "i": "572528",
       "t": "419_PB_TEC001_Arquitectura_de_Datos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "532627",
       "ep": "531912",
-      "r": "Guillermo Peñaranda Hernandez"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "573082",
@@ -5105,10 +5105,10 @@
     {
       "i": "573233",
       "t": "419_PB_TEC002_Arquitectura_Tecnologica",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "532582",
       "ep": "531912",
       "r": "Cristian Andres Marin Durango"
@@ -5116,13 +5116,13 @@
     {
       "i": "573902",
       "t": "419_PB_TEC002_Arquitectura_Tecnologica",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "532627",
       "ep": "531912",
-      "r": "Guillermo Peñaranda Hernandez"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "585914",
@@ -5255,8 +5255,8 @@
     "n_feature_con_hu": 65,
     "feature_sin_hu": 10,
     "hu_omitidas": 0,
-    "pct_global": 0.8353,
-    "term_global": 121,
+    "pct_global": 0.8364,
+    "term_global": 123,
     "feature_sin_frente": 2,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 1,
@@ -5265,7 +5265,7 @@
     "feature_removidas_excluidas": 0
   },
   "cmi": {
-    "tactico": 0.6179,
+    "tactico": 0.6202,
     "estrategico": 0.3333,
     "n": 72,
     "d": 24,
@@ -5275,16 +5275,16 @@
     "feat_ent": 24,
     "hu_total": 368,
     "buckets": {
-      "100": 121,
+      "100": 123,
       "75": 152,
-      "50": 22,
+      "50": 20,
       "20": 53,
       "0": 20
     },
     "hu_buckets": {
-      "100": 121,
+      "100": 123,
       "75": 152,
-      "50": 22,
+      "50": 20,
       "20": 53,
       "0": 20
     },

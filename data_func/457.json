@@ -1,16 +1,16 @@
 {
   "codigo": "457",
-  "corte": "2026-12-09",
-  "generado": "2026-12-09 09:03",
-  "archivo": "HU_457_20261209.csv",
+  "corte": "2026-12-10",
+  "generado": "2026-12-10 08:52",
+  "archivo": "HU_457_20261210.csv",
   "epics": [
     {
       "i": "292522",
       "t": "Nuevas Funcionalidades- 2026",
       "n_f": 5,
-      "n": 112,
+      "n": 114,
       "term": 64,
-      "pct": 0.807
+      "pct": 0.8042
     },
     {
       "i": "94588",
@@ -48,9 +48,9 @@
       "i": "553573",
       "t": "Gestión",
       "n_f": 1,
-      "n": 5,
+      "n": 6,
       "term": 4,
-      "pct": 0.9
+      "pct": 0.8333
     }
   ],
   "features": [
@@ -60,11 +60,11 @@
       "e": "2. En Curso",
       "ep": "292522",
       "ept": "Nuevas Funcionalidades- 2026",
-      "n": 40,
+      "n": 41,
       "term": 32,
-      "pct": 0.9187,
-      "n_pct": 40,
-      "tac": 0.8812
+      "pct": 0.9085,
+      "n_pct": 41,
+      "tac": 0.8646
     },
     {
       "i": "295069",
@@ -74,9 +74,21 @@
       "ept": "Nuevas Funcionalidades- 2026",
       "n": 29,
       "term": 5,
-      "pct": 0.7028,
+      "pct": 0.7131,
       "n_pct": 29,
-      "tac": 0.5879
+      "tac": 0.5948
+    },
+    {
+      "i": "552608",
+      "t": "Portal General",
+      "e": "2. En Curso",
+      "ep": "292522",
+      "ept": "Nuevas Funcionalidades- 2026",
+      "n": 25,
+      "term": 8,
+      "pct": 0.59,
+      "n_pct": 25,
+      "tac": 0.436
     },
     {
       "i": "264576",
@@ -89,18 +101,6 @@
       "pct": 1.0,
       "n_pct": 22,
       "tac": 1.0
-    },
-    {
-      "i": "552608",
-      "t": "Portal General",
-      "e": "2. En Curso",
-      "ep": "292522",
-      "ept": "Nuevas Funcionalidades- 2026",
-      "n": 24,
-      "term": 8,
-      "pct": 0.5938,
-      "n_pct": 24,
-      "tac": 0.4458
     },
     {
       "i": "94687",
@@ -766,11 +766,11 @@
       "e": "1. En Planeacion",
       "ep": "553573",
       "ept": "Gestión",
-      "n": 1,
+      "n": 2,
       "term": 1,
-      "pct": 1.0,
-      "n_pct": 1,
-      "tac": 1.0
+      "pct": 0.75,
+      "n_pct": 2,
+      "tac": 0.6
     }
   ],
   "hus": [
@@ -3302,7 +3302,7 @@
       "v": 0.5,
       "f": "259028",
       "ep": "292522",
-      "r": "Julian Enrique Moreno Samudio"
+      "r": "Fabian Camilo Peralta Gutierrez"
     },
     {
       "i": "413663",
@@ -3461,13 +3461,13 @@
     {
       "i": "437360",
       "t": "NPDC_HU0023_Submódulo_Aquirir_un_nuevo_producto",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "295069",
       "ep": "292522",
-      "r": "Sergio Andres Rodriguez Toloza"
+      "r": "Fabian Camilo Peralta Gutierrez"
     },
     {
       "i": "455151",
@@ -3720,7 +3720,7 @@
       "v": 0.5,
       "f": "295069",
       "ep": "292522",
-      "r": "Julian Enrique Moreno Samudio"
+      "r": "Fabian Camilo Peralta Gutierrez"
     },
     {
       "i": "515329",
@@ -3908,6 +3908,61 @@
       "f": "552608",
       "ep": "292522",
       "r": "Sergio Andres Rodriguez Toloza"
+    },
+    {
+      "i": "592242",
+      "t": "NPDG_HU0041_Rediseño_Página_Web_Blog",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "552608",
+      "ep": "292522",
+      "r": "Wilmer Javier Castellanos Martinez"
+    },
+    {
+      "i": "592401",
+      "t": "NPDG_HU0042_Rediseño_Página_Web_Animaciones_Home",
+      "e": "7. Backlog QA",
+      "p": "QA",
+      "a": 1,
+      "v": 0.5,
+      "f": "552608",
+      "ep": "292522",
+      "r": "Sergio Andres Rodriguez Toloza"
+    },
+    {
+      "i": "592432",
+      "t": "NPDG_HU0043_Rediseño_Página_Web_Animaciones_Nuestros_Portales",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "552608",
+      "ep": "292522",
+      "r": "Wilmer Javier Castellanos Martinez"
+    },
+    {
+      "i": "593538",
+      "t": "NPDI_HU0040_Módulo_De_Notificaciones - V2",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "259028",
+      "ep": "292522",
+      "r": "Fabian Camilo Peralta Gutierrez"
+    },
+    {
+      "i": "593594",
+      "t": "NPDG_HU0044_Rediseño_Página_Web_Siniestros",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "552608",
+      "ep": "292522",
+      "r": "Wilmer Javier Castellanos Martinez"
     },
     {
       "i": "232512",
@@ -4246,52 +4301,28 @@
       "az": 1
     },
     {
-      "i": "592242",
-      "t": "NPDG_HU0041_Rediseño_Página_Web_Blog",
+      "i": "593236",
+      "t": "Plan de remedición sprint 51",
       "e": "2. En Curso",
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.5,
-      "f": "552608",
-      "ep": "292522",
-      "r": "Wilmer Javier Castellanos Martinez",
-      "az": 1
-    },
-    {
-      "i": "592401",
-      "t": "NPDG_HU0042_Rediseño_Página_Web_Animaciones_Home",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.5,
-      "f": "552608",
-      "ep": "292522",
-      "r": "Wilmer Javier Castellanos Martinez",
-      "az": 1
-    },
-    {
-      "i": "592432",
-      "t": "NPDG_HU0043_Rediseño_Página_Web_Animaciones_Nuestros_Portales",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.5,
-      "f": "552608",
-      "ep": "292522",
-      "r": "Wilmer Javier Castellanos Martinez",
+      "f": "555966",
+      "ep": "553573",
+      "r": "Fabian Camilo Peralta Gutierrez",
       "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 316,
-    "n_hu_activas": 316,
+    "n_hu": 319,
+    "n_hu_activas": 319,
     "hu_sin_feature": 1,
     "n_feature": 60,
     "n_epic": 6,
     "n_feature_con_hu": 56,
     "feature_sin_hu": 4,
     "hu_omitidas": 0,
-    "pct_global": 0.9298,
+    "pct_global": 0.9267,
     "term_global": 267,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -4299,36 +4330,36 @@
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 0,
-    "hu_desde_api_azure": 31
+    "hu_desde_api_azure": 29
   },
   "cmi": {
-    "tactico": 0.9494,
-    "estrategico": 0.9123,
+    "tactico": 0.942,
+    "estrategico": 0.8947,
     "n": 57,
-    "d": 52,
+    "d": 51,
     "u": "funcionalidades",
     "isEpics": false,
     "feat_total": 57,
-    "feat_ent": 52,
-    "hu_total": 315,
+    "feat_ent": 51,
+    "hu_total": 318,
     "buckets": {
       "100": 266,
       "75": 20,
       "50": 0,
-      "20": 16,
-      "0": 13
+      "20": 20,
+      "0": 12
     },
     "hu_buckets": {
       "100": 266,
       "75": 20,
       "50": 0,
-      "20": 16,
-      "0": 13
+      "20": 20,
+      "0": 12
     },
     "feat_buckets": {
-      "100": 52,
+      "100": 51,
       "75": 1,
-      "50": 1,
+      "50": 2,
       "20": 2,
       "0": 1
     },

@@ -1,8 +1,8 @@
 {
   "codigo": "419-DEP",
-  "corte": "2026-12-09",
-  "generado": "2026-12-09 09:03",
-  "archivo": "HU_419-DEP_20261209.csv",
+  "corte": "2026-12-10",
+  "generado": "2026-12-10 08:52",
+  "archivo": "HU_419-DEP_20261210.csv",
   "epics": [
     {
       "i": "417341",
@@ -26,7 +26,7 @@
       "n_f": 23,
       "n": 163,
       "term": 1,
-      "pct": 0.6043
+      "pct": 0.6098
     },
     {
       "i": "379729",
@@ -50,7 +50,7 @@
       "n_f": 12,
       "n": 74,
       "term": 0,
-      "pct": 0.4573
+      "pct": 0.4695
     },
     {
       "i": "373564",
@@ -276,9 +276,9 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
       "n": 15,
       "term": 0,
-      "pct": 0.56,
+      "pct": 0.58,
       "n_pct": 15,
-      "tac": 0.26
+      "tac": 0.28
     },
     {
       "i": "319595",
@@ -1017,9 +1017,9 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 7,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.5429,
       "n_pct": 7,
-      "tac": 0.2
+      "tac": 0.2429
     },
     {
       "i": "574560",
@@ -1281,9 +1281,9 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 6,
       "term": 0,
-      "pct": 0.2733,
+      "pct": 0.3233,
       "n_pct": 6,
-      "tac": 0.0667
+      "tac": 0.1
     },
     {
       "i": "574583",
@@ -1317,9 +1317,9 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 6,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.55,
       "n_pct": 6,
-      "tac": 0.2
+      "tac": 0.25
     },
     {
       "i": "318932",
@@ -1617,9 +1617,9 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
       "n": 4,
       "term": 0,
-      "pct": 0.55,
+      "pct": 0.7,
       "n_pct": 4,
-      "tac": 0.2
+      "tac": 0.475
     },
     {
       "i": "535037",
@@ -11559,10 +11559,10 @@
     {
       "i": "532802",
       "t": "419_PB_HU001_Registrar_Novedad_De_Activar_Inactivar_o_Cancelación_Sobre_Cuenta_Judicial",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "532798",
       "ep": "531917",
       "r": "Johnatan Alonso Ospina Zapata"
@@ -11570,10 +11570,10 @@
     {
       "i": "532807",
       "t": "419_PB_HU002_Registrar _\"Otras_Novedades\"_Sobre_Cuenta_Judicial",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "532798",
       "ep": "531917",
       "r": "Johnatan Alonso Ospina Zapata"
@@ -12918,7 +12918,7 @@
       "v": 0.8,
       "f": "565852",
       "ep": "531917",
-      "r": "Cristian Andres Marin Durango"
+      "r": "Cristian Marin Gil"
     },
     {
       "i": "565863",
@@ -12978,24 +12978,24 @@
     {
       "i": "566198",
       "t": "419_PB_Ajuste_Notificacion_Beneficiario_Abono_Cuenta",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "566189",
       "ep": "531917",
-      "r": "Anderson Jose Perez Beltran"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "566204",
       "t": "419_PB_Refinamiento_Peticion_Emision_Masiva",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "566189",
       "ep": "531917",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Viki Liseth Cruz Plaza"
     },
     {
       "i": "566211",
@@ -13120,7 +13120,7 @@
     },
     {
       "i": "569036",
-      "t": "419_PB_HU04_Materializar_conversion_individual_o_masivo_CSJ",
+      "t": "419_PB_HU004_Materializar_conversion_individual_o_masivo_CSJ",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -13132,13 +13132,13 @@
     {
       "i": "569037",
       "t": "419_PB_HU005_Heredar_orden_de_no_pago_deposito_convertido",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "569012",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Zulli Jazmin Torres Torres"
     },
     {
       "i": "570628",
@@ -13237,7 +13237,7 @@
       "v": 0.5,
       "f": "566189",
       "ep": "531917",
-      "r": "Anderson Jose Perez Beltran"
+      "r": "Andres Camilo Ortiz Cogollo"
     },
     {
       "i": "571724",
@@ -13396,13 +13396,13 @@
     {
       "i": "574468",
       "t": "419_PB_TEC001_Arquitectura_Tecnologica_PB_Ajuste_Notificacion_Beneficiario_Abono_Cuenta",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "566189",
       "ep": "531917",
-      "r": "Anderson Jose Perez Beltran"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "574529",
@@ -13512,7 +13512,7 @@
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Leonardo Castrillon Giraldo"
+      "r": "Shaira Yuleicy Paya Causil"
     },
     {
       "i": "574561",
@@ -13523,7 +13523,7 @@
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Leonardo Castrillon Giraldo"
+      "r": "Shaira Yuleicy Paya Causil"
     },
     {
       "i": "574563",
@@ -13545,7 +13545,7 @@
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Leonardo Castrillon Giraldo"
+      "r": "Shaira Yuleicy Paya Causil"
     },
     {
       "i": "574566",
@@ -13567,7 +13567,7 @@
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Leonardo Castrillon Giraldo"
+      "r": "Shaira Yuleicy Paya Causil"
     },
     {
       "i": "574572",
@@ -13688,7 +13688,7 @@
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Leonardo Castrillon Giraldo"
+      "r": "Shaira Yuleicy Paya Causil"
     },
     {
       "i": "574827",
@@ -13798,7 +13798,7 @@
       "v": 0.5,
       "f": "575219",
       "ep": "577399",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Guillermo Peñaranda Hernandez"
     },
     {
       "i": "575229",
@@ -13809,7 +13809,7 @@
       "v": 0.5,
       "f": "575219",
       "ep": "577399",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Guillermo Peñaranda Hernandez"
     },
     {
       "i": "575230",
@@ -13820,7 +13820,7 @@
       "v": 0.5,
       "f": "575218",
       "ep": "577399",
-      "r": "Leonardo Castrillon Giraldo"
+      "r": "Shaira Yuleicy Paya Causil"
     },
     {
       "i": "575232",
@@ -13831,7 +13831,7 @@
       "v": 0.5,
       "f": "575219",
       "ep": "577399",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Guillermo Peñaranda Hernandez"
     },
     {
       "i": "575239",
@@ -13842,7 +13842,7 @@
       "v": 0.5,
       "f": "575218",
       "ep": "577399",
-      "r": "Leonardo Castrillon Giraldo"
+      "r": "Shaira Yuleicy Paya Causil"
     },
     {
       "i": "575240",
@@ -13853,7 +13853,7 @@
       "v": 0.5,
       "f": "575219",
       "ep": "577399",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Guillermo Peñaranda Hernandez"
     },
     {
       "i": "575241",
@@ -13864,7 +13864,7 @@
       "v": 0.5,
       "f": "575218",
       "ep": "577399",
-      "r": "Leonardo Castrillon Giraldo"
+      "r": "Shaira Yuleicy Paya Causil"
     },
     {
       "i": "575244",
@@ -13875,7 +13875,7 @@
       "v": 0.5,
       "f": "575218",
       "ep": "577399",
-      "r": "Leonardo Castrillon Giraldo"
+      "r": "Shaira Yuleicy Paya Causil"
     },
     {
       "i": "575254",
@@ -13886,7 +13886,7 @@
       "v": 0.5,
       "f": "575250",
       "ep": "577399",
-      "r": "Yesica Johana Ospina Patiño"
+      "r": "Andres Camilo Ortiz Cogollo"
     },
     {
       "i": "575257",
@@ -13897,7 +13897,7 @@
       "v": 0.5,
       "f": "575250",
       "ep": "577399",
-      "r": "Yesica Johana Ospina Patiño"
+      "r": "Andres Camilo Ortiz Cogollo"
     },
     {
       "i": "575280",
@@ -13908,7 +13908,7 @@
       "v": 0.5,
       "f": "575250",
       "ep": "577399",
-      "r": "Yesica Johana Ospina Patiño"
+      "r": "Andres Camilo Ortiz Cogollo"
     },
     {
       "i": "575285",
@@ -13919,7 +13919,7 @@
       "v": 0.5,
       "f": "575250",
       "ep": "577399",
-      "r": "Yesica Johana Ospina Patiño"
+      "r": "Andres Camilo Ortiz Cogollo"
     },
     {
       "i": "575287",
@@ -13930,7 +13930,7 @@
       "v": 0.5,
       "f": "575250",
       "ep": "577399",
-      "r": "Yesica Johana Ospina Patiño"
+      "r": "Andres Camilo Ortiz Cogollo"
     },
     {
       "i": "575438",
@@ -13996,7 +13996,7 @@
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Leonardo Castrillon Giraldo"
+      "r": "Shaira Yuleicy Paya Causil"
     },
     {
       "i": "583115",
@@ -14018,18 +14018,18 @@
       "v": 0.5,
       "f": "575250",
       "ep": "577399",
-      "r": "Yesica Johana Ospina Patiño"
+      "r": "Andres Camilo Ortiz Cogollo"
     },
     {
       "i": "583347",
       "t": "419_PB_TEC001_Arquitectura_Tecnologica",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "574555",
       "ep": "577399",
-      "r": "Leonardo Castrillon Giraldo"
+      "r": "Shaira Yuleicy Paya Causil"
     },
     {
       "i": "583355",
@@ -14051,7 +14051,7 @@
       "v": 0.5,
       "f": "575219",
       "ep": "577399",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Guillermo Peñaranda Hernandez"
     },
     {
       "i": "583374",
@@ -14078,13 +14078,13 @@
     {
       "i": "583525",
       "t": "419_PB_TEC001_Arquitectura_Tecnologica",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "575218",
       "ep": "577399",
-      "r": "Leonardo Castrillon Giraldo"
+      "r": "Shaira Yuleicy Paya Causil"
     },
     {
       "i": "583559",
@@ -14106,7 +14106,7 @@
       "v": 0.5,
       "f": "575250",
       "ep": "577399",
-      "r": "Yesica Johana Ospina Patiño"
+      "r": "Andres Camilo Ortiz Cogollo"
     },
     {
       "i": "583674",
@@ -14150,7 +14150,7 @@
       "v": 0.5,
       "f": "575218",
       "ep": "577399",
-      "r": "Leonardo Castrillon Giraldo"
+      "r": "Shaira Yuleicy Paya Causil"
     },
     {
       "i": "583683",
@@ -14183,7 +14183,7 @@
       "v": 0.5,
       "f": "575219",
       "ep": "577399",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Guillermo Peñaranda Hernandez"
     },
     {
       "i": "588558",
@@ -14250,7 +14250,7 @@
     "n_feature_con_hu": 157,
     "feature_sin_hu": 11,
     "hu_omitidas": 0,
-    "pct_global": 0.836,
+    "pct_global": 0.8377,
     "term_global": 437,
     "feature_sin_frente": 3,
     "hu_sin_frente": 0,
@@ -14260,7 +14260,7 @@
     "feature_removidas_excluidas": 21
   },
   "cmi": {
-    "tactico": 0.6709,
+    "tactico": 0.6735,
     "estrategico": 0.3827,
     "n": 162,
     "d": 62,
@@ -14271,17 +14271,17 @@
     "hu_total": 1035,
     "buckets": {
       "100": 420,
-      "75": 316,
-      "50": 45,
-      "20": 234,
-      "0": 20
+      "75": 318,
+      "50": 48,
+      "20": 230,
+      "0": 19
     },
     "hu_buckets": {
       "100": 420,
-      "75": 316,
-      "50": 45,
-      "20": 234,
-      "0": 20
+      "75": 318,
+      "50": 48,
+      "20": 230,
+      "0": 19
     },
     "feat_buckets": {
       "100": 62,

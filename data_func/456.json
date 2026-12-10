@@ -1,8 +1,8 @@
 {
   "codigo": "456",
-  "corte": "2026-12-09",
-  "generado": "2026-12-09 09:03",
-  "archivo": "HU_456_20261209.csv",
+  "corte": "2026-12-10",
+  "generado": "2026-12-10 08:52",
+  "archivo": "HU_456_20261210.csv",
   "epics": [
     {
       "i": "544970",
@@ -112,7 +112,7 @@
     {
       "i": "578880",
       "t": "Diseño metodológico V1-7 (3.1.2.9.4)",
-      "e": "1. En Planeación",
+      "e": "2. En Curso",
       "ep": "578863",
       "ept": "1. ESTRUCTURACIÓN DEL LABORATORIO",
       "n": 0,
@@ -277,18 +277,6 @@
       "tac": 0.0
     },
     {
-      "i": "590563",
-      "t": "GATE 0 FASE 0",
-      "e": "3. Entregado",
-      "ep": "_sin_frente",
-      "ept": "(sin frente)",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1
-    },
-    {
       "i": "590584",
       "t": "Fase 4 - Gate 4 exp 1",
       "e": "2. En Curso",
@@ -329,15 +317,14 @@
     {
       "i": "590671",
       "t": "Gestión de prorroga - custodio documental",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "578890",
       "ept": "2. MVP 1 - EXPERIMENTO 1",
       "n": 0,
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
+      "az": 1
     }
   ],
   "hus": [
@@ -522,27 +509,27 @@
     "n_hu": 16,
     "n_hu_activas": 16,
     "hu_sin_feature": 3,
-    "n_feature": 23,
+    "n_feature": 22,
     "n_epic": 4,
     "n_feature_con_hu": 4,
-    "feature_sin_hu": 19,
+    "feature_sin_hu": 18,
     "hu_omitidas": 0,
     "pct_global": 0.95,
     "term_global": 0,
-    "feature_sin_frente": 2,
+    "feature_sin_frente": 1,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 0,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.1579,
+    "tactico": 0.1667,
     "estrategico": 0.0,
-    "n": 19,
+    "n": 18,
     "d": 0,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 19,
+    "feat_total": 18,
     "feat_ent": 0,
     "hu_total": 13,
     "buckets": {
@@ -564,11 +551,11 @@
       "75": 4,
       "50": 0,
       "20": 0,
-      "0": 15
+      "0": 14
     },
     "n_con_hu": 4,
-    "n_sin_hu": 15,
+    "n_sin_hu": 14,
     "n_cerr_sin_hu": 4,
-    "n_vigentes": 23
+    "n_vigentes": 22
   }
 }

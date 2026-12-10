@@ -1,8 +1,8 @@
 {
   "codigo": "019",
-  "corte": "2026-12-09",
-  "generado": "2026-12-09 09:03",
-  "archivo": "HU_019_20261209.csv",
+  "corte": "2026-12-10",
+  "generado": "2026-12-10 08:52",
+  "archivo": "HU_019_20261210.csv",
   "epics": [
     {
       "i": "388889",
@@ -10,7 +10,7 @@
       "n_f": 3,
       "n": 62,
       "term": 23,
-      "pct": 0.8205
+      "pct": 0.8253
     },
     {
       "i": "392869",
@@ -116,7 +116,7 @@
       "ept": "019_Cotización Fase II",
       "n": 26,
       "term": 15,
-      "pct": 0.8573,
+      "pct": 0.8612,
       "n_pct": 26,
       "tac": 0.8154
     },
@@ -152,9 +152,9 @@
       "ept": "019_Cotización Fase II",
       "n": 11,
       "term": 6,
-      "pct": 0.8682,
+      "pct": 0.8864,
       "n_pct": 11,
-      "tac": 0.8182
+      "tac": 0.8364
     },
     {
       "i": "392772",
@@ -1263,10 +1263,10 @@
     {
       "i": "407560",
       "t": "019_Cotización Fase II_Cotización y Emisión_HU275 - Inhabilitar Departamento y Ciudad en el encabezado al cotizar desde cotizadores",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": "392770",
       "ep": "388889",
       "r": "tania.goenaga wimbu.co"
@@ -2055,10 +2055,10 @@
     {
       "i": "478900",
       "t": "HU348 – Gestionar Departamento, Ciudad y Sucursal del Tomador en cotizaciones creadas desde los servicios web",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.5,
       "f": "392762",
       "ep": "388889",
       "r": "tania.goenaga wimbu.co"
@@ -2326,7 +2326,7 @@
     "n_feature_con_hu": 13,
     "feature_sin_hu": 8,
     "hu_omitidas": 0,
-    "pct_global": 0.5711,
+    "pct_global": 0.5733,
     "term_global": 35,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -2336,7 +2336,7 @@
     "feature_removidas_excluidas": 0
   },
   "cmi": {
-    "tactico": 0.376,
+    "tactico": 0.3769,
     "estrategico": 0.1905,
     "n": 21,
     "d": 4,
@@ -2349,15 +2349,15 @@
       "100": 31,
       "75": 44,
       "50": 0,
-      "20": 6,
-      "0": 62
+      "20": 7,
+      "0": 61
     },
     "hu_buckets": {
       "100": 31,
       "75": 44,
       "50": 0,
-      "20": 6,
-      "0": 62
+      "20": 7,
+      "0": 61
     },
     "feat_buckets": {
       "100": 4,

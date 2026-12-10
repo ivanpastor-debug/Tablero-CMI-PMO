@@ -1,8 +1,8 @@
 {
   "codigo": "005",
-  "corte": "2026-12-09",
-  "generado": "2026-12-09 09:03",
-  "archivo": "HU_005_20261209.csv",
+  "corte": "2026-12-10",
+  "generado": "2026-12-10 08:52",
+  "archivo": "HU_005_20261210.csv",
   "epics": [
     {
       "i": "2227",
@@ -26,7 +26,7 @@
       "n_f": 2,
       "n": 72,
       "term": 8,
-      "pct": 0.5354
+      "pct": 0.5465
     },
     {
       "i": "4468",
@@ -69,9 +69,9 @@
       "ept": "Deuda Técnica y Contractual",
       "n": 36,
       "term": 1,
-      "pct": 0.5264,
+      "pct": 0.5486,
       "n_pct": 36,
-      "tac": 0.3111
+      "tac": 0.3375
     },
     {
       "i": "4469",
@@ -1909,10 +1909,10 @@
     {
       "i": "611",
       "t": "C001-Anexo1-Técnico 5.7.13. Permitir parametrizar y clasificar que campos son sensibles de acuerdo con la ley 1581 de 2012. Ofuscación.",
-      "e": "6.1 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "601",
       "ep": "578",
       "r": "Cristian Roa"
@@ -1931,21 +1931,21 @@
     {
       "i": "613",
       "t": "C001-Anexo1-Técnico 5.8.1. Tener mecanismos para controlar el tratamiento de datos personales de acuerdo con la Ley de protección de datos personales de Colombia.",
-      "e": "6.2 Ajustes DEV",
+      "e": "8. Esperando Despliegue QA-UAT",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.45,
+      "v": 0.8,
       "f": "601",
       "ep": "578",
-      "r": "Mery Rojas"
+      "r": "Jhonatan Rocha"
     },
     {
       "i": "614",
       "t": "C001-Anexo1-Técnico 5.8.4. Permitir mecanismos de rectificación, actualización o supresión de la información registrada en la Solución.",
-      "e": "6.2 Ajustes DEV",
-      "p": "DESARROLLO",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.45,
+      "v": 0.6,
       "f": "601",
       "ep": "578",
       "r": "Mery Rojas"
@@ -2063,10 +2063,10 @@
     {
       "i": "625",
       "t": "C001-Anexo2-SGP 1.2.6.",
-      "e": "6.1 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "601",
       "ep": "578",
       "r": "Cristian Roa"
@@ -2074,10 +2074,10 @@
     {
       "i": "626",
       "t": "C001-Anexo2-SGP 1.3.1. Permitir al administrador del flujo de trabajo realizar las siguientes tareas de gestión sobre los flujos de trabajo que tiene a su cargo",
-      "e": "6.1 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "601",
       "ep": "578",
       "r": "Cristian Roa"
@@ -4485,7 +4485,7 @@
     "n_feature_con_hu": 65,
     "feature_sin_hu": 27,
     "hu_omitidas": 0,
-    "pct_global": 0.828,
+    "pct_global": 0.8307,
     "term_global": 200,
     "feature_sin_frente": 11,
     "hu_sin_frente": 0,
@@ -4496,7 +4496,7 @@
     "hu_desde_api_azure": 17
   },
   "cmi": {
-    "tactico": 0.7021,
+    "tactico": 0.7024,
     "estrategico": 0.6282,
     "n": 78,
     "d": 49,
@@ -4507,17 +4507,17 @@
     "hu_total": 297,
     "buckets": {
       "100": 200,
-      "75": 30,
+      "75": 31,
       "50": 0,
-      "20": 14,
-      "0": 53
+      "20": 15,
+      "0": 51
     },
     "hu_buckets": {
       "100": 200,
-      "75": 30,
+      "75": 31,
       "50": 0,
-      "20": 14,
-      "0": 53
+      "20": 15,
+      "0": 51
     },
     "feat_buckets": {
       "100": 49,
