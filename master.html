@@ -833,7 +833,7 @@ const P=[
  {id:"POS",code:"355 / 416",name:"416 - PROYECTO DE DESARROLLO Y SOPORTE CORE POSITIVA",sub:"Positiva Compañía de Seguros · Subproyectos 355 y 416",subs:["355","416"],op:{av:0.3139,ent:0/64,n:64,d:0,u:"funcionalidades",isAzure:true},
   ...BOOK416,
   diag:["crit","Contrato por $6.067,2 M con avance de facturación de 34,13% ($2.070,5 M con IVA) y recaudo al día en 100% ($1.959,9 M recaudados sobre esperado neto). Presupuesto plurianual consolidado de $2.695,4 M vs Forecast de $9.425,7 M y Costo Real Acumulado de $7.762,0 M (CPI forecast 0,59 e ICFF 2,89; CPI presupuesto 0,17). Pagos 4 y 5 ($4.090 M) pendientes de facturación."]},
- {id:"384",name:"384 - PROYECTO CORE FIDUPREVISORA",sub:"Fiduprevisora S.A. · Core Fiduciario",margin:{dir:[.089,-.394,-5.208],net:[-.102,-.634,-5.929],gap:{f_p:[-48.3,-53.2],r_p:[-529.7,-582.7],r_f:[-481.4,-529.5]}},op:{av:0.5844,ent:157/698,n:698,d:157,u:"funcionalidades",isAzure:true},
+ {id:"384",name:"384 - PROYECTO CORE FIDUPREVISORA",sub:"Fiduprevisora S.A. · Core Fiduciario",margin:{dir:[.089,-.394,-5.208],net:[-.102,-.634,-5.929],gap:{f_p:[-48.3,-53.2],r_p:[-529.7,-582.7],r_f:[-481.4,-529.5]}},op:{av:0.5498,ent:157/742,n:742,d:157,u:"funcionalidades",isAzure:true},
   m:[[261.0,1233.6,874.5],[261.0,1215.1,851.5],[261.0,1206.5,942.4],[261.0,1198.6,803.0],[261.0,1141.8,835.7],[261.0,1133.0,831.2],[261.0,1169.6,822.9],[261.0,1197.9,842.4],[261.0,1276.0,0],[261.0,1254.4,0],[261.0,1070.1,0],[261.0,1061.3,0]],
   cpiP:0.6760,cpiF:0.8568,icff:1.5037,avFin:0.6671,ppto:19145.7,fcst:24264.5,
   contrato:21016.7,factPlan:6669.0,fact:2380.8,cumplFact:.30,recaudo:2231.9,cumplRec:1.0,brechaRec:0,
@@ -845,7 +845,7 @@ const P=[
   hitosNote:"9 etapas · 7 atrasadas con plan de choque",
   hitos:[["Etapa 1","Plan de trabajo, brechas, arquitectura",1587.2,1587.2,"Facturado"],["Etapa 2","Ambiente de pruebas",793.6,793.6,"Facturado"],["Etapa 4","Usuarios, terceros, clientes · jul-26 → 17 nov",396.8,0,"Atrasada"],["Etapa 6","Cuentas por pagar, presupuesto · sep-26 → 15 nov",1190.4,0,"Atrasada"],["Etapa 3","Negocios fiduciarios, tesorería · oct-26 → 17 nov",793.6,0,"Atrasada"],["Etapa 5","FIC, portafolio, comisiones · 17 nov",1190.4,0,"Atrasada"],["Etapa 7","Integración E2E etapas 3/5/6 · → 31 ene-27",396.8,0,"Atrasada"],["Etapa 8","Tributarios, normativos, portales · → 31 ene-27",793.6,0,"Atrasada"],["Etapa 9","Integración E2E etapa 8 · → 28 feb-27",793.6,0,"Atrasada"]],
   diag:["good","Proyecto más grande del portafolio: 11,33% del contrato facturado y 1 de 32 funcionalidades al 100% (avance CMI 42,19%: 20 en curso >80%, 11 entre 50–80%). CPI forecast sube a 1,03 (superávit de desempeño). 7 etapas de facturación dependen del plan de choque (nov-26 a feb-27)."]},
- {id:"419",name:"419- DEPOSITOS JUDICIALES",sub:"Banco Agrario / Rama Judicial · Depósitos",op:{av:0.3230,ent:86/477,n:477,d:86,u:"funcionalidades"},
+ {id:"419",name:"419- DEPOSITOS JUDICIALES",sub:"Banco Agrario / Rama Judicial · Depósitos",op:{av:0.3184,ent:86/484,n:484,d:86,u:"funcionalidades"},
   m:[[1854.4,378.6,213.5],[638.1,368.1,282.2],[686.7,392.8,357.4],[686.7,365.4,333.4],[686.7,374.9,335.6],[686.7,374.8,362.0],[686.7,411.5,338.1],[686.7,435.4,356.8],[686.7,525.3,421.7],[686.7,525.3,460.3],[686.7,525.3,0],[679.0,525.3,0]],
   margin:{dir:[.338,.607,.188],net:[.172,.468,.007],gap:{f_p:[26.9,29.6],r_p:[-15.0,-16.5],r_f:[-41.9,-46.1]}},
   cpiP:0.4742,cpiF:0.2743,icff:1.5609,avFin:0.1196,ppto:18098.6,fcst:10471.2,
@@ -1151,8 +1151,8 @@ const PROJ_CALLOUT_META = {
   "POS": { tag: "Azure · 64 Func.", title: "416 - PROYECTO DE DESARROLLO Y SOPORTE CORE POSITIVA", sub: "64 Funcionalidades (56 del 355 + 8 del 416)", ent: "0 en prod.", pct: "0,0% cerrado", icon: "🗂" },
   "355": { tag: "Azure · 56 Func.", title: "Subproyecto 355 · Positiva Core", sub: "56 Funcionalidades en Azure", ent: "0 en prod.", pct: "0,0% cerrado", icon: "🗂" },
   "416": { tag: "Azure · 8 Func.", title: "416 - PROYECTO DE DESARROLLO Y SOPORTE CORE POSITIVA", sub: "8 Funcionalidades en Azure", ent: "0 en prod.", pct: "0,0% cerrado", icon: "🗂" },
-  "384": { tag: "Azure · 698 Func.", title: "384 - PROYECTO CORE FIDUPREVISORA", sub: "698 Funcionalidades en Azure", ent: "157 en prod.", pct: "22,5% cerrado", icon: "🗂" },
-  "419": { tag: "Azure · 477 Func.", title: "419- DEPOSITOS JUDICIALES", sub: "477 Funcionalidades en Azure", ent: "86 en prod.", pct: "18,0% cerrado", icon: "🗂" },
+  "384": { tag: "Azure · 742 Func.", title: "384 - PROYECTO CORE FIDUPREVISORA", sub: "742 Funcionalidades en Azure", ent: "157 en prod.", pct: "21,2% cerrado", icon: "🗂" },
+  "419": { tag: "Azure · 484 Func.", title: "419- DEPOSITOS JUDICIALES", sub: "484 Funcionalidades en Azure", ent: "86 en prod.", pct: "17,8% cerrado", icon: "🗂" },
   "453": { tag: "Azure · 110 CUs", title: "453 - PROYECTO MONITOREO DE EQUIPOS CPE 2026", sub: "110 Casos de Uso en Azure DevOps · 623 HUs activas", ent: "31 CUs al 100%", pct: "28,2% cerrado · 30,7% táctico", icon: "🎯" },
   "421": { tag: "Azure · 129 Func.", title: "421 - PROYECTO BALÚ", sub: "129 Funcionalidades de Producto (2 Frentes)", ent: "20 en prod.", pct: "15,5% cerrado", icon: "🗂" },
   "456": { tag: "Azure · 18 Func.", title: "456 - PROYECTO INNOVACION AEREONAUTICA CIVIL", sub: "18 Funcionalidades en Azure", ent: "0 en prod.", pct: "0,0% cerrado", icon: "⏱️" },
@@ -4217,8 +4217,8 @@ function cronoTablaHtml(titulo, etiqueta, filas, total, nota) {
   </div>`;
 }
 // Funcionalidad que cuenta en el CMI: con HU, o sin HU pero aún no cerrada (decisión PMO 09-dic-2026)
-// Visibles en el árbol pero fuera de los indicadores (384, decisión del usuario 14-dic-2026: épica PLAN DE TRABAJO y VERSIONAMIENTOS)
-const CMI_FUERA_IND = { "384": { eps: ["594699"], fs: ["594679"] } };
+// Visibles en el árbol pero fuera de los indicadores (384, decisión del usuario 14-dic-2026: VERSIONAMIENTOS; la épica PLAN DE TRABAJO sí cuenta)
+const CMI_FUERA_IND = { "384": { eps: [], fs: ["594679"] } };
 const _fncFueraInd = (f, cod) => { const x = CMI_FUERA_IND[cod || cur]; return !!x && (x.eps.includes(String(f.ep || "")) || x.fs.includes(String(f.i || ""))); };
 const _fncCerradaSinHu = f => !(f.n > 0) && /^\s*[34]\.|cerrad|entregad|closed|done|resolved/i.test(String(f.e || ""));
 const _minD = a => a.filter(Boolean).sort()[0] || null, _maxD = a => a.filter(Boolean).sort().slice(-1)[0] || null;
@@ -4693,7 +4693,7 @@ function fncResumenHtml(cod, cmi, k) {
     st(cuentan, "Cuentan en el CMI", "var(--accent)", `Denominador del táctico y del estratégico${cerr || c.n_fuera_ind ? ` (= ${vig} vigentes${cerr ? ` − ${cerr} cerradas sin HU` : ""}${c.n_fuera_ind ? ` − ${c.n_fuera_ind} fuera de indicadores` : ""})` : ""}`),
     st(c.d != null ? c.d : "—", "Entregadas (100% HU)", ok, "Funcionalidades con todas sus HU terminadas: numerador del estratégico"),
     sinHu != null ? st(sinHu, "Sin HU · cuentan con 0%", sinHu ? wr : ok, "Vigentes sin historias de usuario: aún no inician su gestión y entran al denominador con 0%") : "",
-    c.n_fuera_ind ? st(c.n_fuera_ind, "Fuera de indicadores", gris, "Visibles en el árbol, pero excluidas del táctico y del estratégico por decisión PMO (384: épica PLAN DE TRABAJO y VERSIONAMIENTOS, 14-dic-2026)") : "",
+    c.n_fuera_ind ? st(c.n_fuera_ind, "Fuera de indicadores", gris, "Visibles en el árbol, pero excluidas del táctico y del estratégico por decisión PMO (384: VERSIONAMIENTOS, 14-dic-2026)") : "",
     cerr ? st(cerr, "Cerradas sin HU · no cuentan", wr, "Cerradas o entregadas en Azure sin ninguna HU: no entran al CMI. Pedir al equipo cargar sus HU") : "",
     st(k.term_global != null ? k.term_global : "—", "HU en producción", ok),
   ].join("");

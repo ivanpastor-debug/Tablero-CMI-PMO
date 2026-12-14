@@ -414,9 +414,10 @@ def escala_pmo(pct, estado=''):
 
 
 # Visibles en el árbol Épica → Funcionalidad → HU pero FUERA de los indicadores (táctico, estratégico y peso del cronograma).
-# 384 (decisión del usuario 14-dic-2026): épica "PLAN DE TRABAJO" (fases del plan, no producto) y "VERSIONAMIENTOS (Controles de cambio)".
+# 384 (decisión del usuario 14-dic-2026): "VERSIONAMIENTOS (Controles de cambio)" (594679, épica BACKLOG).
+#   La épica "PLAN DE TRABAJO" (594699) SÍ cuenta: son actividades de cronograma (aclaración del usuario 14-dic-2026).
 FUERA_INDICADORES = {
-    '384': {'epics': {'594699'}, 'features': {'594679'}},
+    '384': {'epics': set(), 'features': {'594679'}},
 }
 
 
