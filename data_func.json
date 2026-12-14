@@ -56,6 +56,7 @@
         "n_con_hu": 41,
         "n_sin_hu": 2,
         "n_cerr_sin_hu": 4,
+        "n_fuera_ind": 0,
         "n_vigentes": 47
       }
     },
@@ -82,39 +83,40 @@
         "hu_desde_api_azure": 587
       },
       "cmi": {
-        "tactico": 0.5737,
-        "estrategico": 0.2208,
-        "n": 711,
+        "tactico": 0.5844,
+        "estrategico": 0.2249,
+        "n": 698,
         "d": 157,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 711,
+        "feat_total": 698,
         "feat_ent": 157,
-        "hu_total": 6526,
+        "hu_total": 6383,
         "buckets": {
           "100": 3453,
           "75": 0,
           "50": 2227,
           "20": 372,
-          "0": 474
+          "0": 331
         },
         "hu_buckets": {
           "100": 3453,
           "75": 0,
           "50": 2227,
           "20": 372,
-          "0": 474
+          "0": 331
         },
         "feat_buckets": {
           "100": 157,
           "75": 141,
           "50": 193,
           "20": 58,
-          "0": 162
+          "0": 149
         },
-        "n_con_hu": 603,
-        "n_sin_hu": 108,
+        "n_con_hu": 591,
+        "n_sin_hu": 107,
         "n_cerr_sin_hu": 9,
+        "n_fuera_ind": 13,
         "n_vigentes": 720
       }
     },
@@ -173,6 +175,7 @@
         "n_con_hu": 202,
         "n_sin_hu": 3,
         "n_cerr_sin_hu": 29,
+        "n_fuera_ind": 0,
         "n_vigentes": 234
       }
     },
@@ -180,15 +183,15 @@
       "corte": "2026-12-14",
       "archivo": "HU_355_20261214.csv",
       "kpi": {
-        "n_hu": 1099,
-        "n_hu_activas": 1099,
+        "n_hu": 1097,
+        "n_hu_activas": 1097,
         "hu_sin_feature": 97,
         "n_feature": 56,
         "n_epic": 11,
         "n_feature_con_hu": 50,
         "feature_sin_hu": 6,
         "hu_omitidas": 0,
-        "pct_global": 0.6452,
+        "pct_global": 0.646,
         "term_global": 281,
         "feature_sin_frente": 0,
         "hu_sin_frente": 0,
@@ -199,7 +202,7 @@
         "hu_desde_api_azure": 12
       },
       "cmi": {
-        "tactico": 0.3376,
+        "tactico": 0.3378,
         "estrategico": 0.0,
         "n": 56,
         "d": 0,
@@ -207,20 +210,20 @@
         "isEpics": false,
         "feat_total": 56,
         "feat_ent": 0,
-        "hu_total": 1002,
+        "hu_total": 1000,
         "buckets": {
           "100": 250,
           "75": 301,
           "50": 0,
           "20": 61,
-          "0": 390
+          "0": 388
         },
         "hu_buckets": {
           "100": 250,
           "75": 301,
           "50": 0,
           "20": 61,
-          "0": 390
+          "0": 388
         },
         "feat_buckets": {
           "100": 0,
@@ -232,6 +235,7 @@
         "n_con_hu": 50,
         "n_sin_hu": 6,
         "n_cerr_sin_hu": 0,
+        "n_fuera_ind": 0,
         "n_vigentes": 56
       }
     },
@@ -290,6 +294,7 @@
         "n_con_hu": 7,
         "n_sin_hu": 1,
         "n_cerr_sin_hu": 0,
+        "n_fuera_ind": 0,
         "n_vigentes": 8
       }
     },
@@ -297,15 +302,15 @@
       "corte": "2026-12-14",
       "archivo": "Azure DevOps · 129 Funcionalidades de Producto (2 Frentes)",
       "kpi": {
-        "n_hu": 907,
-        "n_hu_activas": 907,
+        "n_hu": 908,
+        "n_hu_activas": 908,
         "hu_sin_feature": 0,
         "n_feature": 132,
         "n_epic": 2,
         "n_feature_con_hu": 98,
         "feature_sin_hu": 34,
         "hu_omitidas": 0,
-        "pct_global": 0.8325,
+        "pct_global": 0.8319,
         "term_global": 469,
         "feature_sin_frente": 0,
         "hu_sin_frente": 0,
@@ -322,20 +327,20 @@
         "isEpics": false,
         "feat_total": 129,
         "feat_ent": 20,
-        "hu_total": 907,
+        "hu_total": 908,
         "buckets": {
           "100": 469,
           "75": 271,
           "50": 0,
           "20": 28,
-          "0": 139
+          "0": 140
         },
         "hu_buckets": {
           "100": 469,
           "75": 271,
           "50": 0,
           "20": 28,
-          "0": 139
+          "0": 140
         },
         "feat_buckets": {
           "100": 20,
@@ -347,6 +352,7 @@
         "n_con_hu": 98,
         "n_sin_hu": 31,
         "n_cerr_sin_hu": 3,
+        "n_fuera_ind": 0,
         "n_vigentes": 132
       },
       "rqc": {
@@ -449,6 +455,7 @@
         "n_con_hu": 152,
         "n_sin_hu": 153,
         "n_cerr_sin_hu": 1,
+        "n_fuera_ind": 0,
         "n_vigentes": 306
       }
     },
@@ -456,58 +463,60 @@
       "corte": "2026-12-14",
       "archivo": "HU_419-RAMA_20261214.csv",
       "kpi": {
-        "n_hu": 386,
-        "n_hu_activas": 386,
+        "n_hu": 391,
+        "n_hu_activas": 391,
         "hu_sin_feature": 12,
-        "n_feature": 173,
+        "n_feature": 175,
         "n_epic": 17,
-        "n_feature_con_hu": 66,
+        "n_feature_con_hu": 68,
         "feature_sin_hu": 107,
         "hu_omitidas": 0,
-        "pct_global": 0.829,
+        "pct_global": 0.8198,
         "term_global": 123,
         "feature_sin_frente": 2,
         "hu_sin_frente": 0,
         "feature_100_sin_cerrar": 1,
         "feature_estado_ajeno": 0,
         "feature_removido_con_hu": 0,
-        "feature_removidas_excluidas": 0
+        "feature_removidas_excluidas": 0,
+        "hu_desde_api_azure": 5
       },
       "cmi": {
-        "tactico": 0.2636,
-        "estrategico": 0.1412,
-        "n": 170,
+        "tactico": 0.2608,
+        "estrategico": 0.1395,
+        "n": 172,
         "d": 24,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 170,
+        "feat_total": 172,
         "feat_ent": 24,
-        "hu_total": 374,
+        "hu_total": 379,
         "buckets": {
           "100": 123,
           "75": 152,
           "50": 20,
-          "20": 57,
-          "0": 22
+          "20": 58,
+          "0": 26
         },
         "hu_buckets": {
           "100": 123,
           "75": 152,
           "50": 20,
-          "20": 57,
-          "0": 22
+          "20": 58,
+          "0": 26
         },
         "feat_buckets": {
           "100": 24,
           "75": 20,
           "50": 4,
           "20": 12,
-          "0": 110
+          "0": 112
         },
-        "n_con_hu": 66,
+        "n_con_hu": 68,
         "n_sin_hu": 104,
         "n_cerr_sin_hu": 3,
-        "n_vigentes": 173
+        "n_fuera_ind": 0,
+        "n_vigentes": 175
       }
     },
     "348": {
@@ -564,6 +573,7 @@
         "n_con_hu": 20,
         "n_sin_hu": 0,
         "n_cerr_sin_hu": 0,
+        "n_fuera_ind": 0,
         "n_vigentes": 20
       }
     },
@@ -622,6 +632,7 @@
         "n_con_hu": 8,
         "n_sin_hu": 4,
         "n_cerr_sin_hu": 0,
+        "n_fuera_ind": 0,
         "n_vigentes": 12
       }
     },
@@ -680,6 +691,7 @@
         "n_con_hu": 57,
         "n_sin_hu": 5,
         "n_cerr_sin_hu": 0,
+        "n_fuera_ind": 0,
         "n_vigentes": 62
       }
     },
@@ -739,6 +751,7 @@
         "n_con_hu": 56,
         "n_sin_hu": 1,
         "n_cerr_sin_hu": 3,
+        "n_fuera_ind": 0,
         "n_vigentes": 60
       }
     },
@@ -796,6 +809,7 @@
         "n_con_hu": 4,
         "n_sin_hu": 14,
         "n_cerr_sin_hu": 4,
+        "n_fuera_ind": 0,
         "n_vigentes": 22
       }
     },
@@ -855,6 +869,7 @@
         "n_con_hu": 66,
         "n_sin_hu": 13,
         "n_cerr_sin_hu": 14,
+        "n_fuera_ind": 0,
         "n_vigentes": 93
       }
     },
@@ -913,6 +928,7 @@
         "n_con_hu": 35,
         "n_sin_hu": 21,
         "n_cerr_sin_hu": 0,
+        "n_fuera_ind": 0,
         "n_vigentes": 56
       }
     },
@@ -971,6 +987,7 @@
         "n_con_hu": 54,
         "n_sin_hu": 0,
         "n_cerr_sin_hu": 3,
+        "n_fuera_ind": 0,
         "n_vigentes": 57
       }
     },
@@ -1029,6 +1046,7 @@
         "n_con_hu": 88,
         "n_sin_hu": 19,
         "n_cerr_sin_hu": 0,
+        "n_fuera_ind": 0,
         "n_vigentes": 107
       }
     },
@@ -1087,6 +1105,7 @@
         "n_con_hu": 14,
         "n_sin_hu": 8,
         "n_cerr_sin_hu": 0,
+        "n_fuera_ind": 0,
         "n_vigentes": 22
       }
     },
@@ -1094,65 +1113,67 @@
       "corte": "2026-12-14",
       "archivo": "Consolidado 419 (DEP + RAMA · 2026-12-14)",
       "kpi": {
-        "n_hu": 1481,
-        "n_hu_activas": 1481,
+        "n_hu": 1486,
+        "n_hu_activas": 1486,
         "hu_sin_feature": 34,
-        "n_feature": 484,
+        "n_feature": 486,
         "n_epic": 36,
-        "n_feature_con_hu": 223,
+        "n_feature_con_hu": 225,
         "feature_sin_hu": 261,
         "hu_omitidas": 0,
-        "pct_global": 0.8384,
+        "pct_global": 0.8359,
         "term_global": 560,
         "feature_sin_frente": 5,
         "hu_sin_frente": 0,
         "feature_100_sin_cerrar": 1,
         "feature_estado_ajeno": 0,
         "feature_removido_con_hu": 0,
-        "feature_removidas_excluidas": 21
+        "feature_removidas_excluidas": 21,
+        "hu_desde_api_azure": 5
       },
       "cmi": {
-        "tactico": 0.3243,
-        "estrategico": 0.1811,
-        "n": 475,
+        "tactico": 0.323,
+        "estrategico": 0.1803,
+        "n": 477,
         "d": 86,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 475,
+        "feat_total": 477,
         "feat_ent": 86,
-        "hu_total": 1409,
+        "hu_total": 1414,
         "buckets": {
           "100": 543,
           "75": 470,
           "50": 82,
-          "20": 271,
-          "0": 43
+          "20": 272,
+          "0": 47
         },
         "hu_buckets": {
           "100": 543,
           "75": 470,
           "50": 82,
-          "20": 271,
-          "0": 43
+          "20": 272,
+          "0": 47
         },
         "feat_buckets": {
           "100": 86,
           "75": 60,
           "50": 17,
           "20": 42,
-          "0": 270
+          "0": 272
         },
-        "n_con_hu": 218,
+        "n_con_hu": 220,
         "n_sin_hu": 257,
         "n_cerr_sin_hu": 4,
-        "n_vigentes": 479
+        "n_fuera_ind": 0,
+        "n_vigentes": 481
       }
     },
     "POS": {
       "corte": "2026-12-14",
       "archivo": "Consolidado Positiva Core (355 + 416)",
       "cmi": {
-        "tactico": 0.3137,
+        "tactico": 0.3139,
         "estrategico": 0.0,
         "n": 64,
         "d": 0,
@@ -1160,20 +1181,20 @@
         "isEpics": false,
         "feat_total": 64,
         "feat_ent": 0,
-        "hu_total": 1284,
+        "hu_total": 1282,
         "buckets": {
           "100": 250,
           "75": 339,
           "50": 0,
           "20": 71,
-          "0": 624
+          "0": 622
         },
         "hu_buckets": {
           "100": 250,
           "75": 339,
           "50": 0,
           "20": 71,
-          "0": 624
+          "0": 622
         },
         "feat_buckets": {
           "100": 0,
@@ -1185,11 +1206,12 @@
         "n_con_hu": 57,
         "n_sin_hu": 7,
         "n_cerr_sin_hu": 0,
+        "n_fuera_ind": 0,
         "n_vigentes": 64
       },
       "kpi": {
-        "n_hu": 1381,
-        "n_hu_activas": 1381,
+        "n_hu": 1379,
+        "n_hu_activas": 1379,
         "hu_sin_feature": 97,
         "n_feature": 64,
         "n_epic": 13,
@@ -1202,7 +1224,7 @@
         "feature_100_sin_cerrar": 1,
         "feature_estado_ajeno": 0,
         "feature_removido_con_hu": 0,
-        "pct_global": 0.5762
+        "pct_global": 0.5768
       }
     },
     "453": {

@@ -413,6 +413,18 @@ def escala_pmo(pct, estado=''):
     return 0.0
 
 
+# Visibles en el árbol Épica → Funcionalidad → HU pero FUERA de los indicadores (táctico, estratégico y peso del cronograma).
+# 384 (decisión del usuario 14-dic-2026): épica "PLAN DE TRABAJO" (fases del plan, no producto) y "VERSIONAMIENTOS (Controles de cambio)".
+FUERA_INDICADORES = {
+    '384': {'epics': {'594699'}, 'features': {'594679'}},
+}
+
+
+def fuera_indicadores(f, cod):
+    x = FUERA_INDICADORES.get(str(cod))
+    return bool(x) and (str(f.get('ep') or '') in x['epics'] or str(f.get('i') or '') in x['features'])
+
+
 def cerrada_sin_hu(f):
     """Feature cerrada/entregada en Azure que nunca tuvo HU: no es gestión pendiente ni hay evidencia de entrega.
     Decisión PMO 09-dic-2026: no entra al denominador (se reporta como hallazgo)."""
@@ -438,6 +450,7 @@ def calc_cmi_project(epics, features, cod, hus=None):
         if not es_removido(f.get('e')) and not cerrada_sin_hu(f)
         and 'seguimiento_transversal_linktic' not in str(f.get('ept') or '').lower()
         and str(f.get('ep') or '') != '327682'
+        and not fuera_indicadores(f, cod)
     ]
     feat_tot = len(feats)
     feat_ent = sum(1 for f in feats if (f.get('pct') or 0) >= 0.999)
@@ -547,7 +560,8 @@ def calc_cmi_project(epics, features, cod, hus=None):
             return False
         return True
     n_sin_hu = sum(1 for f in feats if not (f.get('n') or 0))
-    n_cerr_sin_hu = sum(1 for f in (features or []) if _base(f) and cerrada_sin_hu(f))
+    n_cerr_sin_hu = sum(1 for f in (features or []) if _base(f) and cerrada_sin_hu(f) and not fuera_indicadores(f, cod))
+    n_fuera_ind = sum(1 for f in (features or []) if _base(f) and fuera_indicadores(f, cod))
 
     return {
         'tactico': round(av, 4),
@@ -565,7 +579,8 @@ def calc_cmi_project(epics, features, cod, hus=None):
         'n_con_hu': n - n_sin_hu,
         'n_sin_hu': n_sin_hu,
         'n_cerr_sin_hu': n_cerr_sin_hu,
-        'n_vigentes': n + n_cerr_sin_hu,
+        'n_fuera_ind': n_fuera_ind,
+        'n_vigentes': n + n_cerr_sin_hu + n_fuera_ind,
     }
 
 def write_consolidated_pos(data_func_dir, d355, d416, cmi_pos):

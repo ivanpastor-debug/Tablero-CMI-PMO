@@ -72,9 +72,9 @@
       "i": "585964",
       "t": "419_EP_RAMA_ PRIORIZACIÓN_9",
       "n_f": 4,
-      "n": 17,
+      "n": 22,
       "term": 0,
-      "pct": 0.2612
+      "pct": 0.2318
     },
     {
       "i": "360689",
@@ -750,11 +750,11 @@
       "e": "1. En Planeacion",
       "ep": "585964",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
-      "n": 4,
+      "n": 5,
       "term": 0,
-      "pct": 0.2,
-      "n_pct": 4,
-      "tac": 0.0
+      "pct": 0.26,
+      "n_pct": 5,
+      "tac": 0.04
     },
     {
       "i": "360597",
@@ -2326,6 +2326,30 @@
     {
       "i": "598034",
       "t": "PR_F7_PAGO POR FRACCIONAMIENTO INDIVIDUAL (INGRESO, AUTORIZACION, RECHAZO)",
+      "e": "1. En Planeacion",
+      "ep": "585964",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
+      "n": 3,
+      "term": 0,
+      "pct": 0.04,
+      "n_pct": 3,
+      "tac": 0.0
+    },
+    {
+      "i": "598054",
+      "t": "SP8_PR_F3_ASOCIACION Y/O MODIFICACION DJ A PROCESO MASIVA",
+      "e": "1. En Planeacion",
+      "ep": "585964",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
+      "n": 1,
+      "term": 0,
+      "pct": 0.04,
+      "n_pct": 1,
+      "tac": 0.0
+    },
+    {
+      "i": "598058",
+      "t": "PR_F8_PAGO POR FRACCIONAMIENTO MASIVO -MULTIPLES FRACCIONES (INGRESO, AUTORIZACION, RECHAZO)",
       "e": "1. En Planeacion",
       "ep": "585964",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
@@ -6583,60 +6607,122 @@
       "f": "596848",
       "ep": "585964",
       "r": "Hellen Alejandra Rincon Soler"
+    },
+    {
+      "i": "598044",
+      "t": "419_PR_FI_HU001_Consultar_Validar_Deposito_FraccionamientoIndividual",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598034",
+      "ep": "585964",
+      "r": "Cristian David Gimbuel Cuevas",
+      "az": 1
+    },
+    {
+      "i": "598047",
+      "t": "419_PR_FI_HU002_Registrar_FraccionamientoIndividual",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598034",
+      "ep": "585964",
+      "r": "",
+      "az": 1
+    },
+    {
+      "i": "598049",
+      "t": "419_PR_TEC001_Arquitectura_de_Datos",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "596848",
+      "ep": "585964",
+      "r": "Lina Maria Usme Marin",
+      "az": 1
+    },
+    {
+      "i": "598055",
+      "t": "419_PR_FI_HU003_Autorizacion_Rechazo_FraccionamientoIndividual",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598034",
+      "ep": "585964",
+      "r": "",
+      "az": 1
+    },
+    {
+      "i": "598062",
+      "t": "419_PR_HU001_Descargar_y_Carga_Plantilla_Asociación_modificación_proceso_DJ",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598054",
+      "ep": "585964",
+      "r": "",
+      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 386,
-    "n_hu_activas": 386,
+    "n_hu": 391,
+    "n_hu_activas": 391,
     "hu_sin_feature": 12,
-    "n_feature": 173,
+    "n_feature": 175,
     "n_epic": 17,
-    "n_feature_con_hu": 66,
+    "n_feature_con_hu": 68,
     "feature_sin_hu": 107,
     "hu_omitidas": 0,
-    "pct_global": 0.829,
+    "pct_global": 0.8198,
     "term_global": 123,
     "feature_sin_frente": 2,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 1,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
-    "feature_removidas_excluidas": 0
+    "feature_removidas_excluidas": 0,
+    "hu_desde_api_azure": 5
   },
   "cmi": {
-    "tactico": 0.2636,
-    "estrategico": 0.1412,
-    "n": 170,
+    "tactico": 0.2608,
+    "estrategico": 0.1395,
+    "n": 172,
     "d": 24,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 170,
+    "feat_total": 172,
     "feat_ent": 24,
-    "hu_total": 374,
+    "hu_total": 379,
     "buckets": {
       "100": 123,
       "75": 152,
       "50": 20,
-      "20": 57,
-      "0": 22
+      "20": 58,
+      "0": 26
     },
     "hu_buckets": {
       "100": 123,
       "75": 152,
       "50": 20,
-      "20": 57,
-      "0": 22
+      "20": 58,
+      "0": 26
     },
     "feat_buckets": {
       "100": 24,
       "75": 20,
       "50": 4,
       "20": 12,
-      "0": 110
+      "0": 112
     },
-    "n_con_hu": 66,
+    "n_con_hu": 68,
     "n_sin_hu": 104,
     "n_cerr_sin_hu": 3,
-    "n_vigentes": 173
+    "n_fuera_ind": 0,
+    "n_vigentes": 175
   }
 }

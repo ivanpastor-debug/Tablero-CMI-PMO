@@ -8,9 +8,9 @@
       "i": "83469",
       "t": "Afiliaciones y Novedades",
       "n_f": 69,
-      "n": 490,
+      "n": 491,
       "term": 280,
-      "pct": 0.8454
+      "pct": 0.8441
     },
     {
       "i": "83437",
@@ -1205,10 +1205,10 @@
       "e": "1. En Planeacion",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
-      "n": 1,
+      "n": 2,
       "term": 0,
-      "pct": 0.08,
-      "n_pct": 1,
+      "pct": 0.16,
+      "n_pct": 2,
       "tac": 0.0
     },
     {
@@ -11608,10 +11608,22 @@
     {
       "i": "597911",
       "t": "560619_HU002_Legalización automática de empleadores recibidos del SAT (archivo 3-1)",
-      "e": "1. Levantamiento",
+      "e": "3. Aprobación de HU y Artefactos",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.08,
+      "v": 0.16,
+      "f": "560619",
+      "ep": "83469",
+      "r": "Jerson Octavio Lopez Hernandez",
+      "az": 1
+    },
+    {
+      "i": "598053",
+      "t": "560619_HU003_Legalización automática de relaciones laborales de dependientes recibidas del SAT (archivo 3-7)",
+      "e": "3. Aprobación de HU y Artefactos",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.16,
       "f": "560619",
       "ep": "83469",
       "r": "Jerson Octavio Lopez Hernandez",
@@ -11619,15 +11631,15 @@
     }
   ],
   "kpi": {
-    "n_hu": 907,
-    "n_hu_activas": 907,
+    "n_hu": 908,
+    "n_hu_activas": 908,
     "hu_sin_feature": 0,
     "n_feature": 132,
     "n_epic": 2,
     "n_feature_con_hu": 98,
     "feature_sin_hu": 34,
     "hu_omitidas": 0,
-    "pct_global": 0.8325,
+    "pct_global": 0.8319,
     "term_global": 469,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -11644,20 +11656,20 @@
     "isEpics": false,
     "feat_total": 129,
     "feat_ent": 20,
-    "hu_total": 907,
+    "hu_total": 908,
     "buckets": {
       "100": 469,
       "75": 271,
       "50": 0,
       "20": 28,
-      "0": 139
+      "0": 140
     },
     "hu_buckets": {
       "100": 469,
       "75": 271,
       "50": 0,
       "20": 28,
-      "0": 139
+      "0": 140
     },
     "feat_buckets": {
       "100": 20,
@@ -11669,6 +11681,7 @@
     "n_con_hu": 98,
     "n_sin_hu": 31,
     "n_cerr_sin_hu": 3,
+    "n_fuera_ind": 0,
     "n_vigentes": 132
   },
   "rqc": {
