@@ -1,8 +1,8 @@
 {
   "codigo": "407",
-  "corte": "2026-12-10",
-  "generado": "2026-12-10 08:52",
-  "archivo": "HU_407_20261210.csv",
+  "corte": "2026-12-14",
+  "generado": "2026-12-14 09:19",
+  "archivo": "HU_407_20261214.csv",
   "epics": [
     {
       "i": "188047",
@@ -26,7 +26,7 @@
       "n_f": 5,
       "n": 17,
       "term": 5,
-      "pct": 0.5412
+      "pct": 0.6118
     },
     {
       "i": "163592",
@@ -105,8 +105,8 @@
       "t": "Mejora continua de calidad del código",
       "n_f": 2,
       "n": 4,
-      "term": 1,
-      "pct": 0.475
+      "term": 2,
+      "pct": 0.675
     },
     {
       "i": "484766",
@@ -442,9 +442,9 @@
       "ept": "Reportes",
       "n": 4,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.8,
       "n_pct": 4,
-      "tac": 0.2
+      "tac": 0.5
     },
     {
       "i": "188051",
@@ -753,10 +753,10 @@
       "ep": "524219",
       "ept": "Mejora continua de calidad del código",
       "n": 1,
-      "term": 0,
-      "pct": 0.2,
+      "term": 1,
+      "pct": 1.0,
       "n_pct": 1,
-      "tac": 0.0
+      "tac": 1.0
     },
     {
       "i": "534632",
@@ -7951,10 +7951,10 @@
     {
       "i": "524248",
       "t": "Validación y mejora de calidad — Backend ERP Fiscalía (Laravel)",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "524245",
       "ep": "524219",
       "r": "Doris Estefania Bohorquez Ruiz"
@@ -8171,24 +8171,24 @@
     {
       "i": "550594",
       "t": "HU791_FGNV2_Bienes Más (+)_Reporte_Proyección_Plan_Necesidades_Vista Listado Reporte_V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "550569",
       "ep": "422214",
-      "r": "Laura Alexandra Aristizabal Angel"
+      "r": "Angela Maria Guacheta Ibarra"
     },
     {
       "i": "551802",
       "t": "HU792_FGNV2_Bienes Más (+)_Reporte_Proyección_Plan_Necesidades_Vista Crear Reporte_V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "550569",
       "ep": "422214",
-      "r": "Laura Alexandra Aristizabal Angel"
+      "r": "Angela Maria Guacheta Ibarra"
     },
     {
       "i": "558428",
@@ -8204,24 +8204,24 @@
     {
       "i": "558515",
       "t": "HU793_FGNV2_Bienes_Proyección_Plan_Necesidades_Generar_Excel_V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "550569",
       "ep": "422214",
-      "r": "Laura Alexandra Aristizabal Angel"
+      "r": "Angela Maria Guacheta Ibarra"
     },
     {
       "i": "558554",
       "t": "HU794_FGNV2_Bienes_Proyección_Plan_Necesidades_Generar_PDF_V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "550569",
       "ep": "422214",
-      "r": "Laura Alexandra Aristizabal Angel"
+      "r": "Angela Maria Guacheta Ibarra"
     },
     {
       "i": "559897",
@@ -8398,45 +8398,45 @@
     "n_feature_con_hu": 54,
     "feature_sin_hu": 3,
     "hu_omitidas": 0,
-    "pct_global": 0.9338,
-    "term_global": 627,
+    "pct_global": 0.937,
+    "term_global": 628,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
-    "feature_100_sin_cerrar": 18,
+    "feature_100_sin_cerrar": 19,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 4
   },
   "cmi": {
-    "tactico": 0.7305,
-    "estrategico": 0.6481,
+    "tactico": 0.7546,
+    "estrategico": 0.6667,
     "n": 54,
-    "d": 35,
+    "d": 36,
     "u": "funcionalidades",
     "isEpics": false,
     "feat_total": 54,
-    "feat_ent": 35,
+    "feat_ent": 36,
     "hu_total": 610,
     "buckets": {
-      "100": 549,
+      "100": 550,
       "75": 0,
-      "50": 9,
-      "20": 10,
-      "0": 42
+      "50": 13,
+      "20": 6,
+      "0": 41
     },
     "hu_buckets": {
-      "100": 549,
+      "100": 550,
       "75": 0,
-      "50": 9,
-      "20": 10,
-      "0": 42
+      "50": 13,
+      "20": 6,
+      "0": 41
     },
     "feat_buckets": {
-      "100": 35,
+      "100": 36,
       "75": 0,
-      "50": 5,
-      "20": 5,
-      "0": 9
+      "50": 6,
+      "20": 4,
+      "0": 8
     },
     "n_con_hu": 54,
     "n_sin_hu": 0,

@@ -1,8 +1,8 @@
 {
   "codigo": "414",
-  "corte": "2026-12-10",
-  "generado": "2026-12-10 08:52",
-  "archivo": "HU_414_20261210.csv",
+  "corte": "2026-12-14",
+  "generado": "2026-12-14 09:19",
+  "archivo": "HU_414_20261214.csv",
   "epics": [
     {
       "i": "270309",
@@ -41,16 +41,16 @@
       "t": "Administrador del Gestor Web + Listas inteligentes.",
       "n_f": 3,
       "n": 28,
-      "term": 17,
-      "pct": 0.8286
+      "term": 27,
+      "pct": 0.9714
     },
     {
       "i": "460466",
       "t": "Migración Elementor - Bricks",
       "n_f": 3,
       "n": 27,
-      "term": 15,
-      "pct": 0.6585
+      "term": 25,
+      "pct": 0.963
     },
     {
       "i": "236314",
@@ -113,8 +113,8 @@
       "t": "Red Positiva+Salud - Puntos de Atención",
       "n_f": 2,
       "n": 11,
-      "term": 8,
-      "pct": 0.9455
+      "term": 10,
+      "pct": 0.9818
     },
     {
       "i": "236349",
@@ -449,10 +449,10 @@
       "ep": "460466",
       "ept": "Migración Elementor - Bricks",
       "n": 14,
-      "term": 11,
-      "pct": 0.8929,
+      "term": 14,
+      "pct": 1.0,
       "n_pct": 14,
-      "tac": 0.8286
+      "tac": 1.0
     },
     {
       "i": "236410",
@@ -521,10 +521,10 @@
       "ep": "536643",
       "ept": "Administrador del Gestor Web + Listas inteligentes.",
       "n": 10,
-      "term": 0,
-      "pct": 0.6,
+      "term": 10,
+      "pct": 1.0,
       "n_pct": 10,
-      "tac": 0.2
+      "tac": 1.0
     },
     {
       "i": "309304",
@@ -545,10 +545,10 @@
       "ep": "460466",
       "ept": "Migración Elementor - Bricks",
       "n": 9,
-      "term": 0,
-      "pct": 0.1422,
+      "term": 7,
+      "pct": 0.8889,
       "n_pct": 9,
-      "tac": 0.0444
+      "tac": 0.8222
     },
     {
       "i": "549038",
@@ -617,15 +617,15 @@
       "ep": "460474",
       "ept": "Red Positiva+Salud - Puntos de Atención",
       "n": 7,
-      "term": 5,
-      "pct": 0.9429,
+      "term": 6,
+      "pct": 0.9714,
       "n_pct": 7,
-      "tac": 0.8571
+      "tac": 0.9286
     },
     {
       "i": "469374",
       "t": "Validación QA migración Pensionados FASTAPI",
-      "e": "2. En Curso",
+      "e": "1. En Planeacion",
       "ep": "460468",
       "ept": "Migración BackEnd Pensionados.",
       "n": 7,
@@ -773,10 +773,10 @@
       "ep": "460474",
       "ept": "Red Positiva+Salud - Puntos de Atención",
       "n": 4,
-      "term": 3,
-      "pct": 0.95,
+      "term": 4,
+      "pct": 1.0,
       "n_pct": 4,
-      "tac": 0.875
+      "tac": 1.0
     },
     {
       "i": "236308",
@@ -7318,13 +7318,13 @@
     {
       "i": "477722",
       "t": "PUNT_HU0001_IntegracionPuntosdeAtención-Sucursales-ARLyAP",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "461415",
       "ep": "460474",
-      "r": "Alix Fraile"
+      "r": ""
     },
     {
       "i": "478473",
@@ -7681,13 +7681,13 @@
     {
       "i": "525565",
       "t": "HU0006_ParametrizarBotonDescargaGuiaABC",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "460510",
       "ep": "460474",
-      "r": "Alix Fraile"
+      "r": ""
     },
     {
       "i": "533378",
@@ -7736,90 +7736,90 @@
     {
       "i": "534420",
       "t": "hu-migr-004-refactorizacion-por-componente",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.5,
+      "v": 1.0,
       "f": "485525",
       "ep": "460466",
-      "r": "Joshua Aranza Cubides"
+      "r": ""
     },
     {
       "i": "534426",
       "t": "hu-migr-005-repositorio-version-empaquetado",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.5,
+      "v": 1.0,
       "f": "485525",
       "ep": "460466",
-      "r": "Joshua Aranza Cubides"
+      "r": ""
     },
     {
       "i": "534433",
       "t": "hu-migr-006-pruebas-documentacion",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.5,
+      "v": 1.0,
       "f": "485525",
       "ep": "460466",
-      "r": "Joshua Aranza Cubides"
+      "r": ""
     },
     {
       "i": "535609",
       "t": "HU-MIGR-009 — Sistema de diseño DSN en Bricks y coordinación con UX",
-      "e": "0. Pendiente Levantamiento",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.04,
+      "v": 1.0,
       "f": "460524",
       "ep": "460466",
-      "r": "Joshua Aranza Cubides"
+      "r": ""
     },
     {
       "i": "535614",
       "t": "HU-MIGR-010 — Construcción de páginas y plantillas con paridad contra producción",
-      "e": "0. Pendiente Levantamiento",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.04,
+      "v": 1.0,
       "f": "460524",
       "ep": "460466",
-      "r": "Joshua Aranza Cubides"
+      "r": ""
     },
     {
       "i": "535615",
       "t": "HU-MIGR-011 — Componentes complejos",
-      "e": "0. Pendiente Levantamiento",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.04,
+      "v": 1.0,
       "f": "460524",
       "ep": "460466",
-      "r": "Joshua Aranza Cubides"
+      "r": ""
     },
     {
       "i": "535616",
       "t": "HU-MIGR-012 — Contenido, medios y datos",
-      "e": "0. Pendiente Levantamiento",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.04,
+      "v": 1.0,
       "f": "460524",
       "ep": "460466",
-      "r": "Joshua Aranza Cubides"
+      "r": ""
     },
     {
       "i": "535617",
       "t": "HU-MIGR-013 — Calidad",
-      "e": "0. Pendiente Levantamiento",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.04,
+      "v": 1.0,
       "f": "460524",
       "ep": "460466",
-      "r": "Joshua Aranza Cubides"
+      "r": ""
     },
     {
       "i": "535618",
@@ -7835,24 +7835,24 @@
     {
       "i": "535619",
       "t": "HU-MIGR-015 — Promoción y corte",
-      "e": "0. Pendiente Levantamiento",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.04,
+      "v": 1.0,
       "f": "460524",
       "ep": "460466",
-      "r": "Joshua Aranza Cubides"
+      "r": ""
     },
     {
       "i": "535620",
       "t": "HU-MIGR-016 — Supervisión del plan de plugins a medida",
-      "e": "0. Pendiente Levantamiento",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.04,
+      "v": 1.0,
       "f": "460524",
       "ep": "460466",
-      "r": "Joshua Aranza Cubides"
+      "r": ""
     },
     {
       "i": "535621",
@@ -8066,112 +8066,112 @@
     {
       "i": "565830",
       "t": "HU_001_GEWE_Usuarios y acceso",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.6,
+      "v": 1.0,
       "f": "565829",
       "ep": "536643",
-      "r": "Alix Fraile"
+      "r": ""
     },
     {
       "i": "565831",
       "t": "HU_002_GEWE_Asignación de URL, permisos y periodicidad",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.6,
+      "v": 1.0,
       "f": "565829",
       "ep": "536643",
-      "r": "Alix Fraile"
+      "r": ""
     },
     {
       "i": "565832",
       "t": "HU_003_GEWE_Configuración de periodicidades y avisos",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.6,
+      "v": 1.0,
       "f": "565829",
       "ep": "536643",
-      "r": "Alix Fraile"
+      "r": ""
     },
     {
       "i": "565833",
       "t": "HU_004_GEWE_Asociación de documento a URL por el publicador",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.6,
+      "v": 1.0,
       "f": "565829",
       "ep": "536643",
-      "r": "Alix Fraile"
+      "r": ""
     },
     {
       "i": "565834",
       "t": "HU_005_GEWE_Publicación asistida por Aranda",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.6,
+      "v": 1.0,
       "f": "565829",
       "ep": "536643",
-      "r": "Alix Fraile"
+      "r": ""
     },
     {
       "i": "565835",
       "t": "HU_006_GEWE_Historial de la URL y exportación",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.6,
+      "v": 1.0,
       "f": "565829",
       "ep": "536643",
-      "r": "Alix Fraile"
+      "r": ""
     },
     {
       "i": "565836",
       "t": "HU_007_GEWE_Matriz de seguimiento",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.6,
+      "v": 1.0,
       "f": "565829",
       "ep": "536643",
-      "r": "Alix Fraile"
+      "r": ""
     },
     {
       "i": "565837",
       "t": "HU_008_GEWE_Tablero de indicadores",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.6,
+      "v": 1.0,
       "f": "565829",
       "ep": "536643",
-      "r": "Alix Fraile"
+      "r": ""
     },
     {
       "i": "565838",
       "t": "HU_009_GEWE_Reclamar y campana de avisos",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.6,
+      "v": 1.0,
       "f": "565829",
       "ep": "536643",
-      "r": "Alix Fraile"
+      "r": ""
     },
     {
       "i": "565839",
       "t": "HU_010_GEWE_Configuración de correos y listas",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.6,
+      "v": 1.0,
       "f": "565829",
       "ep": "536643",
-      "r": "Alix Fraile"
+      "r": ""
     },
     {
       "i": "573050",
@@ -8216,45 +8216,45 @@
     "n_feature_con_hu": 88,
     "feature_sin_hu": 19,
     "hu_omitidas": 0,
-    "pct_global": 0.9544,
-    "term_global": 557,
+    "pct_global": 0.976,
+    "term_global": 579,
     "feature_sin_frente": 6,
     "hu_sin_frente": 21,
-    "feature_100_sin_cerrar": 68,
+    "feature_100_sin_cerrar": 71,
     "feature_estado_ajeno": 56,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 0
   },
   "cmi": {
-    "tactico": 0.7729,
-    "estrategico": 0.7103,
+    "tactico": 0.7911,
+    "estrategico": 0.7383,
     "n": 107,
-    "d": 76,
+    "d": 79,
     "u": "funcionalidades",
     "isEpics": false,
     "feat_total": 107,
-    "feat_ent": 76,
+    "feat_ent": 79,
     "hu_total": 584,
     "buckets": {
-      "100": 545,
+      "100": 567,
       "75": 0,
-      "50": 3,
-      "20": 16,
-      "0": 20
+      "50": 1,
+      "20": 3,
+      "0": 13
     },
     "hu_buckets": {
-      "100": 545,
+      "100": 567,
       "75": 0,
-      "50": 3,
-      "20": 16,
-      "0": 20
+      "50": 1,
+      "20": 3,
+      "0": 13
     },
     "feat_buckets": {
-      "100": 76,
-      "75": 7,
+      "100": 79,
+      "75": 6,
       "50": 1,
-      "20": 1,
-      "0": 22
+      "20": 0,
+      "0": 21
     },
     "n_con_hu": 88,
     "n_sin_hu": 19,

@@ -1,8 +1,8 @@
 {
   "codigo": "019",
-  "corte": "2026-12-10",
-  "generado": "2026-12-10 08:52",
-  "archivo": "HU_019_20261210.csv",
+  "corte": "2026-12-14",
+  "generado": "2026-12-14 09:19",
+  "archivo": "HU_019_20261214.csv",
   "epics": [
     {
       "i": "388889",
@@ -51,6 +51,14 @@
       "n": 2,
       "term": 2,
       "pct": 1.0
+    },
+    {
+      "i": "595214",
+      "t": "019_Integraciones",
+      "n_f": 1,
+      "n": 2,
+      "term": 0,
+      "pct": 0.16
     },
     {
       "i": "388888",
@@ -203,6 +211,18 @@
       "pct": 1.0,
       "n_pct": 2,
       "tac": 1.0
+    },
+    {
+      "i": "595228",
+      "t": "019_Integraciones_DOCUM",
+      "e": "1. En Planeacion",
+      "ep": "595214",
+      "ept": "019_Integraciones",
+      "n": 2,
+      "term": 0,
+      "pct": 0.16,
+      "n_pct": 2,
+      "tac": 0.0
     },
     {
       "i": "392752",
@@ -2315,18 +2335,51 @@
       "f": "392763",
       "ep": "388889",
       "r": "tania.goenaga wimbu.co"
+    },
+    {
+      "i": "595255",
+      "t": "HU373 - CRM Agora Adaptación del servicio de sincronización de TRD entre Agora CRM y DOCUM",
+      "e": "3. Aprobación de HU y Artefactos",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.16,
+      "f": "595228",
+      "ep": "595214",
+      "r": "victor.camelo wimbu.co"
+    },
+    {
+      "i": "595339",
+      "t": "PRY-POSITIVA - HU357 - CRM Agora Control de tamaño de archivos en radicación",
+      "e": "3. Aprobación de HU y Artefactos",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.16,
+      "f": "595228",
+      "ep": "595214",
+      "r": "victor.camelo wimbu.co"
+    },
+    {
+      "i": "596892",
+      "t": "HU374 Previsualizador de documentos e imágenes para los módulos de CRM Ágora",
+      "e": "3. Aprobación de HU y Artefactos",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.16,
+      "f": null,
+      "ep": null,
+      "r": "Angie Julieth Parra"
     }
   ],
   "kpi": {
-    "n_hu": 178,
-    "n_hu_activas": 178,
-    "hu_sin_feature": 35,
-    "n_feature": 21,
-    "n_epic": 11,
-    "n_feature_con_hu": 13,
+    "n_hu": 181,
+    "n_hu_activas": 181,
+    "hu_sin_feature": 36,
+    "n_feature": 22,
+    "n_epic": 12,
+    "n_feature_con_hu": 14,
     "feature_sin_hu": 8,
     "hu_omitidas": 0,
-    "pct_global": 0.5733,
+    "pct_global": 0.5676,
     "term_global": 35,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -2336,39 +2389,39 @@
     "feature_removidas_excluidas": 0
   },
   "cmi": {
-    "tactico": 0.3769,
-    "estrategico": 0.1905,
-    "n": 21,
+    "tactico": 0.3597,
+    "estrategico": 0.1818,
+    "n": 22,
     "d": 4,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 21,
+    "feat_total": 22,
     "feat_ent": 4,
-    "hu_total": 143,
+    "hu_total": 145,
     "buckets": {
       "100": 31,
       "75": 44,
       "50": 0,
       "20": 7,
-      "0": 61
+      "0": 63
     },
     "hu_buckets": {
       "100": 31,
       "75": 44,
       "50": 0,
       "20": 7,
-      "0": 61
+      "0": 63
     },
     "feat_buckets": {
       "100": 4,
       "75": 3,
       "50": 2,
       "20": 1,
-      "0": 11
+      "0": 12
     },
-    "n_con_hu": 13,
+    "n_con_hu": 14,
     "n_sin_hu": 8,
     "n_cerr_sin_hu": 0,
-    "n_vigentes": 21
+    "n_vigentes": 22
   }
 }

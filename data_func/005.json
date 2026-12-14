@@ -1,8 +1,8 @@
 {
   "codigo": "005",
-  "corte": "2026-12-10",
-  "generado": "2026-12-10 08:52",
-  "archivo": "HU_005_20261210.csv",
+  "corte": "2026-12-14",
+  "generado": "2026-12-14 09:19",
+  "archivo": "HU_005_20261214.csv",
   "epics": [
     {
       "i": "2227",
@@ -15,18 +15,18 @@
     {
       "i": "82",
       "t": "Evolutivos",
-      "n_f": 15,
-      "n": 63,
-      "term": 37,
-      "pct": 0.7933
+      "n_f": 16,
+      "n": 66,
+      "term": 36,
+      "pct": 0.7585
     },
     {
       "i": "578",
       "t": "Deuda Técnica y Contractual",
       "n_f": 2,
       "n": 72,
-      "term": 8,
-      "pct": 0.5465
+      "term": 9,
+      "pct": 0.5694
     },
     {
       "i": "4468",
@@ -48,9 +48,9 @@
       "i": "153",
       "t": "Deuda",
       "n_f": 1,
-      "n": 1,
+      "n": 2,
       "term": 0,
-      "pct": 0.3
+      "pct": 0.375
     },
     {
       "i": "_sin_frente",
@@ -69,9 +69,9 @@
       "ept": "Deuda Técnica y Contractual",
       "n": 36,
       "term": 1,
-      "pct": 0.5486,
+      "pct": 0.575,
       "n_pct": 36,
-      "tac": 0.3375
+      "tac": 0.3639
     },
     {
       "i": "4469",
@@ -165,9 +165,9 @@
       "ept": "Evolutivos",
       "n": 8,
       "term": 0,
-      "pct": 0.775,
+      "pct": 0.8,
       "n_pct": 8,
-      "tac": 0.6813
+      "tac": 0.75
     },
     {
       "i": "107",
@@ -288,6 +288,18 @@
       "pct": 1.0,
       "n_pct": 3,
       "tac": 1.0
+    },
+    {
+      "i": "1753",
+      "t": "PQRD Expres Superfinanciera",
+      "e": "2. En Curso",
+      "ep": "82",
+      "ept": "Evolutivos",
+      "n": 3,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 3,
+      "tac": 0.0
     },
     {
       "i": "2935",
@@ -506,6 +518,18 @@
       "tac": 1.0
     },
     {
+      "i": "4287",
+      "t": "Deuda",
+      "e": "New",
+      "ep": "153",
+      "ept": "Deuda",
+      "n": 2,
+      "term": 0,
+      "pct": 0.375,
+      "n_pct": 2,
+      "tac": 0.0
+    },
+    {
       "i": "125",
       "t": "Agente de extracción de información IA 2",
       "e": "New",
@@ -524,10 +548,10 @@
       "ep": "82",
       "ept": "Evolutivos",
       "n": 1,
-      "term": 1,
-      "pct": 1.0,
+      "term": 0,
+      "pct": 0.45,
       "n_pct": 1,
-      "tac": 1.0
+      "tac": 0.0
     },
     {
       "i": "646",
@@ -574,18 +598,6 @@
       "n": 1,
       "term": 0,
       "pct": 0.08,
-      "n_pct": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "1753",
-      "t": "PQRD Expres Superfinanciera",
-      "e": "2. En Curso",
-      "ep": "82",
-      "ept": "Evolutivos",
-      "n": 1,
-      "term": 0,
-      "pct": 0.17,
       "n_pct": 1,
       "tac": 0.0
     },
@@ -818,14 +830,14 @@
       "tac": 1.0
     },
     {
-      "i": "4287",
-      "t": "Deuda",
+      "i": "4883",
+      "t": "Ajuste de metadatos (proceso, subproceso, prefijo)",
       "e": "New",
-      "ep": "153",
-      "ept": "Deuda",
+      "ep": "82",
+      "ept": "Evolutivos",
       "n": 1,
       "term": 0,
-      "pct": 0.3,
+      "pct": 0.0,
       "n_pct": 1,
       "tac": 0.0
     },
@@ -1109,10 +1121,10 @@
       "ep": "578",
       "ept": "Deuda Técnica y Contractual",
       "n": 16,
-      "term": 0,
-      "pct": 0.4062,
+      "term": 1,
+      "pct": 0.45,
       "n_pct": 16,
-      "tac": 0.1781
+      "tac": 0.2406
     },
     {
       "i": "3467",
@@ -1579,10 +1591,10 @@
     {
       "i": "200",
       "t": "HU-SGDEA-TUT-01 - Adición de nuevas columnas al reporte de tutelas",
-      "e": "10. En Producción",
-      "p": "EN PRODUCCIÓN",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 1.0,
+      "v": 0.45,
       "f": "99",
       "ep": "82",
       "r": "Dario Lopez"
@@ -1915,7 +1927,7 @@
       "v": 0.5,
       "f": "601",
       "ep": "578",
-      "r": "Cristian Roa"
+      "r": "Angie Hernandez"
     },
     {
       "i": "612",
@@ -1942,10 +1954,10 @@
     {
       "i": "614",
       "t": "C001-Anexo1-Técnico 5.8.4. Permitir mecanismos de rectificación, actualización o supresión de la información registrada en la Solución.",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.45,
       "f": "601",
       "ep": "578",
       "r": "Mery Rojas"
@@ -2008,10 +2020,10 @@
     {
       "i": "620",
       "t": "C001-Anexo1-Técnico 5.9.10. El sistema y todos los componentes que le brindan soporte, deben contar con mecanismos de parametrización de auditoría",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "9. Esperando Despliegue UAT-PROD",
+      "p": "PENDIENTE POR DESPLEGAR EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.3,
+      "v": 0.95,
       "f": "601",
       "ep": "578",
       "r": "Jorge Barragan"
@@ -2069,7 +2081,7 @@
       "v": 0.5,
       "f": "601",
       "ep": "578",
-      "r": "Cristian Roa"
+      "r": "Angie Hernandez"
     },
     {
       "i": "626",
@@ -2080,18 +2092,18 @@
       "v": 0.5,
       "f": "601",
       "ep": "578",
-      "r": "Cristian Roa"
+      "r": "Angie Hernandez"
     },
     {
       "i": "627",
-      "t": "C001-Anexo2-SGD 2.2.9.",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "t": "C001-Anexo2-SGD 2.2.9. Cuando el usuario captura un documento que tiene más de una versión, la Solución debe permitir al usuario elegir",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.6,
       "f": "601",
       "ep": "578",
-      "r": "Yessica Mendoza"
+      "r": "Jose Fernando Lozano Murcia"
     },
     {
       "i": "628",
@@ -2140,10 +2152,10 @@
     {
       "i": "632",
       "t": "C004-Anexo-Técnico 4.4 IA: generación de resúmenes inteligentes y extracción de entidades clave.",
-      "e": "6.2 Ajustes DEV",
-      "p": "DESARROLLO",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.45,
+      "v": 0.6,
       "f": "601",
       "ep": "578",
       "r": "Yessica Mendoza"
@@ -2322,7 +2334,7 @@
       "v": 0.8,
       "f": "86",
       "ep": "82",
-      "r": "Esteban Pallares"
+      "r": "Jhonatan Rocha"
     },
     {
       "i": "1637",
@@ -2370,14 +2382,14 @@
     },
     {
       "i": "1754",
-      "t": "Gestion  PQRSD Express",
-      "e": "4. Refinamiento",
+      "t": "HU-PE-01 Configurar la vigencia de la regla PQRD Express y los departamentos cobijados",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.17,
+      "v": 0.2,
       "f": "1753",
       "ep": "82",
-      "r": "Jhostin Ladino"
+      "r": "Dario Lopez"
     },
     {
       "i": "1994",
@@ -2487,7 +2499,7 @@
       "v": 0.8,
       "f": "86",
       "ep": "82",
-      "r": "Esteban Pallares"
+      "r": "Jhonatan Rocha"
     },
     {
       "i": "2172",
@@ -2498,7 +2510,7 @@
       "v": 0.8,
       "f": "86",
       "ep": "82",
-      "r": "Mery Rojas"
+      "r": "Jhonatan Rocha"
     },
     {
       "i": "2180",
@@ -2509,7 +2521,7 @@
       "v": 0.8,
       "f": "86",
       "ep": "82",
-      "r": "Mery Rojas"
+      "r": "Jhonatan Rocha"
     },
     {
       "i": "2184",
@@ -2520,7 +2532,7 @@
       "v": 0.8,
       "f": "86",
       "ep": "82",
-      "r": "Esteban Pallares"
+      "r": "Jhonatan Rocha"
     },
     {
       "i": "2187",
@@ -2531,7 +2543,7 @@
       "v": 0.8,
       "f": "86",
       "ep": "82",
-      "r": "Esteban Pallares"
+      "r": "Jhonatan Rocha"
     },
     {
       "i": "2188",
@@ -2542,18 +2554,18 @@
       "v": 0.8,
       "f": "86",
       "ep": "82",
-      "r": "Esteban Pallares"
+      "r": "Jhonatan Rocha"
     },
     {
       "i": "2189",
       "t": "HU-DA-08_Mantener_permisos_equivalentes_y_la_vigencia_de_la_sesion_corporativa",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "86",
       "ep": "82",
-      "r": "Esteban Pallares"
+      "r": "Jhonatan Rocha"
     },
     {
       "i": "2223",
@@ -4272,6 +4284,50 @@
       "r": "Davis Diaz Mestra"
     },
     {
+      "i": "4865",
+      "t": "HU-PE-02 Registrar automáticamente como PQRD Express las quejas y reclamos de los departamentos cobijados",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "1753",
+      "ep": "82",
+      "r": "Dario Lopez"
+    },
+    {
+      "i": "4868",
+      "t": "HU-PE-03 Consultar la evidencia de la conversión a PQRD Express en el detalle del radicado",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "1753",
+      "ep": "82",
+      "r": "Dario Lopez"
+    },
+    {
+      "i": "4886",
+      "t": "HU_ 01",
+      "e": "New",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.0,
+      "f": "4883",
+      "ep": "82",
+      "r": ""
+    },
+    {
+      "i": "4940",
+      "t": "JOB Expedientes UAT",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.45,
+      "f": "4287",
+      "ep": "153",
+      "r": "Yessica Mendoza"
+    },
+    {
       "i": "3285",
       "t": "NEG 002 Análisis Cronograma Proyecto Cifrado De Datos",
       "e": "New",
@@ -4334,10 +4390,10 @@
     {
       "i": "3357",
       "t": "VUL 001 Reporte Positiva CRIXO",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.3,
+      "v": 1.0,
       "f": "3275",
       "ep": "578",
       "r": "Cristian Roa",
@@ -4477,58 +4533,58 @@
     }
   ],
   "kpi": {
-    "n_hu": 298,
-    "n_hu_activas": 298,
+    "n_hu": 302,
+    "n_hu_activas": 302,
     "hu_sin_feature": 1,
-    "n_feature": 92,
+    "n_feature": 93,
     "n_epic": 6,
-    "n_feature_con_hu": 65,
+    "n_feature_con_hu": 66,
     "feature_sin_hu": 27,
     "hu_omitidas": 0,
-    "pct_global": 0.8307,
+    "pct_global": 0.8269,
     "term_global": 200,
     "feature_sin_frente": 11,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 1,
-    "feature_estado_ajeno": 11,
+    "feature_estado_ajeno": 12,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 0,
     "hu_desde_api_azure": 17
   },
   "cmi": {
-    "tactico": 0.7024,
-    "estrategico": 0.6282,
-    "n": 78,
-    "d": 49,
+    "tactico": 0.6829,
+    "estrategico": 0.6076,
+    "n": 79,
+    "d": 48,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 78,
-    "feat_ent": 49,
-    "hu_total": 297,
+    "feat_total": 79,
+    "feat_ent": 48,
+    "hu_total": 301,
     "buckets": {
       "100": 200,
-      "75": 31,
+      "75": 33,
       "50": 0,
       "20": 15,
-      "0": 51
+      "0": 53
     },
     "hu_buckets": {
       "100": 200,
-      "75": 31,
+      "75": 33,
       "50": 0,
       "20": 15,
-      "0": 51
+      "0": 53
     },
     "feat_buckets": {
-      "100": 49,
-      "75": 4,
-      "50": 2,
-      "20": 3,
-      "0": 20
+      "100": 48,
+      "75": 5,
+      "50": 1,
+      "20": 4,
+      "0": 21
     },
-    "n_con_hu": 65,
+    "n_con_hu": 66,
     "n_sin_hu": 13,
     "n_cerr_sin_hu": 14,
-    "n_vigentes": 92
+    "n_vigentes": 93
   }
 }

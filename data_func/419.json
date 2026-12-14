@@ -1,8 +1,8 @@
 {
   "codigo": "419",
-  "corte": "2026-12-10",
-  "generado": "2026-12-10 08:52",
-  "archivo": "Consolidado 419 (DEP + RAMA · 2026-12-10)",
+  "corte": "2026-12-14",
+  "generado": "2026-12-14 09:18",
+  "archivo": "Consolidado 419 (DEP + RAMA · 2026-12-14)",
   "epics": [
     {
       "i": "417341",
@@ -26,7 +26,7 @@
       "n_f": 23,
       "n": 163,
       "term": 1,
-      "pct": 0.6098
+      "pct": 0.6411
     },
     {
       "i": "379729",
@@ -50,7 +50,7 @@
       "n_f": 12,
       "n": 74,
       "term": 0,
-      "pct": 0.4695
+      "pct": 0.4573
     },
     {
       "i": "373564",
@@ -167,10 +167,10 @@
     {
       "i": "585964",
       "t": "419_EP_RAMA_ PRIORIZACIÓN_9",
-      "n_f": 3,
-      "n": 11,
+      "n_f": 4,
+      "n": 17,
       "term": 0,
-      "pct": 0.2
+      "pct": 0.2612
     },
     {
       "i": "360689",
@@ -366,14 +366,14 @@
     {
       "i": "399896",
       "t": "419_PB_GESTION DE NOVEDADES USUARIOS ENTES COACTIVOS",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "531917",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
       "n": 18,
       "term": 0,
-      "pct": 0.5333,
+      "pct": 0.8,
       "n_pct": 18,
-      "tac": 0.2333
+      "tac": 0.5
     },
     {
       "i": "387995",
@@ -467,9 +467,9 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
       "n": 14,
       "term": 0,
-      "pct": 0.65,
+      "pct": 0.6357,
       "n_pct": 14,
-      "tac": 0.3571
+      "tac": 0.3357
     },
     {
       "i": "376228",
@@ -1124,14 +1124,14 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
       "n": 7,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.5714,
       "n_pct": 7,
       "tac": 0.2
     },
     {
       "i": "565852",
       "t": "SP8_PB_F12_PARAMETRIZACION ORDEN DE PAGO PERMANENTE CREACION Y ACTUALIZACION",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "531917",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
       "n": 7,
@@ -1143,14 +1143,14 @@
     {
       "i": "574522",
       "t": "SP8_PB_F3_PAGO CENTRALIZADO MASIVO",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "577399",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 7,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.5429,
       "n_pct": 7,
-      "tac": 0.2
+      "tac": 0.2429
     },
     {
       "i": "574555",
@@ -1160,9 +1160,9 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 7,
       "term": 0,
-      "pct": 0.5429,
+      "pct": 0.5,
       "n_pct": 7,
-      "tac": 0.2429
+      "tac": 0.2
     },
     {
       "i": "574560",
@@ -1455,14 +1455,14 @@
     {
       "i": "575218",
       "t": "SP8_PB_F7_EXCLUSIÓN DE PRESCRIPCIÓN MASIVA",
-      "e": "2. En Curso",
+      "e": "1. En Planeacion",
       "ep": "577399",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 6,
       "term": 0,
-      "pct": 0.55,
+      "pct": 0.4,
       "n_pct": 6,
-      "tac": 0.25
+      "tac": 0.1333
     },
     {
       "i": "318932",
@@ -2639,6 +2639,18 @@
       "tac": 0.0
     },
     {
+      "i": "585941",
+      "t": "PR_F3_EMITIR COMUNICADO EMBARGO",
+      "e": "2. En Curso",
+      "ep": "585964",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
+      "n": 5,
+      "term": 0,
+      "pct": 0.408,
+      "n_pct": 5,
+      "tac": 0.16
+    },
+    {
       "i": "360577",
       "t": "419_FT_RAMA_ADMINISTRACIÓN_DE_DEPENDENCIAS",
       "e": "4. Cerrado",
@@ -2771,6 +2783,18 @@
       "tac": 0.2
     },
     {
+      "i": "596848",
+      "t": "PR_F1_ANULACION DE OPERACIONES NO MONETARIAS",
+      "e": "1. En Planeacion",
+      "ep": "585964",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
+      "n": 4,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 4,
+      "tac": 0.0
+    },
+    {
       "i": "360597",
       "t": "419_FT_RAMA_ADMINISTRAR ENTIDADES",
       "e": "4. Cerrado",
@@ -2881,18 +2905,6 @@
     {
       "i": "585895",
       "t": "PR_F5_PAGO POR CONVERSIÓN INDIVIDUAL  (INGRESO, AUTORIZACION, RECHAZO). FLUJO DE AUTORIZACION",
-      "e": "1. En Planeacion",
-      "ep": "585964",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
-      "n": 3,
-      "term": 0,
-      "pct": 0.2,
-      "n_pct": 3,
-      "tac": 0.0
-    },
-    {
-      "i": "585941",
-      "t": "PR_F3_EMITIR COMUNICADO EMBARGO",
       "e": "1. En Planeacion",
       "ep": "585964",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
@@ -3391,10 +3403,10 @@
     },
     {
       "i": "594298",
-      "t": "SP10_PB_INFORME AUTOMATICO DE PLANEACION (OFICINA Y CONCEPTO: TOTALES CANTIDAD Y VALOR, EMITIDOS, PAGADOS Y PENDIENTES)",
+      "t": "SP11_PB_INFORME AUTOMATICO DE PLANEACION (OFICINA Y CONCEPTO: TOTALES CANTIDAD Y VALOR, EMITIDOS, PAGADOS Y PENDIENTES)",
       "e": "1. En Planeacion",
-      "ep": "591204",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_10",
+      "ep": "591205",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_11",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3404,10 +3416,10 @@
     },
     {
       "i": "594299",
-      "t": "SP10_PB_GENERACION DE REPORTE DPJMMC2 ENTREGA A CENTRO DE COMPUTO PARA IMPRESIÓN Y DISTRIBUCION EN PUNTO FISICO",
+      "t": "SP11_PB_GENERACION DE REPORTE DPJMMC2 ENTREGA A CENTRO DE COMPUTO PARA IMPRESIÓN Y DISTRIBUCION EN PUNTO FISICO",
       "e": "1. En Planeacion",
-      "ep": "591204",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_10",
+      "ep": "591205",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_11",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3417,10 +3429,10 @@
     },
     {
       "i": "594300",
-      "t": "SP10_PB_INFORME AUTOMATICO EDADES Y DESCARGAR FTP (EN TIDAD, AÑO, CANTIDAD Y VALOR) - ENTIDAD Y/O APLICA DJ,DA,DTV",
+      "t": "SP11_PB_INFORME AUTOMATICO EDADES Y DESCARGAR FTP (EN TIDAD, AÑO, CANTIDAD Y VALOR) - ENTIDAD Y/O APLICA DJ,DA,DTV",
       "e": "1. En Planeacion",
-      "ep": "591204",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_10",
+      "ep": "591205",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_11",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3430,10 +3442,10 @@
     },
     {
       "i": "594301",
-      "t": "SP10_PB_INFORME AUTOMATICO Y  DESCARGAS DISPONIBLES LISTADO PENDIENTES DE PAGO CUENTA JUDICIAL (DEFINIDO EN UN PERIODO DE TIEMPO, INFORMACION FIJA) ENTES COACTIVOS -CONCILIACIÓN",
+      "t": "SP11_PB_INFORME AUTOMATICO Y  DESCARGAS DISPONIBLES LISTADO PENDIENTES DE PAGO CUENTA JUDICIAL (DEFINIDO EN UN PERIODO DE TIEMPO, INFORMACION FIJA) ENTES COACTIVOS -CONCILIACIÓN",
       "e": "1. En Planeacion",
-      "ep": "591204",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_10",
+      "ep": "591205",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_11",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3443,10 +3455,10 @@
     },
     {
       "i": "594302",
-      "t": "SP10_PB_CONSULTA DJ POR ESPECIALIDAD - OFICINAS DE EJECUCION",
+      "t": "SP11_PB_CONSULTA DJ POR ESPECIALIDAD - OFICINAS DE EJECUCION",
       "e": "1. En Planeacion",
-      "ep": "591204",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_10",
+      "ep": "591205",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_11",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3664,10 +3676,10 @@
     },
     {
       "i": "594334",
-      "t": "SP11_PB_REPORTES HISTORICO CUENTA JUDICIAL (CONSULTA SUBORDINADA) Y CENTRALIZADO BAC (PARTES, PROCESO, CUENTA JUDICIAL)",
+      "t": "SP12_PB_REPORTES HISTORICO CUENTA JUDICIAL (CONSULTA SUBORDINADA) Y CENTRALIZADO BAC (PARTES, PROCESO, CUENTA JUDICIAL)",
       "e": "1. En Planeacion",
-      "ep": "591205",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_11",
+      "ep": "591206",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3677,10 +3689,10 @@
     },
     {
       "i": "594335",
-      "t": "SP11_PB_REPORTE DEPOSITOS EN PROCESO DE AUTORIZACION (DJ, PROCESO, FECHAS)- (CONSULTA SUBORDINADA)",
+      "t": "SP12_PB_REPORTE DEPOSITOS EN PROCESO DE AUTORIZACION (DJ, PROCESO, FECHAS)- (CONSULTA SUBORDINADA)",
       "e": "1. En Planeacion",
-      "ep": "591205",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_11",
+      "ep": "591206",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3690,10 +3702,10 @@
     },
     {
       "i": "594336",
-      "t": "SP11_PB_MIGRACION TRANSACCIONAL CANAL ALTERNO/ OFICINA: DESCARGAS DISPONIBLES /FTP",
+      "t": "SP12_PB_MIGRACION TRANSACCIONAL CANAL ALTERNO/ OFICINA: DESCARGAS DISPONIBLES /FTP",
       "e": "1. En Planeacion",
-      "ep": "591205",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_11",
+      "ep": "591206",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3703,10 +3715,10 @@
     },
     {
       "i": "594337",
-      "t": "SP11_PB_DETALLE MIGRACION TRANSACCIONAL CANAL ALTERNO/ OFICINA DESCARGAS DISPONIBLES",
+      "t": "SP12_PB_DETALLE MIGRACION TRANSACCIONAL CANAL ALTERNO/ OFICINA DESCARGAS DISPONIBLES",
       "e": "1. En Planeacion",
-      "ep": "591205",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_11",
+      "ep": "591206",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3716,10 +3728,10 @@
     },
     {
       "i": "594338",
-      "t": "SP11_PB_REPORTES ADMINISTRATIVOS -TODAS LAS OP PWT (TRANSACCIONES MONETARIAS Y OPERACIONES DE CONSULTA 413, CANAL VIRTUAL 13 TX 53, 55,57)",
+      "t": "SP12_PB_REPORTES ADMINISTRATIVOS -TODAS LAS OP PWT (TRANSACCIONES MONETARIAS Y OPERACIONES DE CONSULTA 413, CANAL VIRTUAL 13 TX 53, 55,57)",
       "e": "1. En Planeacion",
-      "ep": "591205",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_11",
+      "ep": "591206",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3729,10 +3741,10 @@
     },
     {
       "i": "594339",
-      "t": "SP11_PB_REPORTE AUTOMATICODIARIO DESCARGAS DISPONIBLES / DEMANDA POR PERIODO DE TIEMPO DE TRANSACCIONES PWT II (OP,CV, FR,PR, CE OPP, INTEGRACIONES RAMA) FECHAS INFORME MAGALY",
+      "t": "SP12_PB_REPORTE AUTOMATICODIARIO DESCARGAS DISPONIBLES / DEMANDA POR PERIODO DE TIEMPO DE TRANSACCIONES PWT II (OP,CV, FR,PR, CE OPP, INTEGRACIONES RAMA) FECHAS INFORME MAGALY",
       "e": "1. En Planeacion",
-      "ep": "591205",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_11",
+      "ep": "591206",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3742,10 +3754,10 @@
     },
     {
       "i": "594340",
-      "t": "SP11_PB_REFINAMIENTO SPRINT 20",
+      "t": "SP12_PB_REFINAMIENTO SPRINT 20",
       "e": "1. En Planeacion",
-      "ep": "591205",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_11",
+      "ep": "591206",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3755,10 +3767,10 @@
     },
     {
       "i": "594341",
-      "t": "SP11_PB_INTEGRACIONES SPRINT 20",
+      "t": "SP12_PB_INTEGRACIONES SPRINT 20",
       "e": "1. En Planeacion",
-      "ep": "591205",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_11",
+      "ep": "591206",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3768,10 +3780,10 @@
     },
     {
       "i": "594342",
-      "t": "SP11_PB_CUENTAS JUDICIALES IMPLEMENTADAS PWT MES/AÑO (JEFATURAS) (PRECONDICION SI ALMENOS 1 CUENTA JUDICIAL NO QUEDA HABILITADA O MASIFICADA)",
+      "t": "SP12_PB_CUENTAS JUDICIALES IMPLEMENTADAS PWT MES/AÑO (JEFATURAS) (PRECONDICION SI ALMENOS 1 CUENTA JUDICIAL NO QUEDA HABILITADA O MASIFICADA)",
       "e": "1. En Planeacion",
-      "ep": "591205",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_11",
+      "ep": "591206",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3781,10 +3793,10 @@
     },
     {
       "i": "594343",
-      "t": "SP11_PB_BALANCE DIARIO (SALDO FINAL DIAN O MES ANTRIOS + MOVIMIENTO EMISIONES Y PAGOS =SALDO FINAL)",
+      "t": "SP12_PB_BALANCE DIARIO (SALDO FINAL DIAN O MES ANTRIOS + MOVIMIENTO EMISIONES Y PAGOS =SALDO FINAL)",
       "e": "1. En Planeacion",
-      "ep": "591205",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_11",
+      "ep": "591206",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3911,10 +3923,10 @@
     },
     {
       "i": "594368",
-      "t": "SP12_PB_INFORMES TRANSACCIONES MASIVAS POR CUENTA JUDICIAL (INFORMES MENSUALES)",
+      "t": "SP13_PB_INFORMES TRANSACCIONES MASIVAS POR CUENTA JUDICIAL (INFORMES MENSUALES)",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591207",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3924,10 +3936,10 @@
     },
     {
       "i": "594369",
-      "t": "SP12_PB_GENERACION DE QRY - CONSULTAS A DEMANDA 31519",
+      "t": "SP13_PB_GENERACION DE QRY - CONSULTAS A DEMANDA 31519",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591207",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3937,10 +3949,10 @@
     },
     {
       "i": "594370",
-      "t": "SP12_PB_GENERAR Y DESCARGAR",
+      "t": "SP13_PB_GENERAR Y DESCARGAR",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591207",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3950,10 +3962,10 @@
     },
     {
       "i": "594371",
-      "t": "SP12_PB_BALANCES CUENTA JUDICIAL",
+      "t": "SP13_PB_BALANCES CUENTA JUDICIAL",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591207",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3963,10 +3975,10 @@
     },
     {
       "i": "594372",
-      "t": "SP12_PB_DISTRIBUCION DE RENDIMIENTOS",
+      "t": "SP13_PB_DISTRIBUCION DE RENDIMIENTOS",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591207",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3976,10 +3988,10 @@
     },
     {
       "i": "594373",
-      "t": "SP12_PB_REFINAMIENTO SPRINT 21",
+      "t": "SP13_PB_REFINAMIENTO SPRINT 21",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591207",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -3989,10 +4001,10 @@
     },
     {
       "i": "594374",
-      "t": "SP12_PB_INTEGRACIONES SPRINT 21",
+      "t": "SP13_PB_INTEGRACIONES SPRINT 21",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591207",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4002,10 +4014,10 @@
     },
     {
       "i": "594375",
-      "t": "SP12_PB_HISTORICO DE INFORMACION",
+      "t": "SP13_PB_HISTORICO DE INFORMACION",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591207",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4015,10 +4027,10 @@
     },
     {
       "i": "594376",
-      "t": "SP12_PB_CONSULTA DJ POR ESPECIALIDAD - OFICINAS DE EJECUCION",
+      "t": "SP14_PB_CONSULTA DJ POR ESPECIALIDAD - OFICINAS DE EJECUCION",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591208",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4028,10 +4040,10 @@
     },
     {
       "i": "594377",
-      "t": "SP12_PB_CONSULTA NUMERO DE TITULO - CONVERSION (ORIGEN - DESTINO)",
+      "t": "SP14_PB_CONSULTA NUMERO DE TITULO - CONVERSION (ORIGEN - DESTINO)",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591208",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4041,10 +4053,10 @@
     },
     {
       "i": "594378",
-      "t": "SP12_PB_CONSULTAS SUBORDINADAS - TRANSVERSAL",
+      "t": "SP14_PB_CONSULTAS SUBORDINADAS - TRANSVERSAL",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591208",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4054,10 +4066,10 @@
     },
     {
       "i": "594379",
-      "t": "SP12_PB_CONSULTA BANCO POPULAR (PREIMPRESO)",
+      "t": "SP14_PB_CONSULTA BANCO POPULAR (PREIMPRESO)",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591208",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4067,10 +4079,10 @@
     },
     {
       "i": "594380",
-      "t": "SP12_PB_CONSULTA TIT.INMEDIATOS -(SIST.ANTERIOR)",
+      "t": "SP14_PB_CONSULTA TIT.INMEDIATOS -(SIST.ANTERIOR)",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591208",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4080,10 +4092,10 @@
     },
     {
       "i": "594381",
-      "t": "SP12_PB_CONSULTA X NUMERO PREIMPRESO TITULO FISICO PARA CONSULTAR NUMERO DE DJ",
+      "t": "SP14_PB_CONSULTA X NUMERO PREIMPRESO TITULO FISICO PARA CONSULTAR NUMERO DE DJ",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591208",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4093,10 +4105,10 @@
     },
     {
       "i": "594382",
-      "t": "SP12_PB_REIMPRESION DE TITULOS",
+      "t": "SP14_PB_REIMPRESION DE TITULOS",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591208",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4106,10 +4118,10 @@
     },
     {
       "i": "594383",
-      "t": "SP12_PB_REPORTE AUTOMATICO DIARIO DESCARGAS DISPONIBLES / DEMANDA POR PERIODO DE TIEMPO DE TRANSACCIONES PWT II (OP,CV, FR,PR, CE OPP, INTEGRACIONES RAMA) FECHAS",
+      "t": "SP14_PB_REPORTE AUTOMATICO DIARIO DESCARGAS DISPONIBLES / DEMANDA POR PERIODO DE TIEMPO DE TRANSACCIONES PWT II (OP,CV, FR,PR, CE OPP, INTEGRACIONES RAMA) FECHAS",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591208",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4119,10 +4131,10 @@
     },
     {
       "i": "594384",
-      "t": "SP12_PB_GENERACION REPORTES A DEMANDA Y ENTREGA DE INFORMACION (RAMA)",
+      "t": "SP14_PB_GENERACION REPORTES A DEMANDA Y ENTREGA DE INFORMACION (RAMA)",
       "e": "1. En Planeacion",
-      "ep": "591206",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_12",
+      "ep": "591208",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4184,10 +4196,10 @@
     },
     {
       "i": "594404",
-      "t": "SP13_PB_CLAVE TRANSACCIONAL",
+      "t": "SP14_PB_CLAVE TRANSACCIONAL",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591208",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4197,10 +4209,10 @@
     },
     {
       "i": "594405",
-      "t": "SP13_PB_MONITOREO TRANSACCIONAL PAGOS CON ABONO A CUENTA PWTII (ACH-BREB)",
+      "t": "SP14_PB_MONITOREO TRANSACCIONAL PAGOS CON ABONO A CUENTA PWTII (ACH-BREB)",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591208",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4210,10 +4222,10 @@
     },
     {
       "i": "594406",
-      "t": "SP13_PB_REFINAMIENTO SPRINT 22",
+      "t": "SP14_PB_REFINAMIENTO SPRINT 22",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591208",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4223,10 +4235,10 @@
     },
     {
       "i": "594407",
-      "t": "SP13_PB_INTEGRACIONES SPRINT 22",
+      "t": "SP14_PB_INTEGRACIONES SPRINT 22",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591208",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4236,10 +4248,10 @@
     },
     {
       "i": "594408",
-      "t": "SP13_PB_NITS EXONERADOS COMISIONES E IVA",
+      "t": "SP14_PB_NITS EXONERADOS COMISIONES E IVA",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591208",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4249,10 +4261,10 @@
     },
     {
       "i": "594409",
-      "t": "SP13_PB_GESTION DE ALERTAS",
+      "t": "SP14_PB_GESTION DE ALERTAS",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591208",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4262,10 +4274,10 @@
     },
     {
       "i": "594410",
-      "t": "SP13_PB_INTEGRACION COBIS PROCESO - DPJFORCO",
+      "t": "SP15_PB_INTEGRACION COBIS PROCESO - DPJFORCO",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591209",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4275,10 +4287,10 @@
     },
     {
       "i": "594411",
-      "t": "SP13_PB_MARCACION DEPOSITOS POR COBROS IRREGULARES",
+      "t": "SP15_PB_MARCACION DEPOSITOS POR COBROS IRREGULARES",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591209",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4288,10 +4300,10 @@
     },
     {
       "i": "594412",
-      "t": "SP13_PB_REGISTRAR LOG DE SISTEMA E INTEGRACIONES (ERRORES)",
+      "t": "SP15_PB_REGISTRAR LOG DE SISTEMA E INTEGRACIONES (ERRORES)",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591209",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4301,10 +4313,10 @@
     },
     {
       "i": "594413",
-      "t": "SP13_PB_TABLERO DE CONTROL PRINCIPALES CIFRAS DEL PRODUCTO",
+      "t": "SP15_PB_TABLERO DE CONTROL PRINCIPALES CIFRAS DEL PRODUCTO",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591209",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4314,10 +4326,10 @@
     },
     {
       "i": "594414",
-      "t": "SP13_PB_LOG DE AUDITORIA (CONSULTA Y REPORTES TODO EL SISTEMA - APLICA TODOS LOS USUARIOS PWT II",
+      "t": "SP15_PB_LOG DE AUDITORIA (CONSULTA Y REPORTES TODO EL SISTEMA - APLICA TODOS LOS USUARIOS PWT II",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591209",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4327,10 +4339,10 @@
     },
     {
       "i": "594415",
-      "t": "SP13_PB_REFINAMIENTO SPRINT 23",
+      "t": "SP15_PB_REFINAMIENTO SPRINT 23",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591209",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4340,10 +4352,10 @@
     },
     {
       "i": "594416",
-      "t": "SP13_PB_INTEGRACIONES SPRINT 23",
+      "t": "SP16_PB_INTEGRACIONES SPRINT 23",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591210",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4353,10 +4365,10 @@
     },
     {
       "i": "594417",
-      "t": "SP13_PB_CONSULTAR LOGS DE AUDITORIA SISTEMA E INTEGRACIONES",
+      "t": "SP16_PB_CONSULTAR LOGS DE AUDITORIA SISTEMA E INTEGRACIONES",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591210",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4366,10 +4378,10 @@
     },
     {
       "i": "594418",
-      "t": "SP13_PB_CONSULTA LOG DE TRANSACCIONES,  PARAMETRIZACIONES, CONSULTAS Y REPORTES REALIZADAS PWT II. FILTROS (FUNCIONALIDAD O TRANSACCION, PERIODO DE TIEMPO, PROCESO, DEPOSITO, USUARIO)",
+      "t": "SP16_PB_CONSULTA LOG DE TRANSACCIONES,  PARAMETRIZACIONES, CONSULTAS Y REPORTES REALIZADAS PWT II. FILTROS (FUNCIONALIDAD O TRANSACCION, PERIODO DE TIEMPO, PROCESO, DEPOSITO, USUARIO)",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591210",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4379,10 +4391,10 @@
     },
     {
       "i": "594419",
-      "t": "SP13_PB_CONSULTAR LOGS DE AUDITORIA SISTEMA E INTEGRACIONES",
+      "t": "SP16_PB_CONSULTAR LOGS DE AUDITORIA SISTEMA E INTEGRACIONES",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591210",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4392,10 +4404,10 @@
     },
     {
       "i": "594420",
-      "t": "SP13_PB_PUBLICACIÓN Y PARAMETRIZACIÓN DE INFORMACIÓN (CARGAR VIDEOS, GUIAS, DOCUMENTOS, NOTIFICACIÓN DE JUZGADOS)",
+      "t": "SP16_PB_PUBLICACIÓN Y PARAMETRIZACIÓN DE INFORMACIÓN (CARGAR VIDEOS, GUIAS, DOCUMENTOS, NOTIFICACIÓN DE JUZGADOS)",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591210",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4405,10 +4417,10 @@
     },
     {
       "i": "594421",
-      "t": "SP13_PB_CONSULTA LOG POR NUMERO DE OFICIO Y ESTADO DE TRANSACCIÓN (APROBADA Y/O ANULADA). VALIDAR CONSECUTIVOS OFICIOS.",
+      "t": "SP16_PB_CONSULTA LOG POR NUMERO DE OFICIO Y ESTADO DE TRANSACCIÓN (APROBADA Y/O ANULADA). VALIDAR CONSECUTIVOS OFICIOS.",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591210",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4418,10 +4430,10 @@
     },
     {
       "i": "594422",
-      "t": "SP13_PB_LOG DE AUDITORIA (CONSULTA Y REPORTES TODO EL SISTEMA - APLICA TODOS LOS USUARIOS PWT II",
+      "t": "SP16_PB_LOG DE AUDITORIA (CONSULTA Y REPORTES TODO EL SISTEMA - APLICA TODOS LOS USUARIOS PWT II",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591210",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4431,10 +4443,10 @@
     },
     {
       "i": "594423",
-      "t": "SP13_PB_LOG DE AUDITORIA (TRANSACCIONAL - APLICA TODOS LOS USUARIOS PWT II.",
+      "t": "SP16_PB_LOG DE AUDITORIA (TRANSACCIONAL - APLICA TODOS LOS USUARIOS PWT II.",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591210",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4444,10 +4456,10 @@
     },
     {
       "i": "594424",
-      "t": "SP13_PB_LOG DE AUDITORIA PARAMETRIA - APLICA TODOS LOS USUARIOS PWT II. SE DEBE IDENTIFICAR EL CAMBIO DE UN PARAMETRO CON TODA LA TRAZA",
+      "t": "SP16_PB_LOG DE AUDITORIA PARAMETRIA - APLICA TODOS LOS USUARIOS PWT II. SE DEBE IDENTIFICAR EL CAMBIO DE UN PARAMETRO CON TODA LA TRAZA",
       "e": "1. En Planeacion",
-      "ep": "591207",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_13",
+      "ep": "591210",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4522,10 +4534,10 @@
     },
     {
       "i": "594444",
-      "t": "SP14_PB_LOGS DE SISTEMA (SO - INTEGRACIONES) Y SEGURIDAD (ACCESSO Y AMENAZAS) Y RED (CONECTIVIDAD)",
+      "t": "SP16_PB_LOGS DE SISTEMA (SO - INTEGRACIONES) Y SEGURIDAD (ACCESSO Y AMENAZAS) Y RED (CONECTIVIDAD)",
       "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
+      "ep": "591210",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4535,10 +4547,10 @@
     },
     {
       "i": "594445",
-      "t": "SP14_PB_CONSULTA TRANSACCIONES ANULADAS",
+      "t": "SP16_PB_CONSULTA TRANSACCIONES ANULADAS",
       "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
+      "ep": "591210",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4548,10 +4560,10 @@
     },
     {
       "i": "594446",
-      "t": "SP14_PB_REGISTRAR Y CONSULTAR LOG DE NOTIFICACIONES Y ALERTAS",
+      "t": "SP16_PB_REGISTRAR Y CONSULTAR LOG DE NOTIFICACIONES Y ALERTAS",
       "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
+      "ep": "591210",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4561,10 +4573,10 @@
     },
     {
       "i": "594447",
-      "t": "SP14_PB_REGISTRAR LOG DE SEGURIDAD Y RED (AUTENTICAR, CREAR, ELIMINAR,MODIFICAR, ACTIVAR , DESACTIVAR, CONSULTAR Y ELIMINAR)",
+      "t": "SP16_PB_REGISTRAR LOG DE SEGURIDAD Y RED (AUTENTICAR, CREAR, ELIMINAR,MODIFICAR, ACTIVAR , DESACTIVAR, CONSULTAR Y ELIMINAR)",
       "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
+      "ep": "591210",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4574,205 +4586,10 @@
     },
     {
       "i": "594448",
-      "t": "SP14_PB_REGISTRAR LOG DE SISTEMA E INTEGRACIONES (ERRORES)",
+      "t": "SP16_PB_REGISTRAR LOG DE SISTEMA E INTEGRACIONES (ERRORES)",
       "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594449",
-      "t": "SP14_PB_INFORME DE MOVIMIENTO ACEPTADO - DIARIO",
-      "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594450",
-      "t": "SP14_PB_INFORME DE SUCURSALES Y AGENCIAS - DIARIO",
-      "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594451",
-      "t": "SP14_PB_ TITULOS PARA IMPRESIÓN - DIARIO",
-      "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594453",
-      "t": "SP14_PB_REFINAMIENTO SPRINT 24",
-      "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594454",
-      "t": "SP14_PB_INTEGRACIONES SPRINT 24",
-      "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594456",
-      "t": "SP14_PB_COMPROBANTES DE CUOTAS NO ABONADAS - DIARIO",
-      "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594457",
-      "t": "SP14_PB_INFORME DE CONTROL DE TITULOS EMITIDOS - DIARIO",
-      "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594458",
-      "t": "SP14_PB_LISTADOS DE DEPOSITOS Y TITULOS PAGADOS - DIARIO",
-      "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594459",
-      "t": "SP14_PB_SABANAS DE TITULOS INMEDIATOS - DIARIO",
-      "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594460",
-      "t": "SP14_PB_LISTADOS POR JUZGADOS CUOTAS ALIMENTARIAS - DIARIO",
-      "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594461",
-      "t": "SP14_PB_LISTADOS ESTADISTICOS ACTUALIZAR - DIARIO",
-      "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594462",
-      "t": "SP14_PB_ CARGUE PENDIENTE DE PAGOS - DIARIO",
-      "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594463",
-      "t": "SP14_PB_INFORME DE MOVIMIENTO ACEPTADO - MENSUAL",
-      "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594464",
-      "t": "SP14_PB_INFORME DE SUCURSALES Y AGENCIAS - MENSUAL",
-      "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594465",
-      "t": "SP14_PB_ TITULOS PARA IMPRESIÓN - MENSUAL",
-      "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
+      "ep": "591210",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -4926,175 +4743,6 @@
     {
       "i": "594491",
       "t": "SP15_PB_GESTION ALERTAS  OFICINAS",
-      "e": "1. En Planeacion",
-      "ep": "591209",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594492",
-      "t": "SP15_PB_COMPROBANTES DE CUOTAS NO ABONADAS - MENSUAL",
-      "e": "1. En Planeacion",
-      "ep": "591209",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594493",
-      "t": "SP15_PB_INFORME DE CONTROL DE TITULOS EMITIDOS - MENSUAL",
-      "e": "1. En Planeacion",
-      "ep": "591209",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594494",
-      "t": "SP15_PB_LISTADOS DE DEPOSITOS Y TITULOS PAGADOS - MENSUAL",
-      "e": "1. En Planeacion",
-      "ep": "591209",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594495",
-      "t": "SP15_PB_SABANAS DE TITULOS INMEDIATOS - MENSUAL",
-      "e": "1. En Planeacion",
-      "ep": "591209",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594496",
-      "t": "SP15_PB_LISTADOS POR JUZGADOS CUOTAS ALIMENTARIAS - MENSUAL",
-      "e": "1. En Planeacion",
-      "ep": "591209",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594497",
-      "t": "SP15_PB_LISTADOS ESTADISTICOS ACTUALIZAR - MENSUAL",
-      "e": "1. En Planeacion",
-      "ep": "591209",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594498",
-      "t": "SP15_PB_ CARGUE PENDIENTE DE PAGOS - MENSUAL",
-      "e": "1. En Planeacion",
-      "ep": "591209",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594499",
-      "t": "SP15_PB_REFINAMIENTO SPRINT 25",
-      "e": "1. En Planeacion",
-      "ep": "591209",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594500",
-      "t": "SP15_PB_INTEGRACIONES SPRINT 25",
-      "e": "1. En Planeacion",
-      "ep": "591209",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594501",
-      "t": "SP15_PB_INFORME DE MOVIMIENTO ACEPTADO - TRIMESTRAL",
-      "e": "1. En Planeacion",
-      "ep": "591209",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594502",
-      "t": "SP15_PB_INFORME DE SUCURSALES Y AGENCIAS - TRIMESTRAL",
-      "e": "1. En Planeacion",
-      "ep": "591209",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594503",
-      "t": "SP15_PB_TITULOS PARA IMPRESIÓN - TRIMESTRAL",
-      "e": "1. En Planeacion",
-      "ep": "591209",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594504",
-      "t": "SP15_PB_COMPROBANTES DE CUOTAS NO ABONADAS - TRIMESTRAL",
       "e": "1. En Planeacion",
       "ep": "591209",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
@@ -5329,97 +4977,6 @@
     {
       "i": "594536",
       "t": "SP16_PB_CONSULTA NUMERO DE TITULO - CONVERSION (ORIGEN - DESTINO)",
-      "e": "1. En Planeacion",
-      "ep": "591210",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594537",
-      "t": "SP16_PB_INFORME DE CONTROL DE TITULOS EMITIDOS - TRIMESTRAL",
-      "e": "1. En Planeacion",
-      "ep": "591210",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594538",
-      "t": "SP16_PB_LISTADOS DE DEPOSITOS Y TITULOS PAGADOS - TRIMESTRAL",
-      "e": "1. En Planeacion",
-      "ep": "591210",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594539",
-      "t": "SP16_PB_SABANAS DE TITULOS INMEDIATOS - TRIMESTRAL",
-      "e": "1. En Planeacion",
-      "ep": "591210",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594540",
-      "t": "SP16_PB_LISTADOS POR JUZGADOS CUOTAS ALIMENTARIAS - TRIMESTRAL",
-      "e": "1. En Planeacion",
-      "ep": "591210",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594541",
-      "t": "SP16_PB_LISTADOS ESTADISTICOS ACTUALIZAR - TRIMESTRAL",
-      "e": "1. En Planeacion",
-      "ep": "591210",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594542",
-      "t": "SP16_PB_ CARGUE PENDIENTE DE PAGOS - TRIMESTRAL",
-      "e": "1. En Planeacion",
-      "ep": "591210",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594544",
-      "t": "SP16_PB_TAREA DE MANTENIEMIENTO DEL SISTEMA",
       "e": "1. En Planeacion",
       "ep": "591210",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_16",
@@ -5728,10 +5285,10 @@
     },
     {
       "i": "594316",
-      "t": "SP10_PR_REFINAMIENTO SPRINT 18",
+      "t": "SP11_PR_REFINAMIENTO SPRINT 18",
       "e": "1. En Planeacion",
-      "ep": "591211",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_10",
+      "ep": "591212",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_11",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -5741,10 +5298,10 @@
     },
     {
       "i": "594317",
-      "t": "SP10_PR_HERRAMIENTA DE CUADRE",
+      "t": "SP11_PR_HERRAMIENTA DE CUADRE",
       "e": "1. En Planeacion",
-      "ep": "591211",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_10",
+      "ep": "591212",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_11",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -5897,10 +5454,10 @@
     },
     {
       "i": "594356",
-      "t": "SP11_PR_REFINAMIENTO SPRINT 19",
+      "t": "SP12_PR_REFINAMIENTO SPRINT 19",
       "e": "1. En Planeacion",
-      "ep": "591212",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_11",
+      "ep": "591213",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_12",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -5910,10 +5467,10 @@
     },
     {
       "i": "594357",
-      "t": "SP11_PR_BALANCES CUENTA JUDICIAL",
+      "t": "SP12_PR_BALANCES CUENTA JUDICIAL",
       "e": "1. En Planeacion",
-      "ep": "591212",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_11",
+      "ep": "591213",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_12",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -5923,10 +5480,10 @@
     },
     {
       "i": "594358",
-      "t": "SP11_PR_REPORTES HISTORICO CUENTA JUDICIAL (CONSULTA SUBORDINADA), (PARTES, PROCESO, CUENTA JUDICIAL)",
+      "t": "SP12_PR_REPORTES HISTORICO CUENTA JUDICIAL (CONSULTA SUBORDINADA), (PARTES, PROCESO, CUENTA JUDICIAL)",
       "e": "1. En Planeacion",
-      "ep": "591212",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_11",
+      "ep": "591213",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_12",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6092,10 +5649,10 @@
     },
     {
       "i": "594398",
-      "t": "SP12_PR_REFINAMIENTO SPRINT 20",
+      "t": "SP13_PR_REFINAMIENTO SPRINT 20",
       "e": "1. En Planeacion",
-      "ep": "591213",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_12",
+      "ep": "591214",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_13",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6105,10 +5662,10 @@
     },
     {
       "i": "594399",
-      "t": "SP12_PR_REPORTES AUTOMATICOS ENTES DE CONTROL Y DESCARGA FTP",
+      "t": "SP13_PR_REPORTES AUTOMATICOS ENTES DE CONTROL Y DESCARGA FTP",
       "e": "1. En Planeacion",
-      "ep": "591213",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_12",
+      "ep": "591214",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_13",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6404,10 +5961,10 @@
     },
     {
       "i": "594474",
-      "t": "SP14_PR_LISTADO - ENCRIPTADOS INTEGRACIONES A SIUGJ Y SISTEMAS PROCESALES",
+      "t": "SP13_PR_LISTADO - ENCRIPTADOS INTEGRACIONES A SIUGJ Y SISTEMAS PROCESALES",
       "e": "1. En Planeacion",
-      "ep": "591215",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_14",
+      "ep": "591214",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_13",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6417,10 +5974,10 @@
     },
     {
       "i": "594475",
-      "t": "SP14_PR_INFORME AUTOMATICO Y  DESCARGAS DISPONIBLES",
+      "t": "SP13_PR_INFORME AUTOMATICO Y  DESCARGAS DISPONIBLES",
       "e": "1. En Planeacion",
-      "ep": "591215",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_14",
+      "ep": "591214",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_13",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6430,10 +5987,10 @@
     },
     {
       "i": "594476",
-      "t": "SP14_PR_REPORTE AUTOMATICO DESCARAGS DISPONIBLES",
+      "t": "SP13_PR_REPORTE AUTOMATICO DESCARAGS DISPONIBLES",
       "e": "1. En Planeacion",
-      "ep": "591215",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_14",
+      "ep": "591214",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_13",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6443,10 +6000,10 @@
     },
     {
       "i": "594477",
-      "t": "SP14_PR_DJ SUCEPTIBLE A PRESCRIBIR CENTRALIZADO BAC",
+      "t": "SP13_PR_DJ SUCEPTIBLE A PRESCRIBIR CENTRALIZADO BAC",
       "e": "1. En Planeacion",
-      "ep": "591215",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_14",
+      "ep": "591214",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_13",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6456,10 +6013,10 @@
     },
     {
       "i": "594478",
-      "t": "SP14_PR_CONSULTAS SUBORDINADAS - TRANSVERSAL",
+      "t": "SP13_PR_CONSULTAS SUBORDINADAS - TRANSVERSAL",
       "e": "1. En Planeacion",
-      "ep": "591215",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_14",
+      "ep": "591214",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_13",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6469,10 +6026,10 @@
     },
     {
       "i": "594479",
-      "t": "SP14_PR_INFORMES TRANSACCIONES MASIVAS POR CUENTA JUDICIAL (INFORMES MENSUALES)",
+      "t": "SP13_PR_INFORMES TRANSACCIONES MASIVAS POR CUENTA JUDICIAL (INFORMES MENSUALES)",
       "e": "1. En Planeacion",
-      "ep": "591215",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_14",
+      "ep": "591214",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_13",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6547,10 +6104,10 @@
     },
     {
       "i": "594510",
-      "t": "SP15_PR_REFINAMIENTO SPRINT 21",
+      "t": "SP14_PR_REFINAMIENTO SPRINT 21",
       "e": "1. En Planeacion",
-      "ep": "591216",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_15",
+      "ep": "591215",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6560,10 +6117,10 @@
     },
     {
       "i": "594511",
-      "t": "SP15_PR_CONSULTA Y GENERACION REPORTES Y ENTREGA DE INFORMACION (RAMA)",
+      "t": "SP14_PR_CONSULTA Y GENERACION REPORTES Y ENTREGA DE INFORMACION (RAMA)",
       "e": "1. En Planeacion",
-      "ep": "591216",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_15",
+      "ep": "591215",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6573,10 +6130,10 @@
     },
     {
       "i": "594512",
-      "t": "SP15_PR_INTEROPERABILIDAD",
+      "t": "SP14_PR_INTEROPERABILIDAD",
       "e": "1. En Planeacion",
-      "ep": "591216",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_15",
+      "ep": "591215",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6586,10 +6143,10 @@
     },
     {
       "i": "594513",
-      "t": "SP15_PR_BACKUP",
+      "t": "SP14_PR_BACKUP",
       "e": "1. En Planeacion",
-      "ep": "591216",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_15",
+      "ep": "591215",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6599,10 +6156,10 @@
     },
     {
       "i": "594514",
-      "t": "SP15_PR_PARAMETRIZACION (A QUIEN SE ENTREGA) Y GENERACION INFORME CSJ, DESCARGAS DISPONIBLES (CUENTAS JUZGADO Y ENTES CSJ - CANTIDAD Y VALOR) PP, PAGADOS O EMISIONES",
+      "t": "SP14_PR_PARAMETRIZACION (A QUIEN SE ENTREGA) Y GENERACION INFORME CSJ, DESCARGAS DISPONIBLES (CUENTAS JUZGADO Y ENTES CSJ - CANTIDAD Y VALOR) PP, PAGADOS O EMISIONES",
       "e": "1. En Planeacion",
-      "ep": "591216",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_15",
+      "ep": "591215",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6612,10 +6169,10 @@
     },
     {
       "i": "594515",
-      "t": "SP15_PR_CONSULTA GENERAL DE DEPOSITOS (DJ, DA, DTV) CENTRALIZADO BAC Y OFICINAS (NUMERO DEPOSITO, CUENTA JUDICIAL, TIPO Y NUMERO DE ID PARTES PROCESALES (DTE, DDO, CONSIGNATE Y BENEFICIARIO) Y PROCESO)",
+      "t": "SP14_PR_CONSULTA GENERAL DE DEPOSITOS (DJ, DA, DTV) CENTRALIZADO BAC Y OFICINAS (NUMERO DEPOSITO, CUENTA JUDICIAL, TIPO Y NUMERO DE ID PARTES PROCESALES (DTE, DDO, CONSIGNATE Y BENEFICIARIO) Y PROCESO)",
       "e": "1. En Planeacion",
-      "ep": "591216",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_15",
+      "ep": "591215",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_14",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6703,10 +6260,10 @@
     },
     {
       "i": "594548",
-      "t": "SP16_PR_REPORTES ADMINISTRATIVOS -TODAS LAS OP PWT (TRANSACCIONES MONETARIAS Y OPERACIONES DE CONSULTA 413, CANAL VIRTUAL 13 TX 53, 55,57)",
+      "t": "SP15_PR_REPORTES ADMINISTRATIVOS -TODAS LAS OP PWT (TRANSACCIONES MONETARIAS Y OPERACIONES DE CONSULTA 413, CANAL VIRTUAL 13 TX 53, 55,57)",
       "e": "1. En Planeacion",
-      "ep": "591217",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_16",
+      "ep": "591216",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_15",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6716,10 +6273,10 @@
     },
     {
       "i": "594549",
-      "t": "SP16_PR_REGISTRAR LOG DE SEGURIDAD Y RED (AUTENTICAR, CREAR, ELIMINAR,MODIFICAR, ACTIVAR , DESACTIVAR, CONSULTAR Y ELIMINAR)",
+      "t": "SP15_PR_REGISTRAR LOG DE SEGURIDAD Y RED (AUTENTICAR, CREAR, ELIMINAR,MODIFICAR, ACTIVAR , DESACTIVAR, CONSULTAR Y ELIMINAR)",
       "e": "1. En Planeacion",
-      "ep": "591217",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_16",
+      "ep": "591216",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_15",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6729,10 +6286,10 @@
     },
     {
       "i": "594550",
-      "t": "SP16_PR_REGISTRAR LOG DE NOTIFICACIONES Y ALERTAS",
+      "t": "SP15_PR_REGISTRAR LOG DE NOTIFICACIONES Y ALERTAS",
       "e": "1. En Planeacion",
-      "ep": "591217",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_16",
+      "ep": "591216",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_15",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6742,10 +6299,10 @@
     },
     {
       "i": "594551",
-      "t": "SP16_PR_MONITOREO TRANSACCIONAL PAGOS CON ABONO A CUENTA PWTII (ACH-BREB)",
+      "t": "SP15_PR_MONITOREO TRANSACCIONAL PAGOS CON ABONO A CUENTA PWTII (ACH-BREB)",
       "e": "1. En Planeacion",
-      "ep": "591217",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_16",
+      "ep": "591216",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_15",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6755,10 +6312,10 @@
     },
     {
       "i": "594552",
-      "t": "SP16_PR_NOTIFICACION DE ALERTAS",
+      "t": "SP15_PR_NOTIFICACION DE ALERTAS",
       "e": "1. En Planeacion",
-      "ep": "591217",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_16",
+      "ep": "591216",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_15",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6768,10 +6325,10 @@
     },
     {
       "i": "594553",
-      "t": "SP16_PR_PUBLICACIÓN Y PARAMETRIZACIÓN DE INFORMACIÓN (CARGAR VIDEOS, GUIAS, DOCUMENTOS, NOTIFICACIÓN DE JUZGADOS)",
+      "t": "SP15_PR_PUBLICACIÓN Y PARAMETRIZACIÓN DE INFORMACIÓN (CARGAR VIDEOS, GUIAS, DOCUMENTOS, NOTIFICACIÓN DE JUZGADOS)",
       "e": "1. En Planeacion",
-      "ep": "591217",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_16",
+      "ep": "591216",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_15",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6781,10 +6338,10 @@
     },
     {
       "i": "594554",
-      "t": "SP16_PR_CONSULTA TRANSACCIONES ANULADAS",
+      "t": "SP15_PR_CONSULTA TRANSACCIONES ANULADAS",
       "e": "1. En Planeacion",
-      "ep": "591217",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_16",
+      "ep": "591216",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_15",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6794,10 +6351,10 @@
     },
     {
       "i": "594555",
-      "t": "SP16_PR_CONSULTA LOG DE TRANSACCIONES,  PARAMETRIZACIONES, CONSULTAS Y REPORTES REALIZADAS PWT II. FILTROS (FUNCIONALIDAD O TRANSACCION, PERIODO DE TIEMPO, PROCESO, DEPOSITO, USUARIO)",
+      "t": "SP15_PR_CONSULTA LOG DE TRANSACCIONES,  PARAMETRIZACIONES, CONSULTAS Y REPORTES REALIZADAS PWT II. FILTROS (FUNCIONALIDAD O TRANSACCION, PERIODO DE TIEMPO, PROCESO, DEPOSITO, USUARIO)",
       "e": "1. En Planeacion",
-      "ep": "591217",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_16",
+      "ep": "591216",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_15",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -6806,37 +6363,11 @@
       "tac": 0.0
     },
     {
-      "i": "594556",
-      "t": "SP16_PR_REFINAMIENTO SPRINT 23",
+      "i": "598034",
+      "t": "PR_F7_PAGO POR FRACCIONAMIENTO INDIVIDUAL (INGRESO, AUTORIZACION, RECHAZO)",
       "e": "1. En Planeacion",
-      "ep": "591217",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_16",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594557",
-      "t": "SP16_PR_CONSULTA LOG POR NUMERO DE OFICIO Y ESTADO DE TRANSACCIÓN (APROBADA Y/O ANULADA). VALIDAR CONSECUTIVOS OFICIOS.",
-      "e": "1. En Planeacion",
-      "ep": "591217",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_16",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594558",
-      "t": "SP16_PR_REFINAMIENTO SPRINT 24",
-      "e": "1. En Planeacion",
-      "ep": "591217",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_16",
+      "ep": "585964",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -11002,7 +10533,7 @@
       "v": 0.8,
       "f": "399896",
       "ep": "531917",
-      "r": "Julian Felipe Montoya Garcia"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "399921",
@@ -11194,21 +10725,21 @@
     {
       "i": "402960",
       "t": "419_PB_HU002_Gestion_Novedad_Usuario_EntesCoactivos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "399896",
       "ep": "531917",
-      "r": "Julian Felipe Montoya Garcia"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "402963",
       "t": "419_PB_HU003_Gestion_Novedad_Usuario_AutorizacionEntesCoactivos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "399896",
       "ep": "531917",
       "r": "Julian Felipe Montoya Garcia"
@@ -11216,13 +10747,13 @@
     {
       "i": "402965",
       "t": "419_PB_HU004_Detalle_Novedad_Usuarios",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "399896",
       "ep": "531917",
-      "r": "Julian Felipe Montoya Garcia"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "402974",
@@ -11546,57 +11077,57 @@
     {
       "i": "407039",
       "t": "419_PB_HU005_ConfiguracionSolicitud_Etapas",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "399896",
       "ep": "531917",
-      "r": "Julian Felipe Montoya Garcia"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "407045",
       "t": "419_PB_HU006_ActualizarInformacionNovedadTransitoria.",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "399896",
       "ep": "531917",
-      "r": "Julian Felipe Montoya Garcia"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "407048",
       "t": "419_PB_HU007_Solicitud_NovedadMasivaEstados_usuarios",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "399896",
       "ep": "531917",
-      "r": "Julian Felipe Montoya Garcia"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "407049",
       "t": "419_PB_HU008_Autorizacion_NovedadMasiva_Usuarios",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "399896",
       "ep": "531917",
-      "r": "Julian Felipe Montoya Garcia"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "407051",
       "t": "419_PB_HU009_GestionRevisionInformacion_NovedadMasiva_Usuarios",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "399896",
       "ep": "531917",
-      "r": "Julian Felipe Montoya Garcia"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "407054",
@@ -14384,13 +13915,13 @@
     {
       "i": "485688",
       "t": "419_PB_TEC001_Arquitectura de Datos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "399896",
       "ep": "531917",
-      "r": "Julian Felipe Montoya Garcia"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "485883",
@@ -15374,24 +14905,24 @@
     {
       "i": "513980",
       "t": "419_PB_HU012_Descargar_Plantilla_Inactivacion_UsuariosEntes",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "399896",
       "ep": "531917",
-      "r": "Julian Felipe Montoya Garcia"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "513988",
       "t": "419_PB_HU013_Cargar_Archivo_Inactivacion_UsuariosEntes",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "399896",
       "ep": "531917",
-      "r": "Julian Felipe Montoya Garcia"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "514063",
@@ -15952,7 +15483,7 @@
       "v": 0.5,
       "f": "535208",
       "ep": "577399",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Steven Pino Gonzales"
     },
     {
       "i": "532421",
@@ -15974,7 +15505,7 @@
       "v": 0.5,
       "f": "535208",
       "ep": "577399",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Steven Pino Gonzales"
     },
     {
       "i": "532616",
@@ -15985,7 +15516,7 @@
       "v": 0.5,
       "f": "535208",
       "ep": "577399",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Steven Pino Gonzales"
     },
     {
       "i": "532638",
@@ -15996,7 +15527,7 @@
       "v": 0.5,
       "f": "535208",
       "ep": "577399",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Steven Pino Gonzales"
     },
     {
       "i": "532679",
@@ -17079,10 +16610,10 @@
     {
       "i": "551789",
       "t": "419_PB_HU001_Cargar_Archivo_Masivo_de_Ordenes_de_Pago",
-      "e": "7. Backlog QA",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "551785",
       "ep": "531917",
       "r": "Juliana Andrea Arroyave Trujillo"
@@ -17090,10 +16621,10 @@
     {
       "i": "551791",
       "t": "419_PB_HU002_Autorizar_Rechazar_Cargue_Masivo_de_Ordenes_de_Pago",
-      "e": "7. Backlog QA",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "551785",
       "ep": "531917",
       "r": "Juliana Andrea Arroyave Trujillo"
@@ -17101,10 +16632,10 @@
     {
       "i": "551793",
       "t": "419_PB_HU003_Procesar_y_Generar_Orden_de_Pago_Oficina",
-      "e": "7. Backlog QA",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "551785",
       "ep": "531917",
       "r": "Juliana Andrea Arroyave Trujillo"
@@ -17112,10 +16643,10 @@
     {
       "i": "551794",
       "t": "419_PB_HU004_Procesar_y_Generar_Orden_de_Pago_Abono_a_Cuenta",
-      "e": "7. Backlog QA",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "551785",
       "ep": "531917",
       "r": "Juliana Andrea Arroyave Trujillo"
@@ -17123,10 +16654,10 @@
     {
       "i": "551796",
       "t": "419_PB_HU005_Consulta_Registros_no_Procesados_de_Cargue_Masivo_de_Ordenes de Pago",
-      "e": "7. Backlog QA",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "551785",
       "ep": "531917",
       "r": "Juliana Andrea Arroyave Trujillo"
@@ -17156,46 +16687,46 @@
     {
       "i": "553092",
       "t": "419_PB_HU006_Aplicar_Novedades_Programadas_Inactivacion_UsuariosEntes",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "399896",
       "ep": "531917",
-      "r": "Julian Felipe Montoya Garcia"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "553352",
       "t": "419_PB_HU003_Gestion_InactivacionEstados_UsuariosEntes",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "399896",
       "ep": "531917",
-      "r": "Julian Felipe Montoya Garcia"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "553368",
       "t": "419_PB_HU005_Resultado_Procesamiento_InactivacionEstados",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "399896",
       "ep": "531917",
-      "r": "Julian Felipe Montoya Garcia"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "553378",
       "t": "419_PB_HU004_Procesar_Registros_Inactivacion_UsuariosEntes",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "399896",
       "ep": "531917",
-      "r": "Julian Felipe Montoya Garcia"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "561017",
@@ -17244,13 +16775,13 @@
     {
       "i": "563026",
       "t": "419_PB_TEC002_Arquitectura_Tecnologica",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "399896",
       "ep": "531917",
-      "r": "Julian Felipe Montoya Garcia"
+      "r": "Jose Daniel Velasquez Gordon"
     },
     {
       "i": "564043",
@@ -17684,10 +17215,10 @@
     {
       "i": "566221",
       "t": "419_PB_Refinamiento_Ajuste_Creacion_Proceso_Individual",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "566210",
       "ep": "531917",
       "r": "Juliana Andrea Arroyave Trujillo"
@@ -17738,7 +17269,7 @@
     },
     {
       "i": "569017",
-      "t": "419_PB_HU001_Validar_solicitud_conversion_individual_CSJ",
+      "t": "419_PB_HU001_Validar_solicitud_conversion_individual_masivo_CSJ",
       "e": "2. En Curso",
       "p": "DESARROLLO",
       "a": 1,
@@ -17904,13 +17435,13 @@
     {
       "i": "571732",
       "t": "419_PB_TEC001_Arquitectura_Tecnologica_Ajuste_Correo_Beneficiario_y_Parametria_Listas_Inhibitorias_Orden_Pago",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "566189",
       "ep": "531917",
-      "r": "Steven Pino Gonzales"
+      "r": "Fabio Alexander Ruiz Torrejano"
     },
     {
       "i": "572040",
@@ -18080,10 +17611,10 @@
     {
       "i": "574540",
       "t": "419_PB_HU003_Gestionar_autorizacion_rechazo_pago_centralizado_masivo",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "574522",
       "ep": "577399",
       "r": "Nicolas Giraldo Arenas"
@@ -18119,7 +17650,7 @@
       "v": 0.5,
       "f": "574549",
       "ep": "577399",
-      "r": "William Alexis Rodríguez castaño"
+      "r": "Luisa Fernanda Escobar Marquez"
     },
     {
       "i": "574556",
@@ -18130,7 +17661,7 @@
       "v": 0.5,
       "f": "574549",
       "ep": "577399",
-      "r": "William Alexis Rodríguez castaño"
+      "r": "Luisa Fernanda Escobar Marquez"
     },
     {
       "i": "574557",
@@ -18141,7 +17672,7 @@
       "v": 0.5,
       "f": "574549",
       "ep": "577399",
-      "r": "William Alexis Rodríguez castaño"
+      "r": "Luisa Fernanda Escobar Marquez"
     },
     {
       "i": "574558",
@@ -18163,7 +17694,7 @@
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Cristhian Giraldo Orozco"
     },
     {
       "i": "574561",
@@ -18174,7 +17705,7 @@
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Cristhian Giraldo Orozco"
     },
     {
       "i": "574563",
@@ -18185,7 +17716,7 @@
       "v": 0.5,
       "f": "574560",
       "ep": "577399",
-      "r": "Kevin Martinez Palmieri"
+      "r": "Miguel Angel Marin Toro"
     },
     {
       "i": "574565",
@@ -18196,7 +17727,7 @@
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Cristhian Giraldo Orozco"
     },
     {
       "i": "574566",
@@ -18207,7 +17738,7 @@
       "v": 0.5,
       "f": "574560",
       "ep": "577399",
-      "r": "Kevin Martinez Palmieri"
+      "r": "Miguel Angel Marin Toro"
     },
     {
       "i": "574570",
@@ -18218,7 +17749,7 @@
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Cristhian Giraldo Orozco"
     },
     {
       "i": "574572",
@@ -18229,7 +17760,7 @@
       "v": 0.5,
       "f": "574560",
       "ep": "577399",
-      "r": "Kevin Martinez Palmieri"
+      "r": "Miguel Angel Marin Toro"
     },
     {
       "i": "574574",
@@ -18240,7 +17771,7 @@
       "v": 0.5,
       "f": "574560",
       "ep": "577399",
-      "r": "Kevin Martinez Palmieri"
+      "r": "Miguel Angel Marin Toro"
     },
     {
       "i": "574579",
@@ -18251,7 +17782,7 @@
       "v": 0.5,
       "f": "574560",
       "ep": "577399",
-      "r": "Kevin Martinez Palmieri"
+      "r": "Miguel Angel Marin Toro"
     },
     {
       "i": "574584",
@@ -18339,7 +17870,7 @@
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Cristhian Giraldo Orozco"
     },
     {
       "i": "574827",
@@ -18427,7 +17958,7 @@
       "v": 0.5,
       "f": "575182",
       "ep": "577399",
-      "r": "Yuliana Delgado Osorio"
+      "r": "William Alexis Rodríguez castaño"
     },
     {
       "i": "575217",
@@ -18438,7 +17969,7 @@
       "v": 0.5,
       "f": "575182",
       "ep": "577399",
-      "r": "Yuliana Delgado Osorio"
+      "r": "William Alexis Rodríguez castaño"
     },
     {
       "i": "575222",
@@ -18449,7 +17980,7 @@
       "v": 0.5,
       "f": "575219",
       "ep": "577399",
-      "r": "Guillermo Peñaranda Hernandez"
+      "r": "Juan Pablo Huertas Nuñez"
     },
     {
       "i": "575229",
@@ -18460,7 +17991,7 @@
       "v": 0.5,
       "f": "575219",
       "ep": "577399",
-      "r": "Guillermo Peñaranda Hernandez"
+      "r": "Juan Pablo Huertas Nuñez"
     },
     {
       "i": "575230",
@@ -18471,7 +18002,7 @@
       "v": 0.5,
       "f": "575218",
       "ep": "577399",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Dilan Alejandro Saavedra Melo"
     },
     {
       "i": "575232",
@@ -18482,7 +18013,7 @@
       "v": 0.5,
       "f": "575219",
       "ep": "577399",
-      "r": "Guillermo Peñaranda Hernandez"
+      "r": "Juan Pablo Huertas Nuñez"
     },
     {
       "i": "575239",
@@ -18493,7 +18024,7 @@
       "v": 0.5,
       "f": "575218",
       "ep": "577399",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Dilan Alejandro Saavedra Melo"
     },
     {
       "i": "575240",
@@ -18504,29 +18035,29 @@
       "v": 0.5,
       "f": "575219",
       "ep": "577399",
-      "r": "Guillermo Peñaranda Hernandez"
+      "r": "Juan Pablo Huertas Nuñez"
     },
     {
       "i": "575241",
       "t": "419_PB_HU003_Prescribir_Depósitos_Judiciales_Orden_Pago_Prescripción",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.2,
       "f": "575218",
       "ep": "577399",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Dilan Alejandro Saavedra Melo"
     },
     {
       "i": "575244",
       "t": "419_PB_HU004_Autorizar_y_Rechazar_Orden_Pago_Prescripción",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.2,
       "f": "575218",
       "ep": "577399",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Dilan Alejandro Saavedra Melo"
     },
     {
       "i": "575254",
@@ -18614,7 +18145,7 @@
       "v": 0.5,
       "f": "574549",
       "ep": "577399",
-      "r": "William Alexis Rodríguez castaño"
+      "r": "Luisa Fernanda Escobar Marquez"
     },
     {
       "i": "582163",
@@ -18625,7 +18156,7 @@
       "v": 0.5,
       "f": "574560",
       "ep": "577399",
-      "r": "Kevin Martinez Palmieri"
+      "r": "Miguel Angel Marin Toro"
     },
     {
       "i": "582382",
@@ -18647,7 +18178,7 @@
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Cristhian Giraldo Orozco"
     },
     {
       "i": "583115",
@@ -18674,13 +18205,13 @@
     {
       "i": "583347",
       "t": "419_PB_TEC001_Arquitectura_Tecnologica",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.8,
+      "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Cristhian Giraldo Orozco"
     },
     {
       "i": "583355",
@@ -18691,7 +18222,7 @@
       "v": 0.5,
       "f": "575182",
       "ep": "577399",
-      "r": "Yuliana Delgado Osorio"
+      "r": "William Alexis Rodríguez castaño"
     },
     {
       "i": "583360",
@@ -18702,7 +18233,7 @@
       "v": 0.5,
       "f": "575219",
       "ep": "577399",
-      "r": "Guillermo Peñaranda Hernandez"
+      "r": "Juan Pablo Huertas Nuñez"
     },
     {
       "i": "583374",
@@ -18713,7 +18244,7 @@
       "v": 0.5,
       "f": "535208",
       "ep": "577399",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Steven Pino Gonzales"
     },
     {
       "i": "583518",
@@ -18729,13 +18260,13 @@
     {
       "i": "583525",
       "t": "419_PB_TEC001_Arquitectura_Tecnologica",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.8,
+      "v": 0.5,
       "f": "575218",
       "ep": "577399",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Dilan Alejandro Saavedra Melo"
     },
     {
       "i": "583559",
@@ -18746,7 +18277,7 @@
       "v": 0.5,
       "f": "535208",
       "ep": "577399",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Steven Pino Gonzales"
     },
     {
       "i": "583561",
@@ -18790,7 +18321,7 @@
       "v": 0.5,
       "f": "575182",
       "ep": "577399",
-      "r": "Yuliana Delgado Osorio"
+      "r": "William Alexis Rodríguez castaño"
     },
     {
       "i": "583680",
@@ -18801,7 +18332,7 @@
       "v": 0.5,
       "f": "575218",
       "ep": "577399",
-      "r": "Shaira Yuleicy Paya Causil"
+      "r": "Dilan Alejandro Saavedra Melo"
     },
     {
       "i": "583683",
@@ -18834,7 +18365,7 @@
       "v": 0.5,
       "f": "575219",
       "ep": "577399",
-      "r": "Guillermo Peñaranda Hernandez"
+      "r": "Juan Pablo Huertas Nuñez"
     },
     {
       "i": "588558",
@@ -23030,13 +22561,13 @@
     {
       "i": "585950",
       "t": "419_PR_HU001_Consultar_Proceso_Comunicado_Embargo",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "585941",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Juan Diego Rincon Franco"
     },
     {
       "i": "585953",
@@ -23052,36 +22583,102 @@
     {
       "i": "585969",
       "t": "419_PR_HU002_Diligenciar_Editar_Comunicado_Embargo",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "585941",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Juan Diego Rincon Franco"
     },
     {
       "i": "585972",
       "t": "419_PR_HU003_Previsualizar_Enviar_Comunicado_Embargo",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "585941",
+      "ep": "585964",
+      "r": "Juan Diego Rincon Franco"
+    },
+    {
+      "i": "596662",
+      "t": "419_PR_TEC001_Arquitectura_de_Datos",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "585941",
+      "ep": "585964",
+      "r": "Juan Diego Rincon Franco"
+    },
+    {
+      "i": "596728",
+      "t": "419_PB_TEC002_Arquitectura_Tecnologica",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "585941",
+      "ep": "585964",
+      "r": "Juan Diego Rincon Franco"
+    },
+    {
+      "i": "596851",
+      "t": "419_PR_AONM_HU001_Consultar_Operaciones_No_Monetarias",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "585941",
+      "f": "596848",
+      "ep": "585964",
+      "r": "Hellen Alejandra Rincon Soler"
+    },
+    {
+      "i": "596864",
+      "t": "419_PR_AONM_HU002_Registrar_Solicitud_Anulacion",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "596848",
+      "ep": "585964",
+      "r": "Hellen Alejandra Rincon Soler"
+    },
+    {
+      "i": "596872",
+      "t": "419_PR_AONM_HU003_Gestionar_Autorizacion_o_Rechazo_Anulacion",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "596848",
+      "ep": "585964",
+      "r": "Hellen Alejandra Rincon Soler"
+    },
+    {
+      "i": "597843",
+      "t": "419_PR_AONM_HU004_Procesar_Anulacion",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "596848",
       "ep": "585964",
       "r": "Hellen Alejandra Rincon Soler"
     }
   ],
   "kpi": {
-    "n_hu": 1475,
-    "n_hu_activas": 1475,
+    "n_hu": 1481,
+    "n_hu_activas": 1481,
     "hu_sin_feature": 34,
-    "n_feature": 520,
+    "n_feature": 484,
     "n_epic": 36,
-    "n_feature_con_hu": 222,
-    "feature_sin_hu": 298,
+    "n_feature_con_hu": 223,
+    "feature_sin_hu": 261,
     "hu_omitidas": 0,
-    "pct_global": 0.8374,
+    "pct_global": 0.8384,
     "term_global": 560,
     "feature_sin_frente": 5,
     "hu_sin_frente": 0,
@@ -23091,39 +22688,39 @@
     "feature_removidas_excluidas": 21
   },
   "cmi": {
-    "tactico": 0.3009,
-    "estrategico": 0.1683,
-    "n": 511,
+    "tactico": 0.3243,
+    "estrategico": 0.1811,
+    "n": 475,
     "d": 86,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 511,
+    "feat_total": 475,
     "feat_ent": 86,
-    "hu_total": 1403,
+    "hu_total": 1409,
     "buckets": {
       "100": 543,
       "75": 470,
-      "50": 68,
-      "20": 283,
-      "0": 39
+      "50": 82,
+      "20": 271,
+      "0": 43
     },
     "hu_buckets": {
       "100": 543,
       "75": 470,
-      "50": 68,
-      "20": 283,
-      "0": 39
+      "50": 82,
+      "20": 271,
+      "0": 43
     },
     "feat_buckets": {
       "100": 86,
       "75": 60,
-      "50": 16,
-      "20": 44,
-      "0": 305
+      "50": 17,
+      "20": 42,
+      "0": 270
     },
-    "n_con_hu": 217,
-    "n_sin_hu": 294,
+    "n_con_hu": 218,
+    "n_sin_hu": 257,
     "n_cerr_sin_hu": 4,
-    "n_vigentes": 515
+    "n_vigentes": 479
   }
 }

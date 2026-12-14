@@ -1,16 +1,16 @@
 {
   "codigo": "420",
-  "corte": "2026-12-10",
-  "generado": "2026-12-10 08:52",
-  "archivo": "HU_420_20261210.csv",
+  "corte": "2026-12-14",
+  "generado": "2026-12-14 09:19",
+  "archivo": "HU_420_20261214.csv",
   "epics": [
     {
       "i": "357078",
       "t": "Cuentas médicas",
       "n_f": 14,
-      "n": 192,
+      "n": 196,
       "term": 153,
-      "pct": 0.9125
+      "pct": 0.9056
     },
     {
       "i": "357729",
@@ -25,8 +25,8 @@
       "t": "Transversales",
       "n_f": 5,
       "n": 76,
-      "term": 71,
-      "pct": 0.9513
+      "term": 73,
+      "pct": 0.9724
     },
     {
       "i": "357079",
@@ -50,7 +50,7 @@
       "n_f": 4,
       "n": 42,
       "term": 38,
-      "pct": 0.9524
+      "pct": 0.9595
     },
     {
       "i": "357080",
@@ -151,6 +151,18 @@
       "tac": 0.8837
     },
     {
+      "i": "377082",
+      "t": "Auditoría",
+      "e": "1. En Planeacion",
+      "ep": "357078",
+      "ept": "Cuentas médicas",
+      "n": 40,
+      "term": 31,
+      "pct": 0.9175,
+      "n_pct": 40,
+      "tac": 0.855
+    },
+    {
       "i": "356399",
       "t": "Contratos",
       "e": "1. En Planeacion",
@@ -163,18 +175,6 @@
       "tac": 0.9615
     },
     {
-      "i": "377082",
-      "t": "Auditoría",
-      "e": "1. En Planeacion",
-      "ep": "357078",
-      "ept": "Cuentas médicas",
-      "n": 40,
-      "term": 31,
-      "pct": 0.91,
-      "n_pct": 40,
-      "tac": 0.85
-    },
-    {
       "i": "358673",
       "t": "Carga masiva",
       "e": "1. En Planeacion",
@@ -182,9 +182,9 @@
       "ept": "Configuración",
       "n": 33,
       "term": 30,
-      "pct": 0.9455,
+      "pct": 0.9545,
       "n_pct": 33,
-      "tac": 0.9242
+      "tac": 0.9303
     },
     {
       "i": "356476",
@@ -193,10 +193,10 @@
       "ep": "356469",
       "ept": "Transversales",
       "n": 28,
-      "term": 26,
-      "pct": 0.9429,
+      "term": 27,
+      "pct": 0.9714,
       "n_pct": 28,
-      "tac": 0.9286
+      "tac": 0.9643
     },
     {
       "i": "356481",
@@ -205,10 +205,10 @@
       "ep": "356469",
       "ept": "Transversales",
       "n": 24,
-      "term": 22,
-      "pct": 0.9333,
+      "term": 23,
+      "pct": 0.9667,
       "n_pct": 24,
-      "tac": 0.9167
+      "tac": 0.9583
     },
     {
       "i": "358512",
@@ -216,11 +216,23 @@
       "e": "1. En Planeacion",
       "ep": "357078",
       "ept": "Cuentas médicas",
-      "n": 21,
+      "n": 22,
       "term": 21,
-      "pct": 1.0,
-      "n_pct": 21,
-      "tac": 1.0
+      "pct": 0.9773,
+      "n_pct": 22,
+      "tac": 0.9636
+    },
+    {
+      "i": "382413",
+      "t": "Conciliación",
+      "e": "1. En Planeacion",
+      "ep": "357078",
+      "ept": "Cuentas médicas",
+      "n": 20,
+      "term": 14,
+      "pct": 0.91,
+      "n_pct": 20,
+      "tac": 0.82
     },
     {
       "i": "357083",
@@ -245,18 +257,6 @@
       "pct": 0.6889,
       "n_pct": 18,
       "tac": 0.6111
-    },
-    {
-      "i": "382413",
-      "t": "Conciliación",
-      "e": "1. En Planeacion",
-      "ep": "357078",
-      "ept": "Cuentas médicas",
-      "n": 20,
-      "term": 14,
-      "pct": 0.88,
-      "n_pct": 20,
-      "tac": 0.8
     },
     {
       "i": "358140",
@@ -319,6 +319,18 @@
       "tac": 0.5714
     },
     {
+      "i": "391351",
+      "t": "Gestión de glosas",
+      "e": "1. En Planeacion",
+      "ep": "357078",
+      "ept": "Cuentas médicas",
+      "n": 13,
+      "term": 12,
+      "pct": 0.9615,
+      "n_pct": 13,
+      "tac": 0.9385
+    },
+    {
       "i": "375072",
       "t": "Auditor médico",
       "e": "1. En Planeacion",
@@ -353,18 +365,6 @@
       "pct": 1.0,
       "n_pct": 12,
       "tac": 1.0
-    },
-    {
-      "i": "391351",
-      "t": "Gestión de glosas",
-      "e": "1. En Planeacion",
-      "ep": "357078",
-      "ept": "Cuentas médicas",
-      "n": 13,
-      "term": 12,
-      "pct": 0.9385,
-      "n_pct": 13,
-      "tac": 0.9231
     },
     {
       "i": "382991",
@@ -667,6 +667,18 @@
       "tac": 1.0
     },
     {
+      "i": "543039",
+      "t": "Integración SGDEA",
+      "e": "1. En Planeacion",
+      "ep": "357078",
+      "ept": "Cuentas médicas",
+      "n": 4,
+      "term": 0,
+      "pct": 0.275,
+      "n_pct": 4,
+      "tac": 0.05
+    },
+    {
       "i": "403995",
       "t": "420_Test_Frontend",
       "e": "2. En Curso",
@@ -801,18 +813,6 @@
     {
       "i": "550640",
       "t": "Integración ISARL",
-      "e": "1. En Planeacion",
-      "ep": "357078",
-      "ept": "Cuentas médicas",
-      "n": 1,
-      "term": 0,
-      "pct": 0.5,
-      "n_pct": 1,
-      "tac": 0.2
-    },
-    {
-      "i": "543039",
-      "t": "Integración SGDEA",
       "e": "1. En Planeacion",
       "ep": "357078",
       "ept": "Cuentas médicas",
@@ -7256,7 +7256,7 @@
       "v": 0.8,
       "f": "531229",
       "ep": "357078",
-      "r": "Sindy Mabel Lozada Ruiz"
+      "r": "Sebastian Bernal"
     },
     {
       "i": "531233",
@@ -7267,7 +7267,7 @@
       "v": 0.8,
       "f": "531229",
       "ep": "357078",
-      "r": "Sindy Mabel Lozada Ruiz"
+      "r": "Sebastian Bernal"
     },
     {
       "i": "531234",
@@ -7602,10 +7602,10 @@
     {
       "i": "568107",
       "t": "420_Seguimiento_Administrativo_Equipo_de_QA_Sprint_79",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "356476",
       "ep": "356469",
       "r": "Tilson Fernandez"
@@ -7646,10 +7646,10 @@
     {
       "i": "586570",
       "t": "420_Seguimiento_Administrativo_Desarrollo_Sprint_80",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "356481",
       "ep": "356469",
       "r": "Tilson Fernandez"
@@ -7668,113 +7668,151 @@
     {
       "i": "594197",
       "t": "HU0055_Positiva_Conciliación_Ver_Respuesta_Glosa_V4",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "382413",
       "ep": "357078",
-      "r": "Alba Lucero Tangarife Camargo",
-      "az": 1
+      "r": "orlando perez"
     },
     {
       "i": "594202",
       "t": "HU0062_Positiva_Conciliación_Factura_Ver_Detalle_V4",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "382413",
       "ep": "357078",
-      "r": "Alba Lucero Tangarife Camargo",
-      "az": 1
+      "r": "orlando perez"
     },
     {
       "i": "594214",
       "t": "HU0701_Positiva_Crear_Carga_Masiva_V2",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "358673",
       "ep": "358672",
-      "r": "Alba Lucero Tangarife Camargo",
-      "az": 1
+      "r": "orlando perez"
     },
     {
       "i": "594566",
       "t": "HU0009_Positiva_Modal_Reapertura_V3",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "377082",
       "ep": "357078",
-      "r": "Alba Lucero Tangarife Camargo",
-      "az": 1
+      "r": "orlando perez"
     },
     {
       "i": "594571",
       "t": "HU0089_Positiva_Correo_Notificación_Glosas_V2",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "391351",
+      "ep": "357078",
+      "r": "orlando perez"
+    },
+    {
+      "i": "595026",
+      "t": "HU0231_Positiva_Envío_Envío_Soportes_Radicación_V1",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "391351",
+      "f": "543039",
       "ep": "357078",
-      "r": "Alba Lucero Tangarife Camargo",
-      "az": 1
+      "r": "Alba Lucero Tangarife Camargo"
+    },
+    {
+      "i": "595028",
+      "t": "HU0232_Positiva_Envío_Anexos_Glosas_Auditoría_Conciliación_SGDEA_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "543039",
+      "ep": "357078",
+      "r": "Alba Lucero Tangarife Camargo"
+    },
+    {
+      "i": "595031",
+      "t": "HU0233_Positiva_Consulta_Visualización_Soportes_SGDEA_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "543039",
+      "ep": "357078",
+      "r": "Alba Lucero Tangarife Camargo"
+    },
+    {
+      "i": "595040",
+      "t": "HU0749_Positiva_Radicar_Confirmación_V2",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "358512",
+      "ep": "357078",
+      "r": "orlando perez"
     }
   ],
   "kpi": {
-    "n_hu": 621,
-    "n_hu_activas": 621,
+    "n_hu": 625,
+    "n_hu_activas": 625,
     "hu_sin_feature": 0,
     "n_feature": 62,
     "n_epic": 16,
     "n_feature_con_hu": 57,
     "feature_sin_hu": 5,
     "hu_omitidas": 0,
-    "pct_global": 0.9457,
-    "term_global": 547,
+    "pct_global": 0.9464,
+    "term_global": 549,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
-    "feature_100_sin_cerrar": 36,
+    "feature_100_sin_cerrar": 34,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
-    "feature_removidas_excluidas": 0,
-    "hu_desde_api_azure": 5
+    "feature_removidas_excluidas": 0
   },
   "cmi": {
-    "tactico": 0.8246,
-    "estrategico": 0.5806,
+    "tactico": 0.8236,
+    "estrategico": 0.5645,
     "n": 62,
-    "d": 36,
+    "d": 35,
     "u": "funcionalidades",
     "isEpics": false,
     "feat_total": 62,
-    "feat_ent": 36,
-    "hu_total": 621,
+    "feat_ent": 35,
+    "hu_total": 625,
     "buckets": {
-      "100": 547,
+      "100": 549,
       "75": 0,
       "50": 41,
-      "20": 3,
-      "0": 30
+      "20": 9,
+      "0": 26
     },
     "hu_buckets": {
-      "100": 547,
+      "100": 549,
       "75": 0,
       "50": 41,
-      "20": 3,
-      "0": 30
+      "20": 9,
+      "0": 26
     },
     "feat_buckets": {
-      "100": 36,
-      "75": 14,
+      "100": 35,
+      "75": 15,
       "50": 4,
-      "20": 2,
-      "0": 6
+      "20": 1,
+      "0": 7
     },
     "n_con_hu": 57,
     "n_sin_hu": 5,

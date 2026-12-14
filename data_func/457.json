@@ -1,16 +1,16 @@
 {
   "codigo": "457",
-  "corte": "2026-12-10",
-  "generado": "2026-12-10 08:52",
-  "archivo": "HU_457_20261210.csv",
+  "corte": "2026-12-14",
+  "generado": "2026-12-14 09:19",
+  "archivo": "HU_457_20261214.csv",
   "epics": [
     {
       "i": "292522",
       "t": "Nuevas Funcionalidades- 2026",
       "n_f": 5,
       "n": 114,
-      "term": 64,
-      "pct": 0.8042
+      "term": 65,
+      "pct": 0.813
     },
     {
       "i": "94588",
@@ -61,10 +61,10 @@
       "ep": "292522",
       "ept": "Nuevas Funcionalidades- 2026",
       "n": 41,
-      "term": 32,
-      "pct": 0.9085,
+      "term": 33,
+      "pct": 0.9329,
       "n_pct": 41,
-      "tac": 0.8646
+      "tac": 0.8976
     },
     {
       "i": "295069",
@@ -3076,10 +3076,10 @@
     {
       "i": "338762",
       "t": "NPDI_HU0017_Módulo_De_Notificaciones",
-      "e": "6.1 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.4,
+      "v": 1.0,
       "f": "259028",
       "ep": "292522",
       "r": "Sergio Andres Rodriguez Toloza"
@@ -3087,10 +3087,10 @@
     {
       "i": "339090",
       "t": "NPDI_HU0018_Seguimiento_de_Usuarios_Descarga",
-      "e": "6.1 Esperando Despliegue DEV-QA",
+      "e": "8. Esperando Despliegue QA-UAT",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.4,
+      "v": 0.8,
       "f": "259028",
       "ep": "292522",
       "r": "Sergio Andres Rodriguez Toloza"
@@ -3912,13 +3912,13 @@
     {
       "i": "592242",
       "t": "NPDG_HU0041_Rediseño_Página_Web_Blog",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "552608",
       "ep": "292522",
-      "r": "Wilmer Javier Castellanos Martinez"
+      "r": "Sergio Andres Rodriguez Toloza"
     },
     {
       "i": "592401",
@@ -3934,35 +3934,35 @@
     {
       "i": "592432",
       "t": "NPDG_HU0043_Rediseño_Página_Web_Animaciones_Nuestros_Portales",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "552608",
       "ep": "292522",
-      "r": "Wilmer Javier Castellanos Martinez"
+      "r": "Sergio Andres Rodriguez Toloza"
     },
     {
       "i": "593538",
       "t": "NPDI_HU0040_Módulo_De_Notificaciones - V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "259028",
       "ep": "292522",
-      "r": "Fabian Camilo Peralta Gutierrez"
+      "r": "Sergio Andres Rodriguez Toloza"
     },
     {
       "i": "593594",
       "t": "NPDG_HU0044_Rediseño_Página_Web_Siniestros",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "552608",
       "ep": "292522",
-      "r": "Wilmer Javier Castellanos Martinez"
+      "r": "Sergio Andres Rodriguez Toloza"
     },
     {
       "i": "232512",
@@ -4322,8 +4322,8 @@
     "n_feature_con_hu": 56,
     "feature_sin_hu": 4,
     "hu_omitidas": 0,
-    "pct_global": 0.9267,
-    "term_global": 267,
+    "pct_global": 0.9298,
+    "term_global": 268,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 1,
@@ -4333,7 +4333,7 @@
     "hu_desde_api_azure": 29
   },
   "cmi": {
-    "tactico": 0.942,
+    "tactico": 0.9426,
     "estrategico": 0.8947,
     "n": 57,
     "d": 51,
@@ -4343,17 +4343,17 @@
     "feat_ent": 51,
     "hu_total": 318,
     "buckets": {
-      "100": 266,
-      "75": 20,
+      "100": 267,
+      "75": 21,
       "50": 0,
-      "20": 20,
+      "20": 18,
       "0": 12
     },
     "hu_buckets": {
-      "100": 266,
-      "75": 20,
+      "100": 267,
+      "75": 21,
       "50": 0,
-      "20": 20,
+      "20": 18,
       "0": 12
     },
     "feat_buckets": {
