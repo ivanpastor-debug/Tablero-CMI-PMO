@@ -48,9 +48,9 @@
       "i": "577399",
       "t": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n_f": 12,
-      "n": 96,
+      "n": 101,
       "term": 0,
-      "pct": 0.3833
+      "pct": 0.3695
     },
     {
       "i": "373564",
@@ -4134,6 +4134,30 @@
       "term": 0,
       "pct": 0.2,
       "n_pct": 3,
+      "tac": 0.0
+    },
+    {
+      "i": "598302",
+      "t": "SP9_PB_F14_CONSULTA GENERAL DE TITULOS DE ARRENDAMIENTO Y VALOR",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 3,
+      "term": 0,
+      "pct": 0.04,
+      "n_pct": 3,
+      "tac": 0.0
+    },
+    {
+      "i": "598319",
+      "t": "SP9_PB_F1_CONSULTA (SUBORDINADA. DEPENDENCIAS) TRANSVERSAL",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 2,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 2,
       "tac": 0.0
     }
   ],
@@ -16446,18 +16470,78 @@
       "ep": "577399",
       "r": "",
       "az": 1
+    },
+    {
+      "i": "598310",
+      "t": "419_PB_CGTAV_HU001_Consultar_Depositos_Arrendamiento_Titulo_Valor",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598302",
+      "ep": "577399",
+      "r": "",
+      "az": 1
+    },
+    {
+      "i": "598313",
+      "t": "419_PB_CGTAV_HU002_Ver_Detalle_deposito",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598302",
+      "ep": "577399",
+      "r": "",
+      "az": 1
+    },
+    {
+      "i": "598315",
+      "t": "419_PB_CGTAV_HU003_Descargar_Resultados_Consulta",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598302",
+      "ep": "577399",
+      "r": "",
+      "az": 1
+    },
+    {
+      "i": "598322",
+      "t": "419_PB_IIAC_HU001_Identificar_informacion_autorizada_para_consulta",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598319",
+      "ep": "577399",
+      "r": "",
+      "az": 1
+    },
+    {
+      "i": "598323",
+      "t": "419_PB_ICHR_HU002_Identificar_consultas_habilitadas_por_rol",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598319",
+      "ep": "577399",
+      "r": "",
+      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 1117,
-    "n_hu_activas": 1117,
+    "n_hu": 1122,
+    "n_hu_activas": 1122,
     "hu_sin_feature": 22,
-    "n_feature": 318,
+    "n_feature": 320,
     "n_epic": 19,
-    "n_feature_con_hu": 164,
+    "n_feature_con_hu": 166,
     "feature_sin_hu": 154,
     "hu_omitidas": 0,
-    "pct_global": 0.8274,
+    "pct_global": 0.8241,
     "term_global": 437,
     "feature_sin_frente": 3,
     "hu_sin_frente": 0,
@@ -16465,43 +16549,43 @@
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 21,
-    "hu_desde_api_azure": 22
+    "hu_desde_api_azure": 27
   },
   "cmi": {
-    "tactico": 0.3501,
-    "estrategico": 0.1987,
-    "n": 312,
+    "tactico": 0.3479,
+    "estrategico": 0.1975,
+    "n": 314,
     "d": 62,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 312,
+    "feat_total": 314,
     "feat_ent": 62,
-    "hu_total": 1057,
+    "hu_total": 1062,
     "buckets": {
       "100": 420,
       "75": 318,
       "50": 62,
       "20": 214,
-      "0": 43
+      "0": 48
     },
     "hu_buckets": {
       "100": 420,
       "75": 318,
       "50": 62,
       "20": 214,
-      "0": 43
+      "0": 48
     },
     "feat_buckets": {
       "100": 62,
       "75": 40,
       "50": 13,
       "20": 30,
-      "0": 167
+      "0": 169
     },
-    "n_con_hu": 159,
+    "n_con_hu": 161,
     "n_sin_hu": 153,
     "n_cerr_sin_hu": 1,
     "n_fuera_ind": 0,
-    "n_vigentes": 313
+    "n_vigentes": 315
   }
 }

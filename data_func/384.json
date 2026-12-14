@@ -16,9 +16,9 @@
       "i": "83562",
       "t": "01 NFI_NEGOCIOS FIDUCIARIOS",
       "n_f": 33,
-      "n": 622,
+      "n": 623,
       "term": 411,
-      "pct": 0.908
+      "pct": 0.9069
     },
     {
       "i": "88338",
@@ -940,11 +940,11 @@
       "e": "2. En Curso",
       "ep": "83562",
       "ept": "01 NFI_NEGOCIOS FIDUCIARIOS",
-      "n": 30,
+      "n": 31,
       "term": 14,
-      "pct": 0.8333,
-      "n_pct": 30,
-      "tac": 0.6833
+      "pct": 0.8129,
+      "n_pct": 31,
+      "tac": 0.6613
     },
     {
       "i": "139701",
@@ -82274,18 +82274,30 @@
       "ep": "594575",
       "r": "",
       "az": 1
+    },
+    {
+      "i": "598316",
+      "t": "NFI_HU0045_Registrar_cesiones_fideicomiso_listado_V3",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "109561",
+      "ep": "83562",
+      "r": "Angelly Natalia Agudelo Idarraga",
+      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 6556,
-    "n_hu_activas": 6556,
+    "n_hu": 6557,
+    "n_hu_activas": 6557,
     "hu_sin_feature": 19,
     "n_feature": 752,
     "n_epic": 53,
     "n_feature_con_hu": 607,
     "feature_sin_hu": 145,
     "hu_omitidas": 0,
-    "pct_global": 0.8442,
+    "pct_global": 0.8441,
     "term_global": 3455,
     "feature_sin_frente": 5,
     "hu_sin_frente": 1,
@@ -82293,10 +82305,10 @@
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 43,
-    "hu_desde_api_azure": 598
+    "hu_desde_api_azure": 599
   },
   "cmi": {
-    "tactico": 0.5498,
+    "tactico": 0.5497,
     "estrategico": 0.2116,
     "n": 742,
     "d": 157,
@@ -82304,20 +82316,20 @@
     "isEpics": false,
     "feat_total": 742,
     "feat_ent": 157,
-    "hu_total": 6534,
+    "hu_total": 6535,
     "buckets": {
       "100": 3453,
       "75": 0,
       "50": 2228,
       "20": 372,
-      "0": 481
+      "0": 482
     },
     "hu_buckets": {
       "100": 3453,
       "75": 0,
       "50": 2228,
       "20": 372,
-      "0": 481
+      "0": 482
     },
     "feat_buckets": {
       "100": 157,

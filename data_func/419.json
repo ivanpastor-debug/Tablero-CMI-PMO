@@ -48,9 +48,9 @@
       "i": "577399",
       "t": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n_f": 12,
-      "n": 96,
+      "n": 101,
       "term": 0,
-      "pct": 0.3833
+      "pct": 0.3695
     },
     {
       "i": "373564",
@@ -168,9 +168,9 @@
       "i": "585964",
       "t": "419_EP_RAMA_ PRIORIZACIÓN_9",
       "n_f": 4,
-      "n": 29,
+      "n": 31,
       "term": 0,
-      "pct": 0.2021
+      "pct": 0.2381
     },
     {
       "i": "360689",
@@ -2908,10 +2908,10 @@
       "e": "1. En Planeacion",
       "ep": "585964",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
-      "n": 3,
+      "n": 5,
       "term": 0,
-      "pct": 0.2,
-      "n_pct": 3,
+      "pct": 0.168,
+      "n_pct": 5,
       "tac": 0.0
     },
     {
@@ -5072,6 +5072,30 @@
       "tac": 0.0
     },
     {
+      "i": "598302",
+      "t": "SP9_PB_F14_CONSULTA GENERAL DE TITULOS DE ARRENDAMIENTO Y VALOR",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 3,
+      "term": 0,
+      "pct": 0.04,
+      "n_pct": 3,
+      "tac": 0.0
+    },
+    {
+      "i": "598319",
+      "t": "SP9_PB_F1_CONSULTA (SUBORDINADA. DEPENDENCIAS) TRANSVERSAL",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 2,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 2,
+      "tac": 0.0
+    },
+    {
       "i": "360686",
       "t": "419_FT_RAMA_ADMINISTRACIÓN_DIVIPOLA_V1",
       "e": "3. Entregado",
@@ -6466,7 +6490,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
       "n": 4,
       "term": 0,
-      "pct": 0.04,
+      "pct": 0.2,
       "n_pct": 4,
       "tac": 0.0
     },
@@ -6478,7 +6502,7 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
       "n": 4,
       "term": 0,
-      "pct": 0.04,
+      "pct": 0.2,
       "n_pct": 4,
       "tac": 0.0
     }
@@ -23040,6 +23064,66 @@
       "az": 1
     },
     {
+      "i": "598310",
+      "t": "419_PB_CGTAV_HU001_Consultar_Depositos_Arrendamiento_Titulo_Valor",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598302",
+      "ep": "577399",
+      "r": "",
+      "az": 1
+    },
+    {
+      "i": "598313",
+      "t": "419_PB_CGTAV_HU002_Ver_Detalle_deposito",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598302",
+      "ep": "577399",
+      "r": "",
+      "az": 1
+    },
+    {
+      "i": "598315",
+      "t": "419_PB_CGTAV_HU003_Descargar_Resultados_Consulta",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598302",
+      "ep": "577399",
+      "r": "",
+      "az": 1
+    },
+    {
+      "i": "598322",
+      "t": "419_PB_IIAC_HU001_Identificar_informacion_autorizada_para_consulta",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598319",
+      "ep": "577399",
+      "r": "",
+      "az": 1
+    },
+    {
+      "i": "598323",
+      "t": "419_PB_ICHR_HU002_Identificar_consultas_habilitadas_por_rol",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598319",
+      "ep": "577399",
+      "r": "",
+      "az": 1
+    },
+    {
       "i": "598044",
       "t": "419_PR_FI_HU001_Consultar_Validar_Deposito_FraccionamientoIndividual",
       "e": "1. En Planeacion",
@@ -23090,110 +23174,134 @@
     {
       "i": "598067",
       "t": "419_PR_PFM_HU001_Descargar_y_cargar_archivo_pago_fraccionamiento_masivo",
-      "e": "0. Pendiente Levantamiento",
+      "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.04,
+      "v": 0.2,
       "f": "598058",
       "ep": "585964",
-      "r": "",
+      "r": "Hellen Alejandra Rincon Soler",
       "az": 1
     },
     {
       "i": "598084",
       "t": "419_PR_PFM_HU002_Gestionar_autorizacion_rechazo_pago_fraccionamiento_masivo",
-      "e": "0. Pendiente Levantamiento",
+      "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.04,
+      "v": 0.2,
       "f": "598058",
       "ep": "585964",
-      "r": "",
+      "r": "Hellen Alejandra Rincon Soler",
       "az": 1
     },
     {
       "i": "598089",
       "t": "419_PR_PFM_HU003_Procesar_registros_pago_fraccionamiento_masivo",
-      "e": "0. Pendiente Levantamiento",
+      "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.04,
+      "v": 0.2,
       "f": "598058",
       "ep": "585964",
-      "r": "",
+      "r": "Hellen Alejandra Rincon Soler",
       "az": 1
     },
     {
       "i": "598097",
       "t": "419_PR_PFM_HU004_Resultado_de_registros_procesados_pago_fraccionamiento_masivo",
-      "e": "0. Pendiente Levantamiento",
+      "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.04,
+      "v": 0.2,
       "f": "598058",
       "ep": "585964",
-      "r": "",
+      "r": "Hellen Alejandra Rincon Soler",
       "az": 1
     },
     {
       "i": "598107",
       "t": "419_PR_HU001_Descargar_y_Carga_Plantilla_Asociación_modificación_proceso_DJ",
-      "e": "0. Pendiente Levantamiento",
+      "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.04,
+      "v": 0.2,
       "f": "598104",
       "ep": "585964",
-      "r": "",
+      "r": "Hellen Alejandra Rincon Soler",
       "az": 1
     },
     {
       "i": "598113",
       "t": "419_PR_HU002_Autorización_Rechazo_del _cargue_masivo_asociacion_modificacion_proceso_DJ",
-      "e": "0. Pendiente Levantamiento",
+      "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.04,
+      "v": 0.2,
       "f": "598104",
       "ep": "585964",
-      "r": "",
+      "r": "Hellen Alejandra Rincon Soler",
       "az": 1
     },
     {
       "i": "598120",
       "t": "419_PR_HU003_Procesar_registros_asociacion_modificacion_proceso_DJ_masivo",
-      "e": "0. Pendiente Levantamiento",
+      "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.04,
+      "v": 0.2,
       "f": "598104",
       "ep": "585964",
-      "r": "",
+      "r": "Hellen Alejandra Rincon Soler",
       "az": 1
     },
     {
       "i": "598124",
       "t": "419_PR_HU004_Consulta_Registros_no_procesados_del _cargue_masivo_asociacion_modificacion_proceso_DJ",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598104",
+      "ep": "585964",
+      "r": "Hellen Alejandra Rincon Soler",
+      "az": 1
+    },
+    {
+      "i": "598380",
+      "t": "419_PR_TEC001_Arquitectura_de_Datos",
       "e": "0. Pendiente Levantamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.04,
-      "f": "598104",
+      "f": "585895",
       "ep": "585964",
       "r": "",
+      "az": 1
+    },
+    {
+      "i": "598388",
+      "t": "419_PR_PCI_HU004_Ver_DetalleDeposito_ConversionIndividual",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "585895",
+      "ep": "585964",
+      "r": "Hellen Alejandra Rincon Soler",
       "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 1515,
-    "n_hu_activas": 1515,
+    "n_hu": 1522,
+    "n_hu_activas": 1522,
     "hu_sin_feature": 34,
-    "n_feature": 493,
+    "n_feature": 495,
     "n_epic": 36,
-    "n_feature_con_hu": 233,
+    "n_feature_con_hu": 235,
     "feature_sin_hu": 260,
     "hu_omitidas": 0,
-    "pct_global": 0.8221,
+    "pct_global": 0.8196,
     "term_global": 560,
     "feature_sin_frente": 5,
     "hu_sin_frente": 0,
@@ -23201,43 +23309,43 @@
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 21,
-    "hu_desde_api_azure": 34
+    "hu_desde_api_azure": 41
   },
   "cmi": {
-    "tactico": 0.3184,
-    "estrategico": 0.1777,
-    "n": 484,
+    "tactico": 0.3171,
+    "estrategico": 0.177,
+    "n": 486,
     "d": 86,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 484,
+    "feat_total": 486,
     "feat_ent": 86,
-    "hu_total": 1443,
+    "hu_total": 1450,
     "buckets": {
       "100": 543,
       "75": 470,
       "50": 82,
       "20": 272,
-      "0": 76
+      "0": 83
     },
     "hu_buckets": {
       "100": 543,
       "75": 470,
       "50": 82,
       "20": 272,
-      "0": 76
+      "0": 83
     },
     "feat_buckets": {
       "100": 86,
       "75": 60,
       "50": 17,
       "20": 42,
-      "0": 279
+      "0": 281
     },
-    "n_con_hu": 228,
+    "n_con_hu": 230,
     "n_sin_hu": 256,
     "n_cerr_sin_hu": 4,
     "n_fuera_ind": 0,
-    "n_vigentes": 488
+    "n_vigentes": 490
   }
 }

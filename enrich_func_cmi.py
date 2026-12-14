@@ -1004,8 +1004,13 @@ def main():
         cu_scores = []
         b_cus = {'100': 0, '75': 0, '50': 0, '20': 0, '0': 0}
         d_cus = 0
-        n_cus = len(cus_list)
-        for cu in cus_list:
+        # Decisión del usuario 14-dic-2026: el táctico y el estratégico del 453 se miden sobre los CU de los focos
+        # (los mismos de la tabla de cronograma por focos). Los transversales del Foco A (sin iteración o etapa
+        # "10. Transversal") siguen visibles en el árbol y en fechas, pero NO entran al denominador.
+        cus_cmi = [c for c in cus_list if 'A' not in (c.get('trv') or [])]
+        n_cus_trv = len(cus_list) - len(cus_cmi)
+        n_cus = len(cus_cmi)
+        for cu in cus_cmi:
             pct_val = cu.get('pct_cu')
             if pct_val is not None:
                 sc = escala_pmo(pct_val, cu.get('ei', ''))
@@ -1038,7 +1043,9 @@ def main():
             'isCus': True,
             'feat_total': n_cus,
             'feat_ent': d_cus,
-            'buckets': b_cus
+            'buckets': b_cus,
+            'n_vigentes': len(cus_list),
+            'n_fuera_ind': n_cus_trv
         }
 
         # Mantener métricas complementarias de Casos de Uso en KPI
