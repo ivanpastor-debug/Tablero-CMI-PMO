@@ -1,8 +1,8 @@
 {
   "codigo": "019",
-  "corte": "2026-12-14",
-  "generado": "2026-12-14 09:19",
-  "archivo": "HU_019_20261214.csv",
+  "corte": "2026-12-15",
+  "generado": "2026-12-15 11:25",
+  "archivo": "HU_019_20261215.csv",
   "epics": [
     {
       "i": "388889",
@@ -10,7 +10,7 @@
       "n_f": 3,
       "n": 62,
       "term": 23,
-      "pct": 0.8253
+      "pct": 0.8398
     },
     {
       "i": "392869",
@@ -45,20 +45,20 @@
       "pct": 0.2
     },
     {
+      "i": "595214",
+      "t": "019_Integraciones",
+      "n_f": 1,
+      "n": 3,
+      "term": 1,
+      "pct": 0.4533
+    },
+    {
       "i": "392833",
       "t": "019_Migración 014",
       "n_f": 1,
       "n": 2,
       "term": 2,
       "pct": 1.0
-    },
-    {
-      "i": "595214",
-      "t": "019_Integraciones",
-      "n_f": 1,
-      "n": 2,
-      "term": 0,
-      "pct": 0.16
     },
     {
       "i": "388888",
@@ -80,9 +80,9 @@
       "i": "388892",
       "t": "019_Novedades",
       "n_f": 1,
-      "n": 1,
+      "n": 2,
       "term": 1,
-      "pct": 1.0
+      "pct": 0.6
     },
     {
       "i": "388893",
@@ -124,9 +124,9 @@
       "ept": "019_Cotización Fase II",
       "n": 26,
       "term": 15,
-      "pct": 0.8612,
+      "pct": 0.8688,
       "n_pct": 26,
-      "tac": 0.8154
+      "tac": 0.8231
     },
     {
       "i": "392763",
@@ -136,9 +136,9 @@
       "ept": "019_Cotización Fase II",
       "n": 25,
       "term": 2,
-      "pct": 0.7612,
+      "pct": 0.7892,
       "n_pct": 25,
-      "tac": 0.63
+      "tac": 0.674
     },
     {
       "i": "392773",
@@ -201,6 +201,18 @@
       "tac": 0.0
     },
     {
+      "i": "595228",
+      "t": "019_Integraciones_DOCUM",
+      "e": "1. En Planeacion",
+      "ep": "595214",
+      "ept": "019_Integraciones",
+      "n": 3,
+      "term": 1,
+      "pct": 0.4533,
+      "n_pct": 3,
+      "tac": 0.3333
+    },
+    {
       "i": "397123",
       "t": "019_Migración 014_Historias pendientes de cierre",
       "e": "1. En Planeacion",
@@ -211,18 +223,6 @@
       "pct": 1.0,
       "n_pct": 2,
       "tac": 1.0
-    },
-    {
-      "i": "595228",
-      "t": "019_Integraciones_DOCUM",
-      "e": "1. En Planeacion",
-      "ep": "595214",
-      "ept": "019_Integraciones",
-      "n": 2,
-      "term": 0,
-      "pct": 0.16,
-      "n_pct": 2,
-      "tac": 0.0
     },
     {
       "i": "392752",
@@ -254,11 +254,11 @@
       "e": "4. Cerrado",
       "ep": "388892",
       "ept": "019_Novedades",
-      "n": 1,
+      "n": 2,
       "term": 1,
-      "pct": 1.0,
-      "n_pct": 1,
-      "tac": 1.0
+      "pct": 0.6,
+      "n_pct": 2,
+      "tac": 0.5
     },
     {
       "i": "509339",
@@ -946,8 +946,8 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": null,
-      "ep": null,
+      "f": "595228",
+      "ep": "595214",
       "r": "victor.camelo wimbu.co"
     },
     {
@@ -1283,10 +1283,10 @@
     {
       "i": "407560",
       "t": "019_Cotización Fase II_Cotización y Emisión_HU275 - Inhabilitar Departamento y Ciudad en el encabezado al cotizar desde cotizadores",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.5,
       "f": "392770",
       "ep": "388889",
       "r": "tania.goenaga wimbu.co"
@@ -2152,10 +2152,10 @@
     {
       "i": "498681",
       "t": "HU355 - Depuración y reorganización del ménu general de cotizadores",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.85,
       "f": "392763",
       "ep": "388889",
       "r": "zuly.pena wimbu.co"
@@ -2218,10 +2218,10 @@
     {
       "i": "513027",
       "t": "HU359 - Mejorar la interfaz de configuración para cotizadores con tipo de prima Proyección de pagos",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.85,
       "f": "392763",
       "ep": "388889",
       "r": "tania.goenaga wimbu.co"
@@ -2251,10 +2251,10 @@
     {
       "i": "516652",
       "t": "HU362 - CRM Configuración por código de permisos de acceso",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "4. Refinamiento",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.17,
       "f": null,
       "ep": null,
       "r": "Angie Julieth Parra"
@@ -2350,10 +2350,10 @@
     {
       "i": "595339",
       "t": "PRY-POSITIVA - HU357 - CRM Agora Control de tamaño de archivos en radicación",
-      "e": "3. Aprobación de HU y Artefactos",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.16,
+      "v": 0.2,
       "f": "595228",
       "ep": "595214",
       "r": "victor.camelo wimbu.co"
@@ -2361,63 +2361,76 @@
     {
       "i": "596892",
       "t": "HU374 Previsualizador de documentos e imágenes para los módulos de CRM Ágora",
-      "e": "3. Aprobación de HU y Artefactos",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.16,
+      "v": 0.2,
       "f": null,
       "ep": null,
       "r": "Angie Julieth Parra"
+    },
+    {
+      "i": "600280",
+      "t": "HU372 - Incluir y visualizar los campos: Fecha Final del trámite, Usuario Finalizador del trámite y Duración del Trámite en Novedades.",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "392775",
+      "ep": "388892",
+      "r": "zuly.pena wimbu.co",
+      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 181,
-    "n_hu_activas": 181,
-    "hu_sin_feature": 36,
+    "n_hu": 182,
+    "n_hu_activas": 182,
+    "hu_sin_feature": 35,
     "n_feature": 22,
     "n_epic": 12,
     "n_feature_con_hu": 14,
     "feature_sin_hu": 8,
     "hu_omitidas": 0,
-    "pct_global": 0.5676,
+    "pct_global": 0.5744,
     "term_global": 35,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 3,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
-    "feature_removidas_excluidas": 0
+    "feature_removidas_excluidas": 0,
+    "hu_desde_api_azure": 1
   },
   "cmi": {
-    "tactico": 0.3597,
-    "estrategico": 0.1818,
+    "tactico": 0.3545,
+    "estrategico": 0.1364,
     "n": 22,
-    "d": 4,
+    "d": 3,
     "u": "funcionalidades",
     "isEpics": false,
     "feat_total": 22,
-    "feat_ent": 4,
-    "hu_total": 145,
+    "feat_ent": 3,
+    "hu_total": 147,
     "buckets": {
-      "100": 31,
-      "75": 44,
+      "100": 32,
+      "75": 46,
       "50": 0,
-      "20": 7,
+      "20": 6,
       "0": 63
     },
     "hu_buckets": {
-      "100": 31,
-      "75": 44,
+      "100": 32,
+      "75": 46,
       "50": 0,
-      "20": 7,
+      "20": 6,
       "0": 63
     },
     "feat_buckets": {
-      "100": 4,
+      "100": 3,
       "75": 3,
-      "50": 2,
-      "20": 1,
-      "0": 12
+      "50": 3,
+      "20": 2,
+      "0": 11
     },
     "n_con_hu": 14,
     "n_sin_hu": 8,

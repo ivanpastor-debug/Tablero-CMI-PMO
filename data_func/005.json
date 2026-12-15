@@ -1,32 +1,32 @@
 {
   "codigo": "005",
-  "corte": "2026-12-14",
-  "generado": "2026-12-14 09:19",
-  "archivo": "HU_005_20261214.csv",
+  "corte": "2026-12-15",
+  "generado": "2026-12-15 11:24",
+  "archivo": "HU_005_20261215.csv",
   "epics": [
     {
       "i": "2227",
       "t": "Garantía - En producción",
       "n_f": 44,
       "n": 124,
-      "term": 122,
-      "pct": 0.9879
+      "term": 120,
+      "pct": 0.979
     },
     {
       "i": "82",
       "t": "Evolutivos",
       "n_f": 16,
-      "n": 73,
+      "n": 68,
       "term": 36,
-      "pct": 0.7049
+      "pct": 0.7509
     },
     {
       "i": "578",
       "t": "Deuda Técnica y Contractual",
       "n_f": 2,
       "n": 72,
-      "term": 9,
-      "pct": 0.5694
+      "term": 10,
+      "pct": 0.5722
     },
     {
       "i": "4468",
@@ -68,10 +68,10 @@
       "ep": "578",
       "ept": "Deuda Técnica y Contractual",
       "n": 36,
-      "term": 1,
-      "pct": 0.575,
+      "term": 2,
+      "pct": 0.5806,
       "n_pct": 36,
-      "tac": 0.3639
+      "tac": 0.3708
     },
     {
       "i": "4469",
@@ -297,9 +297,9 @@
       "ept": "Evolutivos",
       "n": 3,
       "term": 0,
-      "pct": 0.2,
+      "pct": 0.3333,
       "n_pct": 3,
-      "tac": 0.0
+      "tac": 0.0667
     },
     {
       "i": "2935",
@@ -372,6 +372,18 @@
       "pct": 1.0,
       "n_pct": 3,
       "tac": 1.0
+    },
+    {
+      "i": "4883",
+      "t": "Ajuste de metadatos (proceso, subproceso, prefijo)",
+      "e": "New",
+      "ep": "82",
+      "ept": "Evolutivos",
+      "n": 3,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 3,
+      "tac": 0.0
     },
     {
       "i": "116",
@@ -452,10 +464,10 @@
       "ep": "2227",
       "ept": "Garantía - En producción",
       "n": 2,
-      "term": 2,
-      "pct": 1.0,
+      "term": 1,
+      "pct": 0.65,
       "n_pct": 2,
-      "tac": 1.0
+      "tac": 0.5
     },
     {
       "i": "2786",
@@ -668,10 +680,10 @@
       "ep": "2227",
       "ept": "Garantía - En producción",
       "n": 1,
-      "term": 1,
-      "pct": 1.0,
+      "term": 0,
+      "pct": 0.6,
       "n_pct": 1,
-      "tac": 1.0
+      "tac": 0.2
     },
     {
       "i": "2530",
@@ -828,18 +840,6 @@
       "pct": 1.0,
       "n_pct": 1,
       "tac": 1.0
-    },
-    {
-      "i": "4883",
-      "t": "Ajuste de metadatos (proceso, subproceso, prefijo)",
-      "e": "New",
-      "ep": "82",
-      "ept": "Evolutivos",
-      "n": 8,
-      "term": 0,
-      "pct": 0.175,
-      "n_pct": 8,
-      "tac": 0.0
     },
     {
       "i": "89",
@@ -1180,15 +1180,14 @@
     {
       "i": "4801",
       "t": "Ajustes Consulta General – nuevos filtros y mejoras",
-      "e": "Active",
+      "e": "4. Cerrado",
       "ep": "_sin_frente",
       "ept": "(sin frente)",
       "n": 0,
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
+      "az": 1
     }
   ],
   "hus": [
@@ -1877,10 +1876,10 @@
     {
       "i": "607",
       "t": "C001-Anexo1-Técnico 5.6.5. Garantizar que la base de datos cumpla con ACID (Atomicidad, Consistencia, Aislamiento y Durabilidad) y proporcionar control de las transacciones para que estas se realicen de forma “atómica”.",
-      "e": "8. Esperando Despliegue QA-UAT",
-      "p": "DESARROLLO",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "601",
       "ep": "578",
       "r": "Jhonatan Rocha"
@@ -2383,13 +2382,13 @@
     {
       "i": "1754",
       "t": "HU-PE-01 Configurar la vigencia de la regla PQRD Express y los departamentos cobijados",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.6,
       "f": "1753",
       "ep": "82",
-      "r": "Dario Lopez"
+      "r": "Mery Rojas"
     },
     {
       "i": "1994",
@@ -2768,13 +2767,13 @@
     {
       "i": "2332",
       "t": "SGDEA_HU003_Consulta_General",
-      "e": "10. En Producción",
-      "p": "EN PRODUCCIÓN",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 1.0,
+      "v": 0.6,
       "f": "2331",
       "ep": "2227",
-      "r": "Rafael Realess"
+      "r": "Angie Hernandez"
     },
     {
       "i": "2341",
@@ -3263,13 +3262,13 @@
     {
       "i": "2775",
       "t": "HU_35_SGDEA Administración de Prefijos",
-      "e": "10. En Producción",
-      "p": "EN PRODUCCIÓN",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 1.0,
+      "v": 0.3,
       "f": "2774",
       "ep": "2227",
-      "r": ""
+      "r": "Cristian Roa"
     },
     {
       "i": "2778",
@@ -4307,14 +4306,14 @@
     },
     {
       "i": "4886",
-      "t": "HU_ 01",
-      "e": "New",
+      "t": "HU-AML-01_Registrar_proceso_y_subproceso",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.0,
+      "v": 0.2,
       "f": "4883",
       "ep": "82",
-      "r": ""
+      "r": "Angie Hernandez"
     },
     {
       "i": "4940",
@@ -4326,6 +4325,28 @@
       "f": "4287",
       "ep": "153",
       "r": "Yessica Mendoza"
+    },
+    {
+      "i": "4951",
+      "t": "HU-AML-02_Seleccionar_prefijo",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "4883",
+      "ep": "82",
+      "r": "Angie Hernandez"
+    },
+    {
+      "i": "4953",
+      "t": "HU-AML-03_Rechazar_corregir_y_volver_a_asignar",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "4883",
+      "ep": "82",
+      "r": "Angie Hernandez"
     },
     {
       "i": "3285",
@@ -4530,145 +4551,61 @@
       "ep": "578",
       "r": "Alvaro Fernando Lopez Bolivar",
       "az": 1
-    },
-    {
-      "i": "4951",
-      "t": "HU-AML-02_Iniciar_gestion",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "4883",
-      "ep": "82",
-      "r": "Angie Hernandez",
-      "az": 1
-    },
-    {
-      "i": "4953",
-      "t": "HU-AML-03_Seleccionar_prefijo",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "4883",
-      "ep": "82",
-      "r": "Angie Hernandez",
-      "az": 1
-    },
-    {
-      "i": "4954",
-      "t": "HU-AML-04_Crear_documento_de_salida",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "4883",
-      "ep": "82",
-      "r": "Angie Hernandez",
-      "az": 1
-    },
-    {
-      "i": "4956",
-      "t": "HU-AML-05_Rechazar_asignacion",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "4883",
-      "ep": "82",
-      "r": "Angie Hernandez",
-      "az": 1
-    },
-    {
-      "i": "4957",
-      "t": "HU-AML-06_Corregir_y_volver_a_asignar",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "4883",
-      "ep": "82",
-      "r": "Angie Hernandez",
-      "az": 1
-    },
-    {
-      "i": "4959",
-      "t": "HU-AML-07_Bloquear_prefijo",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "4883",
-      "ep": "82",
-      "r": "Angie Hernandez",
-      "az": 1
-    },
-    {
-      "i": "4960",
-      "t": "HU-AML-08_Consultar_trazabilidad",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "4883",
-      "ep": "82",
-      "r": "Angie Hernandez",
-      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 309,
-    "n_hu_activas": 309,
+    "n_hu": 304,
+    "n_hu_activas": 304,
     "hu_sin_feature": 1,
     "n_feature": 93,
     "n_epic": 6,
     "n_feature_con_hu": 66,
     "feature_sin_hu": 27,
     "hu_omitidas": 0,
-    "pct_global": 0.8127,
-    "term_global": 200,
+    "pct_global": 0.8218,
+    "term_global": 199,
     "feature_sin_frente": 11,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 1,
     "feature_estado_ajeno": 12,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 0,
-    "hu_desde_api_azure": 24
+    "hu_desde_api_azure": 17
   },
   "cmi": {
-    "tactico": 0.6829,
-    "estrategico": 0.6076,
-    "n": 79,
-    "d": 48,
+    "tactico": 0.6759,
+    "estrategico": 0.5897,
+    "n": 78,
+    "d": 46,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 79,
-    "feat_ent": 48,
-    "hu_total": 308,
+    "feat_total": 78,
+    "feat_ent": 46,
+    "hu_total": 303,
     "buckets": {
-      "100": 200,
-      "75": 33,
+      "100": 199,
+      "75": 32,
       "50": 0,
-      "20": 15,
-      "0": 60
+      "20": 17,
+      "0": 55
     },
     "hu_buckets": {
-      "100": 200,
-      "75": 33,
+      "100": 199,
+      "75": 32,
       "50": 0,
-      "20": 15,
-      "0": 60
+      "20": 17,
+      "0": 55
     },
     "feat_buckets": {
-      "100": 48,
+      "100": 46,
       "75": 5,
-      "50": 1,
-      "20": 4,
-      "0": 21
+      "50": 2,
+      "20": 5,
+      "0": 20
     },
     "n_con_hu": 66,
-    "n_sin_hu": 13,
-    "n_cerr_sin_hu": 14,
+    "n_sin_hu": 12,
+    "n_cerr_sin_hu": 15,
     "n_fuera_ind": 0,
     "n_vigentes": 93
   }

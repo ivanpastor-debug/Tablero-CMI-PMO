@@ -1,16 +1,16 @@
 {
   "codigo": "457",
-  "corte": "2026-12-14",
-  "generado": "2026-12-14 09:19",
-  "archivo": "HU_457_20261214.csv",
+  "corte": "2026-12-15",
+  "generado": "2026-12-15 11:24",
+  "archivo": "HU_457_20261215.csv",
   "epics": [
     {
       "i": "292522",
       "t": "Nuevas Funcionalidades- 2026",
       "n_f": 5,
-      "n": 114,
+      "n": 115,
       "term": 65,
-      "pct": 0.813
+      "pct": 0.8103
     },
     {
       "i": "94588",
@@ -84,11 +84,11 @@
       "e": "2. En Curso",
       "ep": "292522",
       "ept": "Nuevas Funcionalidades- 2026",
-      "n": 25,
+      "n": 26,
       "term": 8,
-      "pct": 0.59,
-      "n_pct": 25,
-      "tac": 0.436
+      "pct": 0.5865,
+      "n_pct": 26,
+      "tac": 0.4269
     },
     {
       "i": "264576",
@@ -4311,18 +4311,30 @@
       "ep": "553573",
       "r": "Fabian Camilo Peralta Gutierrez",
       "az": 1
+    },
+    {
+      "i": "600310",
+      "t": "NPDG_HU0044_Monitoreo_Portal General- Producción",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "552608",
+      "ep": "292522",
+      "r": "Wilmer Javier Castellanos Martinez",
+      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 319,
-    "n_hu_activas": 319,
+    "n_hu": 320,
+    "n_hu_activas": 320,
     "hu_sin_feature": 1,
     "n_feature": 60,
     "n_epic": 6,
     "n_feature_con_hu": 56,
     "feature_sin_hu": 4,
     "hu_omitidas": 0,
-    "pct_global": 0.9298,
+    "pct_global": 0.9285,
     "term_global": 268,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -4330,10 +4342,10 @@
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 0,
-    "hu_desde_api_azure": 29
+    "hu_desde_api_azure": 30
   },
   "cmi": {
-    "tactico": 0.9426,
+    "tactico": 0.9424,
     "estrategico": 0.8947,
     "n": 57,
     "d": 51,
@@ -4341,19 +4353,19 @@
     "isEpics": false,
     "feat_total": 57,
     "feat_ent": 51,
-    "hu_total": 318,
+    "hu_total": 319,
     "buckets": {
       "100": 267,
       "75": 21,
       "50": 0,
-      "20": 18,
+      "20": 19,
       "0": 12
     },
     "hu_buckets": {
       "100": 267,
       "75": 21,
       "50": 0,
-      "20": 18,
+      "20": 19,
       "0": 12
     },
     "feat_buckets": {

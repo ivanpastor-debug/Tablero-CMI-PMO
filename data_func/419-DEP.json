@@ -1,8 +1,8 @@
 {
   "codigo": "419-DEP",
-  "corte": "2026-12-14",
-  "generado": "2026-12-14 09:18",
-  "archivo": "HU_419-DEP_20261214.csv",
+  "corte": "2026-12-15",
+  "generado": "2026-12-15 11:24",
+  "archivo": "HU_419-DEP_20261215.csv",
   "epics": [
     {
       "i": "417341",
@@ -37,20 +37,20 @@
       "pct": 0.9615
     },
     {
+      "i": "577399",
+      "t": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n_f": 24,
+      "n": 123,
+      "term": 0,
+      "pct": 0.3431
+    },
+    {
       "i": "407644",
       "t": "419_EP_BAC_ PRIORIZACIÓN_6",
       "n_f": 10,
       "n": 88,
       "term": 7,
       "pct": 0.7989
-    },
-    {
-      "i": "577399",
-      "t": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n_f": 12,
-      "n": 101,
-      "term": 0,
-      "pct": 0.3695
     },
     {
       "i": "373564",
@@ -101,6 +101,14 @@
       "pct": 0.2
     },
     {
+      "i": "591209",
+      "t": "419_EP_BAC_ PRIORIZACIÓN_15",
+      "n_f": 1,
+      "n": 3,
+      "term": 0,
+      "pct": 0.04
+    },
+    {
       "i": "_sin_frente",
       "t": "(sin frente)",
       "n": 0,
@@ -146,15 +154,6 @@
     {
       "i": "591208",
       "t": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "e": "1. En Planeacion",
-      "n": 0,
-      "pct": null,
-      "term": 0,
-      "az": 1
-    },
-    {
-      "i": "591209",
-      "t": "419_EP_BAC_ PRIORIZACIÓN_15",
       "e": "1. En Planeacion",
       "n": 0,
       "pct": null,
@@ -734,6 +733,18 @@
       "tac": 0.2375
     },
     {
+      "i": "569012",
+      "t": "SP8_PB_F20_GESTION CONVERSION CSJ-BAC INDIVIDUAL Y MASIVA",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 9,
+      "term": 0,
+      "pct": 0.3489,
+      "n_pct": 9,
+      "tac": 0.1111
+    },
+    {
       "i": "318941",
       "t": "419_FT_BAC_ ADMINISTRACIÓN_TIPO_DE_DEPENDENCIA",
       "e": "4. Cerrado",
@@ -1000,14 +1011,14 @@
     {
       "i": "574522",
       "t": "SP8_PB_F3_PAGO CENTRALIZADO MASIVO",
-      "e": "3. Entregado",
+      "e": "2. En Curso",
       "ep": "577399",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 7,
       "term": 0,
-      "pct": 0.5429,
+      "pct": 0.5,
       "n_pct": 7,
-      "tac": 0.2429
+      "tac": 0.2
     },
     {
       "i": "574555",
@@ -1272,18 +1283,6 @@
       "pct": 0.8,
       "n_pct": 6,
       "tac": 0.5
-    },
-    {
-      "i": "569012",
-      "t": "SP8_PB_F20_GESTION CONVERSION CSJ-BAC INDIVIDUAL Y MASIVA",
-      "e": "1. En Planeacion",
-      "ep": "577399",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n": 6,
-      "term": 0,
-      "pct": 0.3233,
-      "n_pct": 6,
-      "tac": 0.1
     },
     {
       "i": "574583",
@@ -1658,6 +1657,30 @@
       "tac": 0.2
     },
     {
+      "i": "598163",
+      "t": "SP9_PB_F13_CONSULTA GENERAL DE DEPOSITOS JUDICIALES",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 4,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 4,
+      "tac": 0.0
+    },
+    {
+      "i": "598427",
+      "t": "SP9_PB_F3_CREACION DE PROCESOS CENTRALIZADO BAC (masivo)",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 4,
+      "term": 0,
+      "pct": 0.04,
+      "n_pct": 4,
+      "tac": 0.0
+    },
+    {
       "i": "319718",
       "t": "419_FT_BAC_CAMBIO_DE_CLAVE_A_DEMANDA",
       "e": "4. Cerrado",
@@ -1860,6 +1883,102 @@
       "tac": 0.3833
     },
     {
+      "i": "598098",
+      "t": "SP9_PB_F2_CONSULTA VOLUMEN  Y CONDICIONES TRANSVERSAL",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 3,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 3,
+      "tac": 0.0
+    },
+    {
+      "i": "598126",
+      "t": "SP9_PB_F18_CONSULTA GENERAL DE TRANSACCIONES REALIZADAS",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 3,
+      "term": 0,
+      "pct": 0.04,
+      "n_pct": 3,
+      "tac": 0.0
+    },
+    {
+      "i": "598134",
+      "t": "SP9_PB_F11_CONSULTA DE TITULOS CAPTURADOS EN PROCESO DE CANJE",
+      "e": "1. En Planeacion",
+      "ep": "591209",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
+      "n": 3,
+      "term": 0,
+      "pct": 0.04,
+      "n_pct": 3,
+      "tac": 0.0
+    },
+    {
+      "i": "598170",
+      "t": "SP9_PB_F4_REVERSO DE PAGO POR PANTALLA CENTRALIZADO BAC",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 3,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 3,
+      "tac": 0.0
+    },
+    {
+      "i": "598289",
+      "t": "SP9_PB_F22_CONSULTA DE AUTORIZACIONES CONTINGENCIA (FIRMA ELECTRONICA-BIOMETRIA) FUNCIONALIDAD BANCO",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 3,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 3,
+      "tac": 0.0
+    },
+    {
+      "i": "598286",
+      "t": "SP9_PB_F10_CONSULTA DE TITULOS GENERADOS POR EMBARGOS X FECHA",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 3,
+      "term": 0,
+      "pct": 0.04,
+      "n_pct": 3,
+      "tac": 0.0
+    },
+    {
+      "i": "598302",
+      "t": "SP9_PB_F14_CONSULTA GENERAL DE TITULOS DE ARRENDAMIENTO Y VALOR",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 3,
+      "term": 0,
+      "pct": 0.04,
+      "n_pct": 3,
+      "tac": 0.0
+    },
+    {
+      "i": "598627",
+      "t": "SP9_PB_F5_CONSULTA POR NUMERO DE PROCESO",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 3,
+      "term": 0,
+      "pct": 0.04,
+      "n_pct": 3,
+      "tac": 0.0
+    },
+    {
       "i": "321357",
       "t": "419_FT_BAC_ADMINISTRACIÓN_CIRCUITOS_JUDICIALES",
       "e": "4. Cerrado",
@@ -1906,6 +2025,42 @@
       "pct": 1.0,
       "n_pct": 2,
       "tac": 1.0
+    },
+    {
+      "i": "598319",
+      "t": "SP9_PB_F1_CONSULTA (SUBORDINADA. DEPENDENCIAS) TRANSVERSAL",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 2,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 2,
+      "tac": 0.0
+    },
+    {
+      "i": "599531",
+      "t": "SP9_PB_F15_CONSULTA POR DEMANDADO - DEMANDANTE- CONSIGNANTE - BENEFICIARIO (31519)",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 2,
+      "term": 0,
+      "pct": 0.04,
+      "n_pct": 2,
+      "tac": 0.0
+    },
+    {
+      "i": "594380",
+      "t": "SP14_PB_CONSULTA TIT.INMEDIATOS -(SIST.ANTERIOR)",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 2,
+      "term": 0,
+      "pct": 0.04,
+      "n_pct": 2,
+      "tac": 0.0
     },
     {
       "i": "318924",
@@ -3143,19 +3298,6 @@
       "tac": 0.0
     },
     {
-      "i": "594380",
-      "t": "SP14_PB_CONSULTA TIT.INMEDIATOS -(SIST.ANTERIOR)",
-      "e": "1. En Planeacion",
-      "ep": "591208",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_14",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
       "i": "594381",
       "t": "SP14_PB_CONSULTA X NUMERO PREIMPRESO TITULO FISICO PARA CONSULTAR NUMERO DE DJ",
       "e": "1. En Planeacion",
@@ -4053,32 +4195,20 @@
       "tac": 0.0
     },
     {
-      "i": "598098",
-      "t": "SP9_PB_F2_CONSULTA VOLUMEN  Y CONDICIONES TRANSVERSAL",
-      "e": "1. En Planeacion",
+      "i": "600669",
+      "t": "SP9_PB_F17_REFINAMIENTO 12 SPRINT 9",
+      "e": "2. En Curso",
       "ep": "577399",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n": 3,
+      "n": 8,
       "term": 0,
-      "pct": 0.2,
-      "n_pct": 3,
-      "tac": 0.0
+      "pct": 0.4425,
+      "n_pct": 8,
+      "tac": 0.175
     },
     {
-      "i": "598126",
-      "t": "SP9_PB_F18_CONSULTA GENERAL DE TRANSACCIONES REALIZADAS",
-      "e": "1. En Planeacion",
-      "ep": "577399",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n": 3,
-      "term": 0,
-      "pct": 0.04,
-      "n_pct": 3,
-      "tac": 0.0
-    },
-    {
-      "i": "598134",
-      "t": "SP9_PB_F11_CONSULTA DE TITULOS CAPTURADOS EN PROCESO DE CANJE",
+      "i": "600676",
+      "t": "CONSULTA DE TITULOS POR ESTADO",
       "e": "1. En Planeacion",
       "ep": "577399",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
@@ -4086,78 +4216,6 @@
       "term": 0,
       "pct": 0.04,
       "n_pct": 3,
-      "tac": 0.0
-    },
-    {
-      "i": "598163",
-      "t": "SP9_PB_F13_CONSULTA GENERAL DE DEPOSITOS JUDICIALES",
-      "e": "1. En Planeacion",
-      "ep": "577399",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n": 4,
-      "term": 0,
-      "pct": 0.2,
-      "n_pct": 4,
-      "tac": 0.0
-    },
-    {
-      "i": "598170",
-      "t": "SP9_PB_F4_REVERSO DE PAGO POR PANTALLA CENTRALIZADO BAC",
-      "e": "1. En Planeacion",
-      "ep": "577399",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n": 3,
-      "term": 0,
-      "pct": 0.2,
-      "n_pct": 3,
-      "tac": 0.0
-    },
-    {
-      "i": "598286",
-      "t": "SP9_PB_F10_CONSULTA DE TITULOS GENERADOS POR EMBARGOS X FECHA",
-      "e": "1. En Planeacion",
-      "ep": "577399",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n": 3,
-      "term": 0,
-      "pct": 0.04,
-      "n_pct": 3,
-      "tac": 0.0
-    },
-    {
-      "i": "598289",
-      "t": "SP9_PB_F22_CONSULTA DE AUTORIZACIONES CONTINGENCIA (FIRMA ELECTRONICA-BIOMETRIA) FUNCIONALIDAD BANCO",
-      "e": "1. En Planeacion",
-      "ep": "577399",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n": 3,
-      "term": 0,
-      "pct": 0.2,
-      "n_pct": 3,
-      "tac": 0.0
-    },
-    {
-      "i": "598302",
-      "t": "SP9_PB_F14_CONSULTA GENERAL DE TITULOS DE ARRENDAMIENTO Y VALOR",
-      "e": "1. En Planeacion",
-      "ep": "577399",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n": 3,
-      "term": 0,
-      "pct": 0.04,
-      "n_pct": 3,
-      "tac": 0.0
-    },
-    {
-      "i": "598319",
-      "t": "SP9_PB_F1_CONSULTA (SUBORDINADA. DEPENDENCIAS) TRANSVERSAL",
-      "e": "1. En Planeacion",
-      "ep": "577399",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n": 2,
-      "term": 0,
-      "pct": 0.2,
-      "n_pct": 2,
       "tac": 0.0
     }
   ],
@@ -15396,10 +15454,10 @@
     {
       "i": "574540",
       "t": "419_PB_HU003_Gestionar_autorizacion_rechazo_pago_centralizado_masivo",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.8,
+      "v": 0.5,
       "f": "574522",
       "ep": "577399",
       "r": "Nicolas Giraldo Arenas"
@@ -16199,10 +16257,10 @@
     {
       "i": "590460",
       "t": "419_PB_TEC001_Arquitectura_de_Datos",
-      "e": "0. Pendiente Levantamiento",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.04,
+      "v": 0.5,
       "f": "569012",
       "ep": "577399",
       "r": "Lina Maria Usme Marin"
@@ -16216,8 +16274,7 @@
       "v": 0.2,
       "f": "598098",
       "ep": "577399",
-      "r": "Jhon Alexander Leon M",
-      "az": 1
+      "r": "Jhon Alexander Leon M"
     },
     {
       "i": "598127",
@@ -16228,8 +16285,7 @@
       "v": 0.2,
       "f": "598098",
       "ep": "577399",
-      "r": "Jhon Alexander Leon M",
-      "az": 1
+      "r": "Jhon Alexander Leon M"
     },
     {
       "i": "598129",
@@ -16240,8 +16296,7 @@
       "v": 0.04,
       "f": "598126",
       "ep": "577399",
-      "r": "Carlos Alberto Osorio Herrera",
-      "az": 1
+      "r": "Carlos Alberto Osorio Herrera"
     },
     {
       "i": "598130",
@@ -16252,8 +16307,7 @@
       "v": 0.2,
       "f": "598098",
       "ep": "577399",
-      "r": "Jhon Alexander Leon M",
-      "az": 1
+      "r": "Jhon Alexander Leon M"
     },
     {
       "i": "598132",
@@ -16264,8 +16318,7 @@
       "v": 0.04,
       "f": "598126",
       "ep": "577399",
-      "r": "Carlos Alberto Osorio Herrera",
-      "az": 1
+      "r": "Carlos Alberto Osorio Herrera"
     },
     {
       "i": "598133",
@@ -16276,8 +16329,7 @@
       "v": 0.04,
       "f": "598126",
       "ep": "577399",
-      "r": "Carlos Alberto Osorio Herrera",
-      "az": 1
+      "r": "Carlos Alberto Osorio Herrera"
     },
     {
       "i": "598162",
@@ -16287,9 +16339,8 @@
       "a": 1,
       "v": 0.04,
       "f": "598134",
-      "ep": "577399",
-      "r": "Carlos Alberto Osorio Herrera",
-      "az": 1
+      "ep": "591209",
+      "r": "Carlos Alberto Osorio Herrera"
     },
     {
       "i": "598164",
@@ -16299,9 +16350,8 @@
       "a": 1,
       "v": 0.04,
       "f": "598134",
-      "ep": "577399",
-      "r": "Carlos Alberto Osorio Herrera",
-      "az": 1
+      "ep": "591209",
+      "r": "Carlos Alberto Osorio Herrera"
     },
     {
       "i": "598165",
@@ -16311,9 +16361,8 @@
       "a": 1,
       "v": 0.04,
       "f": "598134",
-      "ep": "577399",
-      "r": "Carlos Alberto Osorio Herrera",
-      "az": 1
+      "ep": "591209",
+      "r": "Carlos Alberto Osorio Herrera"
     },
     {
       "i": "598166",
@@ -16324,8 +16373,7 @@
       "v": 0.2,
       "f": "598163",
       "ep": "577399",
-      "r": "Jhon Alexander Leon M",
-      "az": 1
+      "r": "Jhon Alexander Leon M"
     },
     {
       "i": "598169",
@@ -16336,8 +16384,7 @@
       "v": 0.2,
       "f": "598163",
       "ep": "577399",
-      "r": "Jhon Alexander Leon M",
-      "az": 1
+      "r": "Jhon Alexander Leon M"
     },
     {
       "i": "598172",
@@ -16348,8 +16395,7 @@
       "v": 0.2,
       "f": "598163",
       "ep": "577399",
-      "r": "Jhon Alexander Leon M",
-      "az": 1
+      "r": "Jhon Alexander Leon M"
     },
     {
       "i": "598174",
@@ -16360,8 +16406,7 @@
       "v": 0.2,
       "f": "598163",
       "ep": "577399",
-      "r": "Jhon Alexander Leon M",
-      "az": 1
+      "r": "Jhon Alexander Leon M"
     },
     {
       "i": "598221",
@@ -16372,8 +16417,7 @@
       "v": 0.2,
       "f": "598170",
       "ep": "577399",
-      "r": "Ingrid Lorena Sandoval Froy",
-      "az": 1
+      "r": "Ingrid Lorena Sandoval Froy"
     },
     {
       "i": "598223",
@@ -16384,8 +16428,7 @@
       "v": 0.2,
       "f": "598170",
       "ep": "577399",
-      "r": "Ingrid Lorena Sandoval Froy",
-      "az": 1
+      "r": "Ingrid Lorena Sandoval Froy"
     },
     {
       "i": "598224",
@@ -16396,8 +16439,7 @@
       "v": 0.2,
       "f": "598170",
       "ep": "577399",
-      "r": "Ingrid Lorena Sandoval Froy",
-      "az": 1
+      "r": "Ingrid Lorena Sandoval Froy"
     },
     {
       "i": "598290",
@@ -16408,8 +16450,7 @@
       "v": 0.2,
       "f": "598289",
       "ep": "577399",
-      "r": "Ingrid Lorena Sandoval Froy",
-      "az": 1
+      "r": "Ingrid Lorena Sandoval Froy"
     },
     {
       "i": "598293",
@@ -16420,8 +16461,7 @@
       "v": 0.2,
       "f": "598289",
       "ep": "577399",
-      "r": "Ingrid Lorena Sandoval Froy",
-      "az": 1
+      "r": "Ingrid Lorena Sandoval Froy"
     },
     {
       "i": "598294",
@@ -16432,8 +16472,7 @@
       "v": 0.2,
       "f": "598289",
       "ep": "577399",
-      "r": "Ingrid Lorena Sandoval Froy",
-      "az": 1
+      "r": "Ingrid Lorena Sandoval Froy"
     },
     {
       "i": "598296",
@@ -16444,8 +16483,7 @@
       "v": 0.04,
       "f": "598286",
       "ep": "577399",
-      "r": "",
-      "az": 1
+      "r": ""
     },
     {
       "i": "598297",
@@ -16456,8 +16494,7 @@
       "v": 0.04,
       "f": "598286",
       "ep": "577399",
-      "r": "",
-      "az": 1
+      "r": ""
     },
     {
       "i": "598300",
@@ -16468,8 +16505,7 @@
       "v": 0.04,
       "f": "598286",
       "ep": "577399",
-      "r": "",
-      "az": 1
+      "r": ""
     },
     {
       "i": "598310",
@@ -16480,8 +16516,7 @@
       "v": 0.04,
       "f": "598302",
       "ep": "577399",
-      "r": "",
-      "az": 1
+      "r": ""
     },
     {
       "i": "598313",
@@ -16492,8 +16527,7 @@
       "v": 0.04,
       "f": "598302",
       "ep": "577399",
-      "r": "",
-      "az": 1
+      "r": ""
     },
     {
       "i": "598315",
@@ -16504,8 +16538,7 @@
       "v": 0.04,
       "f": "598302",
       "ep": "577399",
-      "r": "",
-      "az": 1
+      "r": ""
     },
     {
       "i": "598322",
@@ -16516,8 +16549,7 @@
       "v": 0.2,
       "f": "598319",
       "ep": "577399",
-      "r": "",
-      "az": 1
+      "r": ""
     },
     {
       "i": "598323",
@@ -16528,20 +16560,306 @@
       "v": 0.2,
       "f": "598319",
       "ep": "577399",
+      "r": ""
+    },
+    {
+      "i": "598437",
+      "t": "419_PB_CPCM_HU001_Descargar_y_cargar_archivo_creacion_procesos_centralizado_masivo",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598427",
+      "ep": "577399",
+      "r": "Juan Sebastian Moreno Ochoa"
+    },
+    {
+      "i": "598438",
+      "t": "419_PB_CPCM_HU002_Gestionar_autorizacion_rechazo_creacion_procesos_centralizado_masivo",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598427",
+      "ep": "577399",
+      "r": "Juan Sebastian Moreno Ochoa"
+    },
+    {
+      "i": "598441",
+      "t": "419_PB_CPCM_HU003_Procesar_registros_creacion_procesos_centralizado_masivo",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598427",
+      "ep": "577399",
+      "r": "Juan Sebastian Moreno Ochoa"
+    },
+    {
+      "i": "598444",
+      "t": "419_PB_CPCM_HU004_Consultar_resultado_creacion_procesos_centralizado_masivo",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598427",
+      "ep": "577399",
+      "r": "Juan Sebastian Moreno Ochoa"
+    },
+    {
+      "i": "598636",
+      "t": "419_PB_CNP_HU001_Consultar_proceso_por_numero",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598627",
+      "ep": "577399",
+      "r": "Jhon Jairo Wilches Buitrago"
+    },
+    {
+      "i": "598640",
+      "t": "419_PB_CNP_HU002_Ver_detalle_historial_proceso",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598627",
+      "ep": "577399",
+      "r": "Jhon Jairo Wilches Buitrago"
+    },
+    {
+      "i": "598643",
+      "t": "419_PB_ONPA_HU006_Registrar_Orden_No_Pago_Automatico",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "569012",
+      "ep": "577399",
+      "r": "Edisson Leonardo Rojas Guerrero"
+    },
+    {
+      "i": "598662",
+      "t": "419_PB_CNP_HU003_Descargar_consulta_proceso",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "598627",
+      "ep": "577399",
+      "r": "Jhon Jairo Wilches Buitrago"
+    },
+    {
+      "i": "598664",
+      "t": "419_PB_ONPA_HU007_Levantar_Orden_No_Pago_Automatico",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "569012",
+      "ep": "577399",
+      "r": "Edisson Leonardo Rojas Guerrero"
+    },
+    {
+      "i": "599548",
+      "t": "419_PB_CPP_HU001_Consultar_y_ver_detalle_por_partes_del_deposito_titulo",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "599531",
+      "ep": "577399",
+      "r": "Jhon Jairo Wilches Buitrago"
+    },
+    {
+      "i": "599551",
+      "t": "419_PB_CPP_HU002_Descargar_resultados_consulta_por_partes_del_deposito_titulo",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "599531",
+      "ep": "577399",
+      "r": "Jhon Jairo Wilches Buitrago"
+    },
+    {
+      "i": "599604",
+      "t": "419_PB_HU001_Consultar_Depositos_Inmediatos_Por_Consecutivo_O_Preimpreso",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "594380",
+      "ep": "577399",
+      "r": "Yamile Andrea Carmona Osorio"
+    },
+    {
+      "i": "599605",
+      "t": "419_PB_HU002_Descargar_Resultados_Consulta_Depositos_Inmediatos_Por_Consecutivo_O_Preimpreso",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "594380",
+      "ep": "577399",
+      "r": "Yamile Andrea Carmona Osorio"
+    },
+    {
+      "i": "600480",
+      "t": "419_PB_TEC002_Arquitectura_Tecnologica",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "569012",
+      "ep": "577399",
+      "r": "Leonardo Castrillon Giraldo",
+      "az": 1
+    },
+    {
+      "i": "600672",
+      "t": "419_PB_MPC_HU001_Marcar_Deposito_Pendiente_Conversion_Bloqueo_Preventivo",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "600669",
+      "ep": "577399",
+      "r": "Hellen Alejandra Rincon Soler",
+      "az": 1
+    },
+    {
+      "i": "600674",
+      "t": "419_PB_MPCE_HU002_Ejecutar_Conversion_Pendiente_Levantamiento_Bloqueo_Preventivo",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "600669",
+      "ep": "577399",
+      "r": "Hellen Alejandra Rincon Soler",
+      "az": 1
+    },
+    {
+      "i": "600679",
+      "t": "419_PB_CDO_HU001_Refinamiento_Consulta_Parametrizaciones_Depuracion_OP: adicionar Concepto",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "600669",
+      "ep": "577399",
+      "r": "Hellen Alejandra Rincon Soler",
+      "az": 1
+    },
+    {
+      "i": "600683",
+      "t": "419_PB_CDO_HU002_Refinamiento_Creacion_Parametrizacion_Depuracion_OP — Adicionar Concepto",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "600669",
+      "ep": "577399",
+      "r": "Hellen Alejandra Rincon Soler",
+      "az": 1
+    },
+    {
+      "i": "600684",
+      "t": "419_PB_CTPE_HU001_Consultar_Titulos_por_Estado",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "600676",
+      "ep": "577399",
       "r": "",
+      "az": 1
+    },
+    {
+      "i": "600686",
+      "t": "419_PB_CTPE_HU002_Ver_Detalle_de_Titulo_por_Estado",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "600676",
+      "ep": "577399",
+      "r": "",
+      "az": 1
+    },
+    {
+      "i": "600715",
+      "t": "419_PB_CTPE_HU003_Descargar_Resultados_de_Titulos_por_Estado",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "600676",
+      "ep": "577399",
+      "r": "",
+      "az": 1
+    },
+    {
+      "i": "600723",
+      "t": "419_PB_CDO_HU003_Refinamiento_Modificacion_Parametrizacion_Depuracion_OP — Adicionar Concepto",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "600669",
+      "ep": "577399",
+      "r": "Hellen Alejandra Rincon Soler",
+      "az": 1
+    },
+    {
+      "i": "600724",
+      "t": "419_PB_CDO_HU004_Refinamiento_Autorizacion_Parametrizacion_Depuracion_OP — adicionar Concepto(s) actual(es)/solicitado(s)",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "600669",
+      "ep": "577399",
+      "r": "Hellen Alejandra Rincon Soler",
+      "az": 1
+    },
+    {
+      "i": "600725",
+      "t": "419_PB_DEP_HU005_Refinamiento_Depuración_automática_de_órdenes_de_pago_por_oficina_por_vencimiento_de_vigencia : validar Concepto",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "600669",
+      "ep": "577399",
+      "r": "Hellen Alejandra Rincon Soler",
+      "az": 1
+    },
+    {
+      "i": "600736",
+      "t": "419_PB_AGNO_HU001_Refinamiento_Generacion_NumeroOficio_CuentasInactivas",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "600669",
+      "ep": "577399",
+      "r": "Hellen Alejandra Rincon Soler",
       "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 1122,
-    "n_hu_activas": 1122,
+    "n_hu": 1147,
+    "n_hu_activas": 1147,
     "hu_sin_feature": 22,
-    "n_feature": 320,
+    "n_feature": 325,
     "n_epic": 19,
-    "n_feature_con_hu": 166,
-    "feature_sin_hu": 154,
+    "n_feature_con_hu": 172,
+    "feature_sin_hu": 153,
     "hu_omitidas": 0,
-    "pct_global": 0.8241,
+    "pct_global": 0.8103,
     "term_global": 437,
     "feature_sin_frente": 3,
     "hu_sin_frente": 0,
@@ -16549,43 +16867,43 @@
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 21,
-    "hu_desde_api_azure": 27
+    "hu_desde_api_azure": 12
   },
   "cmi": {
-    "tactico": 0.3479,
-    "estrategico": 0.1975,
-    "n": 314,
+    "tactico": 0.3429,
+    "estrategico": 0.1944,
+    "n": 319,
     "d": 62,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 314,
+    "feat_total": 319,
     "feat_ent": 62,
-    "hu_total": 1062,
+    "hu_total": 1087,
     "buckets": {
       "100": 420,
       "75": 318,
-      "50": 62,
-      "20": 214,
-      "0": 48
+      "50": 61,
+      "20": 224,
+      "0": 64
     },
     "hu_buckets": {
       "100": 420,
       "75": 318,
-      "50": 62,
-      "20": 214,
-      "0": 48
+      "50": 61,
+      "20": 224,
+      "0": 64
     },
     "feat_buckets": {
       "100": 62,
       "75": 40,
       "50": 13,
       "20": 30,
-      "0": 169
+      "0": 174
     },
-    "n_con_hu": 161,
-    "n_sin_hu": 153,
+    "n_con_hu": 167,
+    "n_sin_hu": 152,
     "n_cerr_sin_hu": 1,
     "n_fuera_ind": 0,
-    "n_vigentes": 315
+    "n_vigentes": 320
   }
 }

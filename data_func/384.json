@@ -1,32 +1,32 @@
 {
   "codigo": "384",
-  "corte": "2026-12-14",
-  "generado": "2026-12-14 09:19",
-  "archivo": "HU_384_20261214.csv",
+  "corte": "2026-12-15",
+  "generado": "2026-12-15 11:24",
+  "archivo": "HU_384_20261215.csv",
   "epics": [
     {
       "i": "83564",
       "t": "13 TES_TESORERIA",
       "n_f": 66,
-      "n": 1023,
+      "n": 1025,
       "term": 515,
-      "pct": 0.8453
+      "pct": 0.844
     },
     {
       "i": "83562",
       "t": "01 NFI_NEGOCIOS FIDUCIARIOS",
       "n_f": 33,
-      "n": 623,
+      "n": 625,
       "term": 411,
-      "pct": 0.9069
+      "pct": 0.9066
     },
     {
       "i": "88338",
       "t": "11 NOR_NORMATIVO",
-      "n_f": 70,
-      "n": 387,
+      "n_f": 71,
+      "n": 390,
       "term": 149,
-      "pct": 0.7801
+      "pct": 0.7826
     },
     {
       "i": "83563",
@@ -50,23 +50,23 @@
       "n_f": 18,
       "n": 318,
       "term": 211,
-      "pct": 0.9195
+      "pct": 0.9204
     },
     {
       "i": "88327",
       "t": "18 CLI_CLIENTES",
       "n_f": 10,
-      "n": 284,
+      "n": 287,
       "term": 157,
-      "pct": 0.9053
+      "pct": 0.899
     },
     {
       "i": "88336",
       "t": "09 CXP_CUENTAS POR PAGAR",
       "n_f": 20,
-      "n": 317,
+      "n": 319,
       "term": 164,
-      "pct": 0.8751
+      "pct": 0.8746
     },
     {
       "i": "88334",
@@ -88,9 +88,9 @@
       "i": "331836",
       "t": "Portal FIC's_Clientes",
       "n_f": 16,
-      "n": 191,
+      "n": 194,
       "term": 48,
-      "pct": 0.8141
+      "pct": 0.8108
     },
     {
       "i": "420816",
@@ -120,9 +120,9 @@
       "i": "459604",
       "t": "PDI_PORTAFOLIO_DE_INVERSIONES_V2",
       "n_f": 17,
-      "n": 161,
+      "n": 164,
       "term": 36,
-      "pct": 0.8168
+      "pct": 0.8
     },
     {
       "i": "83565",
@@ -159,10 +159,10 @@
     {
       "i": "88329",
       "t": "03 ACF_ACTIVOS FIJOS",
-      "n_f": 14,
+      "n_f": 17,
       "n": 167,
       "term": 145,
-      "pct": 0.9395
+      "pct": 0.9305
     },
     {
       "i": "88341",
@@ -184,9 +184,9 @@
       "i": "83561",
       "t": "20 SAR_SARLAFT",
       "n_f": 8,
-      "n": 82,
+      "n": 86,
       "term": 37,
-      "pct": 0.8793
+      "pct": 0.8651
     },
     {
       "i": "159753",
@@ -256,9 +256,17 @@
       "i": "319623",
       "t": "21 EMB_EMBARGOS",
       "n_f": 1,
-      "n": 26,
+      "n": 27,
       "term": 22,
-      "pct": 0.9462
+      "pct": 0.9296
+    },
+    {
+      "i": "583167",
+      "t": "REP_GENERADOR_DE_REPORTES",
+      "n_f": 1,
+      "n": 10,
+      "term": 0,
+      "pct": 0.2
     },
     {
       "i": "86947",
@@ -275,6 +283,14 @@
       "n": 7,
       "term": 0,
       "pct": 0.8
+    },
+    {
+      "i": "594575",
+      "t": "GESTIÓN GLPI",
+      "n_f": 3,
+      "n": 7,
+      "term": 0,
+      "pct": 0.2
     },
     {
       "i": "560367",
@@ -299,6 +315,14 @@
       "n": 2,
       "term": 0,
       "pct": 0.8
+    },
+    {
+      "i": "593541",
+      "t": "prueba_01",
+      "n_f": 1,
+      "n": 1,
+      "term": 0,
+      "pct": 0.2
     },
     {
       "i": "_sin_frente",
@@ -345,35 +369,8 @@
       "az": 1
     },
     {
-      "i": "593541",
-      "t": "prueba_01",
-      "e": "1. En Planeacion",
-      "n": 1,
-      "pct": 0.2,
-      "term": 0,
-      "az": 1
-    },
-    {
-      "i": "594575",
-      "t": "GESTIÓN GLPI",
-      "e": "1. En Planeacion",
-      "n": 7,
-      "pct": 0.2,
-      "term": 0,
-      "az": 1
-    },
-    {
       "i": "598092",
       "t": "CIBERSEGURIDAD",
-      "e": "1. En Planeacion",
-      "n": 0,
-      "pct": null,
-      "term": 0,
-      "az": 1
-    },
-    {
-      "i": "583167",
-      "t": "REP_GENERADOR_DE_REPORTES",
       "e": "1. En Planeacion",
       "n": 0,
       "pct": null,
@@ -460,11 +457,11 @@
       "e": "2. En Curso",
       "ep": "83562",
       "ept": "01 NFI_NEGOCIOS FIDUCIARIOS",
-      "n": 175,
+      "n": 176,
       "term": 134,
-      "pct": 0.9429,
-      "n_pct": 175,
-      "tac": 0.8726
+      "pct": 0.942,
+      "n_pct": 176,
+      "tac": 0.871
     },
     {
       "i": "202676",
@@ -580,11 +577,11 @@
       "e": "3. Entregado",
       "ep": "88336",
       "ept": "09 CXP_CUENTAS POR PAGAR",
-      "n": 91,
+      "n": 93,
       "term": 51,
-      "pct": 0.9022,
-      "n_pct": 91,
-      "tac": 0.7703
+      "pct": 0.8871,
+      "n_pct": 93,
+      "tac": 0.7538
     },
     {
       "i": "454428",
@@ -623,6 +620,18 @@
       "tac": 0.7887
     },
     {
+      "i": "430749",
+      "t": "Parametrización & Datos Maestros",
+      "e": "1. En Planeacion",
+      "ep": "459604",
+      "ept": "PDI_PORTAFOLIO_DE_INVERSIONES_V2",
+      "n": 57,
+      "term": 5,
+      "pct": 0.7228,
+      "n_pct": 57,
+      "tac": 0.4596
+    },
+    {
       "i": "337365",
       "t": "PPA_Portal de pagos",
       "e": "2. En Curso",
@@ -645,18 +654,6 @@
       "pct": 0.8273,
       "n_pct": 55,
       "tac": 0.6255
-    },
-    {
-      "i": "430749",
-      "t": "Parametrización & Datos Maestros",
-      "e": "1. En Planeacion",
-      "ep": "459604",
-      "ept": "PDI_PORTAFOLIO_DE_INVERSIONES_V2",
-      "n": 54,
-      "term": 5,
-      "pct": 0.7685,
-      "n_pct": 54,
-      "tac": 0.4963
     },
     {
       "i": "83597",
@@ -683,18 +680,6 @@
       "tac": 0.8608
     },
     {
-      "i": "237615",
-      "t": "CDE_12_Registro_de_Contrato",
-      "e": "1. En Planeacion",
-      "ep": "88334",
-      "ept": "05 CDE_CONTRATACIÓN DERIVADA",
-      "n": 52,
-      "term": 6,
-      "pct": 0.725,
-      "n_pct": 52,
-      "tac": 0.475
-    },
-    {
       "i": "595743",
       "t": "GESTIÓN DEL CAMBIO",
       "e": "1. En Planeacion",
@@ -705,6 +690,18 @@
       "pct": 0.2,
       "n_pct": 50,
       "tac": 0.0
+    },
+    {
+      "i": "237615",
+      "t": "CDE_12_Registro_de_Contrato",
+      "e": "1. En Planeacion",
+      "ep": "88334",
+      "ept": "05 CDE_CONTRATACIÓN DERIVADA",
+      "n": 52,
+      "term": 6,
+      "pct": 0.725,
+      "n_pct": 52,
+      "tac": 0.475
     },
     {
       "i": "245299",
@@ -736,11 +733,11 @@
       "e": "1. En Planeacion",
       "ep": "88327",
       "ept": "18 CLI_CLIENTES",
-      "n": 40,
+      "n": 42,
       "term": 11,
-      "pct": 0.84,
-      "n_pct": 40,
-      "tac": 0.6225
+      "pct": 0.8095,
+      "n_pct": 42,
+      "tac": 0.5929
     },
     {
       "i": "92848",
@@ -779,16 +776,28 @@
       "tac": 0.875
     },
     {
+      "i": "92866",
+      "t": "TES_Consulta_Saldos_Cuenta_Bancaria_En_Línea",
+      "e": "2. En Curso",
+      "ep": "83564",
+      "ept": "13 TES_TESORERIA",
+      "n": 36,
+      "term": 7,
+      "pct": 0.5806,
+      "n_pct": 36,
+      "tac": 0.375
+    },
+    {
       "i": "547179",
       "t": "Vinculacion persona juridica v2",
       "e": "2. En Curso",
       "ep": "331836",
       "ept": "Portal FIC's_Clientes",
-      "n": 36,
+      "n": 37,
       "term": 0,
-      "pct": 0.7667,
-      "n_pct": 36,
-      "tac": 0.4722
+      "pct": 0.7676,
+      "n_pct": 37,
+      "tac": 0.473
     },
     {
       "i": "217603",
@@ -798,21 +807,9 @@
       "ept": "18 CLI_CLIENTES",
       "n": 35,
       "term": 24,
-      "pct": 0.9286,
+      "pct": 0.9371,
       "n_pct": 35,
-      "tac": 0.8343
-    },
-    {
-      "i": "92866",
-      "t": "TES_Consulta_Saldos_Cuenta_Bancaria_En_Línea",
-      "e": "2. En Curso",
-      "ep": "83564",
-      "ept": "13 TES_TESORERIA",
-      "n": 34,
-      "term": 7,
-      "pct": 0.5588,
-      "n_pct": 34,
-      "tac": 0.3676
+      "tac": 0.8429
     },
     {
       "i": "179301",
@@ -887,6 +884,18 @@
       "tac": 0.8722
     },
     {
+      "i": "109561",
+      "t": "NFI_Registrar Cesiones de Participación",
+      "e": "2. En Curso",
+      "ep": "83562",
+      "ept": "01 NFI_NEGOCIOS FIDUCIARIOS",
+      "n": 31,
+      "term": 14,
+      "pct": 0.8129,
+      "n_pct": 31,
+      "tac": 0.6613
+    },
+    {
       "i": "130834",
       "t": "TES_Bloques Contables de Recaudos",
       "e": "4. Cerrado",
@@ -935,18 +944,6 @@
       "tac": 0.7667
     },
     {
-      "i": "109561",
-      "t": "NFI_Registrar Cesiones de Participación",
-      "e": "2. En Curso",
-      "ep": "83562",
-      "ept": "01 NFI_NEGOCIOS FIDUCIARIOS",
-      "n": 31,
-      "term": 14,
-      "pct": 0.8129,
-      "n_pct": 31,
-      "tac": 0.6613
-    },
-    {
       "i": "139701",
       "t": "TES_Cierre de Tesoreria",
       "e": "3. Entregado",
@@ -954,9 +951,9 @@
       "ept": "13 TES_TESORERIA",
       "n": 29,
       "term": 6,
-      "pct": 0.5724,
+      "pct": 0.5414,
       "n_pct": 29,
-      "tac": 0.369
+      "tac": 0.3483
     },
     {
       "i": "537667",
@@ -969,18 +966,6 @@
       "pct": 0.8,
       "n_pct": 29,
       "tac": 0.5
-    },
-    {
-      "i": "85727",
-      "t": "CON_Plan_De_Cuentas",
-      "e": "3. Entregado",
-      "ep": "83566",
-      "ept": "08 CON_CONTABILIDAD",
-      "n": 33,
-      "term": 31,
-      "pct": 0.9879,
-      "n_pct": 33,
-      "tac": 0.9697
     },
     {
       "i": "106411",
@@ -1103,6 +1088,18 @@
       "tac": 0.8871
     },
     {
+      "i": "85727",
+      "t": "CON_Plan_De_Cuentas",
+      "e": "3. Entregado",
+      "ep": "83566",
+      "ept": "08 CON_CONTABILIDAD",
+      "n": 33,
+      "term": 31,
+      "pct": 0.9879,
+      "n_pct": 33,
+      "tac": 0.9697
+    },
+    {
       "i": "254919",
       "t": "Generar_Documento_Soporte",
       "e": "2. En Curso",
@@ -1218,9 +1215,9 @@
       "ept": "01 NFI_NEGOCIOS FIDUCIARIOS",
       "n": 22,
       "term": 16,
-      "pct": 0.9318,
+      "pct": 0.9455,
       "n_pct": 22,
-      "tac": 0.85
+      "tac": 0.8636
     },
     {
       "i": "114288",
@@ -1365,6 +1362,18 @@
       "pct": 0.8211,
       "n_pct": 19,
       "tac": 0.5526
+    },
+    {
+      "i": "90035",
+      "t": "SAR_Consultas",
+      "e": "2. En Curso",
+      "ep": "83561",
+      "ept": "20 SAR_SARLAFT",
+      "n": 18,
+      "term": 5,
+      "pct": 0.8056,
+      "n_pct": 18,
+      "tac": 0.5889
     },
     {
       "i": "85737",
@@ -1523,18 +1532,6 @@
       "tac": 0.8125
     },
     {
-      "i": "90035",
-      "t": "SAR_Consultas",
-      "e": "2. En Curso",
-      "ep": "83561",
-      "ept": "20 SAR_SARLAFT",
-      "n": 16,
-      "term": 5,
-      "pct": 0.825,
-      "n_pct": 16,
-      "tac": 0.6188
-    },
-    {
       "i": "95687",
       "t": "AUD_Auditoria de log de base de datos",
       "e": "2. En Curso",
@@ -1554,9 +1551,9 @@
       "ept": "09 CXP_CUENTAS POR PAGAR",
       "n": 16,
       "term": 6,
-      "pct": 0.7625,
+      "pct": 0.8375,
       "n_pct": 16,
-      "tac": 0.5813
+      "tac": 0.6562
     },
     {
       "i": "356149",
@@ -1569,6 +1566,30 @@
       "pct": 0.775,
       "n_pct": 16,
       "tac": 0.5625
+    },
+    {
+      "i": "97727",
+      "t": "SAR_Gestion de Autorización Remota",
+      "e": "2. En Curso",
+      "ep": "83561",
+      "ept": "20 SAR_SARLAFT",
+      "n": 17,
+      "term": 9,
+      "pct": 0.8706,
+      "n_pct": 17,
+      "tac": 0.7294
+    },
+    {
+      "i": "319914",
+      "t": "EMB_Embargos",
+      "e": "2. En Curso",
+      "ep": "319623",
+      "ept": "21 EMB_EMBARGOS",
+      "n": 27,
+      "term": 22,
+      "pct": 0.9296,
+      "n_pct": 27,
+      "tac": 0.8778
     },
     {
       "i": "514018",
@@ -1703,18 +1724,6 @@
       "tac": 0.6429
     },
     {
-      "i": "97727",
-      "t": "SAR_Gestion de Autorización Remota",
-      "e": "2. En Curso",
-      "ep": "83561",
-      "ept": "20 SAR_SARLAFT",
-      "n": 15,
-      "term": 9,
-      "pct": 0.92,
-      "n_pct": 15,
-      "tac": 0.8
-    },
-    {
       "i": "595706",
       "t": "DOCUMENTACIÓN TÉCNICA (Entregables)",
       "e": "1. En Planeacion",
@@ -1835,6 +1844,18 @@
       "tac": 0.8077
     },
     {
+      "i": "294025",
+      "t": "ACF_Configuración_Contable_Por_Activos_Fijos_Bien",
+      "e": "1. En Planeacion",
+      "ep": "88329",
+      "ept": "03 ACF_ACTIVOS FIJOS",
+      "n": 21,
+      "term": 13,
+      "pct": 0.7381,
+      "n_pct": 21,
+      "tac": 0.6476
+    },
+    {
       "i": "426353",
       "t": "TES_Respuesta Banco (Nuevo)",
       "e": "3. Entregado",
@@ -1943,18 +1964,6 @@
       "tac": 0.5357
     },
     {
-      "i": "294025",
-      "t": "ACF_Configuración_Contable_Por_Activos_Fijos_Bien",
-      "e": "1. En Planeacion",
-      "ep": "88329",
-      "ept": "03 ACF_ACTIVOS FIJOS",
-      "n": 21,
-      "term": 13,
-      "pct": 0.8095,
-      "n_pct": 21,
-      "tac": 0.6952
-    },
-    {
       "i": "341504",
       "t": "CXP_HU0031_Cargue Masivo",
       "e": "2. En Curso",
@@ -2037,6 +2046,18 @@
       "pct": 0.8167,
       "n_pct": 12,
       "tac": 0.5417
+    },
+    {
+      "i": "531046",
+      "t": "Vinculacion persona natural v2",
+      "e": "2. En Curso",
+      "ep": "331836",
+      "ept": "Portal FIC's_Clientes",
+      "n": 13,
+      "term": 0,
+      "pct": 0.7769,
+      "n_pct": 13,
+      "tac": 0.4769
     },
     {
       "i": "595799",
@@ -2171,18 +2192,6 @@
       "tac": 0.9615
     },
     {
-      "i": "319914",
-      "t": "EMB_Embargos",
-      "e": "2. En Curso",
-      "ep": "319623",
-      "ept": "21 EMB_EMBARGOS",
-      "n": 26,
-      "term": 22,
-      "pct": 0.9462,
-      "n_pct": 26,
-      "tac": 0.9038
-    },
-    {
       "i": "329192",
       "t": "Saldos bancarios",
       "e": "1. En Planeacion",
@@ -2238,9 +2247,9 @@
       "ept": "10 TRI_TRIBUTARIO",
       "n": 11,
       "term": 3,
-      "pct": 0.7455,
+      "pct": 0.7727,
       "n_pct": 11,
-      "tac": 0.5455
+      "tac": 0.5636
     },
     {
       "i": "423092",
@@ -2262,21 +2271,9 @@
       "ept": "13 TES_TESORERIA",
       "n": 11,
       "term": 2,
-      "pct": 0.7545,
+      "pct": 0.7,
       "n_pct": 11,
-      "tac": 0.5091
-    },
-    {
-      "i": "531046",
-      "t": "Vinculacion persona natural v2",
-      "e": "2. En Curso",
-      "ep": "331836",
-      "ept": "Portal FIC's_Clientes",
-      "n": 12,
-      "term": 0,
-      "pct": 0.775,
-      "n_pct": 12,
-      "tac": 0.475
+      "tac": 0.4727
     },
     {
       "i": "581142",
@@ -2483,6 +2480,18 @@
       "tac": 0.0
     },
     {
+      "i": "598135",
+      "t": "REP_GENERADOR_DE_REPORTES_NEGOCIOS_FIDUCIARIOS",
+      "e": "1. En Planeacion",
+      "ep": "583167",
+      "ept": "REP_GENERADOR_DE_REPORTES",
+      "n": 10,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 10,
+      "tac": 0.0
+    },
+    {
       "i": "82853",
       "t": "NFI_Gestionar Permisos Usuario por Negocios Fiduciarios",
       "e": "2. En Curso",
@@ -2663,6 +2672,18 @@
       "tac": 0.0
     },
     {
+      "i": "595721",
+      "t": "ESTABILIZACIÓN PREPRODUCCIÓN",
+      "e": "1. En Planeacion",
+      "ep": "594699",
+      "ept": "PLAN DE TRABAJO",
+      "n": 9,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 9,
+      "tac": 0.0
+    },
+    {
       "i": "114356",
       "t": "NFI_Gestionar_Prorroga_Vencimiento_Negocios_Fiduciarios",
       "e": "2. En Curso",
@@ -2769,6 +2790,18 @@
       "pct": 1.0,
       "n_pct": 8,
       "tac": 1.0
+    },
+    {
+      "i": "167985",
+      "t": "NFI_Ajustes y mejoras del Modulo Negocios Fiduciarios",
+      "e": "1. En Planeacion",
+      "ep": "83562",
+      "ept": "01 NFI_NEGOCIOS FIDUCIARIOS",
+      "n": 8,
+      "term": 1,
+      "pct": 0.75,
+      "n_pct": 8,
+      "tac": 0.4875
     },
     {
       "i": "179314",
@@ -3023,18 +3056,6 @@
       "tac": 0.75
     },
     {
-      "i": "595721",
-      "t": "ESTABILIZACIÓN PREPRODUCCIÓN",
-      "e": "1. En Planeacion",
-      "ep": "594699",
-      "ept": "PLAN DE TRABAJO",
-      "n": 9,
-      "term": 0,
-      "pct": 0.2,
-      "n_pct": 9,
-      "tac": 0.0
-    },
-    {
       "i": "85691",
       "t": "FICS_Configuración oficinas de operación",
       "e": "2. En Curso",
@@ -3081,18 +3102,6 @@
       "pct": 0.9429,
       "n_pct": 7,
       "tac": 0.8571
-    },
-    {
-      "i": "167985",
-      "t": "NFI_Ajustes y mejoras del Modulo Negocios Fiduciarios",
-      "e": "1. En Planeacion",
-      "ep": "83562",
-      "ept": "01 NFI_NEGOCIOS FIDUCIARIOS",
-      "n": 7,
-      "term": 1,
-      "pct": 0.7857,
-      "n_pct": 7,
-      "tac": 0.5286
     },
     {
       "i": "83596",
@@ -4144,11 +4153,11 @@
       "e": "2. En Curso",
       "ep": "331836",
       "ept": "Portal FIC's_Clientes",
-      "n": 5,
+      "n": 6,
       "term": 0,
-      "pct": 0.8,
-      "n_pct": 5,
-      "tac": 0.5
+      "pct": 0.7,
+      "n_pct": 6,
+      "tac": 0.4167
     },
     {
       "i": "407366",
@@ -4703,6 +4712,18 @@
       "tac": 1.0
     },
     {
+      "i": "286850",
+      "t": "ACF_Configuración Tipos Y subtipos de Activos Fijos _ Bienes",
+      "e": "1. En Planeacion",
+      "ep": "88329",
+      "ept": "03 ACF_ACTIVOS FIJOS",
+      "n": 9,
+      "term": 9,
+      "pct": 1.0,
+      "n_pct": 9,
+      "tac": 1.0
+    },
+    {
       "i": "309957",
       "t": "ACF_Calculo_Deterioro",
       "e": "1. En Planeacion",
@@ -4736,6 +4757,18 @@
       "term": 6,
       "pct": 1.0,
       "n_pct": 6,
+      "tac": 1.0
+    },
+    {
+      "i": "311705",
+      "t": "ACF_Ubicaciones",
+      "e": "1. En Planeacion",
+      "ep": "88329",
+      "ept": "03 ACF_ACTIVOS FIJOS",
+      "n": 4,
+      "term": 4,
+      "pct": 1.0,
+      "n_pct": 4,
       "tac": 1.0
     },
     {
@@ -5219,18 +5252,6 @@
       "tac": 0.6667
     },
     {
-      "i": "286850",
-      "t": "ACF_Configuración Tipos Y subtipos de Activos Fijos _ Bienes",
-      "e": "1. En Planeacion",
-      "ep": "88329",
-      "ept": "03 ACF_ACTIVOS FIJOS",
-      "n": 9,
-      "term": 9,
-      "pct": 1.0,
-      "n_pct": 9,
-      "tac": 1.0
-    },
-    {
       "i": "164981",
       "t": "CON_Reporte Auxiliar Acumulado por Cuenta",
       "e": "1. En Planeacion",
@@ -5240,6 +5261,18 @@
       "term": 6,
       "pct": 1.0,
       "n_pct": 6,
+      "tac": 1.0
+    },
+    {
+      "i": "286862",
+      "t": "ACF_Configuración Tipos de Novedades Activos fijos _Bienes",
+      "e": "1. En Planeacion",
+      "ep": "88329",
+      "ept": "03 ACF_ACTIVOS FIJOS",
+      "n": 5,
+      "term": 5,
+      "pct": 1.0,
+      "n_pct": 5,
       "tac": 1.0
     },
     {
@@ -5567,6 +5600,18 @@
       "tac": 0.8333
     },
     {
+      "i": "483005",
+      "t": "NOR_Generación_Formato_Fatca_Crs_Trasmisión_Dian",
+      "e": "1. En Planeacion",
+      "ep": "88338",
+      "ept": "11 NOR_NORMATIVO",
+      "n": 3,
+      "term": 0,
+      "pct": 0.8,
+      "n_pct": 3,
+      "tac": 0.5
+    },
+    {
       "i": "473961",
       "t": "REP_Estandar",
       "e": "2. En Curso",
@@ -5721,6 +5766,29 @@
       "pct": 0.2,
       "n_pct": 3,
       "tac": 0.0
+    },
+    {
+      "i": "594679",
+      "t": "CONTROLES DE CAMBIO (MEJORAS)",
+      "e": "1. En Planeacion",
+      "ep": "594575",
+      "ept": "GESTIÓN GLPI",
+      "n": 3,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 3
+    },
+    {
+      "i": "334799",
+      "t": "Parametrización UVT",
+      "e": "1. En Planeacion",
+      "ep": "88329",
+      "ept": "03 ACF_ACTIVOS FIJOS",
+      "n": 4,
+      "term": 4,
+      "pct": 1.0,
+      "n_pct": 4,
+      "tac": 1.0
     },
     {
       "i": "98525",
@@ -5987,6 +6055,18 @@
       "tac": 0.5
     },
     {
+      "i": "293192",
+      "t": "ACF_Unidad_Generadora_De_Efectivo_UGE_V1",
+      "e": "1. En Planeacion",
+      "ep": "88329",
+      "ept": "03 ACF_ACTIVOS FIJOS",
+      "n": 5,
+      "term": 5,
+      "pct": 1.0,
+      "n_pct": 5,
+      "tac": 1.0
+    },
+    {
       "i": "284521",
       "t": "CXP_30_Anulación_Notas_Crédito",
       "e": "2. En Curso",
@@ -6009,18 +6089,6 @@
       "pct": 0.9,
       "n_pct": 2,
       "tac": 0.75
-    },
-    {
-      "i": "311705",
-      "t": "ACF_Ubicaciones",
-      "e": "1. En Planeacion",
-      "ep": "88329",
-      "ept": "03 ACF_ACTIVOS FIJOS",
-      "n": 4,
-      "term": 4,
-      "pct": 1.0,
-      "n_pct": 4,
-      "tac": 1.0
     },
     {
       "i": "332775",
@@ -6275,6 +6343,30 @@
       "tac": 0.0
     },
     {
+      "i": "598212",
+      "t": "PRUEBAS 2025",
+      "e": "1. En Planeacion",
+      "ep": "594575",
+      "ept": "GESTIÓN GLPI",
+      "n": 2,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 2,
+      "tac": 0.0
+    },
+    {
+      "i": "598213",
+      "t": "PRUEBAS 2026",
+      "e": "1. En Planeacion",
+      "ep": "594575",
+      "ept": "GESTIÓN GLPI",
+      "n": 2,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 2,
+      "tac": 0.0
+    },
+    {
       "i": "83556",
       "t": "CLI_Vinculación Clientes",
       "e": "2. En Curso",
@@ -6405,6 +6497,30 @@
       "pct": 1.0,
       "n_pct": 1,
       "tac": 1.0
+    },
+    {
+      "i": "165713",
+      "t": "INT_LDAP Usuarios - Directoria Activo",
+      "e": "1. En Planeacion",
+      "ep": "159762",
+      "ept": "36. INT_INTEGRACIONES",
+      "n": 1,
+      "term": 1,
+      "pct": 1.0,
+      "n_pct": 1,
+      "tac": 1.0
+    },
+    {
+      "i": "159443",
+      "t": "INT_IMS Integración IMS - Tesorería",
+      "e": "2. En Curso",
+      "ep": "159762",
+      "ept": "36. INT_INTEGRACIONES",
+      "n": 1,
+      "term": 0,
+      "pct": 0.5,
+      "n_pct": 1,
+      "tac": 0.2
     },
     {
       "i": "114620",
@@ -6700,11 +6816,11 @@
       "e": "1. En Planeacion",
       "ep": "88327",
       "ept": "18 CLI_CLIENTES",
-      "n": 1,
+      "n": 2,
       "term": 0,
-      "pct": 0.8,
-      "n_pct": 1,
-      "tac": 0.5
+      "pct": 0.5,
+      "n_pct": 2,
+      "tac": 0.25
     },
     {
       "i": "508828",
@@ -6798,9 +6914,9 @@
       "ept": "11 NOR_NORMATIVO",
       "n": 1,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.8,
       "n_pct": 1,
-      "tac": 0.2
+      "tac": 0.5
     },
     {
       "i": "531025",
@@ -6810,9 +6926,9 @@
       "ept": "11 NOR_NORMATIVO",
       "n": 1,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.8,
       "n_pct": 1,
-      "tac": 0.2
+      "tac": 0.5
     },
     {
       "i": "531042",
@@ -6822,9 +6938,9 @@
       "ept": "11 NOR_NORMATIVO",
       "n": 1,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.8,
       "n_pct": 1,
-      "tac": 0.2
+      "tac": 0.5
     },
     {
       "i": "536737",
@@ -6887,18 +7003,6 @@
       "tac": 0.2
     },
     {
-      "i": "165713",
-      "t": "INT_LDAP Usuarios - Directoria Activo",
-      "e": "1. En Planeacion",
-      "ep": "159762",
-      "ept": "36. INT_INTEGRACIONES",
-      "n": 1,
-      "term": 1,
-      "pct": 1.0,
-      "n_pct": 1,
-      "tac": 1.0
-    },
-    {
       "i": "581146",
       "t": "INT_INSPEKTOR Listas cautelares",
       "e": "4. Cerrado",
@@ -6933,18 +7037,6 @@
       "pct": 0.2,
       "n_pct": 1,
       "tac": 0.0
-    },
-    {
-      "i": "159443",
-      "t": "INT_IMS Integración IMS - Tesorería",
-      "e": "2. En Curso",
-      "ep": "159762",
-      "ept": "36. INT_INTEGRACIONES",
-      "n": 1,
-      "term": 0,
-      "pct": 0.5,
-      "n_pct": 1,
-      "tac": 0.2
     },
     {
       "i": "581153",
@@ -7012,6 +7104,18 @@
       "e": "1. En Planeacion",
       "ep": "159762",
       "ept": "36. INT_INTEGRACIONES",
+      "n": 1,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 1,
+      "tac": 0.0
+    },
+    {
+      "i": "593542",
+      "t": "prueba_01",
+      "e": "1. En Planeacion",
+      "ep": "593541",
+      "ept": "prueba_01",
       "n": 1,
       "term": 0,
       "pct": 0.2,
@@ -7509,6 +7613,18 @@
       "tac": 0.0
     },
     {
+      "i": "158604",
+      "t": "INT_VINCULATE - Clientes",
+      "e": "2. En Curso",
+      "ep": "159762",
+      "ept": "36. INT_INTEGRACIONES",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "n_pct": 0,
+      "tac": 0.0
+    },
+    {
       "i": "168185",
       "t": "NFI_Transversales",
       "e": "1. En Planeacion",
@@ -7598,18 +7714,6 @@
       "e": "1. En Planeacion",
       "ep": "288520",
       "ept": "00 Transversales",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "tac": 0.0
-    },
-    {
-      "i": "356381",
-      "t": "TRI_HU0010_Generación_Información_Exógena_No_Contable",
-      "e": "1. En Planeacion",
-      "ep": "88337",
-      "ept": "10 TRI_TRIBUTARIO",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -7753,18 +7857,6 @@
       "e": "1. En Planeacion",
       "ep": "88338",
       "ept": "11 NOR_NORMATIVO",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "tac": 0.0
-    },
-    {
-      "i": "158604",
-      "t": "INT_VINCULATE - Clientes",
-      "e": "2. En Curso",
-      "ep": "159762",
-      "ept": "36. INT_INTEGRACIONES",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -8820,18 +8912,6 @@
       "tac": 0.0
     },
     {
-      "i": "286862",
-      "t": "ACF_Configuración Tipos de Novedades Activos fijos _Bienes",
-      "e": "1. En Planeacion",
-      "ep": "88329",
-      "ept": "03 ACF_ACTIVOS FIJOS",
-      "n": 5,
-      "term": 5,
-      "pct": 1.0,
-      "n_pct": 5,
-      "tac": 1.0
-    },
-    {
       "i": "288524",
       "t": "02_Tareas_Transversal",
       "e": "1. En Planeacion",
@@ -8923,18 +9003,6 @@
       "tac": 0.0
     },
     {
-      "i": "293192",
-      "t": "ACF_Unidad_Generadora_De_Efectivo_UGE_V1",
-      "e": "1. En Planeacion",
-      "ep": "88329",
-      "ept": "03 ACF_ACTIVOS FIJOS",
-      "n": 5,
-      "term": 5,
-      "pct": 1.0,
-      "n_pct": 5,
-      "tac": 1.0
-    },
-    {
       "i": "308256",
       "t": "ACF_Mantenimiento",
       "e": "2. En Curso",
@@ -8984,18 +9052,6 @@
       "az": 1
     },
     {
-      "i": "334799",
-      "t": "Parametrización UVT",
-      "e": "1. En Planeacion",
-      "ep": "88329",
-      "ept": "03 ACF_ACTIVOS FIJOS",
-      "n": 4,
-      "term": 4,
-      "pct": 1.0,
-      "n_pct": 4,
-      "tac": 1.0
-    },
-    {
       "i": "336232",
       "t": "Generación_extractos",
       "e": "1. En Planeacion",
@@ -9032,6 +9088,19 @@
       "pct": 1.0,
       "n_pct": 16,
       "tac": 1.0
+    },
+    {
+      "i": "356381",
+      "t": "TRI_HU0010_Generación_Información_Exógena_No_Contable",
+      "e": "1. En Planeacion",
+      "ep": "88337",
+      "ept": "10 TRI_TRIBUTARIO",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "n_pct": 0,
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "374234",
@@ -9097,19 +9166,6 @@
       "az": 1
     },
     {
-      "i": "483005",
-      "t": "NOR_Generación_Formato_Fatca_Crs_Trasmisión_Dian",
-      "e": "1. En Planeacion",
-      "ep": "88338",
-      "ept": "11 NOR_NORMATIVO",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
       "i": "592409",
       "t": "Programación_Cierre_Tesorería",
       "e": "1. En Planeacion",
@@ -9121,29 +9177,6 @@
       "n_pct": 0,
       "az": 1,
       "tac": 0.0
-    },
-    {
-      "i": "593542",
-      "t": "prueba_01",
-      "e": "1. En Planeacion",
-      "ep": "593541",
-      "ept": "prueba_01",
-      "n": 1,
-      "term": 0,
-      "pct": 0.2,
-      "n_pct": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "594679",
-      "t": "CONTROLES DE CAMBIO (MEJORAS)",
-      "e": "1. En Planeacion",
-      "ep": "594575",
-      "ept": "GESTIÓN GLPI",
-      "n": 3,
-      "term": 0,
-      "pct": 0.2,
-      "n_pct": 3
     },
     {
       "i": "598093",
@@ -9177,19 +9210,6 @@
       "e": "1. En Planeacion",
       "ep": "598092",
       "ept": "CIBERSEGURIDAD",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
-      "i": "598135",
-      "t": "REP_GENERADOR_DE_REPORTES_NEGOCIOS_FIDUCIARIOS",
-      "e": "1. En Planeacion",
-      "ep": "583167",
-      "ept": "REP_GENERADOR_DE_REPORTES",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -9534,30 +9554,6 @@
       "n_pct": 0,
       "az": 1,
       "tac": 0.0
-    },
-    {
-      "i": "598212",
-      "t": "PRUEBAS 2025",
-      "e": "1. En Planeacion",
-      "ep": "594575",
-      "ept": "GESTIÓN GLPI",
-      "n": 2,
-      "term": 0,
-      "pct": 0.2,
-      "n_pct": 2,
-      "tac": 0.0
-    },
-    {
-      "i": "598213",
-      "t": "PRUEBAS 2026",
-      "e": "1. En Planeacion",
-      "ep": "594575",
-      "ept": "GESTIÓN GLPI",
-      "n": 2,
-      "term": 0,
-      "pct": 0.2,
-      "n_pct": 2,
-      "tac": 0.0
     }
   ],
   "hus": [
@@ -9769,6 +9765,28 @@
       "f": "163645",
       "ep": "83566",
       "r": "Paula Andrea Ruiz Jiménez"
+    },
+    {
+      "i": "86758",
+      "t": "ACF_HU0017_P1/2_Parametrización_Listado_UVT_V2",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "334799",
+      "ep": "88329",
+      "r": "Juan camilo Montoya"
+    },
+    {
+      "i": "86759",
+      "t": "ACF_HU0017_P2/2_Parametrización_UVT_Editar_V2",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "334799",
+      "ep": "88329",
+      "r": "Juan camilo Montoya"
     },
     {
       "i": "87460",
@@ -15280,17 +15298,6 @@
       "f": "202676",
       "ep": "88327",
       "r": "Karen lorena diaz segura"
-    },
-    {
-      "i": "223934",
-      "t": "CON_HU0005_P5/6_Plan_De_Cuentas_Activar_Inactivar_V1",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
-      "f": "85727",
-      "ep": "83566",
-      "r": "Paula Andrea Ruiz Jiménez"
     },
     {
       "i": "224265",
@@ -23037,6 +23044,28 @@
       "r": "Juan Jose Arredondo Buitrago"
     },
     {
+      "i": "293215",
+      "t": "ACF_HU004_P2/5_Unidad_Generadora_De_Efectivo_Crear_V1",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "293192",
+      "ep": "88329",
+      "r": "Juan camilo Montoya"
+    },
+    {
+      "i": "293221",
+      "t": "ACF_HU004_P3/5_Unidad_Generadora_De_Efectivo_Editar_V1",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "293192",
+      "ep": "88329",
+      "r": "Juan camilo Montoya"
+    },
+    {
       "i": "293408",
       "t": "CXP_HU0020_P7/8_Generación_ORPA_Ver_Orden_Pagada_V3",
       "e": "3. Entregado",
@@ -23057,6 +23086,39 @@
       "f": "125906",
       "ep": "83564",
       "r": "Juan Jose Arredondo Buitrago"
+    },
+    {
+      "i": "293587",
+      "t": "ACF_HU002_P2/5_Configuración_Tipos_De_Novedad_Activos_Fijos _Bienes_Crear_V1",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "286862",
+      "ep": "88329",
+      "r": "Juan camilo Montoya"
+    },
+    {
+      "i": "293588",
+      "t": "ACF_HU002_P3/5_Configuración_Tipos_De_Novedad_Activos_Fijos _Bienes_Editar_V1",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "286862",
+      "ep": "88329",
+      "r": "Juan camilo Montoya"
+    },
+    {
+      "i": "293589",
+      "t": "ACF_HU002_P5/5_Configuración_Tipos_De_Novedad_Activos_Fijos _Bienes_Eliminar_V1",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "286862",
+      "ep": "88329",
+      "r": "Juan camilo Montoya"
     },
     {
       "i": "294152",
@@ -25149,8 +25211,30 @@
       "r": "Juan camilo Montoya"
     },
     {
+      "i": "311709",
+      "t": "ACF_HU0010_P1/4_Ubicaciones_Listado_V1",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "311705",
+      "ep": "88329",
+      "r": "Juan camilo Montoya"
+    },
+    {
       "i": "311710",
       "t": "ACF_HU0010_P2/4_Ubicaciones_Crear_V1",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "311705",
+      "ep": "88329",
+      "r": "Juan camilo Montoya"
+    },
+    {
+      "i": "311712",
+      "t": "ACF_HU0010_P3/4_Ubicaciones_Editar_V1",
       "e": "4. Cerrado",
       "p": "EN PRODUCCIÓN",
       "a": 1,
@@ -26359,6 +26443,17 @@
       "r": "Juan camilo Montoya"
     },
     {
+      "i": "320623",
+      "t": "ACF_HU003_P3/6_Configuración_Contable_Por_Bien_Editar_V2",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "294025",
+      "ep": "88329",
+      "r": "Juan camilo Montoya"
+    },
+    {
       "i": "320671",
       "t": "ACF_HU003_P4/6_Configuración_Contable_Por_Bien_Eliminar_V2",
       "e": "4. Cerrado",
@@ -26411,7 +26506,7 @@
       "v": 1.0,
       "f": "319914",
       "ep": "319623",
-      "r": "Juan camilo Montoya"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "321986",
@@ -26422,7 +26517,18 @@
       "v": 1.0,
       "f": "319914",
       "ep": "319623",
-      "r": "Juan camilo Montoya"
+      "r": "Juan Jose Arredondo Buitrago"
+    },
+    {
+      "i": "321987",
+      "t": "EMB_HU0002_Embargos_Descargar_excel_V1",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "319914",
+      "ep": "319623",
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "322028",
@@ -26434,6 +26540,17 @@
       "f": "319914",
       "ep": "319623",
       "r": "Juan camilo Montoya"
+    },
+    {
+      "i": "322040",
+      "t": "EMB_HU0004_Parametros_V1",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "319914",
+      "ep": "319623",
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "322093",
@@ -26533,6 +26650,17 @@
       "f": "164995",
       "ep": "83566",
       "r": "Paula Andrea Ruiz Jiménez"
+    },
+    {
+      "i": "322856",
+      "t": "EMB_HU0003_Gestion_Relacionar_ORPA_V1",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "319914",
+      "ep": "319623",
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "322942",
@@ -26907,6 +27035,17 @@
       "f": "267135",
       "ep": "83565",
       "r": "Juan Jose Arredondo Buitrago"
+    },
+    {
+      "i": "324628",
+      "t": "ACF_HU001_P2/4_Configuración_Tipos_Activos_Fijos_Bienes_Crear_V2",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "286850",
+      "ep": "88329",
+      "r": "Juan camilo Montoya"
     },
     {
       "i": "324631",
@@ -28878,6 +29017,17 @@
       "r": "Juan camilo Montoya"
     },
     {
+      "i": "339259",
+      "t": "EMB_HU0001_Embargos_Ver_V2",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "319914",
+      "ep": "319623",
+      "r": "Juan Jose Arredondo Buitrago"
+    },
+    {
       "i": "339338",
       "t": "CXP_HU0021_P9/9_Instrucciones_De_Pago_Importar_V1",
       "e": "4. Cerrado",
@@ -29051,7 +29201,7 @@
       "v": 1.0,
       "f": "319914",
       "ep": "319623",
-      "r": "Juan camilo Montoya"
+      "r": "Juan Jose Arredondo Buitrago"
     },
     {
       "i": "340228",
@@ -39130,17 +39280,6 @@
       "r": "Jhon Alejandro Montes Bohorquez"
     },
     {
-      "i": "419951",
-      "t": "PDI_HU0005_1/3_Tasas_De_Interés_Crear_V2",
-      "e": "3. Entregado",
-      "p": "QA",
-      "a": 1,
-      "v": 0.8,
-      "f": "430749",
-      "ep": "459604",
-      "r": "Andres Camilo Gaitan"
-    },
-    {
       "i": "419959",
       "t": "CON_HU0037_P1/6_Generar_Cierre_De_Periodo_Anual_Listado_V3",
       "e": "4. Cerrado",
@@ -44636,8 +44775,8 @@
       "p": "QA",
       "a": 1,
       "v": 0.8,
-      "f": null,
-      "ep": null,
+      "f": "483005",
+      "ep": "88338",
       "r": "Yor Brillen Castaño Vargas"
     },
     {
@@ -44647,8 +44786,8 @@
       "p": "QA",
       "a": 1,
       "v": 0.8,
-      "f": null,
-      "ep": null,
+      "f": "483005",
+      "ep": "88338",
       "r": "Yor Brillen Castaño Vargas"
     },
     {
@@ -44669,8 +44808,8 @@
       "p": "QA",
       "a": 1,
       "v": 0.8,
-      "f": null,
-      "ep": null,
+      "f": "483005",
+      "ep": "88338",
       "r": "Yor Brillen Castaño Vargas"
     },
     {
@@ -45167,28 +45306,6 @@
       "f": "430749",
       "ep": "459604",
       "r": "Jhon Alejandro Montes Bohorquez"
-    },
-    {
-      "i": "463480",
-      "t": "PDI_HU0005_2/3_Tasas_De_Interés_Editar_V2",
-      "e": "3. Entregado",
-      "p": "QA",
-      "a": 1,
-      "v": 0.8,
-      "f": "430749",
-      "ep": "459604",
-      "r": "Andres Camilo Gaitan"
-    },
-    {
-      "i": "463481",
-      "t": "PDI_HU0005_3/3_Tasas_De_Interés_Ver_V2",
-      "e": "3. Entregado",
-      "p": "QA",
-      "a": 1,
-      "v": 0.8,
-      "f": "430749",
-      "ep": "459604",
-      "r": "Andres Camilo Gaitan"
     },
     {
       "i": "463509",
@@ -54549,29 +54666,29 @@
       "v": 0.5,
       "f": "431188",
       "ep": "83564",
-      "r": "Sebastian Benjumea Henao"
+      "r": "Laura Alejandra Alarcon Amaya"
     },
     {
       "i": "497016",
       "t": "TES_HU0073_P8_7_Monitor_de_recaudo_HUNF_Integracion_Api",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.2,
       "f": "431188",
       "ep": "83564",
-      "r": "Sebastian Benjumea Henao"
+      "r": "Laura Alejandra Alarcon Amaya"
     },
     {
       "i": "497035",
       "t": "TES_HU0073_P8_8_Monitor_de_recaudo_HUNF_registro_y_contabilizacion_V1",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.2,
       "f": "431188",
       "ep": "83564",
-      "r": "Sebastian Benjumea Henao"
+      "r": "Laura Alejandra Alarcon Amaya"
     },
     {
       "i": "497091",
@@ -59008,14 +59125,14 @@
     },
     {
       "i": "526145",
-      "t": "TES_HU0017_Saldos_Cuenta_Bancaria_En_Linea_Listado_V4.2",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "t": "TES_HU0017_Saldos_Cuenta_Bancaria_En_Linea_Listado_V5",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "92866",
       "ep": "83564",
-      "r": "Paula Mendez"
+      "r": "Cristhian Alexander Cano Correa"
     },
     {
       "i": "526160",
@@ -59647,13 +59764,13 @@
     {
       "i": "530796",
       "t": "NOR_HU0084_Generar_Certificados_V1",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "530784",
       "ep": "88338",
-      "r": "Luis Alejandro Grajales Acevedo"
+      "r": "Jairo Alejandro Lopez Zapata"
     },
     {
       "i": "530802",
@@ -59779,24 +59896,24 @@
     {
       "i": "531026",
       "t": "NOR_HU0085_Listado_Masivo_Certificados_V1",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "531025",
       "ep": "88338",
-      "r": "Luis Alejandro Grajales Acevedo"
+      "r": "Jairo Alejandro Lopez Zapata"
     },
     {
       "i": "531043",
       "t": "NOR_HU0086_Listado_Individual_Certificados_V1",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "531042",
       "ep": "88338",
-      "r": "Luis Alejandro Grajales Acevedo"
+      "r": "Jairo Alejandro Lopez Zapata"
     },
     {
       "i": "531047",
@@ -61149,7 +61266,7 @@
       "v": 0.5,
       "f": "139699",
       "ep": "83564",
-      "r": "Nelson Uriel Sanchez Alvarez"
+      "r": "Jhefferson Mauricio Toro Ortega"
     },
     {
       "i": "537739",
@@ -61996,7 +62113,7 @@
       "v": 0.5,
       "f": "542676",
       "ep": "88338",
-      "r": "Yennifer Andrea Gutierez Ospina"
+      "r": "Carlos Andres Duque Arango"
     },
     {
       "i": "542684",
@@ -62029,7 +62146,7 @@
       "v": 0.5,
       "f": "542676",
       "ep": "88338",
-      "r": "Yennifer Andrea Gutierez Ospina"
+      "r": "Carlos Andres Duque Arango"
     },
     {
       "i": "542691",
@@ -62062,7 +62179,7 @@
       "v": 0.5,
       "f": "542676",
       "ep": "88338",
-      "r": "Yennifer Andrea Gutierez Ospina"
+      "r": "Carlos Andres Duque Arango"
     },
     {
       "i": "542701",
@@ -62084,7 +62201,7 @@
       "v": 0.5,
       "f": "542676",
       "ep": "88338",
-      "r": "Yennifer Andrea Gutierez Ospina"
+      "r": "Carlos Andres Duque Arango"
     },
     {
       "i": "542715",
@@ -62095,7 +62212,7 @@
       "v": 0.5,
       "f": "542676",
       "ep": "88338",
-      "r": "Yennifer Andrea Gutierez Ospina"
+      "r": "Carlos Andres Duque Arango"
     },
     {
       "i": "542799",
@@ -63360,7 +63477,7 @@
       "v": 0.2,
       "f": "434002",
       "ep": "88338",
-      "r": "Yennifer Andrea Gutierez Ospina"
+      "r": "Juan Miguel Lopez Parra"
     },
     {
       "i": "548009",
@@ -63371,7 +63488,7 @@
       "v": 0.2,
       "f": "434002",
       "ep": "88338",
-      "r": "Yennifer Andrea Gutierez Ospina"
+      "r": "Juan Miguel Lopez Parra"
     },
     {
       "i": "548011",
@@ -65466,57 +65583,57 @@
     {
       "i": "565343",
       "t": "ACF_HU003_P1/6_Configuración_Contable_Por_Bien_Listado_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.2,
       "f": "294025",
       "ep": "88329",
-      "r": "Sebastian Benjumea Henao"
+      "r": "Angel Arturo Rosas Correa"
     },
     {
       "i": "565347",
       "t": "ACF_HU003_P2/6_Configuración_Contable_Por_Bien_Crear_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.2,
       "f": "294025",
       "ep": "88329",
-      "r": "Sebastian Benjumea Henao"
+      "r": "Angel Arturo Rosas Correa"
     },
     {
       "i": "565351",
       "t": "ACF_HU003_P3/6_Configuración_Contable_Por_Bien_Editar_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.2,
       "f": "294025",
       "ep": "88329",
-      "r": "Sebastian Benjumea Henao"
+      "r": "Angel Arturo Rosas Correa"
     },
     {
       "i": "565355",
       "t": "ACF_HU003_P5/6_Configuración_Contable_Por_Bien_Ver_V2",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.2,
       "f": "294025",
       "ep": "88329",
-      "r": "Sebastian Benjumea Henao"
+      "r": "Angel Arturo Rosas Correa"
     },
     {
       "i": "565359",
       "t": "ACF_HU003_P6/6_Configuración_Contable_Por_Bien_Importar_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.2,
       "f": "294025",
       "ep": "88329",
-      "r": "Sebastian Benjumea Henao"
+      "r": "Angel Arturo Rosas Correa"
     },
     {
       "i": "565363",
@@ -66363,7 +66480,7 @@
       "v": 0.5,
       "f": "294025",
       "ep": "88329",
-      "r": "Camilo Andrés Loaiza Bustamante"
+      "r": "Kevin Daniel Serna Penagos"
     },
     {
       "i": "569313",
@@ -66374,7 +66491,7 @@
       "v": 0.5,
       "f": "294025",
       "ep": "88329",
-      "r": "Camilo Andrés Loaiza Bustamante"
+      "r": "Kevin Daniel Serna Penagos"
     },
     {
       "i": "569328",
@@ -66385,7 +66502,7 @@
       "v": 0.5,
       "f": "294025",
       "ep": "88329",
-      "r": "Camilo Andrés Loaiza Bustamante"
+      "r": "Kevin Daniel Serna Penagos"
     },
     {
       "i": "569425",
@@ -66418,7 +66535,7 @@
       "v": 0.5,
       "f": "263011",
       "ep": "88338",
-      "r": "Yennifer Andrea Gutierez Ospina"
+      "r": "Carlos Andres Duque Arango"
     },
     {
       "i": "569617",
@@ -66429,7 +66546,7 @@
       "v": 0.5,
       "f": "263011",
       "ep": "88338",
-      "r": "Yennifer Andrea Gutierez Ospina"
+      "r": "Carlos Andres Duque Arango"
     },
     {
       "i": "569621",
@@ -66467,46 +66584,46 @@
     {
       "i": "570135",
       "t": "CXP_HU0007_P1/5_Conceptos_De_Pago_Listado_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "259820",
       "ep": "88336",
-      "r": "Jesús Rafael Soto Godoy"
+      "r": "Cristian Camilo Posada Marin"
     },
     {
       "i": "570136",
       "t": "CXP_HU0007_P2/5_Conceptos_De_Pago_Crear_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "259820",
       "ep": "88336",
-      "r": "Jesús Rafael Soto Godoy"
+      "r": "Cristian Camilo Posada Marin"
     },
     {
       "i": "570137",
       "t": "CXP_HU0007_P3/5_Conceptos_De_Pago_Editar_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "259820",
       "ep": "88336",
-      "r": "Jesús Rafael Soto Godoy"
+      "r": "Cristian Camilo Posada Marin"
     },
     {
       "i": "570138",
       "t": "CXP_HU0007_P4/5_Conceptos_De_Pago_Importar_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "259820",
       "ep": "88336",
-      "r": "Jesús Rafael Soto Godoy"
+      "r": "Cristian Camilo Posada Marin"
     },
     {
       "i": "570314",
@@ -66808,13 +66925,13 @@
     {
       "i": "571737",
       "t": "TRI_HU0027_Formulario_De_Impuesto_Crear_V3",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "416485",
       "ep": "88337",
-      "r": "Daniel Lozada Calvo"
+      "r": "Nicol Steeven Gomez Marin"
     },
     {
       "i": "572180",
@@ -67276,7 +67393,7 @@
       "v": 0.5,
       "f": "547955",
       "ep": "83562",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Diego Fernando Ruiz Cardona"
     },
     {
       "i": "574099",
@@ -67298,7 +67415,7 @@
       "v": 0.5,
       "f": "547955",
       "ep": "83562",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Diego Fernando Ruiz Cardona"
     },
     {
       "i": "574179",
@@ -67342,7 +67459,7 @@
       "v": 0.5,
       "f": "547955",
       "ep": "83562",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Diego Fernando Ruiz Cardona"
     },
     {
       "i": "575261",
@@ -67353,7 +67470,7 @@
       "v": 0.5,
       "f": "267135",
       "ep": "83565",
-      "r": "Erick Duvan Estrada Paez"
+      "r": "Juan Esteban Montoya Molina"
     },
     {
       "i": "575265",
@@ -67364,7 +67481,7 @@
       "v": 0.5,
       "f": "267135",
       "ep": "83565",
-      "r": "Erick Duvan Estrada Paez"
+      "r": "Juan Esteban Montoya Molina"
     },
     {
       "i": "575269",
@@ -67397,7 +67514,7 @@
       "v": 0.5,
       "f": "547959",
       "ep": "83562",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Christian Leonardo Idarraga"
     },
     {
       "i": "575626",
@@ -67408,7 +67525,7 @@
       "v": 0.5,
       "f": "547959",
       "ep": "83562",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Christian Leonardo Idarraga"
     },
     {
       "i": "575636",
@@ -67419,7 +67536,7 @@
       "v": 0.5,
       "f": "547959",
       "ep": "83562",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Christian Leonardo Idarraga"
     },
     {
       "i": "575890",
@@ -67694,7 +67811,7 @@
       "v": 0.5,
       "f": "530552",
       "ep": "331836",
-      "r": "Hector Stiven Paez Arias"
+      "r": "John Alejandro Obando Gil"
     },
     {
       "i": "577878",
@@ -67771,7 +67888,7 @@
       "v": 0.5,
       "f": "267135",
       "ep": "83565",
-      "r": "Erick Duvan Estrada Paez"
+      "r": "Juan Esteban Montoya Molina"
     },
     {
       "i": "578494",
@@ -68079,7 +68196,7 @@
       "v": 0.5,
       "f": "547955",
       "ep": "83562",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Diego Fernando Ruiz Cardona"
     },
     {
       "i": "579518",
@@ -68090,7 +68207,7 @@
       "v": 0.5,
       "f": "547959",
       "ep": "83562",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Christian Leonardo Idarraga"
     },
     {
       "i": "579596",
@@ -68156,7 +68273,7 @@
       "v": 0.5,
       "f": "547955",
       "ep": "83562",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Diego Fernando Ruiz Cardona"
     },
     {
       "i": "580085",
@@ -68167,7 +68284,7 @@
       "v": 0.5,
       "f": "547955",
       "ep": "83562",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Diego Fernando Ruiz Cardona"
     },
     {
       "i": "580093",
@@ -68200,7 +68317,7 @@
       "v": 0.5,
       "f": "547959",
       "ep": "83562",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Christian Leonardo Idarraga"
     },
     {
       "i": "580173",
@@ -68211,7 +68328,7 @@
       "v": 0.5,
       "f": "547959",
       "ep": "83562",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Christian Leonardo Idarraga"
     },
     {
       "i": "580288",
@@ -68288,7 +68405,7 @@
       "v": 0.5,
       "f": "580685",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580687",
@@ -68299,7 +68416,7 @@
       "v": 1.0,
       "f": "580685",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580688",
@@ -68310,7 +68427,7 @@
       "v": 0.5,
       "f": "580685",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580707",
@@ -68321,7 +68438,7 @@
       "v": 1.0,
       "f": "580685",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580708",
@@ -68332,7 +68449,7 @@
       "v": 0.5,
       "f": "580685",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580709",
@@ -68343,7 +68460,7 @@
       "v": 0.5,
       "f": "580685",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580710",
@@ -68354,7 +68471,7 @@
       "v": 1.0,
       "f": "580692",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580711",
@@ -68365,7 +68482,7 @@
       "v": 1.0,
       "f": "580692",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580712",
@@ -68376,7 +68493,7 @@
       "v": 0.5,
       "f": "580692",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580713",
@@ -68387,7 +68504,7 @@
       "v": 0.5,
       "f": "580692",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580714",
@@ -68398,7 +68515,7 @@
       "v": 0.2,
       "f": "580692",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580715",
@@ -68409,7 +68526,7 @@
       "v": 0.2,
       "f": "580692",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580716",
@@ -68420,7 +68537,7 @@
       "v": 1.0,
       "f": "580693",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580717",
@@ -68431,7 +68548,7 @@
       "v": 0.5,
       "f": "580693",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580718",
@@ -68442,7 +68559,7 @@
       "v": 0.5,
       "f": "580693",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580719",
@@ -68453,7 +68570,7 @@
       "v": 0.5,
       "f": "580693",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580720",
@@ -68464,7 +68581,7 @@
       "v": 0.2,
       "f": "580693",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580721",
@@ -68475,7 +68592,7 @@
       "v": 0.2,
       "f": "580693",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580722",
@@ -68486,7 +68603,7 @@
       "v": 0.5,
       "f": "580694",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580723",
@@ -68497,7 +68614,7 @@
       "v": 0.5,
       "f": "580694",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580724",
@@ -68508,7 +68625,7 @@
       "v": 0.5,
       "f": "580694",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580725",
@@ -68519,7 +68636,7 @@
       "v": 1.0,
       "f": "580694",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580726",
@@ -68530,7 +68647,7 @@
       "v": 0.2,
       "f": "580694",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580727",
@@ -68541,7 +68658,7 @@
       "v": 0.2,
       "f": "580694",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580728",
@@ -68552,7 +68669,7 @@
       "v": 1.0,
       "f": "580695",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580729",
@@ -68563,7 +68680,7 @@
       "v": 1.0,
       "f": "580695",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580730",
@@ -68574,7 +68691,7 @@
       "v": 0.5,
       "f": "580695",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580731",
@@ -68585,7 +68702,7 @@
       "v": 0.5,
       "f": "580695",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580732",
@@ -68596,7 +68713,7 @@
       "v": 0.2,
       "f": "580695",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580733",
@@ -68607,7 +68724,7 @@
       "v": 0.2,
       "f": "580695",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580734",
@@ -68618,7 +68735,7 @@
       "v": 1.0,
       "f": "580696",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580735",
@@ -68629,7 +68746,7 @@
       "v": 0.5,
       "f": "580696",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580736",
@@ -68640,7 +68757,7 @@
       "v": 0.5,
       "f": "580696",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580737",
@@ -68651,7 +68768,7 @@
       "v": 0.5,
       "f": "580696",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580738",
@@ -68662,7 +68779,7 @@
       "v": 0.2,
       "f": "580696",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580739",
@@ -68673,7 +68790,7 @@
       "v": 0.2,
       "f": "580696",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580740",
@@ -68684,7 +68801,7 @@
       "v": 1.0,
       "f": "580697",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580741",
@@ -68695,7 +68812,7 @@
       "v": 0.5,
       "f": "580697",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580742",
@@ -68706,7 +68823,7 @@
       "v": 0.5,
       "f": "580697",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580743",
@@ -68717,7 +68834,7 @@
       "v": 0.5,
       "f": "580697",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580744",
@@ -68728,7 +68845,7 @@
       "v": 0.2,
       "f": "580697",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580745",
@@ -68739,7 +68856,7 @@
       "v": 0.2,
       "f": "580697",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580746",
@@ -68750,7 +68867,7 @@
       "v": 1.0,
       "f": "580698",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580747",
@@ -68761,7 +68878,7 @@
       "v": 0.5,
       "f": "580698",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580748",
@@ -68772,7 +68889,7 @@
       "v": 0.5,
       "f": "580698",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580749",
@@ -68783,7 +68900,7 @@
       "v": 0.5,
       "f": "580698",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580750",
@@ -68794,7 +68911,7 @@
       "v": 0.2,
       "f": "580698",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580751",
@@ -68805,7 +68922,7 @@
       "v": 0.2,
       "f": "580698",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580752",
@@ -68816,7 +68933,7 @@
       "v": 1.0,
       "f": "580699",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580753",
@@ -68827,7 +68944,7 @@
       "v": 0.5,
       "f": "580699",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580754",
@@ -68838,7 +68955,7 @@
       "v": 0.5,
       "f": "580699",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580755",
@@ -68849,7 +68966,7 @@
       "v": 0.5,
       "f": "580699",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580756",
@@ -68860,7 +68977,7 @@
       "v": 0.2,
       "f": "580699",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580757",
@@ -68871,7 +68988,7 @@
       "v": 0.2,
       "f": "580699",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580758",
@@ -68882,7 +68999,7 @@
       "v": 1.0,
       "f": "580700",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580759",
@@ -68893,7 +69010,7 @@
       "v": 0.5,
       "f": "580700",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580760",
@@ -68904,7 +69021,7 @@
       "v": 0.5,
       "f": "580700",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580761",
@@ -68915,7 +69032,7 @@
       "v": 0.5,
       "f": "580700",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580762",
@@ -68926,7 +69043,7 @@
       "v": 0.2,
       "f": "580700",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580763",
@@ -68937,7 +69054,7 @@
       "v": 0.2,
       "f": "580700",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580764",
@@ -68948,7 +69065,7 @@
       "v": 1.0,
       "f": "580701",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580765",
@@ -68959,7 +69076,7 @@
       "v": 0.5,
       "f": "580701",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580766",
@@ -68970,7 +69087,7 @@
       "v": 0.2,
       "f": "580701",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580767",
@@ -68981,7 +69098,7 @@
       "v": 0.5,
       "f": "580701",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580768",
@@ -68992,7 +69109,7 @@
       "v": 0.2,
       "f": "580701",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580769",
@@ -69003,7 +69120,7 @@
       "v": 1.0,
       "f": "580702",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580770",
@@ -69014,7 +69131,7 @@
       "v": 0.2,
       "f": "580701",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580771",
@@ -69025,7 +69142,7 @@
       "v": 0.5,
       "f": "580702",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580772",
@@ -69036,7 +69153,7 @@
       "v": 0.2,
       "f": "580702",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580773",
@@ -69047,7 +69164,7 @@
       "v": 0.5,
       "f": "580702",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580774",
@@ -69058,7 +69175,7 @@
       "v": 0.2,
       "f": "580702",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580775",
@@ -69069,7 +69186,7 @@
       "v": 0.2,
       "f": "580702",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580776",
@@ -69080,7 +69197,7 @@
       "v": 0.5,
       "f": "580703",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580777",
@@ -69091,7 +69208,7 @@
       "v": 0.2,
       "f": "580703",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580778",
@@ -69102,7 +69219,7 @@
       "v": 0.2,
       "f": "580703",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580779",
@@ -69113,7 +69230,7 @@
       "v": 0.2,
       "f": "580703",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580780",
@@ -69124,7 +69241,7 @@
       "v": 0.2,
       "f": "580703",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580781",
@@ -69135,7 +69252,7 @@
       "v": 0.2,
       "f": "580703",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580782",
@@ -69146,7 +69263,7 @@
       "v": 1.0,
       "f": "580706",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580783",
@@ -69157,7 +69274,7 @@
       "v": 1.0,
       "f": "580706",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580784",
@@ -69168,7 +69285,7 @@
       "v": 0.5,
       "f": "580706",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580785",
@@ -69179,7 +69296,7 @@
       "v": 1.0,
       "f": "580706",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580786",
@@ -69190,7 +69307,7 @@
       "v": 0.5,
       "f": "580706",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580787",
@@ -69201,7 +69318,7 @@
       "v": 0.2,
       "f": "580706",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580788",
@@ -69212,7 +69329,7 @@
       "v": 0.5,
       "f": "580706",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580789",
@@ -69223,7 +69340,7 @@
       "v": 0.2,
       "f": "580706",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "580790",
@@ -69234,7 +69351,7 @@
       "v": 0.2,
       "f": "580706",
       "ep": "88345",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581133",
@@ -69245,7 +69362,7 @@
       "v": 0.2,
       "f": "581132",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581165",
@@ -69256,7 +69373,7 @@
       "v": 1.0,
       "f": "581132",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581166",
@@ -69267,7 +69384,7 @@
       "v": 1.0,
       "f": "581132",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581167",
@@ -69278,7 +69395,7 @@
       "v": 1.0,
       "f": "581132",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581168",
@@ -69289,7 +69406,7 @@
       "v": 0.5,
       "f": "581135",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581169",
@@ -69300,7 +69417,7 @@
       "v": 1.0,
       "f": "581135",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581170",
@@ -69311,7 +69428,7 @@
       "v": 1.0,
       "f": "581135",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581171",
@@ -69322,7 +69439,7 @@
       "v": 1.0,
       "f": "581135",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581172",
@@ -69333,7 +69450,7 @@
       "v": 1.0,
       "f": "581135",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581173",
@@ -69344,7 +69461,7 @@
       "v": 1.0,
       "f": "581135",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581174",
@@ -69355,7 +69472,7 @@
       "v": 1.0,
       "f": "581138",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581175",
@@ -69366,7 +69483,7 @@
       "v": 1.0,
       "f": "581138",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581176",
@@ -69377,7 +69494,7 @@
       "v": 1.0,
       "f": "581138",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581177",
@@ -69388,7 +69505,7 @@
       "v": 1.0,
       "f": "581138",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581178",
@@ -69399,7 +69516,7 @@
       "v": 1.0,
       "f": "581138",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581179",
@@ -69410,7 +69527,7 @@
       "v": 1.0,
       "f": "581138",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581180",
@@ -69421,7 +69538,7 @@
       "v": 1.0,
       "f": "581136",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581181",
@@ -69432,7 +69549,7 @@
       "v": 1.0,
       "f": "581136",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581182",
@@ -69443,7 +69560,7 @@
       "v": 1.0,
       "f": "581136",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581183",
@@ -69454,7 +69571,7 @@
       "v": 0.5,
       "f": "581136",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581184",
@@ -69465,7 +69582,7 @@
       "v": 0.5,
       "f": "581136",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581185",
@@ -69476,7 +69593,7 @@
       "v": 0.5,
       "f": "581136",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581186",
@@ -69487,7 +69604,7 @@
       "v": 1.0,
       "f": "581136",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581187",
@@ -69498,7 +69615,7 @@
       "v": 1.0,
       "f": "581136",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581188",
@@ -69509,7 +69626,7 @@
       "v": 1.0,
       "f": "581136",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581189",
@@ -69520,7 +69637,7 @@
       "v": 1.0,
       "f": "581136",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581190",
@@ -69531,7 +69648,7 @@
       "v": 0.5,
       "f": "581136",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581191",
@@ -69542,7 +69659,7 @@
       "v": 1.0,
       "f": "581137",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581192",
@@ -69553,7 +69670,7 @@
       "v": 1.0,
       "f": "581137",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581193",
@@ -69564,7 +69681,7 @@
       "v": 1.0,
       "f": "581137",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581194",
@@ -69575,7 +69692,7 @@
       "v": 1.0,
       "f": "581137",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581195",
@@ -69586,7 +69703,7 @@
       "v": 1.0,
       "f": "581137",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581196",
@@ -69597,7 +69714,7 @@
       "v": 1.0,
       "f": "581139",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581197",
@@ -69608,7 +69725,7 @@
       "v": 1.0,
       "f": "581139",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581198",
@@ -69619,7 +69736,7 @@
       "v": 1.0,
       "f": "581139",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581199",
@@ -69630,7 +69747,7 @@
       "v": 1.0,
       "f": "581139",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581200",
@@ -69641,7 +69758,7 @@
       "v": 1.0,
       "f": "581139",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581201",
@@ -69652,7 +69769,7 @@
       "v": 1.0,
       "f": "581139",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581202",
@@ -69663,7 +69780,7 @@
       "v": 1.0,
       "f": "581139",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581203",
@@ -69674,7 +69791,7 @@
       "v": 1.0,
       "f": "581139",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581204",
@@ -69685,7 +69802,7 @@
       "v": 1.0,
       "f": "581139",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581205",
@@ -69696,7 +69813,7 @@
       "v": 1.0,
       "f": "581139",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581206",
@@ -69707,7 +69824,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581207",
@@ -69718,7 +69835,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581208",
@@ -69729,7 +69846,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581209",
@@ -69740,7 +69857,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581210",
@@ -69751,7 +69868,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581211",
@@ -69762,7 +69879,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581212",
@@ -69773,7 +69890,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581213",
@@ -69784,7 +69901,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581214",
@@ -69795,7 +69912,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581215",
@@ -69806,7 +69923,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581216",
@@ -69817,7 +69934,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581217",
@@ -69828,7 +69945,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581218",
@@ -69839,7 +69956,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581219",
@@ -69850,7 +69967,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581220",
@@ -69861,7 +69978,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581221",
@@ -69872,7 +69989,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581222",
@@ -69883,7 +70000,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581223",
@@ -69894,7 +70011,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581224",
@@ -69905,7 +70022,7 @@
       "v": 0.8,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581225",
@@ -69916,7 +70033,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581226",
@@ -69927,7 +70044,7 @@
       "v": 1.0,
       "f": "581140",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581227",
@@ -69938,7 +70055,7 @@
       "v": 1.0,
       "f": "581141",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581228",
@@ -69949,7 +70066,7 @@
       "v": 1.0,
       "f": "581141",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581229",
@@ -69960,7 +70077,7 @@
       "v": 0.8,
       "f": "581141",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581230",
@@ -69971,7 +70088,7 @@
       "v": 1.0,
       "f": "581141",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581231",
@@ -69982,7 +70099,7 @@
       "v": 1.0,
       "f": "581141",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581232",
@@ -69993,7 +70110,7 @@
       "v": 1.0,
       "f": "581141",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581233",
@@ -70004,7 +70121,7 @@
       "v": 1.0,
       "f": "581141",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581234",
@@ -70015,7 +70132,7 @@
       "v": 1.0,
       "f": "581141",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581235",
@@ -70026,7 +70143,7 @@
       "v": 1.0,
       "f": "581141",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581236",
@@ -70037,7 +70154,7 @@
       "v": 0.5,
       "f": "581141",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581237",
@@ -70048,7 +70165,7 @@
       "v": 1.0,
       "f": "581142",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581238",
@@ -70059,7 +70176,7 @@
       "v": 1.0,
       "f": "581142",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581239",
@@ -70070,7 +70187,7 @@
       "v": 1.0,
       "f": "581142",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581240",
@@ -70081,7 +70198,7 @@
       "v": 1.0,
       "f": "581135",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581241",
@@ -70092,7 +70209,7 @@
       "v": 1.0,
       "f": "581142",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581242",
@@ -70103,7 +70220,7 @@
       "v": 1.0,
       "f": "581142",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581243",
@@ -70114,7 +70231,7 @@
       "v": 1.0,
       "f": "581142",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581244",
@@ -70125,7 +70242,7 @@
       "v": 1.0,
       "f": "581142",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581245",
@@ -70136,7 +70253,7 @@
       "v": 0.5,
       "f": "581141",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581246",
@@ -70147,7 +70264,7 @@
       "v": 0.5,
       "f": "581145",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581247",
@@ -70158,7 +70275,7 @@
       "v": 0.5,
       "f": "581145",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581248",
@@ -70169,7 +70286,7 @@
       "v": 0.5,
       "f": "581145",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581249",
@@ -70180,7 +70297,7 @@
       "v": 0.5,
       "f": "581145",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581250",
@@ -70191,7 +70308,7 @@
       "v": 0.2,
       "f": "581143",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581251",
@@ -70202,7 +70319,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581252",
@@ -70213,7 +70330,7 @@
       "v": 0.8,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581253",
@@ -70224,7 +70341,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581254",
@@ -70235,7 +70352,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581255",
@@ -70246,7 +70363,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581256",
@@ -70257,7 +70374,7 @@
       "v": 0.8,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581257",
@@ -70268,7 +70385,7 @@
       "v": 0.8,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581258",
@@ -70279,7 +70396,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581259",
@@ -70290,7 +70407,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581260",
@@ -70301,7 +70418,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581261",
@@ -70312,7 +70429,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581262",
@@ -70323,7 +70440,7 @@
       "v": 0.8,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581263",
@@ -70334,7 +70451,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581264",
@@ -70345,7 +70462,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581265",
@@ -70356,7 +70473,7 @@
       "v": 0.8,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581266",
@@ -70367,7 +70484,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581267",
@@ -70378,7 +70495,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581268",
@@ -70389,7 +70506,7 @@
       "v": 0.8,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581269",
@@ -70400,7 +70517,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581270",
@@ -70411,7 +70528,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581271",
@@ -70422,7 +70539,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581272",
@@ -70433,7 +70550,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581273",
@@ -70444,7 +70561,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581274",
@@ -70455,7 +70572,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581275",
@@ -70466,7 +70583,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581276",
@@ -70477,7 +70594,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581277",
@@ -70488,7 +70605,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581278",
@@ -70499,7 +70616,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581279",
@@ -70510,7 +70627,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581280",
@@ -70521,7 +70638,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581281",
@@ -70532,7 +70649,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581282",
@@ -70543,7 +70660,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581283",
@@ -70554,7 +70671,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581284",
@@ -70565,7 +70682,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581285",
@@ -70576,7 +70693,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581286",
@@ -70587,7 +70704,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581287",
@@ -70598,7 +70715,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581288",
@@ -70609,7 +70726,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581289",
@@ -70620,7 +70737,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581290",
@@ -70631,7 +70748,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581291",
@@ -70642,7 +70759,7 @@
       "v": 0.8,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581292",
@@ -70653,7 +70770,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581293",
@@ -70664,7 +70781,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581294",
@@ -70675,7 +70792,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581295",
@@ -70686,7 +70803,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581296",
@@ -70697,7 +70814,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581297",
@@ -70708,7 +70825,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581298",
@@ -70719,7 +70836,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581299",
@@ -70730,7 +70847,7 @@
       "v": 0.2,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581300",
@@ -70741,7 +70858,7 @@
       "v": 0.8,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581301",
@@ -70752,7 +70869,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581302",
@@ -70763,7 +70880,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581303",
@@ -70774,7 +70891,7 @@
       "v": 0.5,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581304",
@@ -70785,7 +70902,7 @@
       "v": 1.0,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581305",
@@ -70796,7 +70913,7 @@
       "v": 0.8,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581306",
@@ -70807,7 +70924,7 @@
       "v": 0.5,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581307",
@@ -70818,7 +70935,7 @@
       "v": 0.2,
       "f": "581143",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581308",
@@ -70829,7 +70946,7 @@
       "v": 0.8,
       "f": "581143",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581309",
@@ -70840,7 +70957,7 @@
       "v": 0.5,
       "f": "581143",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581310",
@@ -70851,7 +70968,7 @@
       "v": 0.2,
       "f": "581136",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581311",
@@ -70862,7 +70979,7 @@
       "v": 0.2,
       "f": "581136",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581312",
@@ -70873,7 +70990,7 @@
       "v": 0.2,
       "f": "581141",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581313",
@@ -70884,7 +71001,7 @@
       "v": 0.2,
       "f": "581141",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581314",
@@ -70895,7 +71012,7 @@
       "v": 0.2,
       "f": "581141",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581315",
@@ -70906,7 +71023,7 @@
       "v": 0.2,
       "f": "581141",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581316",
@@ -70917,7 +71034,7 @@
       "v": 0.2,
       "f": "581142",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581317",
@@ -70928,7 +71045,7 @@
       "v": 0.2,
       "f": "581142",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581318",
@@ -70939,7 +71056,7 @@
       "v": 0.2,
       "f": "581142",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581319",
@@ -70950,7 +71067,7 @@
       "v": 0.2,
       "f": "581142",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581320",
@@ -70961,7 +71078,7 @@
       "v": 0.2,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581321",
@@ -70972,7 +71089,7 @@
       "v": 0.2,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581322",
@@ -70983,7 +71100,7 @@
       "v": 0.2,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581323",
@@ -70994,7 +71111,7 @@
       "v": 0.2,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581324",
@@ -71005,7 +71122,7 @@
       "v": 0.2,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581325",
@@ -71016,7 +71133,7 @@
       "v": 0.2,
       "f": "581144",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581326",
@@ -71027,7 +71144,7 @@
       "v": 0.2,
       "f": "581138",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581327",
@@ -71038,7 +71155,7 @@
       "v": 0.2,
       "f": "581138",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581328",
@@ -71049,7 +71166,7 @@
       "v": 0.2,
       "f": "581141",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581329",
@@ -71060,7 +71177,7 @@
       "v": 0.2,
       "f": "581145",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581330",
@@ -71071,7 +71188,7 @@
       "v": 0.2,
       "f": "581137",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581331",
@@ -71082,7 +71199,7 @@
       "v": 0.2,
       "f": "581137",
       "ep": "581130",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581332",
@@ -71093,7 +71210,7 @@
       "v": 1.0,
       "f": "165713",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581333",
@@ -71104,7 +71221,7 @@
       "v": 1.0,
       "f": "581146",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581334",
@@ -71115,7 +71232,7 @@
       "v": 1.0,
       "f": "581147",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581335",
@@ -71126,7 +71243,7 @@
       "v": 1.0,
       "f": "581147",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581336",
@@ -71137,7 +71254,7 @@
       "v": 0.5,
       "f": "581147",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581337",
@@ -71148,7 +71265,7 @@
       "v": 0.5,
       "f": "581148",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581338",
@@ -71159,7 +71276,7 @@
       "v": 0.2,
       "f": "581148",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581339",
@@ -71170,7 +71287,7 @@
       "v": 0.5,
       "f": "581149",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581340",
@@ -71181,7 +71298,7 @@
       "v": 0.5,
       "f": "581149",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581341",
@@ -71192,7 +71309,7 @@
       "v": 0.5,
       "f": "581150",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581342",
@@ -71203,7 +71320,7 @@
       "v": 0.5,
       "f": "581151",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581343",
@@ -71214,7 +71331,7 @@
       "v": 0.2,
       "f": "581151",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581344",
@@ -71225,7 +71342,7 @@
       "v": 0.5,
       "f": "581151",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581345",
@@ -71236,7 +71353,7 @@
       "v": 0.2,
       "f": "581152",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581346",
@@ -71247,7 +71364,7 @@
       "v": 0.5,
       "f": "159443",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581347",
@@ -71258,7 +71375,7 @@
       "v": 0.5,
       "f": "581153",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581348",
@@ -71269,7 +71386,7 @@
       "v": 0.5,
       "f": "581154",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581349",
@@ -71280,7 +71397,7 @@
       "v": 0.2,
       "f": "581155",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581350",
@@ -71291,7 +71408,7 @@
       "v": 0.2,
       "f": "581155",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581351",
@@ -71302,7 +71419,7 @@
       "v": 0.2,
       "f": "581155",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581352",
@@ -71313,7 +71430,7 @@
       "v": 0.2,
       "f": "581155",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581353",
@@ -71324,7 +71441,7 @@
       "v": 0.2,
       "f": "581155",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581354",
@@ -71335,7 +71452,7 @@
       "v": 0.2,
       "f": "581156",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581355",
@@ -71346,7 +71463,7 @@
       "v": 0.8,
       "f": "581157",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581356",
@@ -71357,7 +71474,7 @@
       "v": 0.2,
       "f": "581158",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "581357",
@@ -71368,7 +71485,7 @@
       "v": 0.2,
       "f": "581159",
       "ep": "159762",
-      "r": ""
+      "r": "Tilson Fernandez"
     },
     {
       "i": "582201",
@@ -71390,7 +71507,7 @@
       "v": 0.5,
       "f": "547955",
       "ep": "83562",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Diego Fernando Ruiz Cardona"
     },
     {
       "i": "582339",
@@ -71401,7 +71518,7 @@
       "v": 0.5,
       "f": "547959",
       "ep": "83562",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Christian Leonardo Idarraga"
     },
     {
       "i": "582645",
@@ -71571,13 +71688,13 @@
     {
       "i": "584012",
       "t": "TES_HU0077_P1/21_Cierre_Tesorería_Programación_Listado_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.2,
       "f": "139701",
       "ep": "83564",
-      "r": "Camilo Andrés Loaiza Bustamante"
+      "r": "Danna Paola Riaño"
     },
     {
       "i": "584014",
@@ -71588,18 +71705,18 @@
       "v": 0.5,
       "f": "139701",
       "ep": "83564",
-      "r": "Camilo Andrés Loaiza Bustamante"
+      "r": "Danna Paola Riaño"
     },
     {
       "i": "584017",
       "t": "TES_HU0077_P3/21_Cierre_Tesorería_Programación_Editar_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.2,
       "f": "139701",
       "ep": "83564",
-      "r": "Camilo Andrés Loaiza Bustamante"
+      "r": "Danna Paola Riaño"
     },
     {
       "i": "584132",
@@ -71901,13 +72018,13 @@
     {
       "i": "587300",
       "t": "NFI_HU0001_Negocio_Fiduciario_Crear_Subfideicomiso_P2/5_V1.1",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "547954",
       "ep": "83562",
-      "r": "Viviana Jacome Sanchez"
+      "r": "Laura Sofia Maldonado Giraldo"
     },
     {
       "i": "587326",
@@ -71934,13 +72051,13 @@
     {
       "i": "587333",
       "t": "NFI_HU0001_Negocio_Fiduciario_Crear_Fideicomiso_P2/5_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "85702",
       "ep": "83562",
-      "r": "Viviana Jacome Sanchez"
+      "r": "Laura Sofia Maldonado Giraldo"
     },
     {
       "i": "587338",
@@ -71951,7 +72068,7 @@
       "v": 0.5,
       "f": "298719",
       "ep": "83566",
-      "r": "Ana Lucia Rodriguez Lotero"
+      "r": "Javier Andres Rojas Montoya"
     },
     {
       "i": "587371",
@@ -71978,13 +72095,13 @@
     {
       "i": "587376",
       "t": "NFI_HU0002_Negocio_Fiduciario_Editar_Fideicomiso_P2/5_V3.1",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "85702",
       "ep": "83562",
-      "r": "Viviana Jacome Sanchez"
+      "r": "Laura Sofia Maldonado Giraldo"
     },
     {
       "i": "588042",
@@ -72154,35 +72271,35 @@
     {
       "i": "588501",
       "t": "PDI_HU00126_1/3_Emisores_Y_Contraparte_Crear_V4",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "430749",
       "ep": "459604",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Jhon Alejandro Montes Bohorquez"
     },
     {
       "i": "588515",
       "t": "PDI_HU00126_2/3_Emisores_Y_Contraparte_Editar_V4",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "430749",
       "ep": "459604",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Jhon Alejandro Montes Bohorquez"
     },
     {
       "i": "588530",
       "t": "PDI_HU00126_3/3_Emisores_Y_Contraparte_Ver_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "430749",
       "ep": "459604",
-      "r": "Juan Esteban Montoya Molina"
+      "r": "Jhon Alejandro Montes Bohorquez"
     },
     {
       "i": "588862",
@@ -72627,13 +72744,13 @@
     {
       "i": "592076",
       "t": "CLI_HU0013_Registro_Contratistas_directo_PN_Información_Basica_Crear_V5.1",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "217603",
       "ep": "88327",
-      "r": "John Alejandro Obando Gil"
+      "r": "Karen lorena diaz segura"
     },
     {
       "i": "592082",
@@ -72660,17 +72777,6 @@
     {
       "i": "592380",
       "t": "TES_HU0077_P6/21_Cierre_Tesorería_A_Demanda_Listado_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.5,
-      "f": "139701",
-      "ep": "83564",
-      "r": "Camilo Andrés Loaiza Bustamante"
-    },
-    {
-      "i": "592382",
-      "t": "TES_HU0077_P7/21_Cierre_Tesorería_A_Demanda_Crear_V3",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -72680,8 +72786,19 @@
       "r": "Danna Paola Riaño"
     },
     {
+      "i": "592382",
+      "t": "TES_HU0077_P7/21_Cierre_Tesorería_A_Demanda_Crear_V3",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "139701",
+      "ep": "83564",
+      "r": "Cristhian Alexander Cano Correa"
+    },
+    {
       "i": "592383",
-      "t": "TES_HU0077_P3/9_Cierre_Tesorería_Manual_Novedades_V3",
+      "t": "TES_HU0077_P8/21_Cierre_Tesorería_A_Demanda_Novedades_V3",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -72692,14 +72809,14 @@
     },
     {
       "i": "592384",
-      "t": "TES_HU0077_P13/9_Cierre_Tesorería_A_Demanda_Descargar_Excel_Crear_V3",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "t": "TES_HU0077_P8/21_Cierre_Tesorería_A_Demanda_Descargar_Excel_Crear_V3",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "139701",
       "ep": "83564",
-      "r": "Danna Paola Riaño"
+      "r": "Cristhian Alexander Cano Correa"
     },
     {
       "i": "592386",
@@ -72781,24 +72898,24 @@
     {
       "i": "592415",
       "t": "TES_HU0077_P4/21_Cierre_Tesorería_Programación_Ver_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.2,
       "f": "139701",
       "ep": "83564",
-      "r": "Camilo Andrés Loaiza Bustamante"
+      "r": "Danna Paola Riaño"
     },
     {
       "i": "592416",
       "t": "TES_HU0077_P5/21_Cierre_Tesorería_Programación_Descargar_Excel_V3",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.2,
       "f": "139701",
       "ep": "83564",
-      "r": "Camilo Andrés Loaiza Bustamante"
+      "r": "Danna Paola Riaño"
     },
     {
       "i": "592626",
@@ -72864,7 +72981,7 @@
       "v": 0.2,
       "f": "375065",
       "ep": "88338",
-      "r": "Yennifer Andrea Gutierez Ospina"
+      "r": "Andres Fernando Mejia Jimenez"
     },
     {
       "i": "592779",
@@ -72919,7 +73036,7 @@
       "v": 0.5,
       "f": "92852",
       "ep": "83563",
-      "r": "Nicol Steeven Gomez Marin"
+      "r": "Yeison Mateo Patiño Gallego"
     },
     {
       "i": "593028",
@@ -72930,7 +73047,7 @@
       "v": 0.5,
       "f": "92852",
       "ep": "83563",
-      "r": "Nicol Steeven Gomez Marin"
+      "r": "Yeison Mateo Patiño Gallego"
     },
     {
       "i": "593188",
@@ -73073,7 +73190,7 @@
       "v": 0.5,
       "f": "85702",
       "ep": "83562",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Yeison Alexis Velasco Trejos"
     },
     {
       "i": "594945",
@@ -73084,7 +73201,7 @@
       "v": 0.5,
       "f": "85702",
       "ep": "83562",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Yeison Alexis Velasco Trejos"
     },
     {
       "i": "594947",
@@ -73122,13 +73239,13 @@
     {
       "i": "595206",
       "t": "TES_HU0017_Saldos_En_Linea_Pestaña_Saldos_Totales_Movimientos_Y_Conciliacion_Ver_V2",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "92866",
       "ep": "83564",
-      "r": "Paula Mendez"
+      "r": "Cristhian Alexander Cano Correa"
     },
     {
       "i": "595216",
@@ -73155,13 +73272,13 @@
     {
       "i": "595227",
       "t": "TES_HUNF0017_Monitoreo_Y_Disparadores_Automáticos_De_Conciliación_V2",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "92866",
       "ep": "83564",
-      "r": "Paula Mendez"
+      "r": "Cristhian Alexander Cano Correa"
     },
     {
       "i": "595234",
@@ -73177,13 +73294,13 @@
     {
       "i": "595241",
       "t": "TES_HUNF0017_Resolución_De_Diferencias_Reales_(Anulaciones_Y_Notas_De_Tesorería)_V2",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "92866",
       "ep": "83564",
-      "r": "Paula Mendez"
+      "r": "Cristhian Alexander Cano Correa"
     },
     {
       "i": "595245",
@@ -73260,7 +73377,7 @@
       "v": 0.2,
       "f": "454428",
       "ep": "420816",
-      "r": "Danna Paola Riaño"
+      "r": "Faber Gonzalez Garcia"
     },
     {
       "i": "595417",
@@ -73271,18 +73388,18 @@
       "v": 0.2,
       "f": "454428",
       "ep": "420816",
-      "r": "Danna Paola Riaño"
+      "r": "Faber Gonzalez Garcia"
     },
     {
       "i": "595453",
       "t": "TES_HUNF0017_Saldos_En_Linea_Sobregiro_Contabilidad_V1",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "92866",
       "ep": "83564",
-      "r": "Paula Mendez"
+      "r": "Cristhian Alexander Cano Correa"
     },
     {
       "i": "595564",
@@ -74910,7 +75027,7 @@
       "v": 0.5,
       "f": "83559",
       "ep": "88341",
-      "r": "Cesar Augusto Trujillo Garcia"
+      "r": "Cristhian Arboleda Castañeda"
     },
     {
       "i": "596660",
@@ -75098,6 +75215,413 @@
       "f": "514018",
       "ep": "88339",
       "r": "Camilo Andrés Loaiza Bustamante"
+    },
+    {
+      "i": "598060",
+      "t": "OTROS REQUERIMIENTOS CONTRACTUALES",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "595721",
+      "ep": "594699",
+      "r": ""
+    },
+    {
+      "i": "598061",
+      "t": "Hito de cierre REQUERIMIENTOS ANEXO 11",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "595743",
+      "ep": "594699",
+      "r": ""
+    },
+    {
+      "i": "598115",
+      "t": "PFIC_HU0057_Portal_FICs_Vinculacion_Firma_Electronica_OTP_PN_PJ_Crear_V1",
+      "e": "3. Entregado",
+      "p": "QA",
+      "a": 1,
+      "v": 0.8,
+      "f": "531046",
+      "ep": "331836",
+      "r": "Daniela Garcia Orrego"
+    },
+    {
+      "i": "598179",
+      "t": "prueba 1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "593542",
+      "ep": "593541",
+      "r": ""
+    },
+    {
+      "i": "598214",
+      "t": "Tickets de Deuda Técnica",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598212",
+      "ep": "594575",
+      "r": ""
+    },
+    {
+      "i": "598215",
+      "t": "Tickets cerrados por reestructuración D.T.",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598212",
+      "ep": "594575",
+      "r": ""
+    },
+    {
+      "i": "598216",
+      "t": "Tickets Ciclo 1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598213",
+      "ep": "594575",
+      "r": ""
+    },
+    {
+      "i": "598217",
+      "t": "Tickets Ciclo 2",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598213",
+      "ep": "594575",
+      "r": ""
+    },
+    {
+      "i": "598218",
+      "t": "Mejoras Deuda Técnica",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "594679",
+      "ep": "594575",
+      "r": ""
+    },
+    {
+      "i": "598219",
+      "t": "Mejoras Ciclo 1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "594679",
+      "ep": "594575",
+      "r": ""
+    },
+    {
+      "i": "598220",
+      "t": "Mejoras Ciclo 2",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "594679",
+      "ep": "594575",
+      "r": ""
+    },
+    {
+      "i": "598316",
+      "t": "NFI_HU0045_Registrar_cesiones_fideicomiso_listado_V3",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "109561",
+      "ep": "83562",
+      "r": "Angelly Natalia Agudelo Idarraga"
+    },
+    {
+      "i": "598416",
+      "t": "PDI_HU00126_1/3_Emisores_Y_Contraparte_Crear_V5",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "430749",
+      "ep": "459604",
+      "r": "Alvis Valerio"
+    },
+    {
+      "i": "598417",
+      "t": "PDI_HU00126_2/3_Emisores_Y_Contraparte_Editar_V5",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "430749",
+      "ep": "459604",
+      "r": "Alvis Valerio"
+    },
+    {
+      "i": "598418",
+      "t": "PDI_HU00126_3/3_Emisores_Y_Contraparte_Ver_V4",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "430749",
+      "ep": "459604",
+      "r": "Alvis Valerio"
+    },
+    {
+      "i": "598446",
+      "t": "NFI_HU0106_Consulta_de_Terceros_y_Clientes_en_Sarlaft_V3",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "167985",
+      "ep": "83562",
+      "r": "Cesar Augusto Trujillo Garcia"
+    },
+    {
+      "i": "598533",
+      "t": "REP_GENERADOR_NFI_HU0001_LISTADO_GENERAL_DE_NEGOCIOS_FIDUCIARIOS_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598135",
+      "ep": "583167",
+      "r": "David Moscoso Guzman"
+    },
+    {
+      "i": "598534",
+      "t": "REP_GENERADOR_NFI_HU0002_PARTICIPES_POR_NEGOCIO_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598135",
+      "ep": "583167",
+      "r": "David Moscoso Guzman"
+    },
+    {
+      "i": "598535",
+      "t": "REP_GENERADOR_NFI_HU0003_LISTADO_GENERAL_DE_GARANTIAS_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598135",
+      "ep": "583167",
+      "r": "David Moscoso Guzman"
+    },
+    {
+      "i": "598536",
+      "t": "REP_GENERADOR_NFI_HU0004_POLIZAS_DE_LOS_NEGOCIOS_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598135",
+      "ep": "583167",
+      "r": "David Moscoso Guzman"
+    },
+    {
+      "i": "598537",
+      "t": "REP_GENERADOR_NFI_HU0005_CESIONES_DE_PARTICIPACION_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598135",
+      "ep": "583167",
+      "r": "David Moscoso Guzman"
+    },
+    {
+      "i": "598538",
+      "t": "REP_GENERADOR_NFI_HU0006_ETAPAS_DE_PROYECTOS_INMOBILIARIOS_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598135",
+      "ep": "583167",
+      "r": "David Moscoso Guzman"
+    },
+    {
+      "i": "598539",
+      "t": "REP_GENERADOR_NFI_HU0007_UNIDADES_VENDIDAS_Y_COMPRADORES_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598135",
+      "ep": "583167",
+      "r": "David Moscoso Guzman"
+    },
+    {
+      "i": "598540",
+      "t": "REP_GENERADOR_NFI_HU0008_DESISTIMIENTOS_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598135",
+      "ep": "583167",
+      "r": "David Moscoso Guzman"
+    },
+    {
+      "i": "598541",
+      "t": "REP_GENERADOR_NFI_HU0009_PERMISOS_DE_USUARIOS_SOBRE_NEGOCIOS_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598135",
+      "ep": "583167",
+      "r": "David Moscoso Guzman"
+    },
+    {
+      "i": "598542",
+      "t": "REP_GENERADOR_NFI_HU0010_HISTORIAL_DE_ESTADOS_DEL_NEGOCIO_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598135",
+      "ep": "583167",
+      "r": "David Moscoso Guzman"
+    },
+    {
+      "i": "598620",
+      "t": "EMB_HU0009_NF_Conexion_CXP_V1",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "319914",
+      "ep": "319623",
+      "r": "Nicol Steeven Gomez Marin"
+    },
+    {
+      "i": "599361",
+      "t": "NFI_NF_HU0009_Selector_de_terceros_y_clientes_contabilidad_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "85702",
+      "ep": "83562",
+      "r": "Cesar Augusto Trujillo Garcia"
+    },
+    {
+      "i": "599406",
+      "t": "TES_HU0017_Saldos_En_Linea_Pestaña_Saldo_Provisionado_Listado_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "92866",
+      "ep": "83564",
+      "r": "Paula Mendez"
+    },
+    {
+      "i": "599528",
+      "t": "TES_HU0017_Saldos_En_Linea_Pestaña_Saldos_Totales_Libro_Auxiliar_Ver_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "92866",
+      "ep": "83564",
+      "r": "Paula Mendez"
+    },
+    {
+      "i": "599626",
+      "t": "PDI_HU0127_1/3_Indicadores_Crear_V2",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "430749",
+      "ep": "459604",
+      "r": "Alvis Valerio"
+    },
+    {
+      "i": "599627",
+      "t": "PDI_HU0127_2/3_Indicadores_Editar_V2",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "430749",
+      "ep": "459604",
+      "r": "Alvis Valerio"
+    },
+    {
+      "i": "599628",
+      "t": "PDI_HU0127_3/3_Indicadores_Ver_V2",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "430749",
+      "ep": "459604",
+      "r": "Alvis Valerio"
+    },
+    {
+      "i": "599971",
+      "t": "SAR_HU0010_Gestión_Autorización_Remota_Individual_Ver_Movimientos_V2",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "97727",
+      "ep": "83561",
+      "r": "Faber Gonzalez Garcia"
+    },
+    {
+      "i": "599972",
+      "t": "SAR_HU0011_Gestión_Autorización_Remota_Masiva_Ver_Movimientos_V2",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "97727",
+      "ep": "83561",
+      "r": "Faber Gonzalez Garcia"
+    },
+    {
+      "i": "599977",
+      "t": "SAR_HU0021_NF_Recepcion_Y_Enrutamiento_De_Hallazgos_De_Tesoreria_V1",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "90035",
+      "ep": "83561",
+      "r": "Faber Gonzalez Garcia"
+    },
+    {
+      "i": "599983",
+      "t": "SAR_HU0002_Gestión_Listas_Cautelares_V3",
+      "e": "3. Entregado",
+      "p": "QA",
+      "a": 1,
+      "v": 0.8,
+      "f": "90035",
+      "ep": "83561",
+      "r": "Valentina Cardona Lara"
     },
     {
       "i": "82210",
@@ -75289,30 +75813,6 @@
       "f": "85725",
       "ep": "83566",
       "r": "Paula Andrea Ruiz Jiménez",
-      "az": 1
-    },
-    {
-      "i": "86758",
-      "t": "ACF_HU0017_P1/2_Parametrización_Listado_UVT_V2",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
-      "f": "334799",
-      "ep": "88329",
-      "r": "Juan camilo Montoya",
-      "az": 1
-    },
-    {
-      "i": "86759",
-      "t": "ACF_HU0017_P2/2_Parametrización_UVT_Editar_V2",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
-      "f": "334799",
-      "ep": "88329",
-      "r": "Juan camilo Montoya",
       "az": 1
     },
     {
@@ -77663,6 +78163,18 @@
       "a": 1,
       "v": 1.0,
       "f": "85723",
+      "ep": "83566",
+      "r": "Paula Andrea Ruiz Jiménez",
+      "az": 1
+    },
+    {
+      "i": "223934",
+      "t": "CON_HU0005_P5/6_Plan_De_Cuentas_Activar_Inactivar_V1",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "85727",
       "ep": "83566",
       "r": "Paula Andrea Ruiz Jiménez",
       "az": 1
@@ -80224,30 +80736,6 @@
       "az": 1
     },
     {
-      "i": "293215",
-      "t": "ACF_HU004_P2/5_Unidad_Generadora_De_Efectivo_Crear_V1",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
-      "f": "293192",
-      "ep": "88329",
-      "r": "Juan camilo Montoya",
-      "az": 1
-    },
-    {
-      "i": "293221",
-      "t": "ACF_HU004_P3/5_Unidad_Generadora_De_Efectivo_Editar_V1",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
-      "f": "293192",
-      "ep": "88329",
-      "r": "Juan camilo Montoya",
-      "az": 1
-    },
-    {
       "i": "293222",
       "t": "ACF_HU004_P4/5_Unidad_Generadora_De_Efectivo_Activar/Inactivar_V1",
       "e": "4. Cerrado",
@@ -80377,42 +80865,6 @@
       "f": "278542",
       "ep": "88336",
       "r": "Jhoana Carolina Tuta Castro",
-      "az": 1
-    },
-    {
-      "i": "293587",
-      "t": "ACF_HU002_P2/5_Configuración_Tipos_De_Novedad_Activos_Fijos _Bienes_Crear_V1",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
-      "f": "286862",
-      "ep": "88329",
-      "r": "Juan camilo Montoya",
-      "az": 1
-    },
-    {
-      "i": "293588",
-      "t": "ACF_HU002_P3/5_Configuración_Tipos_De_Novedad_Activos_Fijos _Bienes_Editar_V1",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
-      "f": "286862",
-      "ep": "88329",
-      "r": "Juan camilo Montoya",
-      "az": 1
-    },
-    {
-      "i": "293589",
-      "t": "ACF_HU002_P5/5_Configuración_Tipos_De_Novedad_Activos_Fijos _Bienes_Eliminar_V1",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
-      "f": "286862",
-      "ep": "88329",
-      "r": "Juan camilo Montoya",
       "az": 1
     },
     {
@@ -80872,30 +81324,6 @@
       "az": 1
     },
     {
-      "i": "311709",
-      "t": "ACF_HU0010_P1/4_Ubicaciones_Listado_V1",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
-      "f": "311705",
-      "ep": "88329",
-      "r": "Juan camilo Montoya",
-      "az": 1
-    },
-    {
-      "i": "311712",
-      "t": "ACF_HU0010_P3/4_Ubicaciones_Editar_V1",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
-      "f": "311705",
-      "ep": "88329",
-      "r": "Juan camilo Montoya",
-      "az": 1
-    },
-    {
       "i": "311903",
       "t": "ACF_HU0013_P1/4_Desenglobe_Activos_Fijos_Bienes_Listado_V1",
       "e": "4. Cerrado",
@@ -81088,18 +81516,6 @@
       "az": 1
     },
     {
-      "i": "320623",
-      "t": "ACF_HU003_P3/6_Configuración_Contable_Por_Bien_Editar_V2",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
-      "f": "294025",
-      "ep": "88329",
-      "r": "Juan camilo Montoya",
-      "az": 1
-    },
-    {
       "i": "320674",
       "t": "ACF_HU003_P5/6_Configuración_Contable_Por_Bien_Ver_V2",
       "e": "4. Cerrado",
@@ -81150,30 +81566,6 @@
     {
       "i": "321979",
       "t": "EMB_HU0001_Embargos_Crear_masivo_V1",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
-      "f": "319914",
-      "ep": "319623",
-      "r": "Juan camilo Montoya",
-      "az": 1
-    },
-    {
-      "i": "321987",
-      "t": "EMB_HU0002_Embargos_Descargar_excel_V1",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
-      "f": "319914",
-      "ep": "319623",
-      "r": "Juan camilo Montoya",
-      "az": 1
-    },
-    {
-      "i": "322040",
-      "t": "EMB_HU0004_Parametros_V1",
       "e": "4. Cerrado",
       "p": "EN PRODUCCIÓN",
       "a": 1,
@@ -81268,18 +81660,6 @@
       "az": 1
     },
     {
-      "i": "322856",
-      "t": "EMB_HU0003_Gestion_Relacionar_ORPA_V1",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
-      "f": "319914",
-      "ep": "319623",
-      "r": "Juan camilo Montoya",
-      "az": 1
-    },
-    {
       "i": "324000",
       "t": "TRI_HU0005_P6/6_Generación_Certificados_NF_V1",
       "e": "4. Cerrado",
@@ -81289,18 +81669,6 @@
       "f": "322195",
       "ep": "88337",
       "r": "Jhoan Camilo Copete Gonzalez",
-      "az": 1
-    },
-    {
-      "i": "324628",
-      "t": "ACF_HU001_P2/4_Configuración_Tipos_Activos_Fijos_Bienes_Crear_V2",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
-      "f": "286850",
-      "ep": "88329",
-      "r": "Juan camilo Montoya",
       "az": 1
     },
     {
@@ -81808,18 +82176,6 @@
       "az": 1
     },
     {
-      "i": "339259",
-      "t": "EMB_HU0001_Embargos_Ver_V2",
-      "e": "4. Cerrado",
-      "p": "EN PRODUCCIÓN",
-      "a": 1,
-      "v": 1.0,
-      "f": "319914",
-      "ep": "319623",
-      "r": "Juan camilo Montoya",
-      "az": 1
-    },
-    {
       "i": "341453",
       "t": "OBF_HU0001_Obligación_Financiera_Crear_V2.1",
       "e": "4. Cerrado",
@@ -82144,32 +82500,20 @@
       "az": 1
     },
     {
-      "i": "598060",
-      "t": "OTROS REQUERIMIENTOS CONTRACTUALES",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "i": "600256",
+      "t": "PFIC_HU0026_P34/34_Vinculacion_PJ_Dependientes_Economicos_V1",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
-      "f": "595721",
-      "ep": "594699",
-      "r": "",
+      "v": 0.8,
+      "f": "547179",
+      "ep": "331836",
+      "r": "Daniela Garcia Orrego",
       "az": 1
     },
     {
-      "i": "598061",
-      "t": "Hito de cierre REQUERIMIENTOS ANEXO 11",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "595743",
-      "ep": "594699",
-      "r": "",
-      "az": 1
-    },
-    {
-      "i": "598115",
-      "t": "PFIC_HU0057_Portal_FICs_Vinculacion_Firma_Electronica_OTP_PN_PJ_Crear_V1",
+      "i": "600257",
+      "t": "PFIC_HU0024_P10/10_Vinculacion_PN_Dependientes_Economicos_V1",
       "e": "3. Entregado",
       "p": "QA",
       "a": 1,
@@ -82180,135 +82524,99 @@
       "az": 1
     },
     {
-      "i": "598179",
-      "t": "prueba 1",
+      "i": "600302",
+      "t": "CXP_HU0016_P3/12_Solicitud_de_Pago_Datos_Basicos_Crear_V7",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "593542",
-      "ep": "593541",
-      "r": "",
+      "f": "273719",
+      "ep": "88336",
+      "r": "Angel Arturo Rosas Correa",
       "az": 1
     },
     {
-      "i": "598214",
-      "t": "Tickets de Deuda Técnica",
+      "i": "600306",
+      "t": "CXP_HU0016_P2/8_Solicitud_de_Pago_Datos_Básicos_Editar_V7",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "598212",
-      "ep": "594575",
-      "r": "",
+      "f": "273719",
+      "ep": "88336",
+      "r": "Angel Arturo Rosas Correa",
       "az": 1
     },
     {
-      "i": "598215",
-      "t": "Tickets cerrados por reestructuración D.T.",
+      "i": "600760",
+      "t": "CLI_HU000_NF_Alcance_modulo_Clientes_V2",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "598212",
-      "ep": "594575",
-      "r": "",
+      "f": "298570",
+      "ep": "88327",
+      "r": "Laura Alejandra Alarcon Amaya",
       "az": 1
     },
     {
-      "i": "598216",
-      "t": "Tickets Ciclo 1",
+      "i": "600761",
+      "t": "CLI_HU001_Submodulo_consultas_clientes_V2",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "598213",
-      "ep": "594575",
-      "r": "",
+      "f": "502416",
+      "ep": "88327",
+      "r": "Laura Alejandra Alarcon Amaya",
       "az": 1
     },
     {
-      "i": "598217",
-      "t": "Tickets Ciclo 2",
+      "i": "600763",
+      "t": "CLI_HU001_P1/01_NF_Envio_de_notificaciones_actualizacion_sarlaft_V2",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "598213",
-      "ep": "594575",
-      "r": "",
+      "f": "298570",
+      "ep": "88327",
+      "r": "Laura Alejandra Alarcon Amaya",
       "az": 1
     },
     {
-      "i": "598218",
-      "t": "Mejoras Deuda Técnica",
+      "i": "600771",
+      "t": "PFIC_HU0041_Normativo_Tributario_Generación_Documentos_Crear_V3.5",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "594679",
-      "ep": "594575",
-      "r": "",
-      "az": 1
-    },
-    {
-      "i": "598219",
-      "t": "Mejoras Ciclo 1",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "594679",
-      "ep": "594575",
-      "r": "",
-      "az": 1
-    },
-    {
-      "i": "598220",
-      "t": "Mejoras Ciclo 2",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "594679",
-      "ep": "594575",
-      "r": "",
-      "az": 1
-    },
-    {
-      "i": "598316",
-      "t": "NFI_HU0045_Registrar_cesiones_fideicomiso_listado_V3",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "109561",
-      "ep": "83562",
-      "r": "Angelly Natalia Agudelo Idarraga",
+      "f": "406524",
+      "ep": "331836",
+      "r": "Nicol Steeven Gomez Marin",
       "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 6557,
-    "n_hu_activas": 6557,
-    "hu_sin_feature": 19,
+    "n_hu": 6587,
+    "n_hu_activas": 6587,
+    "hu_sin_feature": 16,
     "n_feature": 752,
     "n_epic": 53,
-    "n_feature_con_hu": 607,
-    "feature_sin_hu": 145,
+    "n_feature_con_hu": 609,
+    "feature_sin_hu": 143,
     "hu_omitidas": 0,
-    "pct_global": 0.8441,
+    "pct_global": 0.8418,
     "term_global": 3455,
     "feature_sin_frente": 5,
     "hu_sin_frente": 1,
-    "feature_100_sin_cerrar": 90,
+    "feature_100_sin_cerrar": 93,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 43,
-    "hu_desde_api_azure": 599
+    "hu_desde_api_azure": 581
   },
   "cmi": {
-    "tactico": 0.5497,
+    "tactico": 0.5509,
     "estrategico": 0.2116,
     "n": 742,
     "d": 157,
@@ -82316,30 +82624,30 @@
     "isEpics": false,
     "feat_total": 742,
     "feat_ent": 157,
-    "hu_total": 6535,
+    "hu_total": 6568,
     "buckets": {
       "100": 3453,
       "75": 0,
-      "50": 2228,
-      "20": 372,
-      "0": 482
+      "50": 2245,
+      "20": 359,
+      "0": 511
     },
     "hu_buckets": {
       "100": 3453,
       "75": 0,
-      "50": 2228,
-      "20": 372,
-      "0": 482
+      "50": 2245,
+      "20": 359,
+      "0": 511
     },
     "feat_buckets": {
       "100": 157,
-      "75": 141,
-      "50": 193,
-      "20": 58,
-      "0": 193
+      "75": 140,
+      "50": 194,
+      "20": 59,
+      "0": 192
     },
-    "n_con_hu": 606,
-    "n_sin_hu": 136,
+    "n_con_hu": 608,
+    "n_sin_hu": 134,
     "n_cerr_sin_hu": 9,
     "n_fuera_ind": 1,
     "n_vigentes": 752
