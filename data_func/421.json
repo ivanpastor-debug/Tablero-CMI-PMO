@@ -1,7 +1,7 @@
 {
   "codigo": "421",
   "corte": "2026-12-16",
-  "generado": "2026-12-16 10:44",
+  "generado": "2026-12-16 15:40",
   "archivo": "HU_421_20261216.csv",
   "epics": [
     {
@@ -16,9 +16,9 @@
       "i": "83437",
       "t": "Sistema de Recaudo y Cartera",
       "n_f": 29,
-      "n": 418,
+      "n": 419,
       "term": 189,
-      "pct": 0.8213
+      "pct": 0.8197
     }
   ],
   "features": [
@@ -28,11 +28,11 @@
       "e": "2. En Curso",
       "ep": "83437",
       "ept": "Sistema de Recaudo y Cartera",
-      "n": 55,
+      "n": 56,
       "term": 0,
-      "pct": 0.632,
-      "n_pct": 54,
-      "tac": 0.5045
+      "pct": 0.6236,
+      "n_pct": 55,
+      "tac": 0.4955
     },
     {
       "i": "100219",
@@ -1571,7 +1571,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "587011",
@@ -1583,7 +1584,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "587204",
@@ -1595,7 +1597,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "588547",
@@ -11763,18 +11766,30 @@
       "ep": "83469",
       "r": "César Alejandro Garcia Tous",
       "az": 1
+    },
+    {
+      "i": "602747",
+      "t": "88254_HU057: FB4 · EC-HU-V09 — Filtrar, ordenar, elegir columnas y descargar el listado de cotizantes",
+      "e": "4. Refinamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.17,
+      "f": "579762",
+      "ep": "83437",
+      "r": "Erika Catherine Botero Quintero",
+      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 920,
-    "n_hu_activas": 920,
+    "n_hu": 921,
+    "n_hu_activas": 921,
     "hu_sin_feature": 0,
     "n_feature": 132,
     "n_epic": 2,
     "n_feature_con_hu": 99,
     "feature_sin_hu": 33,
     "hu_omitidas": 0,
-    "pct_global": 0.8305,
+    "pct_global": 0.8298,
     "term_global": 469,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -11783,41 +11798,60 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.5667,
-    "estrategico": 0.155,
-    "n": 129,
+    "tactico": 0.5538,
+    "estrategico": 0.1515,
+    "n": 132,
     "d": 20,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 129,
+    "feat_total": 132,
     "feat_ent": 20,
-    "hu_total": 920,
+    "hu_total": 921,
     "buckets": {
       "100": 469,
       "75": 285,
       "50": 0,
       "20": 28,
-      "0": 138
+      "0": 139
     },
     "hu_buckets": {
       "100": 469,
       "75": 285,
       "50": 0,
       "20": 28,
-      "0": 138
+      "0": 139
     },
     "feat_buckets": {
       "100": 20,
       "75": 54,
-      "50": 8,
-      "20": 8,
-      "0": 39
+      "50": 7,
+      "20": 9,
+      "0": 42
     },
     "n_con_hu": 99,
-    "n_sin_hu": 30,
-    "n_cerr_sin_hu": 3,
-    "n_cerr_sin_hu_cuentan": 0,
-    "cerr_sin_hu_cuentan": [],
+    "n_sin_hu": 33,
+    "n_cerr_sin_hu": 0,
+    "n_cerr_sin_hu_cuentan": 3,
+    "cerr_sin_hu_cuentan": [
+      {
+        "i": "586996",
+        "t": "095_RyC_Administrativos",
+        "e": "4. Cerrado",
+        "ept": "Sistema de Recaudo y Cartera"
+      },
+      {
+        "i": "587011",
+        "t": "095_AyN_Administrativo",
+        "e": "4. Cerrado",
+        "ept": "Afiliaciones y Novedades"
+      },
+      {
+        "i": "587204",
+        "t": "097_Empleador_Afiliado_Retiro_trabajadores (individual y masivo)",
+        "e": "4. Cerrado",
+        "ept": "Afiliaciones y Novedades"
+      }
+    ],
     "n_fuera_ind": 0,
     "n_vigentes": 132
   },

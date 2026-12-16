@@ -1,7 +1,7 @@
 {
   "codigo": "384",
   "corte": "2026-12-16",
-  "generado": "2026-12-16 10:44",
+  "generado": "2026-12-16 15:40",
   "archivo": "HU_384_20261216.csv",
   "epics": [
     {
@@ -48,7 +48,7 @@
       "i": "88337",
       "t": "10 TRI_TRIBUTARIO",
       "n_f": 18,
-      "n": 318,
+      "n": 319,
       "term": 211,
       "pct": 0.9204
     },
@@ -96,9 +96,9 @@
       "i": "420816",
       "t": "29 REP_REPORTEADOR",
       "n_f": 27,
-      "n": 179,
+      "n": 184,
       "term": 1,
-      "pct": 0.7274
+      "pct": 0.7203
     },
     {
       "i": "88344",
@@ -194,7 +194,7 @@
       "n_f": 11,
       "n": 148,
       "term": 0,
-      "pct": 0.5735
+      "pct": 0.5638
     },
     {
       "i": "159753",
@@ -5557,11 +5557,11 @@
       "e": "1. En Planeacion",
       "ep": "88337",
       "ept": "10 TRI_TRIBUTARIO",
-      "n": 3,
+      "n": 4,
       "term": 0,
       "pct": 0.8,
       "n_pct": 3,
-      "tac": 0.5
+      "tac": 0.375
     },
     {
       "i": "423163",
@@ -9497,9 +9497,9 @@
       "ept": "REP_GENERADOR_DE_REPORTES",
       "n": 2,
       "term": 0,
-      "pct": 0.8,
-      "n_pct": 2,
-      "tac": 0.5
+      "pct": null,
+      "n_pct": 0,
+      "tac": 0.2
     },
     {
       "i": "598159",
@@ -9509,9 +9509,9 @@
       "ept": "REP_GENERADOR_DE_REPORTES",
       "n": 1,
       "term": 0,
-      "pct": 0.8,
-      "n_pct": 1,
-      "tac": 0.5
+      "pct": null,
+      "n_pct": 0,
+      "tac": 0.2
     },
     {
       "i": "598160",
@@ -9521,9 +9521,9 @@
       "ept": "REP_GENERADOR_DE_REPORTES",
       "n": 3,
       "term": 0,
-      "pct": 0.4,
-      "n_pct": 3,
-      "tac": 0.1667
+      "pct": 0.2,
+      "n_pct": 2,
+      "tac": 0.0667
     },
     {
       "i": "598161",
@@ -9543,12 +9543,11 @@
       "e": "2. En Curso",
       "ep": "420816",
       "ept": "29 REP_REPORTEADOR",
-      "n": 0,
+      "n": 5,
       "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
+      "pct": 0.3,
+      "n_pct": 3,
+      "tac": 0.04
     }
   ],
   "hus": [
@@ -84116,10 +84115,10 @@
     {
       "i": "602225",
       "t": "REP_GENERADOR_SEG_HU0128_BITACORA_DE_ACCESOS_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "2.1 En Pruebas QA",
+      "p": "",
       "a": 1,
-      "v": 0.8,
+      "v": null,
       "f": "598158",
       "ep": "583167",
       "r": "Juan Camilo Orozco Alzate",
@@ -84128,10 +84127,10 @@
     {
       "i": "602226",
       "t": "REP_GENERADOR_SEG_HU0129_CUENTAS_EN_RIESGO_DE_SEGURIDAD_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "2.1 En Pruebas QA",
+      "p": "",
       "a": 1,
-      "v": 0.8,
+      "v": null,
       "f": "598158",
       "ep": "583167",
       "r": "Juan Camilo Orozco Alzate",
@@ -84140,10 +84139,10 @@
     {
       "i": "602305",
       "t": "REP_GENERADOR_PFIC_HU0130_USUARIOS_CON_PERMISOS_SOBRE_CLIENTES_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "2.1 En Pruebas QA",
+      "p": "",
       "a": 1,
-      "v": 0.8,
+      "v": null,
       "f": "598159",
       "ep": "583167",
       "r": "Juan Camilo Orozco Alzate",
@@ -84152,10 +84151,10 @@
     {
       "i": "602359",
       "t": "REP_GENERADOR_PPA_HU0131_SOLICITUDES_DE_PAGO_DEL_PORTAL_V1",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "2.1 En Pruebas QA",
+      "p": "",
       "a": 1,
-      "v": 0.8,
+      "v": null,
       "f": "598160",
       "ep": "583167",
       "r": "Juan Camilo Orozco Alzate",
@@ -84376,18 +84375,90 @@
       "ep": "83562",
       "r": "Angelly Natalia Agudelo Idarraga",
       "az": 1
+    },
+    {
+      "i": "602524",
+      "t": "TRI_HU0032_Beneficiario_Final_Listado_V1.1",
+      "e": "2. En Desarrollo",
+      "p": "",
+      "a": 1,
+      "v": null,
+      "f": "435537",
+      "ep": "88337",
+      "r": "Nicol Steeven Gomez Marin",
+      "az": 1
+    },
+    {
+      "i": "602529",
+      "t": "REP_HU0027_Reporte_por_comercial_V1",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "602472",
+      "ep": "420816",
+      "r": "Camilo Andrés Loaiza Bustamante",
+      "az": 1
+    },
+    {
+      "i": "602532",
+      "t": "REP_HU0027_Reporte_general_de_pagos_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "602472",
+      "ep": "420816",
+      "r": "Camilo Andrés Loaiza Bustamante",
+      "az": 1
+    },
+    {
+      "i": "602536",
+      "t": "REP_HU0027_Reporte_de_ejecución_presupuestal_pagos_y_proyecciones_por_negocio _V1",
+      "e": "2. En Desarrollo",
+      "p": "",
+      "a": 1,
+      "v": null,
+      "f": "602472",
+      "ep": "420816",
+      "r": "Camilo Andrés Loaiza Bustamante",
+      "az": 1
+    },
+    {
+      "i": "602593",
+      "t": "REP_HU0027_Reporte_360°_del_negocio_fiduciario_y_flujo_financiero_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "602472",
+      "ep": "420816",
+      "r": "Camilo Andrés Loaiza Bustamante",
+      "az": 1
+    },
+    {
+      "i": "602596",
+      "t": "REP_HU0027_Reporte_integrado_de_contratación_derivada_y_pagos_ejecutados_V1",
+      "e": "2. En Desarrollo",
+      "p": "",
+      "a": 1,
+      "v": null,
+      "f": "602472",
+      "ep": "420816",
+      "r": "Camilo Andrés Loaiza Bustamante",
+      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 6742,
-    "n_hu_activas": 6742,
+    "n_hu": 6748,
+    "n_hu_activas": 6748,
     "hu_sin_feature": 16,
     "n_feature": 753,
     "n_epic": 53,
-    "n_feature_con_hu": 637,
-    "feature_sin_hu": 116,
+    "n_feature_con_hu": 638,
+    "feature_sin_hu": 115,
     "hu_omitidas": 0,
-    "pct_global": 0.8344,
+    "pct_global": 0.8336,
     "term_global": 3463,
     "feature_sin_frente": 5,
     "hu_sin_frente": 1,
@@ -84395,10 +84466,10 @@
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 43,
-    "hu_desde_api_azure": 663
+    "hu_desde_api_azure": 669
   },
   "cmi": {
-    "tactico": 0.5548,
+    "tactico": 0.5538,
     "estrategico": 0.2085,
     "n": 753,
     "d": 157,
@@ -84406,30 +84477,30 @@
     "isEpics": false,
     "feat_total": 753,
     "feat_ent": 157,
-    "hu_total": 6726,
+    "hu_total": 6732,
     "buckets": {
       "100": 3461,
       "75": 2,
-      "50": 2317,
-      "20": 425,
-      "0": 521
+      "50": 2313,
+      "20": 430,
+      "0": 526
     },
     "hu_buckets": {
       "100": 3461,
       "75": 2,
-      "50": 2317,
-      "20": 425,
-      "0": 521
+      "50": 2313,
+      "20": 430,
+      "0": 526
     },
     "feat_buckets": {
       "100": 157,
       "75": 140,
-      "50": 207,
-      "20": 65,
+      "50": 204,
+      "20": 68,
       "0": 184
     },
-    "n_con_hu": 637,
-    "n_sin_hu": 116,
+    "n_con_hu": 638,
+    "n_sin_hu": 115,
     "n_cerr_sin_hu": 0,
     "n_cerr_sin_hu_cuentan": 9,
     "cerr_sin_hu_cuentan": [

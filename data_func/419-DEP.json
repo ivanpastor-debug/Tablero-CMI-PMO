@@ -1,7 +1,7 @@
 {
   "codigo": "419-DEP",
   "corte": "2026-12-16",
-  "generado": "2026-12-16 10:44",
+  "generado": "2026-12-16 15:40",
   "archivo": "HU_419-DEP_20261216.csv",
   "epics": [
     {
@@ -40,9 +40,9 @@
       "i": "577399",
       "t": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n_f": 27,
-      "n": 130,
+      "n": 133,
       "term": 0,
-      "pct": 0.3289
+      "pct": 0.3236
     },
     {
       "i": "407644",
@@ -1324,7 +1324,7 @@
     {
       "i": "575218",
       "t": "SP8_PB_F7_EXCLUSIÓN DE PRESCRIPCIÓN MASIVA",
-      "e": "1. En Planeacion",
+      "e": "3. Entregado",
       "ep": "577399",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 6,
@@ -4229,6 +4229,31 @@
       "term": 0,
       "pct": 0.04,
       "n_pct": 4,
+      "tac": 0.0
+    },
+    {
+      "i": "602630",
+      "t": "SP9_PB_F16_CONSULTA DE DEPOSITOS EN PROCESO DE AUTORIZACION (DJ, PROCESO, FECHAS)- (CONSULTA SUBORDINADA)",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 3,
+      "term": 0,
+      "pct": 0.0933,
+      "n_pct": 3,
+      "tac": 0.0
+    },
+    {
+      "i": "602786",
+      "t": "PB_REFINAMIENTO A",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "n_pct": 0,
+      "az": 1,
       "tac": 0.0
     }
   ],
@@ -16897,18 +16922,54 @@
       "ep": "577399",
       "r": "Zulli Jazmin Torres Torres",
       "az": 1
+    },
+    {
+      "i": "602644",
+      "t": "419_PB_DPA_HU001_Consultar_Depositos_En_Proceso_De_Autorizacion",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "602630",
+      "ep": "577399",
+      "r": "",
+      "az": 1
+    },
+    {
+      "i": "602648",
+      "t": "419_PB_DPA_HU002_Ver_Detalle_Del_Deposito_En_Proceso_De_Autorizacion",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "602630",
+      "ep": "577399",
+      "r": "",
+      "az": 1
+    },
+    {
+      "i": "602649",
+      "t": "419_PB_DPA_HU003_Descargar_Resultados_De_La_Consulta",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "602630",
+      "ep": "577399",
+      "r": "",
+      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 1151,
-    "n_hu_activas": 1151,
+    "n_hu": 1154,
+    "n_hu_activas": 1154,
     "hu_sin_feature": 22,
-    "n_feature": 326,
+    "n_feature": 328,
     "n_epic": 19,
-    "n_feature_con_hu": 173,
-    "feature_sin_hu": 153,
+    "n_feature_con_hu": 174,
+    "feature_sin_hu": 154,
     "hu_omitidas": 0,
-    "pct_global": 0.8099,
+    "pct_global": 0.808,
     "term_global": 437,
     "feature_sin_frente": 3,
     "hu_sin_frente": 0,
@@ -16916,45 +16977,45 @@
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 21,
-    "hu_desde_api_azure": 4
+    "hu_desde_api_azure": 7
   },
   "cmi": {
-    "tactico": 0.3434,
-    "estrategico": 0.1938,
-    "n": 320,
+    "tactico": 0.3413,
+    "estrategico": 0.1925,
+    "n": 322,
     "d": 62,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 320,
+    "feat_total": 322,
     "feat_ent": 62,
-    "hu_total": 1091,
+    "hu_total": 1094,
     "buckets": {
       "100": 420,
       "75": 325,
       "50": 61,
       "20": 220,
-      "0": 65
+      "0": 68
     },
     "hu_buckets": {
       "100": 420,
       "75": 325,
       "50": 61,
       "20": 220,
-      "0": 65
+      "0": 68
     },
     "feat_buckets": {
       "100": 62,
       "75": 41,
       "50": 13,
       "20": 30,
-      "0": 174
+      "0": 176
     },
-    "n_con_hu": 168,
-    "n_sin_hu": 152,
+    "n_con_hu": 169,
+    "n_sin_hu": 153,
     "n_cerr_sin_hu": 1,
     "n_cerr_sin_hu_cuentan": 0,
     "cerr_sin_hu_cuentan": [],
     "n_fuera_ind": 0,
-    "n_vigentes": 321
+    "n_vigentes": 323
   }
 }

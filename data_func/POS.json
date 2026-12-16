@@ -1,7 +1,7 @@
 {
   "codigo": "POS",
   "corte": "2026-12-16",
-  "generado": "2026-12-16 10:44",
+  "generado": "2026-12-16 15:40",
   "archivo": "Consolidado Positiva Core (355 + 416 · 2026-12-16)",
   "epics": [
     {
@@ -32,9 +32,9 @@
       "i": "225902",
       "t": "416_Colectivos Vigilantes",
       "n_f": 4,
-      "n": 89,
+      "n": 88,
       "term": 0,
-      "pct": 0.3847
+      "pct": 0.3833
     },
     {
       "i": "385866",
@@ -116,7 +116,7 @@
       "n_f": 4,
       "n": 109,
       "term": 0,
-      "pct": 0.3834
+      "pct": 0.3844
     }
   ],
   "features": [
@@ -210,11 +210,11 @@
       "e": "2. En Curso",
       "ep": "225902",
       "ept": "416_Colectivos Vigilantes",
-      "n": 42,
+      "n": 41,
       "term": 0,
-      "pct": 0.5247,
-      "n_pct": 40,
-      "tac": 0.2595
+      "pct": 0.5254,
+      "n_pct": 39,
+      "tac": 0.261
     },
     {
       "i": "559811",
@@ -865,7 +865,7 @@
       "ept": "416_Accidentes Personales",
       "n": 21,
       "term": 0,
-      "pct": 0.2548,
+      "pct": 0.2595,
       "n_pct": 21,
       "tac": 0.0
     },
@@ -12245,8 +12245,8 @@
       "p": "QA",
       "a": 1,
       "v": 0.5,
-      "f": "226068",
-      "ep": "225902",
+      "f": null,
+      "ep": null,
       "r": "Anderson Guerrero"
     },
     {
@@ -16503,10 +16503,10 @@
     {
       "i": "575717",
       "t": "416_REFACT_AP_SIN_HU633_TRANSFERENCIA DE AUDITORÍA Y SUSTENTACIÓN DE GLOSES",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": "345652",
       "ep": "345824",
       "r": "Andres Esteban Saldarriaga Ramirez",
@@ -16569,7 +16569,7 @@
       "v": 0.2,
       "f": "345798",
       "ep": "345824",
-      "r": "Andres Esteban Saldarriaga Ramirez",
+      "r": "Diego Fernando Gil Gomez",
       "az": 1
     },
     {
@@ -16648,7 +16648,7 @@
   "kpi": {
     "n_hu": 1428,
     "n_hu_activas": 1428,
-    "hu_sin_feature": 66,
+    "hu_sin_feature": 67,
     "n_feature": 65,
     "n_epic": 14,
     "n_feature_con_hu": 59,
@@ -16660,10 +16660,10 @@
     "feature_100_sin_cerrar": 1,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
-    "pct_global": 0.5887
+    "pct_global": 0.589
   },
   "cmi": {
-    "tactico": 0.3164,
+    "tactico": 0.3165,
     "estrategico": 0.0,
     "n": 65,
     "d": 0,
@@ -16671,19 +16671,19 @@
     "isEpics": false,
     "feat_total": 65,
     "feat_ent": 0,
-    "hu_total": 1399,
+    "hu_total": 1398,
     "buckets": {
       "100": 279,
       "75": 387,
       "50": 0,
-      "20": 94,
+      "20": 93,
       "0": 639
     },
     "hu_buckets": {
       "100": 279,
       "75": 387,
       "50": 0,
-      "20": 94,
+      "20": 93,
       "0": 639
     },
     "feat_buckets": {

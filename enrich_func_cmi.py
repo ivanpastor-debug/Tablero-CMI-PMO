@@ -429,7 +429,8 @@ def fuera_indicadores(f, cod):
 # Proyectos donde las cerradas/entregadas sin HU SÍ cuentan en el universo, con 0% y alerta visible.
 # 384 (decisión del usuario 16-dic-2026): las 9 Entregadas/Cerradas en Azure sin HU entran con 0% (753 funcionalidades);
 #   sin HU no hay evidencia de avance. Si el equipo carga sus HU, se miden con la regla general.
-CERR_SIN_HU_CUENTAN = {'384'}
+# 421 (decisión del usuario 16-dic-2026): igual, sus 3 cerradas sin HU entran con 0% (132 funcionalidades).
+CERR_SIN_HU_CUENTAN = {'384', '421'}
 
 
 def cerrada_sin_hu(f):
