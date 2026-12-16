@@ -64,15 +64,15 @@
       "corte": "2026-12-16",
       "archivo": "HU_384_20261216.csv",
       "kpi": {
-        "n_hu": 6722,
-        "n_hu_activas": 6722,
+        "n_hu": 6742,
+        "n_hu_activas": 6742,
         "hu_sin_feature": 16,
-        "n_feature": 752,
+        "n_feature": 753,
         "n_epic": 53,
-        "n_feature_con_hu": 634,
-        "feature_sin_hu": 118,
+        "n_feature_con_hu": 637,
+        "feature_sin_hu": 116,
         "hu_omitidas": 0,
-        "pct_global": 0.8358,
+        "pct_global": 0.8344,
         "term_global": 3463,
         "feature_sin_frente": 5,
         "hu_sin_frente": 1,
@@ -80,44 +80,44 @@
         "feature_estado_ajeno": 0,
         "feature_removido_con_hu": 0,
         "feature_removidas_excluidas": 43,
-        "hu_desde_api_azure": 643
+        "hu_desde_api_azure": 663
       },
       "cmi": {
-        "tactico": 0.5613,
-        "estrategico": 0.2116,
-        "n": 742,
+        "tactico": 0.5615,
+        "estrategico": 0.211,
+        "n": 744,
         "d": 157,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 742,
+        "feat_total": 744,
         "feat_ent": 157,
-        "hu_total": 6703,
+        "hu_total": 6726,
         "buckets": {
           "100": 3461,
-          "75": 0,
-          "50": 2315,
+          "75": 2,
+          "50": 2317,
           "20": 425,
-          "0": 502
+          "0": 521
         },
         "hu_buckets": {
           "100": 3461,
-          "75": 0,
-          "50": 2315,
+          "75": 2,
+          "50": 2317,
           "20": 425,
-          "0": 502
+          "0": 521
         },
         "feat_buckets": {
           "100": 157,
           "75": 140,
-          "50": 205,
+          "50": 207,
           "20": 65,
           "0": 175
         },
-        "n_con_hu": 633,
-        "n_sin_hu": 109,
+        "n_con_hu": 637,
+        "n_sin_hu": 107,
         "n_cerr_sin_hu": 9,
-        "n_fuera_ind": 1,
-        "n_vigentes": 752
+        "n_fuera_ind": 0,
+        "n_vigentes": 753
       }
     },
     "397": {
@@ -640,25 +640,26 @@
       "corte": "2026-12-16",
       "archivo": "HU_420_20261216.csv",
       "kpi": {
-        "n_hu": 626,
-        "n_hu_activas": 626,
+        "n_hu": 627,
+        "n_hu_activas": 627,
         "hu_sin_feature": 0,
         "n_feature": 62,
         "n_epic": 16,
         "n_feature_con_hu": 57,
         "feature_sin_hu": 5,
         "hu_omitidas": 0,
-        "pct_global": 0.9465,
+        "pct_global": 0.9453,
         "term_global": 550,
         "feature_sin_frente": 0,
         "hu_sin_frente": 0,
         "feature_100_sin_cerrar": 34,
         "feature_estado_ajeno": 0,
         "feature_removido_con_hu": 0,
-        "feature_removidas_excluidas": 0
+        "feature_removidas_excluidas": 0,
+        "hu_desde_api_azure": 1
       },
       "cmi": {
-        "tactico": 0.8236,
+        "tactico": 0.823,
         "estrategico": 0.5645,
         "n": 62,
         "d": 35,
@@ -666,20 +667,20 @@
         "isEpics": false,
         "feat_total": 62,
         "feat_ent": 35,
-        "hu_total": 626,
+        "hu_total": 627,
         "buckets": {
           "100": 550,
           "75": 0,
           "50": 41,
           "20": 9,
-          "0": 26
+          "0": 27
         },
         "hu_buckets": {
           "100": 550,
           "75": 0,
           "50": 41,
           "20": 9,
-          "0": 26
+          "0": 27
         },
         "feat_buckets": {
           "100": 35,

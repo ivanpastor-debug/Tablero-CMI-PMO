@@ -16,7 +16,7 @@
       "i": "83562",
       "t": "01 NFI_NEGOCIOS FIDUCIARIOS",
       "n_f": 33,
-      "n": 626,
+      "n": 627,
       "term": 415,
       "pct": 0.9077
     },
@@ -34,7 +34,7 @@
       "n_f": 53,
       "n": 371,
       "term": 212,
-      "pct": 0.903
+      "pct": 0.9035
     },
     {
       "i": "83566",
@@ -192,9 +192,9 @@
       "i": "583167",
       "t": "REP_GENERADOR_DE_REPORTES",
       "n_f": 11,
-      "n": 129,
+      "n": 148,
       "term": 0,
-      "pct": 0.6329
+      "pct": 0.5735
     },
     {
       "i": "159753",
@@ -913,11 +913,11 @@
       "e": "1. En Planeacion",
       "ep": "83562",
       "ept": "01 NFI_NEGOCIOS FIDUCIARIOS",
-      "n": 30,
+      "n": 31,
       "term": 13,
       "pct": 0.8167,
       "n_pct": 30,
-      "tac": 0.6467
+      "tac": 0.6258
     },
     {
       "i": "85725",
@@ -4671,9 +4671,9 @@
       "ept": "16 FIC_FONDOS DE INVERSIÓN COLECTIVA",
       "n": 5,
       "term": 4,
-      "pct": 0.96,
-      "n_pct": 5,
-      "tac": 0.9
+      "pct": 1.0,
+      "n_pct": 4,
+      "tac": 0.95
     },
     {
       "i": "144619",
@@ -5259,9 +5259,9 @@
       "ept": "16 FIC_FONDOS DE INVERSIÓN COLECTIVA",
       "n": 4,
       "term": 2,
-      "pct": 0.9,
-      "n_pct": 4,
-      "tac": 0.75
+      "pct": 0.9333,
+      "n_pct": 3,
+      "tac": 0.8125
     },
     {
       "i": "122734",
@@ -5860,7 +5860,8 @@
       "n": 3,
       "term": 0,
       "pct": 0.2,
-      "n_pct": 3
+      "n_pct": 3,
+      "tac": 0.0
     },
     {
       "i": "598138",
@@ -9482,40 +9483,38 @@
     {
       "i": "598158",
       "t": "REP_GENERADOR_DE_REPORTES_SEGURIDAD",
-      "e": "1. En Planeacion",
+      "e": "3. Entregado",
       "ep": "583167",
       "ept": "REP_GENERADOR_DE_REPORTES",
       "n": 2,
       "term": 0,
-      "pct": 0.2,
+      "pct": 0.8,
       "n_pct": 2,
-      "tac": 0.0
+      "tac": 0.5
     },
     {
       "i": "598159",
       "t": "REP_GENERADOR_DE_REPORTES_PORTAL_FICS",
-      "e": "1. En Planeacion",
+      "e": "3. Entregado",
       "ep": "583167",
       "ept": "REP_GENERADOR_DE_REPORTES",
-      "n": 0,
+      "n": 1,
       "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
+      "pct": 0.8,
+      "n_pct": 1,
+      "tac": 0.5
     },
     {
       "i": "598160",
       "t": "REP_GENERADOR_DE_REPORTES_PORTAL_PAGOS",
-      "e": "1. En Planeacion",
+      "e": "2. En Curso",
       "ep": "583167",
       "ept": "REP_GENERADOR_DE_REPORTES",
-      "n": 0,
+      "n": 3,
       "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
+      "pct": 0.4,
+      "n_pct": 3,
+      "tac": 0.1667
     },
     {
       "i": "598161",
@@ -9523,6 +9522,18 @@
       "e": "1. En Planeacion",
       "ep": "583167",
       "ept": "REP_GENERADOR_DE_REPORTES",
+      "n": 15,
+      "term": 0,
+      "pct": 0.2,
+      "n_pct": 15,
+      "tac": 0.0
+    },
+    {
+      "i": "602472",
+      "t": "REP_Intermodular",
+      "e": "2. En Curso",
+      "ep": "420816",
+      "ept": "29 REP_REPORTEADOR",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -81672,10 +81683,10 @@
     {
       "i": "294611",
       "t": "FIC_HU0094_Códigos_registro_tipos_participación_Listar_V2",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "3. Aprobación Por Clientes UAT",
+      "p": "",
       "a": 1,
-      "v": 0.8,
+      "v": null,
       "f": "143360",
       "ep": "83563",
       "r": "Martha Isabel Ángel Pardo",
@@ -81792,10 +81803,10 @@
     {
       "i": "306550",
       "t": "FIC_HU0061_Ajustes_saldos_planes_inversión_Crear_Capital_V2",
-      "e": "3. Entregado",
-      "p": "QA",
+      "e": "3. Aprobación Por Clientes UAT",
+      "p": "",
       "a": 1,
-      "v": 0.8,
+      "v": null,
       "f": "105564",
       "ep": "83563",
       "r": "Martha Isabel Ángel Pardo",
@@ -84096,38 +84107,278 @@
     {
       "i": "602225",
       "t": "REP_GENERADOR_SEG_HU0128_BITACORA_DE_ACCESOS_V1",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.8,
       "f": "598158",
       "ep": "583167",
-      "r": "David Moscoso Guzman",
+      "r": "Juan Camilo Orozco Alzate",
       "az": 1
     },
     {
       "i": "602226",
       "t": "REP_GENERADOR_SEG_HU0129_CUENTAS_EN_RIESGO_DE_SEGURIDAD_V1",
+      "e": "3. Entregado",
+      "p": "QA",
+      "a": 1,
+      "v": 0.8,
+      "f": "598158",
+      "ep": "583167",
+      "r": "Juan Camilo Orozco Alzate",
+      "az": 1
+    },
+    {
+      "i": "602305",
+      "t": "REP_GENERADOR_PFIC_HU0130_USUARIOS_CON_PERMISOS_SOBRE_CLIENTES_V1",
+      "e": "3. Entregado",
+      "p": "QA",
+      "a": 1,
+      "v": 0.8,
+      "f": "598159",
+      "ep": "583167",
+      "r": "Juan Camilo Orozco Alzate",
+      "az": 1
+    },
+    {
+      "i": "602359",
+      "t": "REP_GENERADOR_PPA_HU0131_SOLICITUDES_DE_PAGO_DEL_PORTAL_V1",
+      "e": "3. Entregado",
+      "p": "QA",
+      "a": 1,
+      "v": 0.8,
+      "f": "598160",
+      "ep": "583167",
+      "r": "Juan Camilo Orozco Alzate",
+      "az": 1
+    },
+    {
+      "i": "602360",
+      "t": "REP_GENERADOR_PPA_HU0132_FACTURAS_DEL_PORTAL_V1",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "598158",
+      "f": "598160",
       "ep": "583167",
       "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602361",
+      "t": "REP_GENERADOR_PPA_HU0133_CONDICIONES_DE_APROBACION_POR_NEGOCIO_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598160",
+      "ep": "583167",
+      "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602366",
+      "t": "REP_GENERADOR_INT_HU0134_COMISIONES_LIQUIDADAS_VS_FACTURADAS_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598161",
+      "ep": "583167",
+      "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602367",
+      "t": "REP_GENERADOR_INT_HU0135_CIERRES_DE_FIC_CON_SU_COMISION_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598161",
+      "ep": "583167",
+      "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602368",
+      "t": "REP_GENERADOR_INT_HU0136_ORIGEN_DE_LOS_COMPROBANTES_CONTABLES_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598161",
+      "ep": "583167",
+      "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602369",
+      "t": "REP_GENERADOR_INT_HU0137_ORPA_CAUSACION_RESERVA_Y_PAGO_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598161",
+      "ep": "583167",
+      "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602370",
+      "t": "REP_GENERADOR_INT_HU0138_PARTIDAS_CONCILIATORIAS_CON_COMPROBANTE_Y_CUENTA_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598161",
+      "ep": "583167",
+      "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602371",
+      "t": "REP_GENERADOR_INT_HU0139_CONSOLIDADO_POR_NEGOCIO_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598161",
+      "ep": "583167",
+      "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602372",
+      "t": "REP_GENERADOR_INT_HU0140_CONSOLIDADO_POR_TERCERO_Y_CONTROLES_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598161",
+      "ep": "583167",
+      "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602373",
+      "t": "REP_GENERADOR_INT_HU0141_ACTIVOS_FIJOS_CON_PROVEEDOR_Y_CONTABILIZACION_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598161",
+      "ep": "583167",
+      "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602374",
+      "t": "REP_GENERADOR_INT_HU0142_EJECUCION_CONTRACTUAL_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598161",
+      "ep": "583167",
+      "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602375",
+      "t": "REP_GENERADOR_INT_HU0143_EJECUCION_PRESUPUESTAL_DE_PAGOS_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598161",
+      "ep": "583167",
+      "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602376",
+      "t": "REP_GENERADOR_INT_HU0144_PAGOS_DE_OBLIGACIONES_FINANCIERAS_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598161",
+      "ep": "583167",
+      "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602377",
+      "t": "REP_GENERADOR_INT_HU0145_PAGOS_DEL_PORTAL_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598161",
+      "ep": "583167",
+      "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602378",
+      "t": "REP_GENERADOR_INT_HU0146_EMBARGOS_PAGADOS_CON_ORDENES_DE_PAGO_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598161",
+      "ep": "583167",
+      "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602379",
+      "t": "REP_GENERADOR_INT_HU0147_IMPUESTOS_LIQUIDADOS_VS_CERTIFICADOS_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598161",
+      "ep": "583167",
+      "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602380",
+      "t": "REP_GENERADOR_INT_HU0148_COMPRAS_DE_ACTIVOS_PAGADAS_POR_CXP_V1",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "598161",
+      "ep": "583167",
+      "r": "David Moscoso Guzman",
+      "az": 1
+    },
+    {
+      "i": "602449",
+      "t": "NFI_HU0080_Polizas_actualizar_masivamente_V3",
+      "e": "0. Pendiente por Levantamiento",
+      "p": "",
+      "a": 1,
+      "v": null,
+      "f": "547955",
+      "ep": "83562",
+      "r": "Angelly Natalia Agudelo Idarraga",
       "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 6722,
-    "n_hu_activas": 6722,
+    "n_hu": 6742,
+    "n_hu_activas": 6742,
     "hu_sin_feature": 16,
-    "n_feature": 752,
+    "n_feature": 753,
     "n_epic": 53,
-    "n_feature_con_hu": 634,
-    "feature_sin_hu": 118,
+    "n_feature_con_hu": 637,
+    "feature_sin_hu": 116,
     "hu_omitidas": 0,
-    "pct_global": 0.8358,
+    "pct_global": 0.8344,
     "term_global": 3463,
     "feature_sin_frente": 5,
     "hu_sin_frente": 1,
@@ -84135,43 +84386,43 @@
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 43,
-    "hu_desde_api_azure": 643
+    "hu_desde_api_azure": 663
   },
   "cmi": {
-    "tactico": 0.5613,
-    "estrategico": 0.2116,
-    "n": 742,
+    "tactico": 0.5615,
+    "estrategico": 0.211,
+    "n": 744,
     "d": 157,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 742,
+    "feat_total": 744,
     "feat_ent": 157,
-    "hu_total": 6703,
+    "hu_total": 6726,
     "buckets": {
       "100": 3461,
-      "75": 0,
-      "50": 2315,
+      "75": 2,
+      "50": 2317,
       "20": 425,
-      "0": 502
+      "0": 521
     },
     "hu_buckets": {
       "100": 3461,
-      "75": 0,
-      "50": 2315,
+      "75": 2,
+      "50": 2317,
       "20": 425,
-      "0": 502
+      "0": 521
     },
     "feat_buckets": {
       "100": 157,
       "75": 140,
-      "50": 205,
+      "50": 207,
       "20": 65,
       "0": 175
     },
-    "n_con_hu": 633,
-    "n_sin_hu": 109,
+    "n_con_hu": 637,
+    "n_sin_hu": 107,
     "n_cerr_sin_hu": 9,
-    "n_fuera_ind": 1,
-    "n_vigentes": 752
+    "n_fuera_ind": 0,
+    "n_vigentes": 753
   }
 }

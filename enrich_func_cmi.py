@@ -414,11 +414,11 @@ def escala_pmo(pct, estado=''):
 
 
 # Visibles en el árbol Épica → Funcionalidad → HU pero FUERA de los indicadores (táctico, estratégico y peso del cronograma).
-# 384 (decisión del usuario 14-dic-2026): "VERSIONAMIENTOS (Controles de cambio)" (594679, épica BACKLOG).
-#   La épica "PLAN DE TRABAJO" (594699) SÍ cuenta: son actividades de cronograma (aclaración del usuario 14-dic-2026).
-FUERA_INDICADORES = {
-    '384': {'epics': set(), 'features': {'594679'}},
-}
+# 384: "VERSIONAMIENTOS (Controles de cambio)" (594679) estuvo fuera del 14 al 16-dic-2026; desde el 16-dic-2026
+#   (decisión del usuario) vuelve a contar. En Azure ahora se llama "CONTROLES DE CAMBIO (MEJORAS)", épica GESTIÓN GLPI.
+#   La épica "PLAN DE TRABAJO" (594699) también cuenta: son actividades de cronograma (aclaración del usuario 14-dic-2026).
+# Hoy no hay ninguna funcionalidad fuera de indicadores en el 384 (el mecanismo se conserva).
+FUERA_INDICADORES = {}
 
 
 def fuera_indicadores(f, cod):
