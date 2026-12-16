@@ -426,6 +426,12 @@ def fuera_indicadores(f, cod):
     return bool(x) and (str(f.get('ep') or '') in x['epics'] or str(f.get('i') or '') in x['features'])
 
 
+# Proyectos donde las cerradas/entregadas sin HU SÍ cuentan en el universo, con 0% y alerta visible.
+# 384 (decisión del usuario 16-dic-2026): las 9 Entregadas/Cerradas en Azure sin HU entran con 0% (753 funcionalidades);
+#   sin HU no hay evidencia de avance. Si el equipo carga sus HU, se miden con la regla general.
+CERR_SIN_HU_CUENTAN = {'384'}
+
+
 def cerrada_sin_hu(f):
     """Feature cerrada/entregada en Azure que nunca tuvo HU: no es gestión pendiente ni hay evidencia de entrega.
     Decisión PMO 09-dic-2026: no entra al denominador (se reporta como hallazgo)."""
@@ -448,7 +454,7 @@ def calc_cmi_project(epics, features, cod, hus=None):
     # Excepción: cerradas/entregadas en Azure sin HU no entran (cerrada_sin_hu).
     feats = [
         f for f in (features or [])
-        if not es_removido(f.get('e')) and not cerrada_sin_hu(f)
+        if not es_removido(f.get('e')) and (not cerrada_sin_hu(f) or str(cod) in CERR_SIN_HU_CUENTAN)
         and 'seguimiento_transversal_linktic' not in str(f.get('ept') or '').lower()
         and str(f.get('ep') or '') != '327682'
         and not fuera_indicadores(f, cod)
@@ -528,6 +534,8 @@ def calc_cmi_project(epics, features, cod, hus=None):
 
         if hu_scores:
             avg_f = sum(hu_scores) / len(hu_scores)
+        elif str(cod) in CERR_SIN_HU_CUENTAN and cerrada_sin_hu(f):
+            avg_f = 0.0   # cerrada en Azure sin HU: cuenta con 0% (alerta), no se toma el estado como entrega
         else:
             avg_f = escala_pmo(f.get('pct', 0.0), f.get('e', ''))
 
@@ -561,7 +569,9 @@ def calc_cmi_project(epics, features, cod, hus=None):
             return False
         return True
     n_sin_hu = sum(1 for f in feats if not (f.get('n') or 0))
-    n_cerr_sin_hu = sum(1 for f in (features or []) if _base(f) and cerrada_sin_hu(f) and not fuera_indicadores(f, cod))
+    cerr_all = [f for f in (features or []) if _base(f) and cerrada_sin_hu(f) and not fuera_indicadores(f, cod)]
+    cerr_cuentan = [f for f in cerr_all if str(cod) in CERR_SIN_HU_CUENTAN]
+    n_cerr_sin_hu = len(cerr_all) - len(cerr_cuentan)
     n_fuera_ind = sum(1 for f in (features or []) if _base(f) and fuera_indicadores(f, cod))
 
     return {
@@ -580,6 +590,8 @@ def calc_cmi_project(epics, features, cod, hus=None):
         'n_con_hu': n - n_sin_hu,
         'n_sin_hu': n_sin_hu,
         'n_cerr_sin_hu': n_cerr_sin_hu,
+        'n_cerr_sin_hu_cuentan': len(cerr_cuentan),
+        'cerr_sin_hu_cuentan': [{'i': str(f.get('i')), 't': f.get('t'), 'e': f.get('e'), 'ept': f.get('ept')} for f in cerr_cuentan],
         'n_fuera_ind': n_fuera_ind,
         'n_vigentes': n + n_cerr_sin_hu + n_fuera_ind,
     }

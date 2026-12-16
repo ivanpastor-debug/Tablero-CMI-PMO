@@ -7288,7 +7288,8 @@
       "n": 0,
       "term": 0,
       "pct": null,
-      "n_pct": 0
+      "n_pct": 0,
+      "tac": 0.0
     },
     {
       "i": "108281",
@@ -7431,7 +7432,8 @@
       "n": 0,
       "term": 0,
       "pct": null,
-      "n_pct": 0
+      "n_pct": 0,
+      "tac": 0.0
     },
     {
       "i": "116160",
@@ -7910,7 +7912,8 @@
       "n": 0,
       "term": 0,
       "pct": null,
-      "n_pct": 0
+      "n_pct": 0,
+      "tac": 0.0
     },
     {
       "i": "380479",
@@ -8643,7 +8646,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "164993",
@@ -8655,7 +8659,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "165008",
@@ -9144,7 +9149,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "322716",
@@ -9168,7 +9174,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "336232",
@@ -9270,7 +9277,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "410575",
@@ -9282,7 +9290,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "592409",
@@ -84389,13 +84398,13 @@
     "hu_desde_api_azure": 663
   },
   "cmi": {
-    "tactico": 0.5615,
-    "estrategico": 0.211,
-    "n": 744,
+    "tactico": 0.5548,
+    "estrategico": 0.2085,
+    "n": 753,
     "d": 157,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 744,
+    "feat_total": 753,
     "feat_ent": 157,
     "hu_total": 6726,
     "buckets": {
@@ -84417,11 +84426,68 @@
       "75": 140,
       "50": 207,
       "20": 65,
-      "0": 175
+      "0": 184
     },
     "n_con_hu": 637,
-    "n_sin_hu": 107,
-    "n_cerr_sin_hu": 9,
+    "n_sin_hu": 116,
+    "n_cerr_sin_hu": 0,
+    "n_cerr_sin_hu_cuentan": 9,
+    "cerr_sin_hu_cuentan": [
+      {
+        "i": "165159",
+        "t": "CON_Rangos para Diferidos y Deterioros",
+        "e": "3. Entregado",
+        "ept": "08 CON_CONTABILIDAD"
+      },
+      {
+        "i": "164988",
+        "t": "CON_Listar Balance Dario",
+        "e": "3. Entregado",
+        "ept": "08 CON_CONTABILIDAD"
+      },
+      {
+        "i": "379533",
+        "t": "TRI_HU0021_Formulario_de_Impuesto_DIAN",
+        "e": "3. Entregado",
+        "ept": "10 TRI_TRIBUTARIO"
+      },
+      {
+        "i": "164979",
+        "t": "CON_Reporte Balance General de Prueba Trimestral",
+        "e": "3. Entregado",
+        "ept": "08 CON_CONTABILIDAD"
+      },
+      {
+        "i": "164993",
+        "t": "CON_Límites de Reporte Cambios en el Patrimonio",
+        "e": "3. Entregado",
+        "ept": "08 CON_CONTABILIDAD"
+      },
+      {
+        "i": "319436",
+        "t": "PRE_HU0001_Códigos_Movimiento_Fuente_Destino",
+        "e": "3. Entregado",
+        "ept": "(sin frente)"
+      },
+      {
+        "i": "326419",
+        "t": "NOR_Listados_de_excepciones",
+        "e": "3. Entregado",
+        "ept": "11 NOR_NORMATIVO"
+      },
+      {
+        "i": "409907",
+        "t": "Actividades_lunes_20_abril_Jeffersson_Garzon",
+        "e": "4. Cerrado",
+        "ept": "(sin frente)"
+      },
+      {
+        "i": "410575",
+        "t": "Actividades_21_abril_Jeffersson_Garzon",
+        "e": "4. Cerrado",
+        "ept": "(sin frente)"
+      }
+    ],
     "n_fuera_ind": 0,
     "n_vigentes": 753
   }
