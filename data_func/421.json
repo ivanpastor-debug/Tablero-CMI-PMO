@@ -1,24 +1,24 @@
 {
   "codigo": "421",
-  "corte": "2026-12-15",
-  "generado": "2026-12-15 11:24",
-  "archivo": "HU_421_20261215.csv",
+  "corte": "2026-12-16",
+  "generado": "2026-12-16 10:44",
+  "archivo": "HU_421_20261216.csv",
   "epics": [
     {
       "i": "83469",
       "t": "Afiliaciones y Novedades",
       "n_f": 70,
-      "n": 500,
+      "n": 502,
       "term": 280,
-      "pct": 0.835
+      "pct": 0.8373
     },
     {
       "i": "83437",
       "t": "Sistema de Recaudo y Cartera",
       "n_f": 29,
-      "n": 417,
+      "n": 418,
       "term": 189,
-      "pct": 0.8194
+      "pct": 0.8213
     }
   ],
   "features": [
@@ -54,9 +54,9 @@
       "ept": "Sistema de Recaudo y Cartera",
       "n": 39,
       "term": 13,
-      "pct": 0.7638,
-      "n_pct": 39,
-      "tac": 0.6667
+      "pct": 0.7808,
+      "n_pct": 38,
+      "tac": 0.6859
     },
     {
       "i": "313337",
@@ -155,6 +155,18 @@
       "tac": 0.9881
     },
     {
+      "i": "308714",
+      "t": "013_Cartera-Marcacion siniestros para generar recobros por mora",
+      "e": "2. En Curso",
+      "ep": "83437",
+      "ept": "Sistema de Recaudo y Cartera",
+      "n": 21,
+      "term": 0,
+      "pct": 0.5484,
+      "n_pct": 19,
+      "tac": 0.2929
+    },
+    {
       "i": "574178",
       "t": "088_Instructivos de acceso al portal",
       "e": "2. En Curso",
@@ -177,18 +189,6 @@
       "pct": 0.8165,
       "n_pct": 20,
       "tac": 0.7625
-    },
-    {
-      "i": "308714",
-      "t": "013_Cartera-Marcacion siniestros para generar recobros por mora",
-      "e": "2. En Curso",
-      "ep": "83437",
-      "ept": "Sistema de Recaudo y Cartera",
-      "n": 20,
-      "term": 0,
-      "pct": 0.5353,
-      "n_pct": 17,
-      "tac": 0.215
     },
     {
       "i": "307839",
@@ -414,9 +414,9 @@
       "ept": "Sistema de Recaudo y Cartera",
       "n": 10,
       "term": 0,
-      "pct": 0.547,
+      "pct": 0.587,
       "n_pct": 10,
-      "tac": 0.415
+      "tac": 0.525
     },
     {
       "i": "574118",
@@ -453,6 +453,18 @@
       "pct": 1.0,
       "n_pct": 9,
       "tac": 1.0
+    },
+    {
+      "i": "574142",
+      "t": "083_Ajuste afiliaciones menores de edad",
+      "e": "1. En Planeacion",
+      "ep": "83469",
+      "ept": "Afiliaciones y Novedades",
+      "n": 9,
+      "term": 0,
+      "pct": 0.1733,
+      "n_pct": 9,
+      "tac": 0.0
     },
     {
       "i": "307822",
@@ -558,9 +570,9 @@
       "ept": "Afiliaciones y Novedades",
       "n": 7,
       "term": 0,
-      "pct": 0.6714,
+      "pct": 0.8286,
       "n_pct": 7,
-      "tac": 0.3571
+      "tac": 0.75
     },
     {
       "i": "573868",
@@ -572,18 +584,6 @@
       "term": 0,
       "pct": 0.1543,
       "n_pct": 7,
-      "tac": 0.0
-    },
-    {
-      "i": "574142",
-      "t": "083_Ajuste afiliaciones menores de edad",
-      "e": "1. En Planeacion",
-      "ep": "83469",
-      "ept": "Afiliaciones y Novedades",
-      "n": 13,
-      "term": 0,
-      "pct": 0.15,
-      "n_pct": 13,
       "tac": 0.0
     },
     {
@@ -642,9 +642,9 @@
       "ept": "Afiliaciones y Novedades",
       "n": 6,
       "term": 0,
-      "pct": 0.3833,
+      "pct": 0.45,
       "n_pct": 6,
-      "tac": 0.1667
+      "tac": 0.2
     },
     {
       "i": "314314",
@@ -858,9 +858,9 @@
       "ept": "Afiliaciones y Novedades",
       "n": 3,
       "term": 0,
-      "pct": 0.46,
+      "pct": 0.5367,
       "n_pct": 3,
-      "tac": 0.25
+      "tac": 0.3167
     },
     {
       "i": "573901",
@@ -870,9 +870,9 @@
       "ept": "Afiliaciones y Novedades",
       "n": 3,
       "term": 0,
-      "pct": 0.7333,
+      "pct": 0.8,
       "n_pct": 3,
-      "tac": 0.5667
+      "tac": 0.75
     },
     {
       "i": "573899",
@@ -894,7 +894,7 @@
       "ept": "Afiliaciones y Novedades",
       "n": 3,
       "term": 0,
-      "pct": 0.4,
+      "pct": 0.4667,
       "n_pct": 3,
       "tac": 0.2
     },
@@ -1170,9 +1170,9 @@
       "ept": "Afiliaciones y Novedades",
       "n": 1,
       "term": 0,
-      "pct": 0.6,
+      "pct": 0.8,
       "n_pct": 1,
-      "tac": 0.2
+      "tac": 0.75
     },
     {
       "i": "573890",
@@ -1182,9 +1182,9 @@
       "ept": "Afiliaciones y Novedades",
       "n": 1,
       "term": 0,
-      "pct": 0.6,
+      "pct": 0.8,
       "n_pct": 1,
-      "tac": 0.2
+      "tac": 0.75
     },
     {
       "i": "582704",
@@ -1438,11 +1438,10 @@
       "e": "1. En Planeacion",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
-      "n": 0,
+      "n": 6,
       "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
+      "pct": 0.115,
+      "n_pct": 6,
       "tac": 0.0
     },
     {
@@ -5569,13 +5568,13 @@
     {
       "i": "302056",
       "t": "308714_HU006_F2_Consultar_Siniestros_Marcados_Para_Recobro",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "308714",
       "ep": "83437",
-      "r": "Daniel Suarez Suarez"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "302747",
@@ -8374,24 +8373,24 @@
     {
       "i": "461915",
       "t": "457292_HU009_Gestionar y reprocesar los registros rechazados o fallidos de la transferencia a Recaudo2",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "457292",
       "ep": "83437",
-      "r": "Maralis Villadiego Gasabon"
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "461919",
       "t": "457292_HU010_Controlar la completitud y el cuadre de la transferencia a Recaudo2",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "457292",
       "ep": "83437",
-      "r": "Carlos Andres Romero Benitez"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "463788",
@@ -8715,10 +8714,10 @@
     {
       "i": "480044",
       "t": "100219_HU070_Activar o inactivar póliza y registrar la novedad de cancelación con fecha de anulación",
-      "e": "6.1 Backlog Frontend",
+      "e": "6.3 Esperando Despliegue DEV-QA",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.33,
+      "v": 0.4,
       "f": "573906",
       "ep": "83469",
       "r": "Ricardo Andres Marin Pinilla"
@@ -8726,13 +8725,13 @@
     {
       "i": "480045",
       "t": "100219_HU071_Actualizar poliza por funcionario",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6.2 Desarrollo Frontend",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.36,
       "f": "573906",
       "ep": "83469",
-      "r": "Paula Gomez Cantor"
+      "r": "sofia sepulveda"
     },
     {
       "i": "480657",
@@ -10046,24 +10045,24 @@
     {
       "i": "518853",
       "t": "308714_HU017_B7_Enviar_Alerta_de_Falla_de_Integracion_con_Positiva",
-      "e": "BLOQUEADO",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": null,
+      "v": 0.5,
       "f": "308714",
       "ep": "83437",
-      "r": "Javier Alfonso Santiago Salazar"
+      "r": "Daniel Suarez Suarez"
     },
     {
       "i": "518854",
       "t": "308714_HU011_B4_Consolidar_Estado_del_Siniestro",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "308714",
       "ep": "83437",
-      "r": "Daniel Suarez Suarez"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "518855",
@@ -10079,13 +10078,13 @@
     {
       "i": "518927",
       "t": "96139_HU021_Generar los carnés de afiliación de varios trabajadores",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "573901",
       "ep": "83469",
-      "r": "Maria Victoria Martins Souza"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "519570",
@@ -10167,13 +10166,13 @@
     {
       "i": "519974",
       "t": "307852_Parte2_04_HU35_B3_Generar_Comunicacion_Fisica_Individual",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "307852",
       "ep": "83437",
-      "r": "Juan Sebastián González Rivera"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "519975",
@@ -10200,10 +10199,10 @@
     {
       "i": "519977",
       "t": "307852_Parte2_09_HU38_B5_Generar_Comunicaciones_Masivas_Con_Entrega_Del_ZIP",
-      "e": "6.2 Desarrollo Frontend",
+      "e": "BLOQUEADO",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.36,
+      "v": null,
       "f": "307852",
       "ep": "83437",
       "r": "Emmanuel Camacho Orozco"
@@ -10222,10 +10221,10 @@
     {
       "i": "519979",
       "t": "307852_Parte2_07_HU40_F4_Ajustar_Reporte_De_Envios_CM_Con_Marca_CM-NF",
-      "e": "6.2 Desarrollo Frontend",
+      "e": "6.3 Esperando Despliegue DEV-QA",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.36,
+      "v": 0.4,
       "f": "307852",
       "ep": "83437",
       "r": "Juan Felipe Zea Sanchez"
@@ -10618,13 +10617,13 @@
     {
       "i": "534596",
       "t": "308714_HU015_F5_Configurar_Alertas_de_Recobro_en_Notificaciones_Internas",
-      "e": "6.3 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "308714",
       "ep": "83437",
-      "r": "Andrés Álvarez Vergel"
+      "r": "Daniel Suarez Suarez"
     },
     {
       "i": "534597",
@@ -11036,46 +11035,46 @@
     {
       "i": "552594",
       "t": "84186_HU0011_Acceso a la actualización de datos contratante",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "574057",
       "ep": "83469",
-      "r": "Nain Grande Ortiz"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "556282",
       "t": "84186_HU0012_Consultar los datos del contratante del contrato",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "574057",
       "ep": "83469",
-      "r": "Nain Grande Ortiz"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "556286",
       "t": "84186_HU0013_Enviar correo semanal de solicitud de actualización del contratante",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "574057",
       "ep": "83469",
-      "r": "Nain Grande Ortiz"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "556290",
       "t": "84186_HU0014_Guardar la actualización del contratante de mi contrato.",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "574057",
       "ep": "83469",
-      "r": "Nestor Camilo Camacho García"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "559890",
@@ -11179,13 +11178,13 @@
     {
       "i": "568244",
       "t": "308714_HU018_B2_Evaluar_Afiliaciones_del_Siniestro",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "308714",
       "ep": "83437",
-      "r": "Daniel Suarez Suarez"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "568247",
@@ -11223,46 +11222,46 @@
     {
       "i": "575557",
       "t": "574123_HU047_Cotizante_76_Autogestion_Portal_Transaccional",
-      "e": "6.3 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "574123",
       "ep": "83469",
-      "r": "sofia sepulveda"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "576773",
       "t": "573893_HU_002_Empleador_Descarga del comprobante de afiliación (PDF) después del cargue masivo",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "573893",
       "ep": "83469",
-      "r": "Nestor Camilo Camacho García"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "576795",
       "t": "573890_HU_002_Funcionario_Descarga del comprobante de afiliación (PDF) después del cargue masivo",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "573890",
       "ep": "83469",
-      "r": "Nestor Camilo Camacho García"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "582071",
       "t": "574123_HU048_Cotizante_76_Autogestion_Peligros_Soportes_Afiliación",
-      "e": "6.3 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "574123",
       "ep": "83469",
-      "r": "sofia sepulveda"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "582072",
@@ -11278,13 +11277,13 @@
     {
       "i": "582073",
       "t": "574124_HU049_Cotizante_76_Afiliación_Individual_Funcionario",
-      "e": "6.3 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "574124",
       "ep": "83469",
-      "r": "sofia sepulveda"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "582074",
@@ -11344,13 +11343,13 @@
     {
       "i": "585700",
       "t": "574124_HU051_Cotizante_76_Crear_NIT_Especial_Centros_Trabajo_Permite_Actualizar_Datos_Empresa",
-      "e": "6.3 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "574124",
       "ep": "83469",
-      "r": "Paola Peña"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "585734",
@@ -11377,28 +11376,28 @@
     {
       "i": "592428",
       "t": "313436_HU008_Notificación actualizaciones realizadas contratante 723",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "574057",
       "ep": "83469",
-      "r": "Maria Victoria Martins Souza"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "594915",
-      "t": "574142_HU001_Validar_Documento_y_Anexos_Menor_Empleador",
-      "e": "4. Refinamiento",
+      "t": "574142_HU001_Validar_Documento_Segun_Edad_Menor_Empleador",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.17,
+      "v": 0.2,
       "f": "574142",
       "ep": "83469",
       "r": "Alejandra Calderón Pérez"
     },
     {
       "i": "594916",
-      "t": "574142_HU002_Validar_Cargos_y_Actividades_Menor_15_Empleador",
+      "t": "574142_HU002_Mostrar_Anuncio_y_Ayuda_Contacto_Menor_Empleador",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -11409,7 +11408,7 @@
     },
     {
       "i": "594917",
-      "t": "574142_HU003_Habilitar_RC_TI_y_Mensajes_Documento_Empleador",
+      "t": "574142_HU003_Validar_Cargos_y_Actividades_Menor_15_Empleador",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -11420,7 +11419,7 @@
     },
     {
       "i": "594918",
-      "t": "574142_HU004_Mostrar_Anuncio_y_Ayuda_Contacto_Menor_Empleador",
+      "t": "574142_HU004_Validar_y_Cargar_Anexos_Menor_Empleador",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -11431,7 +11430,7 @@
     },
     {
       "i": "594921",
-      "t": "574142_HU005_Mostrar_Cargos_y_Actividades_Permitidos_Empleador",
+      "t": "574142_HU005_Habilitar_Individual_y_Reubicar_Afiliaciones_Masivas_Funcionario",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -11442,22 +11441,22 @@
     },
     {
       "i": "594923",
-      "t": "586843_HU006_Habilitar_Afiliacion_Individual_Funcionario",
-      "e": "0. Pendiente Levantamiento",
+      "t": "574142_HU006_Validar_Documento_Anuncio_y_Ayuda_Menor_Funcionario",
+      "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.04,
+      "v": 0.17,
       "f": "574142",
       "ep": "83469",
       "r": "Alejandra Calderón Pérez"
     },
     {
       "i": "594927",
-      "t": "586843_HU007_Consultar_Documentos_Anexos_Funcionario",
-      "e": "0. Pendiente Levantamiento",
+      "t": "574142_HU007_Validar_Cargos_y_Actividades_Menor_15_Funcionario",
+      "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.04,
+      "v": 0.17,
       "f": "574142",
       "ep": "83469",
       "r": "Alejandra Calderón Pérez"
@@ -11487,13 +11486,13 @@
     {
       "i": "595438",
       "t": "574124_HU55_Certificado_de_Afiliación_Cotizante_76",
-      "e": "6. Desarrollo Backend",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.5,
       "f": "574124",
       "ep": "83469",
-      "r": "Paola Peña"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "597365",
@@ -11669,8 +11668,7 @@
       "v": 0.17,
       "f": "574142",
       "ep": "83469",
-      "r": "Alejandra Calderón Pérez",
-      "az": 1
+      "r": "Alejandra Calderón Pérez"
     },
     {
       "i": "600265",
@@ -11681,68 +11679,102 @@
       "v": 0.17,
       "f": "574142",
       "ep": "83469",
-      "r": "Alejandra Calderón Pérez",
+      "r": "Alejandra Calderón Pérez"
+    },
+    {
+      "i": "601602",
+      "t": "308714_HU021_F8_Actualizar_Selector_De_Periodo_En_La_Consulta_De_Recobro",
+      "e": "2. Elaboración HU",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.12,
+      "f": "308714",
+      "ep": "83437",
+      "r": "Erika Catherine Botero Quintero"
+    },
+    {
+      "i": "601716",
+      "t": "574087_HU001_Consultar_Certificado_Home_Con_Captcha",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "574087",
+      "ep": "83469",
+      "r": "César Alejandro Garcia Tous",
       "az": 1
     },
     {
-      "i": "600301",
-      "t": "574142_HU010_Identificar_Menor_Documento_Anuncio_y_Ayuda_Funcionario",
+      "i": "601717",
+      "t": "574087_HU002_Presentar_Formulario_Validacion_Identidad",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "574087",
+      "ep": "83469",
+      "r": "César Alejandro Garcia Tous",
+      "az": 1
+    },
+    {
+      "i": "601718",
+      "t": "574087_HU003_Validar_Respuestas_y_Mostrar_Resultado",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
-      "f": "574142",
+      "f": "574087",
       "ep": "83469",
-      "r": "Alejandra Calderón Pérez",
+      "r": "César Alejandro Garcia Tous",
       "az": 1
     },
     {
-      "i": "600325",
-      "t": "574142_HU011_Mostrar_Cargos_y_Actividades_Permitidos_Funcionario",
-      "e": "4. Refinamiento",
+      "i": "601719",
+      "t": "574087_HU004_Bloquear_y_Desbloquear_Documento_por_Intentos_Fallidos",
+      "e": "0. Pendiente Levantamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.17,
-      "f": "574142",
+      "v": 0.04,
+      "f": "574087",
       "ep": "83469",
-      "r": "Alejandra Calderón Pérez",
+      "r": "",
       "az": 1
     },
     {
-      "i": "600377",
-      "t": "574142_HU012_Cargar_Anexos_Menor_Funcionario",
-      "e": "4. Refinamiento",
+      "i": "601720",
+      "t": "574087_HU005_Listar_y_Descargar_Certificados",
+      "e": "0. Pendiente Levantamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.17,
-      "f": "574142",
+      "v": 0.04,
+      "f": "574087",
       "ep": "83469",
-      "r": "Alejandra Calderón Pérez",
+      "r": "",
       "az": 1
     },
     {
-      "i": "600481",
-      "t": "574142_HU013_Consultar_Documentos_Anexos_Funcionario",
-      "e": "4. Refinamiento",
+      "i": "601721",
+      "t": "574087_HU006_Registrar_Trazabilidad_de_Validacion_y_Certificados",
+      "e": "0. Pendiente Levantamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.17,
-      "f": "574142",
+      "v": 0.04,
+      "f": "574087",
       "ep": "83469",
-      "r": "Alejandra Calderón Pérez",
+      "r": "",
       "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 917,
-    "n_hu_activas": 917,
+    "n_hu": 920,
+    "n_hu_activas": 920,
     "hu_sin_feature": 0,
     "n_feature": 132,
     "n_epic": 2,
-    "n_feature_con_hu": 98,
-    "feature_sin_hu": 34,
+    "n_feature_con_hu": 99,
+    "feature_sin_hu": 33,
     "hu_omitidas": 0,
-    "pct_global": 0.8276,
+    "pct_global": 0.83,
     "term_global": 469,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -11751,7 +11783,7 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.5513,
+    "tactico": 0.5667,
     "estrategico": 0.155,
     "n": 129,
     "d": 20,
@@ -11759,36 +11791,36 @@
     "isEpics": false,
     "feat_total": 129,
     "feat_ent": 20,
-    "hu_total": 917,
+    "hu_total": 920,
     "buckets": {
       "100": 469,
-      "75": 271,
+      "75": 285,
       "50": 0,
-      "20": 38,
-      "0": 139
+      "20": 28,
+      "0": 138
     },
     "hu_buckets": {
       "100": 469,
-      "75": 271,
+      "75": 285,
       "50": 0,
-      "20": 38,
-      "0": 139
+      "20": 28,
+      "0": 138
     },
     "feat_buckets": {
       "100": 20,
-      "75": 50,
+      "75": 54,
       "50": 8,
-      "20": 11,
-      "0": 40
+      "20": 8,
+      "0": 39
     },
-    "n_con_hu": 98,
-    "n_sin_hu": 31,
+    "n_con_hu": 99,
+    "n_sin_hu": 30,
     "n_cerr_sin_hu": 3,
     "n_fuera_ind": 0,
     "n_vigentes": 132
   },
   "rqc": {
-    "corte": "2026-12-15",
+    "corte": "2026-12-16",
     "total": 913,
     "removidos": 283,
     "activos": 630,

@@ -1,8 +1,8 @@
 {
   "codigo": "419-RAMA",
-  "corte": "2026-12-15",
-  "generado": "2026-12-15 11:24",
-  "archivo": "HU_419-RAMA_20261215.csv",
+  "corte": "2026-12-16",
+  "generado": "2026-12-16 10:44",
+  "archivo": "HU_419-RAMA_20261216.csv",
   "epics": [
     {
       "i": "531912",
@@ -10,7 +10,7 @@
       "n_f": 13,
       "n": 63,
       "term": 2,
-      "pct": 0.6048
+      "pct": 0.5857
     },
     {
       "i": "373561",
@@ -37,6 +37,14 @@
       "pct": 0.9
     },
     {
+      "i": "585964",
+      "t": "419_EP_RAMA_ PRIORIZACIÓN_9",
+      "n_f": 8,
+      "n": 42,
+      "term": 0,
+      "pct": 0.3067
+    },
+    {
       "i": "407898",
       "t": "419_EP_RAMA_ PRIORIZACIÓN_6",
       "n_f": 5,
@@ -51,14 +59,6 @@
       "n": 38,
       "term": 38,
       "pct": 1.0
-    },
-    {
-      "i": "585964",
-      "t": "419_EP_RAMA_ PRIORIZACIÓN_9",
-      "n_f": 8,
-      "n": 42,
-      "term": 0,
-      "pct": 0.2995
     },
     {
       "i": "360576",
@@ -373,6 +373,18 @@
       "tac": 0.2
     },
     {
+      "i": "585933",
+      "t": "PR_F6_PAGO POR CONVERSIÓN MASIVO CON Y SIN NUMERO DE PROCESO (CARGUE, VALIDACION, INGRESO, AUTORIZACION, RECHAZO). FLUJO DE AUTORIZACION",
+      "e": "1. En Planeacion",
+      "ep": "585964",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
+      "n": 7,
+      "term": 0,
+      "pct": 0.3714,
+      "n_pct": 7,
+      "tac": 0.1286
+    },
+    {
       "i": "360590",
       "t": "419_FT_RAMA_ADMINISTRACIÓN_DE_CATALOGOS",
       "e": "4. Cerrado",
@@ -483,7 +495,7 @@
     {
       "i": "546349",
       "t": "419_PR_SOLICITUD NOVEDADES DE CUENTA JUDICIAL",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "531912",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 6,
@@ -491,6 +503,30 @@
       "pct": 0.5,
       "n_pct": 6,
       "tac": 0.2
+    },
+    {
+      "i": "585895",
+      "t": "PR_F5_PAGO POR CONVERSIÓN INDIVIDUAL  (INGRESO, AUTORIZACION, RECHAZO). FLUJO DE AUTORIZACION",
+      "e": "1. En Planeacion",
+      "ep": "585964",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
+      "n": 6,
+      "term": 0,
+      "pct": 0.35,
+      "n_pct": 6,
+      "tac": 0.1167
+    },
+    {
+      "i": "596848",
+      "t": "PR_F1_ANULACION DE OPERACIONES NO MONETARIAS",
+      "e": "1. En Planeacion",
+      "ep": "585964",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
+      "n": 6,
+      "term": 0,
+      "pct": 0.3,
+      "n_pct": 6,
+      "tac": 0.0667
     },
     {
       "i": "598058",
@@ -503,6 +539,18 @@
       "pct": 0.1733,
       "n_pct": 6,
       "tac": 0.0
+    },
+    {
+      "i": "598104",
+      "t": "SP8_PR_F3_ASOCIACION Y/O MODIFICACION DJ A PROCESO MASIVA",
+      "e": "1. En Planeacion",
+      "ep": "585964",
+      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
+      "n": 6,
+      "term": 0,
+      "pct": 0.3,
+      "n_pct": 6,
+      "tac": 0.0667
     },
     {
       "i": "360626",
@@ -555,14 +603,14 @@
     {
       "i": "532409",
       "t": "419_PR_REFINAMIENTO SPRINT 8",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "531912",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 5,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.38,
       "n_pct": 5,
-      "tac": 0.2
+      "tac": 0.12
     },
     {
       "i": "532569",
@@ -579,14 +627,14 @@
     {
       "i": "551692",
       "t": "419_PR_RECIBIR Y ALMACENAR PROCESO (CREACION SISTEMA PROCESAL)",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "531912",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 5,
       "term": 0,
-      "pct": 0.62,
+      "pct": 0.5,
       "n_pct": 5,
-      "tac": 0.32
+      "tac": 0.2
     },
     {
       "i": "551764",
@@ -601,18 +649,6 @@
       "tac": 0.2
     },
     {
-      "i": "585933",
-      "t": "PR_F6_PAGO POR CONVERSIÓN MASIVO CON Y SIN NUMERO DE PROCESO (CARGUE, VALIDACION, INGRESO, AUTORIZACION, RECHAZO). FLUJO DE AUTORIZACION",
-      "e": "1. En Planeacion",
-      "ep": "585964",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
-      "n": 7,
-      "term": 0,
-      "pct": 0.3286,
-      "n_pct": 7,
-      "tac": 0.1
-    },
-    {
       "i": "585941",
       "t": "PR_F3_EMITIR COMUNICADO EMBARGO",
       "e": "2. En Curso",
@@ -625,18 +661,6 @@
       "tac": 0.16
     },
     {
-      "i": "596848",
-      "t": "PR_F1_ANULACION DE OPERACIONES NO MONETARIAS",
-      "e": "1. En Planeacion",
-      "ep": "585964",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
-      "n": 6,
-      "term": 0,
-      "pct": 0.3,
-      "n_pct": 6,
-      "tac": 0.0667
-    },
-    {
       "i": "598034",
       "t": "PR_F7_PAGO POR FRACCIONAMIENTO INDIVIDUAL (INGRESO, AUTORIZACION, RECHAZO)",
       "e": "1. En Planeacion",
@@ -647,18 +671,6 @@
       "pct": 0.26,
       "n_pct": 5,
       "tac": 0.04
-    },
-    {
-      "i": "598104",
-      "t": "SP8_PR_F3_ASOCIACION Y/O MODIFICACION DJ A PROCESO MASIVA",
-      "e": "1. En Planeacion",
-      "ep": "585964",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
-      "n": 6,
-      "term": 0,
-      "pct": 0.3,
-      "n_pct": 6,
-      "tac": 0.0667
     },
     {
       "i": "360577",
@@ -791,18 +803,6 @@
       "pct": 0.5,
       "n_pct": 4,
       "tac": 0.2
-    },
-    {
-      "i": "585895",
-      "t": "PR_F5_PAGO POR CONVERSIÓN INDIVIDUAL  (INGRESO, AUTORIZACION, RECHAZO). FLUJO DE AUTORIZACION",
-      "e": "1. En Planeacion",
-      "ep": "585964",
-      "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
-      "n": 6,
-      "term": 0,
-      "pct": 0.35,
-      "n_pct": 6,
-      "tac": 0.1167
     },
     {
       "i": "360597",
@@ -5642,13 +5642,13 @@
     {
       "i": "483412",
       "t": "419_PR_HU002_Ajuste_Solicitud_de_Creación_de_usuarios",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.2,
       "f": "532409",
       "ep": "531912",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Hellen Alejandra Rincon Soler"
     },
     {
       "i": "485702",
@@ -5796,13 +5796,13 @@
     {
       "i": "532428",
       "t": "419_PR_TEC001_Arquitectura_Datos_Ajustar_Control_Dual_Dependencia_Usuario",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.2,
       "f": "532409",
       "ep": "531912",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Oscar Ivan Mosquera Acevedo"
     },
     {
       "i": "532447",
@@ -6181,8 +6181,8 @@
     {
       "i": "551738",
       "t": "419_PR_RAP_HU001- Capturar_y_Consultar_proceso_con_sistema_procesal",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "551692",
@@ -6192,10 +6192,10 @@
     {
       "i": "551742",
       "t": "419_PR_RAP_HU002- Recibir_proceso_del_sistema_procesal",
-      "e": "3. Entregado",
+      "e": "7. Backlog QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.5,
       "f": "551692",
       "ep": "531912",
       "r": "Johnatan Alonso Ospina Zapata"
@@ -6203,10 +6203,10 @@
     {
       "i": "551763",
       "t": "419_PR_RAP_HU003 - Crear_proceso_en_PWT_II_Banco_y_asociar_cuenta_judicial",
-      "e": "3. Entregado",
+      "e": "7. Backlog QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.5,
       "f": "551692",
       "ep": "531912",
       "r": "Johnatan Alonso Ospina Zapata"
@@ -6291,13 +6291,13 @@
     {
       "i": "558651",
       "t": "419_PB_TEC001_Arquitectura de Datos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "551692",
       "ep": "531912",
-      "r": "Yuliana Delgado Osorio"
+      "r": "Johnatan Alonso Ospina Zapata"
     },
     {
       "i": "564086",
@@ -6335,13 +6335,13 @@
     {
       "i": "564588",
       "t": "419_PB_TEC002_Arquitectura_Tecnologica",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "551692",
       "ep": "531912",
-      "r": "Yuliana Delgado Osorio"
+      "r": "Johnatan Alonso Ospina Zapata"
     },
     {
       "i": "564595",
@@ -6440,7 +6440,7 @@
       "v": 0.2,
       "f": "585895",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Yesica Johana Ospina Patiño"
     },
     {
       "i": "585922",
@@ -6451,7 +6451,7 @@
       "v": 0.2,
       "f": "585895",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Yesica Johana Ospina Patiño"
     },
     {
       "i": "585927",
@@ -6462,18 +6462,18 @@
       "v": 0.2,
       "f": "585895",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Yesica Johana Ospina Patiño"
     },
     {
       "i": "585937",
       "t": "419_PR_HU001_Descargar_Plantilla_Pago_Conversión_Masiva",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "585933",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Edisson Leonardo Rojas Guerrero"
     },
     {
       "i": "585940",
@@ -6726,7 +6726,7 @@
       "v": 0.2,
       "f": "598104",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Nicolas Giraldo Arenas"
     },
     {
       "i": "598113",
@@ -6737,7 +6737,7 @@
       "v": 0.2,
       "f": "598104",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Nicolas Giraldo Arenas"
     },
     {
       "i": "598120",
@@ -6748,7 +6748,7 @@
       "v": 0.2,
       "f": "598104",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Nicolas Giraldo Arenas"
     },
     {
       "i": "598124",
@@ -6759,7 +6759,7 @@
       "v": 0.2,
       "f": "598104",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Nicolas Giraldo Arenas"
     },
     {
       "i": "598388",
@@ -6770,7 +6770,7 @@
       "v": 0.2,
       "f": "585895",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Yesica Johana Ospina Patiño"
     },
     {
       "i": "598425",
@@ -6836,7 +6836,7 @@
       "v": 0.5,
       "f": "598104",
       "ep": "585964",
-      "r": "Lina Maria Usme Marin"
+      "r": "Nicolas Giraldo Arenas"
     },
     {
       "i": "600098",
@@ -6847,8 +6847,7 @@
       "v": 0.8,
       "f": "585895",
       "ep": "585964",
-      "r": "Yesica Johana Ospina Patiño",
-      "az": 1
+      "r": "Yesica Johana Ospina Patiño"
     },
     {
       "i": "600116",
@@ -6859,8 +6858,7 @@
       "v": 0.8,
       "f": "585933",
       "ep": "585964",
-      "r": "Yesica Johana Ospina Patiño",
-      "az": 1
+      "r": "Yesica Johana Ospina Patiño"
     },
     {
       "i": "600318",
@@ -6871,8 +6869,7 @@
       "v": 0.5,
       "f": "585895",
       "ep": "585964",
-      "r": "Yesica Johana Ospina Patiño",
-      "az": 1
+      "r": "Yesica Johana Ospina Patiño"
     },
     {
       "i": "600322",
@@ -6883,8 +6880,7 @@
       "v": 0.5,
       "f": "585933",
       "ep": "585964",
-      "r": "Yesica Johana Ospina Patiño",
-      "az": 1
+      "r": "Yesica Johana Ospina Patiño"
     },
     {
       "i": "600511",
@@ -6895,8 +6891,7 @@
       "v": 0.5,
       "f": "596848",
       "ep": "585964",
-      "r": "Nicolas Giraldo Arenas",
-      "az": 1
+      "r": "Nicolas Giraldo Arenas"
     },
     {
       "i": "600520",
@@ -6907,8 +6902,7 @@
       "v": 0.5,
       "f": "598104",
       "ep": "585964",
-      "r": "Nicolas Giraldo Arenas",
-      "az": 1
+      "r": "Nicolas Giraldo Arenas"
     }
   ],
   "kpi": {
@@ -6920,18 +6914,17 @@
     "n_feature_con_hu": 70,
     "feature_sin_hu": 106,
     "hu_omitidas": 0,
-    "pct_global": 0.7974,
+    "pct_global": 0.7952,
     "term_global": 123,
     "feature_sin_frente": 2,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 1,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
-    "feature_removidas_excluidas": 0,
-    "hu_desde_api_azure": 6
+    "feature_removidas_excluidas": 0
   },
   "cmi": {
-    "tactico": 0.2613,
+    "tactico": 0.2603,
     "estrategico": 0.1387,
     "n": 173,
     "d": 24,
@@ -6943,23 +6936,23 @@
     "buckets": {
       "100": 123,
       "75": 152,
-      "50": 22,
-      "20": 64,
-      "0": 38
+      "50": 20,
+      "20": 65,
+      "0": 39
     },
     "hu_buckets": {
       "100": 123,
       "75": 152,
-      "50": 22,
-      "20": 64,
-      "0": 38
+      "50": 20,
+      "20": 65,
+      "0": 39
     },
     "feat_buckets": {
       "100": 24,
       "75": 20,
       "50": 4,
-      "20": 12,
-      "0": 113
+      "20": 11,
+      "0": 114
     },
     "n_con_hu": 70,
     "n_sin_hu": 103,

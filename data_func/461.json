@@ -1,16 +1,16 @@
 {
   "codigo": "461",
-  "corte": "2026-12-15",
-  "generado": "2026-12-15 11:24",
-  "archivo": "HU_461_20261215.csv",
+  "corte": "2026-12-16",
+  "generado": "2026-12-16 10:44",
+  "archivo": "HU_461_20261216.csv",
   "epics": [
     {
       "i": "457548",
       "t": "Parametrización y Configuración F1",
       "n_f": 7,
       "n": 34,
-      "term": 11,
-      "pct": 0.7247
+      "term": 12,
+      "pct": 0.75
     },
     {
       "i": "435992",
@@ -26,15 +26,15 @@
       "n_f": 5,
       "n": 19,
       "term": 0,
-      "pct": 0.56
+      "pct": 0.5947
     },
     {
       "i": "487098",
       "t": "Declaración Anual de Patrimonio F1",
       "n_f": 4,
       "n": 12,
-      "term": 0,
-      "pct": 0.6375
+      "term": 1,
+      "pct": 0.6667
     },
     {
       "i": "487094",
@@ -154,10 +154,10 @@
       "ep": "457548",
       "ept": "Parametrización y Configuración F1",
       "n": 11,
-      "term": 5,
-      "pct": 0.8091,
+      "term": 6,
+      "pct": 0.8273,
       "n_pct": 11,
-      "tac": 0.6636
+      "tac": 0.6864
     },
     {
       "i": "487224",
@@ -203,9 +203,9 @@
       "ept": "Gestión Electoral y Campañas F1",
       "n": 6,
       "term": 0,
-      "pct": 0.59,
+      "pct": 0.7,
       "n_pct": 6,
-      "tac": 0.2583
+      "tac": 0.3833
     },
     {
       "i": "565767",
@@ -239,9 +239,9 @@
       "ept": "Parametrización y Configuración F1",
       "n": 5,
       "term": 0,
-      "pct": 0.518,
+      "pct": 0.65,
       "n_pct": 5,
-      "tac": 0.27
+      "tac": 0.42
     },
     {
       "i": "588458",
@@ -478,10 +478,10 @@
       "ep": "487098",
       "ept": "Declaración Anual de Patrimonio F1",
       "n": 2,
-      "term": 0,
-      "pct": 0.725,
+      "term": 1,
+      "pct": 0.9,
       "n_pct": 2,
-      "tac": 0.475
+      "tac": 0.875
     },
     {
       "i": "487116",
@@ -1214,7 +1214,7 @@
       "v": 0.14,
       "f": "484524",
       "ep": "457548",
-      "r": "Diana Marcela Guerrero Bustos"
+      "r": "Laura Nathaly Fuentes Niño"
     },
     {
       "i": "482983",
@@ -1240,14 +1240,14 @@
     },
     {
       "i": "484251",
-      "t": "HU_ParPar_030_Parametrizar umbral de reposición y valor por voto",
-      "e": "4. Refinamiento",
-      "p": "REQUERIMIENTOS",
+      "t": "HU_ParPar_030_Parametrizar umbral de reposición y valor por voto V2",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.14,
+      "v": 0.8,
       "f": "484515",
       "ep": "457548",
-      "r": "Diana Marcela Guerrero Bustos"
+      "r": "Osmar Peña González"
     },
     {
       "i": "484259",
@@ -1428,13 +1428,13 @@
     {
       "i": "488733",
       "t": "HU_GesPro_046_Crear un proceso electoral",
-      "e": "4. Refinamiento",
-      "p": "REQUERIMIENTOS",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.14,
+      "v": 0.8,
       "f": "487149",
       "ep": "467870",
-      "r": "Laura Nathaly Fuentes Niño"
+      "r": "Nancy Natalie Valverde Morantes"
     },
     {
       "i": "488742",
@@ -1846,10 +1846,10 @@
     {
       "i": "503235",
       "t": "HU_ParRol_085_Creación de Permisos",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "487170",
       "ep": "457548",
       "r": "Osmar Peña González"
@@ -2440,13 +2440,13 @@
     {
       "i": "548784",
       "t": "HU_DecGes_107_Registro de nuevo periodo de personería jurídica de agrupaciones políticas",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.65,
+      "v": 1.0,
       "f": "548331",
       "ep": "487098",
-      "r": "Laura Nathaly Fuentes Niño"
+      "r": "Nancy Natalie Valverde Morantes"
     },
     {
       "i": "549209",
@@ -2832,8 +2832,8 @@
     "n_feature_con_hu": 35,
     "feature_sin_hu": 21,
     "hu_omitidas": 60,
-    "pct_global": 0.6033,
-    "term_global": 33,
+    "pct_global": 0.6189,
+    "term_global": 35,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 4,
@@ -2843,7 +2843,7 @@
   },
   "homologacion": "Homologación estados Azure proyectos V2.xlsx · hoja 461",
   "cmi": {
-    "tactico": 0.2239,
+    "tactico": 0.2363,
     "estrategico": 0.0714,
     "n": 56,
     "d": 4,
@@ -2853,24 +2853,24 @@
     "feat_ent": 4,
     "hu_total": 120,
     "buckets": {
-      "100": 33,
-      "75": 17,
+      "100": 35,
+      "75": 18,
       "50": 0,
-      "20": 43,
-      "0": 27
+      "20": 42,
+      "0": 25
     },
     "hu_buckets": {
-      "100": 33,
-      "75": 17,
+      "100": 35,
+      "75": 18,
       "50": 0,
-      "20": 43,
-      "0": 27
+      "20": 42,
+      "0": 25
     },
     "feat_buckets": {
       "100": 4,
-      "75": 4,
+      "75": 5,
       "50": 1,
-      "20": 13,
+      "20": 12,
       "0": 34
     },
     "n_con_hu": 35,

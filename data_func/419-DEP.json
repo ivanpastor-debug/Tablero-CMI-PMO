@@ -1,8 +1,8 @@
 {
   "codigo": "419-DEP",
-  "corte": "2026-12-15",
-  "generado": "2026-12-15 11:24",
-  "archivo": "HU_419-DEP_20261215.csv",
+  "corte": "2026-12-16",
+  "generado": "2026-12-16 10:44",
+  "archivo": "HU_419-DEP_20261216.csv",
   "epics": [
     {
       "i": "417341",
@@ -26,7 +26,7 @@
       "n_f": 23,
       "n": 163,
       "term": 1,
-      "pct": 0.6411
+      "pct": 0.6429
     },
     {
       "i": "379729",
@@ -34,15 +34,15 @@
       "n_f": 16,
       "n": 148,
       "term": 112,
-      "pct": 0.9615
+      "pct": 0.9757
     },
     {
       "i": "577399",
       "t": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n_f": 24,
-      "n": 123,
+      "n_f": 27,
+      "n": 130,
       "term": 0,
-      "pct": 0.3431
+      "pct": 0.3289
     },
     {
       "i": "407644",
@@ -101,14 +101,6 @@
       "pct": 0.2
     },
     {
-      "i": "591209",
-      "t": "419_EP_BAC_ PRIORIZACIÓN_15",
-      "n_f": 1,
-      "n": 3,
-      "term": 0,
-      "pct": 0.04
-    },
-    {
       "i": "_sin_frente",
       "t": "(sin frente)",
       "n": 0,
@@ -154,6 +146,15 @@
     {
       "i": "591208",
       "t": "419_EP_BAC_ PRIORIZACIÓN_14",
+      "e": "1. En Planeacion",
+      "n": 0,
+      "pct": null,
+      "term": 0,
+      "az": 1
+    },
+    {
+      "i": "591209",
+      "t": "419_EP_BAC_ PRIORIZACIÓN_15",
       "e": "1. En Planeacion",
       "n": 0,
       "pct": null,
@@ -323,9 +324,9 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
       "n": 14,
       "term": 0,
-      "pct": 0.6357,
+      "pct": 0.6571,
       "n_pct": 14,
-      "tac": 0.3357
+      "tac": 0.35
     },
     {
       "i": "376228",
@@ -512,9 +513,9 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_4",
       "n": 9,
       "term": 2,
-      "pct": 0.6889,
+      "pct": 0.9222,
       "n_pct": 9,
-      "tac": 0.3778
+      "tac": 0.8056
     },
     {
       "i": "412028",
@@ -539,6 +540,18 @@
       "pct": 0.9,
       "n_pct": 9,
       "tac": 0.75
+    },
+    {
+      "i": "569012",
+      "t": "SP8_PB_F20_GESTION CONVERSION CSJ-BAC INDIVIDUAL Y MASIVA",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 9,
+      "term": 0,
+      "pct": 0.3489,
+      "n_pct": 9,
+      "tac": 0.1111
     },
     {
       "i": "318956",
@@ -687,7 +700,7 @@
     {
       "i": "532401",
       "t": "419_PB_REFINAMIENTO A",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "531917",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
       "n": 8,
@@ -733,16 +746,16 @@
       "tac": 0.2375
     },
     {
-      "i": "569012",
-      "t": "SP8_PB_F20_GESTION CONVERSION CSJ-BAC INDIVIDUAL Y MASIVA",
-      "e": "1. En Planeacion",
+      "i": "600669",
+      "t": "SP9_PB_F17_REFINAMIENTO 12 SPRINT 9",
+      "e": "2. En Curso",
       "ep": "577399",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n": 9,
+      "n": 8,
       "term": 0,
-      "pct": 0.3489,
-      "n_pct": 9,
-      "tac": 0.1111
+      "pct": 0.4425,
+      "n_pct": 8,
+      "tac": 0.175
     },
     {
       "i": "318941",
@@ -1023,7 +1036,7 @@
     {
       "i": "574555",
       "t": "SP8_PB_F9_PRESCRIPCIÓN MASIVA - PARAMETRIZACIÓN DE CONDICIONES",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "577399",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 7,
@@ -1047,7 +1060,7 @@
     {
       "i": "575167",
       "t": "SP8_PB_F2_REPROCESO DE ARCHIVOS PLANOS",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "577399",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 7,
@@ -1215,7 +1228,7 @@
     {
       "i": "535208",
       "t": "PB_TRASLADO DEPOSITOS ENTRE OFICINA",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "577399",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 6,
@@ -1263,7 +1276,7 @@
     {
       "i": "565781",
       "t": "SP8_PB_F14_ORDEN DE PAGO PERMANENTE CONFIRMACION ELECTRONICA/PAGO PROCESO AUTOMÁTICO (ABON CAUSAL 108)",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "531917",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_8",
       "n": 6,
@@ -1316,9 +1329,9 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 6,
       "term": 0,
-      "pct": 0.4,
+      "pct": 0.5,
       "n_pct": 6,
-      "tac": 0.1333
+      "tac": 0.2
     },
     {
       "i": "318932",
@@ -1910,8 +1923,8 @@
       "i": "598134",
       "t": "SP9_PB_F11_CONSULTA DE TITULOS CAPTURADOS EN PROCESO DE CANJE",
       "e": "1. En Planeacion",
-      "ep": "591209",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_15",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 3,
       "term": 0,
       "pct": 0.04,
@@ -1979,6 +1992,18 @@
       "tac": 0.0
     },
     {
+      "i": "600676",
+      "t": "CONSULTA DE TITULOS POR ESTADO",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 3,
+      "term": 0,
+      "pct": 0.04,
+      "n_pct": 3,
+      "tac": 0.0
+    },
+    {
       "i": "321357",
       "t": "419_FT_BAC_ADMINISTRACIÓN_CIRCUITOS_JUDICIALES",
       "e": "4. Cerrado",
@@ -2034,7 +2059,7 @@
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 2,
       "term": 0,
-      "pct": 0.2,
+      "pct": 0.04,
       "n_pct": 2,
       "tac": 0.0
     },
@@ -4195,27 +4220,15 @@
       "tac": 0.0
     },
     {
-      "i": "600669",
-      "t": "SP9_PB_F17_REFINAMIENTO 12 SPRINT 9",
-      "e": "2. En Curso",
-      "ep": "577399",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n": 8,
-      "term": 0,
-      "pct": 0.4425,
-      "n_pct": 8,
-      "tac": 0.175
-    },
-    {
-      "i": "600676",
-      "t": "CONSULTA DE TITULOS POR ESTADO",
+      "i": "601744",
+      "t": "SP9_PB_F9_ANULACIÓN DE DEPÓSITOS (INGRESO Y APROBACION )- CONTROL DUAL. APLICA CENTRALIZADO BAC",
       "e": "1. En Planeacion",
       "ep": "577399",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n": 3,
+      "n": 4,
       "term": 0,
       "pct": 0.04,
-      "n_pct": 3,
+      "n_pct": 4,
       "tac": 0.0
     }
   ],
@@ -5004,10 +5017,10 @@
     {
       "i": "336184",
       "t": "419_PB_HU002_Ingresar_Apertura_Cuenta",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "321392",
       "ep": "379729",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -5015,10 +5028,10 @@
     {
       "i": "337311",
       "t": "419_PB_HU003_Autorizar_Apertura_Cuenta",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "321392",
       "ep": "379729",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -5059,10 +5072,10 @@
     {
       "i": "339197",
       "t": "419_PB_HU004_Validar_Registro_Firmas",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "321392",
       "ep": "379729",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -5070,10 +5083,10 @@
     {
       "i": "339200",
       "t": "419_PB_HU005_Rechazar_Registro_Firmas",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "321392",
       "ep": "379729",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -6005,10 +6018,10 @@
     {
       "i": "374175",
       "t": "419_PB_HU001_Revision_Documentos_Solicitud",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "321392",
       "ep": "379729",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -6170,10 +6183,10 @@
     {
       "i": "376373",
       "t": "419_PB_HU006_Ver_Detalle_Ingreso_Apertura",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "321392",
       "ep": "379729",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -6181,10 +6194,10 @@
     {
       "i": "376374",
       "t": "419_PB_HU007_Ver_Detalle_Solicitud",
-      "e": "7.1  Pruebas QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.6,
+      "v": 0.9,
       "f": "321392",
       "ep": "379729",
       "r": "Sergio Alejandro Yepes Gallego"
@@ -13320,57 +13333,57 @@
     {
       "i": "532413",
       "t": "419_PB_HU001_Ingresar_Traslado_Depositos_Judiciales_Entre_Oficina_Judicial",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "535208",
       "ep": "577399",
-      "r": "Steven Pino Gonzales"
+      "r": "Cristian Marin Gil"
     },
     {
       "i": "532421",
       "t": "419_PB_TEC001_Arquitectura_Datos_Ajustar_Control_Dual_Dependencia_Usuario",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "532401",
       "ep": "531917",
-      "r": "Yesica Johana Ospina Patiño"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "532472",
       "t": "419_PB_HU002_Ingresar_Traslado_Depositos_Entre_Oficina_Arrend_TValor",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "535208",
       "ep": "577399",
-      "r": "Steven Pino Gonzales"
+      "r": "Cristian Marin Gil"
     },
     {
       "i": "532616",
       "t": "419_PB_HU003_Autorización_Rechazo_Traslado_Depositos_entre_Oficina_control_dual",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "535208",
       "ep": "577399",
-      "r": "Steven Pino Gonzales"
+      "r": "Cristian Marin Gil"
     },
     {
       "i": "532638",
       "t": "419_PB_HU004_Anulacion_Transacciones_Bloqueantes_Traslado",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "535208",
       "ep": "577399",
-      "r": "Steven Pino Gonzales"
+      "r": "Cristian Marin Gil"
     },
     {
       "i": "532679",
@@ -14662,13 +14675,13 @@
     {
       "i": "564105",
       "t": "419_PB_TEC001_Arquitectura_de_Datos_Funcionalidades_Integración_de_Intercambio_de_Archivos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "566189",
       "ep": "531917",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "564778",
@@ -14717,46 +14730,46 @@
     {
       "i": "565783",
       "t": "419_PB_HU001_Identificar_Depósitos_Judiciales_OPP",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "565781",
       "ep": "531917",
-      "r": "Guillermo Peñaranda Hernandez"
+      "r": "Juliana Andrea Arroyave Trujillo"
     },
     {
       "i": "565786",
       "t": "419_PB_HU002_Generar_confirmación_electrónica",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "565781",
       "ep": "531917",
-      "r": "Guillermo Peñaranda Hernandez"
+      "r": "Juliana Andrea Arroyave Trujillo"
     },
     {
       "i": "565791",
       "t": "419_PB_HU003_Validar_Cuenta_Destino_Abono_a_cuenta",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "565781",
       "ep": "531917",
-      "r": "Guillermo Peñaranda Hernandez"
+      "r": "Juliana Andrea Arroyave Trujillo"
     },
     {
       "i": "565795",
       "t": "419_PB_HU004_Abonar_a_Cuenta_y_Notificar_Pago_OPP",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "565781",
       "ep": "531917",
-      "r": "Guillermo Peñaranda Hernandez"
+      "r": "Juliana Andrea Arroyave Trujillo"
     },
     {
       "i": "565800",
@@ -15025,13 +15038,13 @@
     {
       "i": "566211",
       "t": "419_PB_Refinamiento_Inactivar_OPP_Al_Ejecutar_Traslado_Proceso",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "566210",
       "ep": "531917",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "566213",
@@ -15080,24 +15093,24 @@
     {
       "i": "566536",
       "t": "419_PB_TEC002_Arquitectura_Tecnologica_Funcionalidades_Integración_de_Intercambio_de_Archivos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "566189",
       "ep": "531917",
-      "r": "Eduardo Tordecilla Paez"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "566726",
       "t": "419_PB_TEC008_Arquitectura_de_Datos_Ajuste_Flujo_Autorizacion",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "532401",
       "ep": "531917",
-      "r": "Yesica Johana Ospina Patiño"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "567611",
@@ -15190,13 +15203,13 @@
     {
       "i": "571055",
       "t": "419_PB_TEC001_Arquitectura_Tecnologica_Ajuste_Codigo_Interno_y_Procesos_Huerfanos_Apertura_Cuenta",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "566189",
       "ep": "531917",
-      "r": "Juan Diego Rincon Franco"
+      "r": "Daniela Gonzalez Lopez"
     },
     {
       "i": "571157",
@@ -15223,35 +15236,35 @@
     {
       "i": "571320",
       "t": "419_PB_TEC001_Arquitectura_de_Datos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "565781",
       "ep": "531917",
-      "r": "Guillermo Peñaranda Hernandez"
+      "r": "Juliana Andrea Arroyave Trujillo"
     },
     {
       "i": "571681",
       "t": "419_PB_TEC02_Arquitectura_Datos_Ajuste_Codigo_Interno_y_Procesos_Huerfanos_Apertura_Cuenta",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "566189",
       "ep": "531917",
-      "r": "Juan Diego Rincon Franco"
+      "r": "Daniela Gonzalez Lopez"
     },
     {
       "i": "571703",
       "t": "419_PB_TEC03_Arquitectura_Datos_Ajuste_Correo_Beneficiario_y_Parametria_Listas_Inhibitorias_Orden_Pago",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "566189",
       "ep": "531917",
-      "r": "Yesica Johana Ospina Patiño"
+      "r": "Fabio Alexander Ruiz Torrejano"
     },
     {
       "i": "571705",
@@ -15262,7 +15275,7 @@
       "v": 0.5,
       "f": "566189",
       "ep": "531917",
-      "r": "Andres Camilo Ortiz Cogollo"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "571724",
@@ -15289,13 +15302,13 @@
     {
       "i": "572040",
       "t": "419_PB_TEC001_Arquitectura_de_Datos_Inactivar_OPP_Al_Ejecutar_Traslado_Proceso",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "566210",
       "ep": "531917",
-      "r": "Daniel Felipe Socha Hurtado"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "572044",
@@ -15344,13 +15357,13 @@
     {
       "i": "572364",
       "t": "419_PB_TEC002_Arquitectura_Tecnologica",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "565781",
       "ep": "531917",
-      "r": "Guillermo Peñaranda Hernandez"
+      "r": "Juliana Andrea Arroyave Trujillo"
     },
     {
       "i": "572369",
@@ -15531,24 +15544,24 @@
     {
       "i": "574559",
       "t": "419_PB_HU001_Consultar_Parametros_Prescripcion",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Cristhian Giraldo Orozco"
+      "r": "Fabio Alexander Ruiz Torrejano"
     },
     {
       "i": "574561",
       "t": "419_PB_HU002_Ver_Detalle_Parametro_Prescripcion",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Cristhian Giraldo Orozco"
+      "r": "Fabio Alexander Ruiz Torrejano"
     },
     {
       "i": "574563",
@@ -15564,13 +15577,13 @@
     {
       "i": "574565",
       "t": "419_PB_PRE_HU003_Crear_Parametro_Condiciones_Prescripcion",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Cristhian Giraldo Orozco"
+      "r": "Fabio Alexander Ruiz Torrejano"
     },
     {
       "i": "574566",
@@ -15586,13 +15599,13 @@
     {
       "i": "574570",
       "t": "419_PB_PRE_HU004_Modificar_Parametro_Condiciones_Prescripcion",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Cristhian Giraldo Orozco"
+      "r": "Fabio Alexander Ruiz Torrejano"
     },
     {
       "i": "574572",
@@ -15707,13 +15720,13 @@
     {
       "i": "574690",
       "t": "419_PB_AD_PCP_HU005_Autorización_Rechazo_Parametro_Condiciones_Prescripcion",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Cristhian Giraldo Orozco"
+      "r": "Fabio Alexander Ruiz Torrejano"
     },
     {
       "i": "574827",
@@ -15740,57 +15753,57 @@
     {
       "i": "575168",
       "t": "419_PB_RAPL_HU001_Consultar_Archivos_Pendientes_Reproceso",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "575167",
       "ep": "577399",
-      "r": "Anderson Jose Perez Beltran"
+      "r": "Viki Liseth Cruz Plaza"
     },
     {
       "i": "575172",
       "t": "419_PB_RAPL_HU002_Agregar_Archivo_No_Listado",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "575167",
       "ep": "577399",
-      "r": "Anderson Jose Perez Beltran"
+      "r": "Viki Liseth Cruz Plaza"
     },
     {
       "i": "575175",
       "t": "419_PB_RAPL_HU003_Solicitar_Reproceso_Archivo",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "575167",
       "ep": "577399",
-      "r": "Anderson Jose Perez Beltran"
+      "r": "Viki Liseth Cruz Plaza"
     },
     {
       "i": "575178",
       "t": "419_PB_RAPL_HU004_Gestionar_Autorizacion_Reproceso_Archivo",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "575167",
       "ep": "577399",
-      "r": "Anderson Jose Perez Beltran"
+      "r": "Viki Liseth Cruz Plaza"
     },
     {
       "i": "575181",
       "t": "419_PB_RAPL_HU005_Procesar_Reproceso_Archivo",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "575167",
       "ep": "577399",
-      "r": "Anderson Jose Perez Beltran"
+      "r": "Viki Liseth Cruz Plaza"
     },
     {
       "i": "575189",
@@ -15883,10 +15896,10 @@
     {
       "i": "575241",
       "t": "419_PB_HU003_Prescribir_Depósitos_Judiciales_Orden_Pago_Prescripción",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "575218",
       "ep": "577399",
       "r": "Dilan Alejandro Saavedra Melo"
@@ -15894,10 +15907,10 @@
     {
       "i": "575244",
       "t": "419_PB_HU004_Autorizar_y_Rechazar_Orden_Pago_Prescripción",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "575218",
       "ep": "577399",
       "r": "Dilan Alejandro Saavedra Melo"
@@ -15911,7 +15924,7 @@
       "v": 0.5,
       "f": "575250",
       "ep": "577399",
-      "r": "Andres Camilo Ortiz Cogollo"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "575257",
@@ -15922,7 +15935,7 @@
       "v": 0.5,
       "f": "575250",
       "ep": "577399",
-      "r": "Andres Camilo Ortiz Cogollo"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "575280",
@@ -15933,7 +15946,7 @@
       "v": 0.5,
       "f": "575250",
       "ep": "577399",
-      "r": "Andres Camilo Ortiz Cogollo"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "575285",
@@ -15944,7 +15957,7 @@
       "v": 0.5,
       "f": "575250",
       "ep": "577399",
-      "r": "Andres Camilo Ortiz Cogollo"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "575287",
@@ -15955,7 +15968,7 @@
       "v": 0.5,
       "f": "575250",
       "ep": "577399",
-      "r": "Andres Camilo Ortiz Cogollo"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "575438",
@@ -16015,24 +16028,24 @@
     {
       "i": "582549",
       "t": "419_PB_TEC002_Arquitectura_de_Datos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Cristhian Giraldo Orozco"
+      "r": "Fabio Alexander Ruiz Torrejano"
     },
     {
       "i": "583115",
       "t": "419_PB_TEC001_Arquitectura_de_Datos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "575167",
       "ep": "577399",
-      "r": "Anderson Jose Perez Beltran"
+      "r": "Viki Liseth Cruz Plaza"
     },
     {
       "i": "583307",
@@ -16043,18 +16056,18 @@
       "v": 0.5,
       "f": "575250",
       "ep": "577399",
-      "r": "Andres Camilo Ortiz Cogollo"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "583347",
       "t": "419_PB_TEC001_Arquitectura_Tecnologica",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "574555",
       "ep": "577399",
-      "r": "Cristhian Giraldo Orozco"
+      "r": "Fabio Alexander Ruiz Torrejano"
     },
     {
       "i": "583355",
@@ -16081,13 +16094,13 @@
     {
       "i": "583374",
       "t": "419_PB_TEC001_Arquitectura_de_Datos",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "535208",
       "ep": "577399",
-      "r": "Steven Pino Gonzales"
+      "r": "Cristian Marin Gil"
     },
     {
       "i": "583518",
@@ -16114,13 +16127,13 @@
     {
       "i": "583559",
       "t": "419_PB_TEC002_Arquitectura_Tecnologica",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "535208",
       "ep": "577399",
-      "r": "Steven Pino Gonzales"
+      "r": "Cristian Marin Gil"
     },
     {
       "i": "583561",
@@ -16131,7 +16144,7 @@
       "v": 0.5,
       "f": "575250",
       "ep": "577399",
-      "r": "Andres Camilo Ortiz Cogollo"
+      "r": "Jhon Fredy Valencia Naranjo"
     },
     {
       "i": "583674",
@@ -16180,13 +16193,13 @@
     {
       "i": "583683",
       "t": "419_PB_TEC002_Arquitectura_Tecnologica",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "575167",
       "ep": "577399",
-      "r": "Anderson Jose Perez Beltran"
+      "r": "Viki Liseth Cruz Plaza"
     },
     {
       "i": "583685",
@@ -16263,7 +16276,7 @@
       "v": 0.5,
       "f": "569012",
       "ep": "577399",
-      "r": "Lina Maria Usme Marin"
+      "r": "Leonardo Castrillon Giraldo"
     },
     {
       "i": "598125",
@@ -16339,7 +16352,7 @@
       "a": 1,
       "v": 0.04,
       "f": "598134",
-      "ep": "591209",
+      "ep": "577399",
       "r": "Carlos Alberto Osorio Herrera"
     },
     {
@@ -16350,7 +16363,7 @@
       "a": 1,
       "v": 0.04,
       "f": "598134",
-      "ep": "591209",
+      "ep": "577399",
       "r": "Carlos Alberto Osorio Herrera"
     },
     {
@@ -16361,7 +16374,7 @@
       "a": 1,
       "v": 0.04,
       "f": "598134",
-      "ep": "591209",
+      "ep": "577399",
       "r": "Carlos Alberto Osorio Herrera"
     },
     {
@@ -16543,10 +16556,10 @@
     {
       "i": "598322",
       "t": "419_PB_IIAC_HU001_Identificar_informacion_autorizada_para_consulta",
-      "e": "1. En Planeacion",
+      "e": "0. Pendiente Levantamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.2,
+      "v": 0.04,
       "f": "598319",
       "ep": "577399",
       "r": ""
@@ -16554,10 +16567,10 @@
     {
       "i": "598323",
       "t": "419_PB_ICHR_HU002_Identificar_consultas_habilitadas_por_rol",
-      "e": "1. En Planeacion",
+      "e": "0. Pendiente Levantamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.2,
+      "v": 0.04,
       "f": "598319",
       "ep": "577399",
       "r": ""
@@ -16714,8 +16727,7 @@
       "v": 0.5,
       "f": "569012",
       "ep": "577399",
-      "r": "Leonardo Castrillon Giraldo",
-      "az": 1
+      "r": "Leonardo Castrillon Giraldo"
     },
     {
       "i": "600672",
@@ -16726,8 +16738,7 @@
       "v": 0.5,
       "f": "600669",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler",
-      "az": 1
+      "r": "Hellen Alejandra Rincon Soler"
     },
     {
       "i": "600674",
@@ -16738,8 +16749,7 @@
       "v": 0.04,
       "f": "600669",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler",
-      "az": 1
+      "r": "Hellen Alejandra Rincon Soler"
     },
     {
       "i": "600679",
@@ -16750,8 +16760,7 @@
       "v": 0.5,
       "f": "600669",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler",
-      "az": 1
+      "r": "Hellen Alejandra Rincon Soler"
     },
     {
       "i": "600683",
@@ -16762,8 +16771,7 @@
       "v": 0.5,
       "f": "600669",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler",
-      "az": 1
+      "r": "Hellen Alejandra Rincon Soler"
     },
     {
       "i": "600684",
@@ -16774,8 +16782,7 @@
       "v": 0.04,
       "f": "600676",
       "ep": "577399",
-      "r": "",
-      "az": 1
+      "r": ""
     },
     {
       "i": "600686",
@@ -16786,8 +16793,7 @@
       "v": 0.04,
       "f": "600676",
       "ep": "577399",
-      "r": "",
-      "az": 1
+      "r": ""
     },
     {
       "i": "600715",
@@ -16798,8 +16804,7 @@
       "v": 0.04,
       "f": "600676",
       "ep": "577399",
-      "r": "",
-      "az": 1
+      "r": ""
     },
     {
       "i": "600723",
@@ -16810,8 +16815,7 @@
       "v": 0.5,
       "f": "600669",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler",
-      "az": 1
+      "r": "Hellen Alejandra Rincon Soler"
     },
     {
       "i": "600724",
@@ -16822,8 +16826,7 @@
       "v": 0.5,
       "f": "600669",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler",
-      "az": 1
+      "r": "Hellen Alejandra Rincon Soler"
     },
     {
       "i": "600725",
@@ -16834,8 +16837,7 @@
       "v": 0.5,
       "f": "600669",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler",
-      "az": 1
+      "r": "Hellen Alejandra Rincon Soler"
     },
     {
       "i": "600736",
@@ -16846,20 +16848,67 @@
       "v": 0.5,
       "f": "600669",
       "ep": "577399",
-      "r": "Hellen Alejandra Rincon Soler",
+      "r": "Hellen Alejandra Rincon Soler"
+    },
+    {
+      "i": "601748",
+      "t": "419_PB_ANT_HU001_Consultar_Depositos_Anulación",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "601744",
+      "ep": "577399",
+      "r": "Zulli Jazmin Torres Torres",
+      "az": 1
+    },
+    {
+      "i": "601751",
+      "t": "419_PB_ANT_HU002_Registrar_Solicitud_Anulacion",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "601744",
+      "ep": "577399",
+      "r": "Zulli Jazmin Torres Torres",
+      "az": 1
+    },
+    {
+      "i": "601753",
+      "t": "419_PB_ANT_HU003_Gestionar_Autorizacion_Rechazo_Anulacion",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "601744",
+      "ep": "577399",
+      "r": "Zulli Jazmin Torres Torres",
+      "az": 1
+    },
+    {
+      "i": "601754",
+      "t": "419_PB_ANT_HU004_Procesar_Anulacion",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "601744",
+      "ep": "577399",
+      "r": "Zulli Jazmin Torres Torres",
       "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 1147,
-    "n_hu_activas": 1147,
+    "n_hu": 1151,
+    "n_hu_activas": 1151,
     "hu_sin_feature": 22,
-    "n_feature": 325,
+    "n_feature": 326,
     "n_epic": 19,
-    "n_feature_con_hu": 172,
+    "n_feature_con_hu": 173,
     "feature_sin_hu": 153,
     "hu_omitidas": 0,
-    "pct_global": 0.8103,
+    "pct_global": 0.8099,
     "term_global": 437,
     "feature_sin_frente": 3,
     "hu_sin_frente": 0,
@@ -16867,43 +16916,43 @@
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 21,
-    "hu_desde_api_azure": 12
+    "hu_desde_api_azure": 4
   },
   "cmi": {
-    "tactico": 0.3429,
-    "estrategico": 0.1944,
-    "n": 319,
+    "tactico": 0.3434,
+    "estrategico": 0.1938,
+    "n": 320,
     "d": 62,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 319,
+    "feat_total": 320,
     "feat_ent": 62,
-    "hu_total": 1087,
+    "hu_total": 1091,
     "buckets": {
       "100": 420,
-      "75": 318,
+      "75": 325,
       "50": 61,
-      "20": 224,
-      "0": 64
+      "20": 220,
+      "0": 65
     },
     "hu_buckets": {
       "100": 420,
-      "75": 318,
+      "75": 325,
       "50": 61,
-      "20": 224,
-      "0": 64
+      "20": 220,
+      "0": 65
     },
     "feat_buckets": {
       "100": 62,
-      "75": 40,
+      "75": 41,
       "50": 13,
       "20": 30,
       "0": 174
     },
-    "n_con_hu": 167,
+    "n_con_hu": 168,
     "n_sin_hu": 152,
     "n_cerr_sin_hu": 1,
     "n_fuera_ind": 0,
-    "n_vigentes": 320
+    "n_vigentes": 321
   }
 }

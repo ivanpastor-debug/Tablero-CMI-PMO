@@ -1,16 +1,16 @@
 {
   "codigo": "457",
-  "corte": "2026-12-15",
-  "generado": "2026-12-15 11:24",
-  "archivo": "HU_457_20261215.csv",
+  "corte": "2026-12-16",
+  "generado": "2026-12-16 10:44",
+  "archivo": "HU_457_20261216.csv",
   "epics": [
     {
       "i": "292522",
       "t": "Nuevas Funcionalidades- 2026",
       "n_f": 5,
-      "n": 115,
+      "n": 116,
       "term": 65,
-      "pct": 0.8103
+      "pct": 0.8072
     },
     {
       "i": "94588",
@@ -84,11 +84,11 @@
       "e": "2. En Curso",
       "ep": "292522",
       "ept": "Nuevas Funcionalidades- 2026",
-      "n": 26,
+      "n": 27,
       "term": 8,
-      "pct": 0.5865,
-      "n_pct": 26,
-      "tac": 0.4269
+      "pct": 0.5815,
+      "n_pct": 27,
+      "tac": 0.4111
     },
     {
       "i": "264576",
@@ -3923,13 +3923,13 @@
     {
       "i": "592401",
       "t": "NPDG_HU0042_Rediseño_Página_Web_Animaciones_Home",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "6.2 Ajustes DDEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
+      "v": 0.45,
       "f": "552608",
       "ep": "292522",
-      "r": "Sergio Andres Rodriguez Toloza"
+      "r": "Wilmer Javier Castellanos Martinez"
     },
     {
       "i": "592432",
@@ -3963,6 +3963,28 @@
       "f": "552608",
       "ep": "292522",
       "r": "Sergio Andres Rodriguez Toloza"
+    },
+    {
+      "i": "600310",
+      "t": "NPDG_HU0045_Monitoreo_Portal General- Producción",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "552608",
+      "ep": "292522",
+      "r": "Wilmer Javier Castellanos Martinez"
+    },
+    {
+      "i": "601043",
+      "t": "NPDG_HU0046_Desarrollo_de_componentes_del_Sistema_de_Diseño_Figma",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "552608",
+      "ep": "292522",
+      "r": "Wilmer Javier Castellanos Martinez"
     },
     {
       "i": "232512",
@@ -4311,30 +4333,18 @@
       "ep": "553573",
       "r": "Fabian Camilo Peralta Gutierrez",
       "az": 1
-    },
-    {
-      "i": "600310",
-      "t": "NPDG_HU0044_Monitoreo_Portal General- Producción",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.5,
-      "f": "552608",
-      "ep": "292522",
-      "r": "Wilmer Javier Castellanos Martinez",
-      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 320,
-    "n_hu_activas": 320,
+    "n_hu": 321,
+    "n_hu_activas": 321,
     "hu_sin_feature": 1,
     "n_feature": 60,
     "n_epic": 6,
     "n_feature_con_hu": 56,
     "feature_sin_hu": 4,
     "hu_omitidas": 0,
-    "pct_global": 0.9285,
+    "pct_global": 0.927,
     "term_global": 268,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -4342,10 +4352,10 @@
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 0,
-    "hu_desde_api_azure": 30
+    "hu_desde_api_azure": 29
   },
   "cmi": {
-    "tactico": 0.9424,
+    "tactico": 0.9422,
     "estrategico": 0.8947,
     "n": 57,
     "d": 51,
@@ -4353,20 +4363,20 @@
     "isEpics": false,
     "feat_total": 57,
     "feat_ent": 51,
-    "hu_total": 319,
+    "hu_total": 320,
     "buckets": {
       "100": 267,
       "75": 21,
       "50": 0,
       "20": 19,
-      "0": 12
+      "0": 13
     },
     "hu_buckets": {
       "100": 267,
       "75": 21,
       "50": 0,
       "20": 19,
-      "0": 12
+      "0": 13
     },
     "feat_buckets": {
       "100": 51,

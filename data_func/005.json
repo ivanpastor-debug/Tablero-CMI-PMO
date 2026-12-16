@@ -1,32 +1,32 @@
 {
   "codigo": "005",
-  "corte": "2026-12-15",
-  "generado": "2026-12-15 11:24",
-  "archivo": "HU_005_20261215.csv",
+  "corte": "2026-12-16",
+  "generado": "2026-12-16 10:44",
+  "archivo": "HU_005_20261216.csv",
   "epics": [
     {
       "i": "2227",
       "t": "Garantía - En producción",
       "n_f": 44,
-      "n": 124,
+      "n": 127,
       "term": 120,
-      "pct": 0.979
+      "pct": 0.9654
     },
     {
       "i": "82",
       "t": "Evolutivos",
       "n_f": 16,
-      "n": 68,
+      "n": 69,
       "term": 36,
-      "pct": 0.7509
+      "pct": 0.7465
     },
     {
       "i": "578",
       "t": "Deuda Técnica y Contractual",
       "n_f": 2,
       "n": 72,
-      "term": 10,
-      "pct": 0.5722
+      "term": 11,
+      "pct": 0.5806
     },
     {
       "i": "4468",
@@ -68,10 +68,10 @@
       "ep": "578",
       "ept": "Deuda Técnica y Contractual",
       "n": 36,
-      "term": 2,
-      "pct": 0.5806,
+      "term": 3,
+      "pct": 0.5972,
       "n_pct": 36,
-      "tac": 0.3708
+      "tac": 0.3875
     },
     {
       "i": "4469",
@@ -230,16 +230,28 @@
       "tac": 1.0
     },
     {
+      "i": "2774",
+      "t": "Administración - Medicina laboral",
+      "e": "4. Cerrado",
+      "ep": "2227",
+      "ept": "Garantía - En producción",
+      "n": 5,
+      "term": 2,
+      "pct": 0.58,
+      "n_pct": 5,
+      "tac": 0.4
+    },
+    {
       "i": "793",
       "t": "Devoluciones y publicación",
       "e": "4. Cerrado",
       "ep": "2227",
       "ept": "Garantía - En producción",
       "n": 4,
-      "term": 4,
-      "pct": 1.0,
+      "term": 3,
+      "pct": 0.9,
       "n_pct": 4,
-      "tac": 1.0
+      "tac": 0.8
     },
     {
       "i": "2875",
@@ -381,7 +393,7 @@
       "ept": "Evolutivos",
       "n": 3,
       "term": 0,
-      "pct": 0.2,
+      "pct": 0.3,
       "n_pct": 3,
       "tac": 0.0
     },
@@ -456,18 +468,6 @@
       "pct": 1.0,
       "n_pct": 2,
       "tac": 1.0
-    },
-    {
-      "i": "2774",
-      "t": "Administración - Medicina laboral",
-      "e": "4. Cerrado",
-      "ep": "2227",
-      "ept": "Garantía - En producción",
-      "n": 2,
-      "term": 1,
-      "pct": 0.65,
-      "n_pct": 2,
-      "tac": 0.5
     },
     {
       "i": "2786",
@@ -561,9 +561,9 @@
       "ept": "Evolutivos",
       "n": 1,
       "term": 0,
-      "pct": 0.45,
+      "pct": 0.6,
       "n_pct": 1,
-      "tac": 0.0
+      "tac": 0.2
     },
     {
       "i": "646",
@@ -895,11 +895,11 @@
       "e": "4. Cerrado",
       "ep": "82",
       "ept": "Evolutivos",
-      "n": 0,
+      "n": 1,
       "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1
+      "pct": 0.0,
+      "n_pct": 1,
+      "tac": 0.0
     },
     {
       "i": "109",
@@ -1590,10 +1590,10 @@
     {
       "i": "200",
       "t": "HU-SGDEA-TUT-01 - Adición de nuevas columnas al reporte de tutelas",
-      "e": "6.2 Ajustes DEV",
-      "p": "DESARROLLO",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.45,
+      "v": 0.6,
       "f": "99",
       "ep": "82",
       "r": "Dario Lopez"
@@ -1843,10 +1843,10 @@
     {
       "i": "604",
       "t": "C001-Anexo1-Técnico 5.1.19. Accesibilidad de la Solución para personas con discapacidad",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.3,
+      "v": 1.0,
       "f": "601",
       "ep": "578",
       "r": "Cristian Roa"
@@ -1920,13 +1920,13 @@
     {
       "i": "611",
       "t": "C001-Anexo1-Técnico 5.7.13. Permitir parametrizar y clasificar que campos son sensibles de acuerdo con la ley 1581 de 2012. Ofuscación.",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
+      "v": 0.45,
       "f": "601",
       "ep": "578",
-      "r": "Angie Hernandez"
+      "r": "Cristian Roa"
     },
     {
       "i": "612",
@@ -1953,10 +1953,10 @@
     {
       "i": "614",
       "t": "C001-Anexo1-Técnico 5.8.4. Permitir mecanismos de rectificación, actualización o supresión de la información registrada en la Solución.",
-      "e": "6.2 Ajustes DEV",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.45,
+      "v": 0.5,
       "f": "601",
       "ep": "578",
       "r": "Mery Rojas"
@@ -2073,25 +2073,25 @@
     },
     {
       "i": "625",
-      "t": "C001-Anexo2-SGP 1.2.6.",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "t": "C001-Anexo2-SGP 1.2.6. Permitir la gestión del flujo de trabajo una vez que este ha sido re-enrutado.",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
+      "v": 0.45,
       "f": "601",
       "ep": "578",
-      "r": "Angie Hernandez"
+      "r": "Cristian Roa"
     },
     {
       "i": "626",
       "t": "C001-Anexo2-SGP 1.3.1. Permitir al administrador del flujo de trabajo realizar las siguientes tareas de gestión sobre los flujos de trabajo que tiene a su cargo",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "6.2 Ajustes DEV",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.5,
+      "v": 0.45,
       "f": "601",
       "ep": "578",
-      "r": "Angie Hernandez"
+      "r": "Cristian Roa"
     },
     {
       "i": "627",
@@ -2261,13 +2261,13 @@
     {
       "i": "794",
       "t": "HU103_SGDEA_Gestion_del_caso_devuelto",
-      "e": "10. En Producción",
-      "p": "EN PRODUCCIÓN",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 1.0,
+      "v": 0.6,
       "f": "793",
       "ep": "2227",
-      "r": ""
+      "r": "Esteban Pallares"
     },
     {
       "i": "877",
@@ -2773,7 +2773,7 @@
       "v": 0.6,
       "f": "2331",
       "ep": "2227",
-      "r": "Angie Hernandez"
+      "r": "Alvaro Fernando Lopez Bolivar"
     },
     {
       "i": "2341",
@@ -3262,10 +3262,10 @@
     {
       "i": "2775",
       "t": "HU_35_SGDEA Administración de Prefijos",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.3,
+      "v": 1.0,
       "f": "2774",
       "ep": "2227",
       "r": "Cristian Roa"
@@ -4307,13 +4307,13 @@
     {
       "i": "4886",
       "t": "HU-AML-01_Registrar_proceso_y_subproceso",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": "4883",
       "ep": "82",
-      "r": "Angie Hernandez"
+      "r": "Cristian Roa"
     },
     {
       "i": "4940",
@@ -4329,24 +4329,57 @@
     {
       "i": "4951",
       "t": "HU-AML-02_Seleccionar_prefijo",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": "4883",
       "ep": "82",
-      "r": "Angie Hernandez"
+      "r": "Cristian Roa"
     },
     {
       "i": "4953",
       "t": "HU-AML-03_Rechazar_corregir_y_volver_a_asignar",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": "4883",
       "ep": "82",
-      "r": "Angie Hernandez"
+      "r": "Cristian Roa"
+    },
+    {
+      "i": "5051",
+      "t": "HU_35.1_ Parametrización de aprobador principal y secundario del prefijo",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "2774",
+      "ep": "2227",
+      "r": "Cristian Roa"
+    },
+    {
+      "i": "5053",
+      "t": "HU_35.2_Destino de aprobación según el estado de los aprobadores",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "2774",
+      "ep": "2227",
+      "r": "Cristian Roa"
+    },
+    {
+      "i": "5056",
+      "t": "HU_35.3_Tipos_de documento en Adjuntar documento del Publicador",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "2774",
+      "ep": "2227",
+      "r": "Cristian Roa"
     },
     {
       "i": "3285",
@@ -4551,61 +4584,73 @@
       "ep": "578",
       "r": "Alvaro Fernando Lopez Bolivar",
       "az": 1
+    },
+    {
+      "i": "5078",
+      "t": "SOW_Vendedores_OpenConfig_65h",
+      "e": "New",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.0,
+      "f": "108",
+      "ep": "82",
+      "r": "",
+      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 304,
-    "n_hu_activas": 304,
+    "n_hu": 308,
+    "n_hu_activas": 308,
     "hu_sin_feature": 1,
     "n_feature": 93,
     "n_epic": 6,
-    "n_feature_con_hu": 66,
-    "feature_sin_hu": 27,
+    "n_feature_con_hu": 67,
+    "feature_sin_hu": 26,
     "hu_omitidas": 0,
-    "pct_global": 0.8218,
-    "term_global": 199,
+    "pct_global": 0.8184,
+    "term_global": 200,
     "feature_sin_frente": 11,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 1,
     "feature_estado_ajeno": 12,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 0,
-    "hu_desde_api_azure": 17
+    "hu_desde_api_azure": 18
   },
   "cmi": {
-    "tactico": 0.6759,
-    "estrategico": 0.5897,
-    "n": 78,
-    "d": 46,
+    "tactico": 0.6663,
+    "estrategico": 0.5696,
+    "n": 79,
+    "d": 45,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 78,
-    "feat_ent": 46,
-    "hu_total": 303,
+    "feat_total": 79,
+    "feat_ent": 45,
+    "hu_total": 307,
     "buckets": {
-      "100": 199,
+      "100": 200,
       "75": 32,
       "50": 0,
       "20": 17,
-      "0": 55
+      "0": 58
     },
     "hu_buckets": {
-      "100": 199,
+      "100": 200,
       "75": 32,
       "50": 0,
       "20": 17,
-      "0": 55
+      "0": 58
     },
     "feat_buckets": {
-      "100": 46,
-      "75": 5,
-      "50": 2,
-      "20": 5,
+      "100": 45,
+      "75": 6,
+      "50": 1,
+      "20": 7,
       "0": 20
     },
-    "n_con_hu": 66,
+    "n_con_hu": 67,
     "n_sin_hu": 12,
-    "n_cerr_sin_hu": 15,
+    "n_cerr_sin_hu": 14,
     "n_fuera_ind": 0,
     "n_vigentes": 93
   }

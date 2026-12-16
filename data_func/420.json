@@ -1,8 +1,8 @@
 {
   "codigo": "420",
-  "corte": "2026-12-15",
-  "generado": "2026-12-15 11:24",
-  "archivo": "HU_420_20261215.csv",
+  "corte": "2026-12-16",
+  "generado": "2026-12-16 10:44",
+  "archivo": "HU_420_20261216.csv",
   "epics": [
     {
       "i": "357078",
@@ -24,9 +24,9 @@
       "i": "356469",
       "t": "Transversales",
       "n_f": 5,
-      "n": 76,
-      "term": 73,
-      "pct": 0.9724
+      "n": 77,
+      "term": 74,
+      "pct": 0.9727
     },
     {
       "i": "357079",
@@ -192,11 +192,11 @@
       "e": "2. En Curso",
       "ep": "356469",
       "ept": "Transversales",
-      "n": 28,
-      "term": 27,
-      "pct": 0.9714,
-      "n_pct": 28,
-      "tac": 0.9643
+      "n": 29,
+      "term": 28,
+      "pct": 0.9724,
+      "n_pct": 29,
+      "tac": 0.9655
     },
     {
       "i": "356481",
@@ -7635,10 +7635,10 @@
     {
       "i": "583513",
       "t": "420_Seguimiento_Administrativo_Equipo_de_QA_Sprint_80",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.2,
+      "v": 1.0,
       "f": "356476",
       "ep": "356469",
       "r": "Tilson Fernandez"
@@ -7763,19 +7763,30 @@
       "f": "358512",
       "ep": "357078",
       "r": "orlando perez"
+    },
+    {
+      "i": "601256",
+      "t": "420_Seguimiento_Administrativo_Equipo_de_QA_Sprint_81",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "356476",
+      "ep": "356469",
+      "r": "Tilson Fernandez"
     }
   ],
   "kpi": {
-    "n_hu": 625,
-    "n_hu_activas": 625,
+    "n_hu": 626,
+    "n_hu_activas": 626,
     "hu_sin_feature": 0,
     "n_feature": 62,
     "n_epic": 16,
     "n_feature_con_hu": 57,
     "feature_sin_hu": 5,
     "hu_omitidas": 0,
-    "pct_global": 0.9464,
-    "term_global": 549,
+    "pct_global": 0.9465,
+    "term_global": 550,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 34,
@@ -7792,16 +7803,16 @@
     "isEpics": false,
     "feat_total": 62,
     "feat_ent": 35,
-    "hu_total": 625,
+    "hu_total": 626,
     "buckets": {
-      "100": 549,
+      "100": 550,
       "75": 0,
       "50": 41,
       "20": 9,
       "0": 26
     },
     "hu_buckets": {
-      "100": 549,
+      "100": 550,
       "75": 0,
       "50": 41,
       "20": 9,

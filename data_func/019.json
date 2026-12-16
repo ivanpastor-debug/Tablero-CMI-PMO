@@ -1,8 +1,8 @@
 {
   "codigo": "019",
-  "corte": "2026-12-15",
-  "generado": "2026-12-15 11:25",
-  "archivo": "HU_019_20261215.csv",
+  "corte": "2026-12-16",
+  "generado": "2026-12-16 10:44",
+  "archivo": "HU_019_20261216.csv",
   "epics": [
     {
       "i": "388889",
@@ -50,7 +50,7 @@
       "n_f": 1,
       "n": 3,
       "term": 1,
-      "pct": 0.4533
+      "pct": 0.4867
     },
     {
       "i": "392833",
@@ -59,6 +59,14 @@
       "n": 2,
       "term": 2,
       "pct": 1.0
+    },
+    {
+      "i": "388892",
+      "t": "019_Novedades",
+      "n_f": 1,
+      "n": 2,
+      "term": 1,
+      "pct": 0.65
     },
     {
       "i": "388888",
@@ -75,14 +83,6 @@
       "n": 1,
       "term": 1,
       "pct": 1.0
-    },
-    {
-      "i": "388892",
-      "t": "019_Novedades",
-      "n_f": 1,
-      "n": 2,
-      "term": 1,
-      "pct": 0.6
     },
     {
       "i": "388893",
@@ -208,7 +208,7 @@
       "ept": "019_Integraciones",
       "n": 3,
       "term": 1,
-      "pct": 0.4533,
+      "pct": 0.4867,
       "n_pct": 3,
       "tac": 0.3333
     },
@@ -223,6 +223,18 @@
       "pct": 1.0,
       "n_pct": 2,
       "tac": 1.0
+    },
+    {
+      "i": "392775",
+      "t": "019_Novedades - Pruebas Unitarias_Novedades - Pruebas Unitarias",
+      "e": "4. Cerrado",
+      "ep": "388892",
+      "ept": "019_Novedades",
+      "n": 2,
+      "term": 1,
+      "pct": 0.65,
+      "n_pct": 2,
+      "tac": 0.5
     },
     {
       "i": "392752",
@@ -247,18 +259,6 @@
       "pct": 1.0,
       "n_pct": 1,
       "tac": 1.0
-    },
-    {
-      "i": "392775",
-      "t": "019_Novedades - Pruebas Unitarias_Novedades - Pruebas Unitarias",
-      "e": "4. Cerrado",
-      "ep": "388892",
-      "ept": "019_Novedades",
-      "n": 2,
-      "term": 1,
-      "pct": 0.6,
-      "n_pct": 2,
-      "tac": 0.5
     },
     {
       "i": "509339",
@@ -1943,10 +1943,10 @@
     {
       "i": "467204",
       "t": "HU333 - Validación cruzada de saldos negativos inter-sistemas en la creación de solicitud de pago:  Control de cambios (HU-210 / HU128)",
-      "e": "7.2 Aprobación por Cliente a QA",
-      "p": "CLIENTE",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.85,
+      "v": 0.5,
       "f": null,
       "ep": null,
       "r": "Angie Julieth Parra"
@@ -2350,10 +2350,10 @@
     {
       "i": "595339",
       "t": "PRY-POSITIVA - HU357 - CRM Agora Control de tamaño de archivos en radicación",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": "595228",
       "ep": "595214",
       "r": "victor.camelo wimbu.co"
@@ -2361,10 +2361,10 @@
     {
       "i": "596892",
       "t": "HU374 Previsualizador de documentos e imágenes para los módulos de CRM Ágora",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.6,
       "f": null,
       "ep": null,
       "r": "Angie Julieth Parra"
@@ -2372,14 +2372,13 @@
     {
       "i": "600280",
       "t": "HU372 - Incluir y visualizar los campos: Fecha Final del trámite, Usuario Finalizador del trámite y Duración del Trámite en Novedades.",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": "392775",
       "ep": "388892",
-      "r": "zuly.pena wimbu.co",
-      "az": 1
+      "r": "zuly.pena wimbu.co"
     }
   ],
   "kpi": {
@@ -2391,15 +2390,14 @@
     "n_feature_con_hu": 14,
     "feature_sin_hu": 8,
     "hu_omitidas": 0,
-    "pct_global": 0.5744,
+    "pct_global": 0.5757,
     "term_global": 35,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 3,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
-    "feature_removidas_excluidas": 0,
-    "hu_desde_api_azure": 1
+    "feature_removidas_excluidas": 0
   },
   "cmi": {
     "tactico": 0.3545,
