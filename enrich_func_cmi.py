@@ -269,6 +269,64 @@ def alinear_estructura(data, cod, estructura):
 TIPOS_HU_AZURE = ("User Story", "Product Backlog Item", "Historia Técnica", "Entregable Documental")
 
 
+# HU bloqueadas que conservan el avance previo al bloqueo (decisión del usuario 17-dic-2026, para no penalizar el avance).
+# Se aplica a 355 y 416 (POS). En el 461 "2.1 Bloqueado" sigue en 0% por decisión PMO del 04-dic-2026.
+CONSERVA_AVANCE_BLOQUEO = {'355', '416'}
+
+
+def _es_bloqueado(estado):
+    return 'bloque' in str(estado or '').lower()
+
+
+def conservar_avance_bloqueadas(data, cod):
+    """A cada HU en estado de bloqueo le asigna (e_cmi, p_cmi, v_cmi) = el último estado no bloqueado que tuvo antes de
+    entrar al bloqueo, según datos/eventos/<cod>/transiciones.csv del repo Tableros (origin/main). La HU se sigue viendo
+    como "Bloqueado"; solo su calificación CMI usa el estado previo. Sin historial, se queda en 0%."""
+    if cod not in CONSERVA_AVANCE_BLOQUEO:
+        return 0
+    bl = [h for h in (data.get('hus') or []) if _es_bloqueado(h.get('e'))]
+    if not bl:
+        return 0
+    import subprocess, io as _io
+    sys_path = os.path.dirname(os.path.abspath(__file__))
+    import sys as _sys
+    if sys_path not in _sys.path:
+        _sys.path.insert(0, sys_path)
+    from build_fechas_feature import repo_tableros, _git
+    repo = repo_tableros()
+    if not repo:
+        return 0
+    def _show(ruta):
+        r = subprocess.run([_git(), '-C', repo, 'show', f'origin/main:{ruta}'], capture_output=True)
+        return r.stdout.decode('utf-8-sig') if r.returncode == 0 else ''
+    dim = {}
+    for r in csv.DictReader(_io.StringIO(_show('datos/config/dim_etapa.csv'))):
+        try:
+            v = float(r['Pct_Avance']) / 100
+        except Exception:
+            v = None
+        dim[(r.get('Estado_Azure') or '').strip()] = ((r.get('Proceso') or '').strip(), v)
+    for h in data.get('hus') or []:   # homologación del propio proyecto, si el estado no está en dim_etapa
+        dim.setdefault(str(h.get('e') or '').strip(), (h.get('p'), h.get('v')))
+    ids = {str(h.get('i')) for h in bl}
+    ev = {}
+    for r in csv.reader(_io.StringIO(_show(f'datos/eventos/{cod}/transiciones.csv')), delimiter=';'):
+        if len(r) >= 5 and r[0] in ids:
+            ev.setdefault(r[0], []).append(r)
+    n = 0
+    for h in bl:
+        prev = None
+        for r in sorted(ev.get(str(h.get('i')), []), key=lambda r: (r[1], r[2])):
+            if _es_bloqueado(r[4]) and r[3].strip() and not _es_bloqueado(r[3]):
+                prev = r[3].strip()          # último ingreso al bloqueo desde un estado no bloqueado
+        if prev:
+            p, v = dim.get(prev, (None, None))
+            h['e_cmi'], h['p_cmi'], h['v_cmi'] = prev, p, v
+            n += 1
+    print(f"  [{cod}] HU bloqueadas: {len(bl)} · {n} conservan el avance previo al bloqueo")
+    return n
+
+
 # Funcionalidades que llegan a un subproyecto solo porque alguna de sus HU (del otro proyecto Azure) cuelga de ellas.
 # 355 → 416 (decisión del usuario 17-dic-2026): 345796 416_AP_Emisión aparecía en 355 y en 416 y el POS la contaba dos
 # veces (65 en vez de 64). Se quitan del 355 y sus HU pasan a la misma funcionalidad en el 416.
@@ -408,6 +466,8 @@ def incorporar_hus_azure(data, cod, estructura):
 def hu_escala_item(h):
     if not h or h.get('a') == 0:
         return None
+    if h.get('e_cmi'):   # HU bloqueada: se califica con el estado que tenía antes del bloqueo (ver conservar_avance_bloqueadas)
+        h = {**h, 'e': h['e_cmi'], 'p': h.get('p_cmi'), 'v': h.get('v_cmi')}
     sg = str(h.get('p') or '').upper().strip()
     st = str(h.get('e') or '').lower().strip()
     v = h.get('v')
@@ -757,6 +817,7 @@ def main():
         n_hu_az, n_f_hu_az = incorporar_hus_azure(data, cod, estructura_az)
         if n_hu_az:
             print(f"  [{cod}] HU incorporadas desde la API de Azure: {n_hu_az} en {n_f_hu_az} funcionalidades")
+        conservar_avance_bloqueadas(data, cod)
         if cod in DUEÑO_FEATURE:
             hus_para_dueño.setdefault(DUEÑO_FEATURE[cod], []).extend(separar_features_ajenas(data, cod, estructura_az))
         if hus_para_dueño.get(cod):
