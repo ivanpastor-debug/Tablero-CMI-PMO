@@ -1,8 +1,8 @@
 {
   "codigo": "005",
-  "corte": "2026-12-16",
-  "generado": "2026-12-16 15:40",
-  "archivo": "HU_005_20261216.csv",
+  "corte": "2026-12-17",
+  "generado": "2026-12-17 10:17",
+  "archivo": "HU_005_20261217.csv",
   "epics": [
     {
       "i": "2227",
@@ -10,15 +10,15 @@
       "n_f": 44,
       "n": 127,
       "term": 120,
-      "pct": 0.9654
+      "pct": 0.962
     },
     {
       "i": "82",
       "t": "Evolutivos",
-      "n_f": 16,
+      "n_f": 17,
       "n": 69,
       "term": 36,
-      "pct": 0.7465
+      "pct": 0.7581
     },
     {
       "i": "578",
@@ -32,9 +32,9 @@
       "i": "4468",
       "t": "Tareas Áreas Transversales",
       "n_f": 1,
-      "n": 35,
+      "n": 33,
       "term": 33,
-      "pct": 0.96
+      "pct": 1.0
     },
     {
       "i": "568",
@@ -79,11 +79,11 @@
       "e": "New",
       "ep": "4468",
       "ept": "Tareas Áreas Transversales",
-      "n": 35,
+      "n": 33,
       "term": 33,
-      "pct": 0.96,
-      "n_pct": 35,
-      "tac": 0.9429
+      "pct": 1.0,
+      "n_pct": 33,
+      "tac": 1.0
     },
     {
       "i": "579",
@@ -249,9 +249,9 @@
       "ept": "Garantía - En producción",
       "n": 4,
       "term": 3,
-      "pct": 0.9,
+      "pct": 0.7925,
       "n_pct": 4,
-      "tac": 0.8
+      "tac": 0.75
     },
     {
       "i": "2875",
@@ -309,9 +309,9 @@
       "ept": "Evolutivos",
       "n": 3,
       "term": 0,
-      "pct": 0.3333,
+      "pct": 0.6,
       "n_pct": 3,
-      "tac": 0.0667
+      "tac": 0.2
     },
     {
       "i": "2935",
@@ -842,6 +842,18 @@
       "tac": 1.0
     },
     {
+      "i": "108",
+      "t": "SOW_Vendedores_OpenConfig_65h",
+      "e": "4. Cerrado",
+      "ep": "82",
+      "ept": "Evolutivos",
+      "n": 1,
+      "term": 0,
+      "pct": 0.0,
+      "n_pct": 1,
+      "tac": 0.0
+    },
+    {
       "i": "89",
       "t": "Ajuste servicio de información para que modifique el dato \"Documento equivalenmte\" por \"NIT\"",
       "e": "4. Cerrado",
@@ -888,18 +900,6 @@
       "pct": null,
       "n_pct": 0,
       "az": 1
-    },
-    {
-      "i": "108",
-      "t": "SOW_Vendedores_OpenConfig_65h",
-      "e": "4. Cerrado",
-      "ep": "82",
-      "ept": "Evolutivos",
-      "n": 1,
-      "term": 0,
-      "pct": 0.0,
-      "n_pct": 1,
-      "tac": 0.0
     },
     {
       "i": "109",
@@ -2157,7 +2157,7 @@
       "v": 0.6,
       "f": "601",
       "ep": "578",
-      "r": "Yessica Mendoza"
+      "r": "Yuly Andrea Rodriguez Vela"
     },
     {
       "i": "633",
@@ -2261,13 +2261,13 @@
     {
       "i": "794",
       "t": "HU103_SGDEA_Gestion_del_caso_devuelto",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "4. Refinamiento",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.6,
+      "v": 0.17,
       "f": "793",
       "ep": "2227",
-      "r": "Esteban Pallares"
+      "r": "Jairo Tibaquira"
     },
     {
       "i": "877",
@@ -4074,17 +4074,6 @@
       "r": "Davis Diaz Mestra"
     },
     {
-      "i": "4590",
-      "t": "HU_032_AD_005_SOLUCIÓN DE TICKETS MESA DE AYUDA DOCUM - S17",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.3,
-      "f": "4469",
-      "ep": "4468",
-      "r": "Davis Diaz Mestra"
-    },
-    {
       "i": "4591",
       "t": "HU_032_AD_005_ATENCION SOLICITUDES DB SGDA",
       "e": "10. En Producción",
@@ -4272,37 +4261,26 @@
       "r": "Davis Diaz Mestra"
     },
     {
-      "i": "4745",
-      "t": "HU_032_AD_005_SOLUCIÓN DE TICKETS MESA DE AYUDA DOCUM - S21",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.3,
-      "f": "4469",
-      "ep": "4468",
-      "r": "Davis Diaz Mestra"
-    },
-    {
       "i": "4865",
       "t": "HU-PE-02 Registrar automáticamente como PQRD Express las quejas y reclamos de los departamentos cobijados",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.6,
       "f": "1753",
       "ep": "82",
-      "r": "Dario Lopez"
+      "r": "Mery Rojas"
     },
     {
       "i": "4868",
       "t": "HU-PE-03 Consultar la evidencia de la conversión a PQRD Express en el detalle del radicado",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.2,
+      "v": 0.6,
       "f": "1753",
       "ep": "82",
-      "r": "Dario Lopez"
+      "r": "Mery Rojas"
     },
     {
       "i": "4886",
@@ -4380,6 +4358,17 @@
       "f": "2774",
       "ep": "2227",
       "r": "Cristian Roa"
+    },
+    {
+      "i": "5078",
+      "t": "SOW_Vendedores_OpenConfig_65h",
+      "e": "New",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.0,
+      "f": "108",
+      "ep": "82",
+      "r": ""
     },
     {
       "i": "3285",
@@ -4584,69 +4573,57 @@
       "ep": "578",
       "r": "Alvaro Fernando Lopez Bolivar",
       "az": 1
-    },
-    {
-      "i": "5078",
-      "t": "SOW_Vendedores_OpenConfig_65h",
-      "e": "New",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.0,
-      "f": "108",
-      "ep": "82",
-      "r": "",
-      "az": 1
     }
   ],
   "kpi": {
-    "n_hu": 308,
-    "n_hu_activas": 308,
+    "n_hu": 306,
+    "n_hu_activas": 306,
     "hu_sin_feature": 1,
     "n_feature": 93,
     "n_epic": 6,
     "n_feature_con_hu": 67,
     "feature_sin_hu": 26,
     "hu_omitidas": 0,
-    "pct_global": 0.8184,
+    "pct_global": 0.823,
     "term_global": 200,
     "feature_sin_frente": 11,
     "hu_sin_frente": 0,
-    "feature_100_sin_cerrar": 1,
+    "feature_100_sin_cerrar": 2,
     "feature_estado_ajeno": 12,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 0,
-    "hu_desde_api_azure": 18
+    "hu_desde_api_azure": 17
   },
   "cmi": {
-    "tactico": 0.6663,
-    "estrategico": 0.5696,
+    "tactico": 0.6681,
+    "estrategico": 0.5823,
     "n": 79,
-    "d": 45,
+    "d": 46,
     "u": "funcionalidades",
     "isEpics": false,
     "feat_total": 79,
-    "feat_ent": 45,
-    "hu_total": 307,
+    "feat_ent": 46,
+    "hu_total": 305,
     "buckets": {
       "100": 200,
       "75": 32,
       "50": 0,
-      "20": 17,
-      "0": 58
+      "20": 18,
+      "0": 55
     },
     "hu_buckets": {
       "100": 200,
       "75": 32,
       "50": 0,
-      "20": 17,
-      "0": 58
+      "20": 18,
+      "0": 55
     },
     "feat_buckets": {
-      "100": 45,
-      "75": 6,
+      "100": 46,
+      "75": 5,
       "50": 1,
-      "20": 7,
-      "0": 20
+      "20": 8,
+      "0": 19
     },
     "n_con_hu": 67,
     "n_sin_hu": 12,

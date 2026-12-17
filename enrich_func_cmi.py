@@ -78,6 +78,10 @@ HOMOLOGACION_ESTADOS = {
 # Los demás estados siguen la regla general.
 ESCALA_CMI_PROYECTO = {
     '461': {'7.1': 0.75, '6.4': 0.50, '6': 0.20, '6.1': 0.20, '6.2': 0.20, '6.3': 0.20},
+    # 384 (decisión del usuario 17-dic-2026): el 16-dic el equipo renombró "2. En Curso" a "2. En Desarrollo" en Azure.
+    # Sin homologación en Tableros esas HU caían a 0%; valen 20% como antes. "2.1 En Pruebas QA" (20%) y
+    # "3. Aprobación Por Clientes UAT" (75%) ya se califican bien con la regla general.
+    '384': {'2': 0.20},
 }
 
 

@@ -1,24 +1,24 @@
 {
   "codigo": "461",
-  "corte": "2026-12-16",
-  "generado": "2026-12-16 15:40",
-  "archivo": "HU_461_20261216.csv",
+  "corte": "2026-12-17",
+  "generado": "2026-12-17 10:17",
+  "archivo": "HU_461_20261217.csv",
   "epics": [
     {
       "i": "457548",
       "t": "Parametrización y Configuración F1",
       "n_f": 7,
       "n": 34,
-      "term": 12,
-      "pct": 0.75
+      "term": 15,
+      "pct": 0.7482
     },
     {
       "i": "435992",
       "t": "Acceso e Identidad (IAM) F1",
       "n_f": 4,
       "n": 21,
-      "term": 20,
-      "pct": 0.9905
+      "term": 21,
+      "pct": 1.0
     },
     {
       "i": "467870",
@@ -34,7 +34,7 @@
       "n_f": 4,
       "n": 12,
       "term": 1,
-      "pct": 0.6667
+      "pct": 0.6792
     },
     {
       "i": "487094",
@@ -166,10 +166,10 @@
       "ep": "435992",
       "ept": "Acceso e Identidad (IAM) F1",
       "n": 9,
-      "term": 8,
-      "pct": 0.9778,
+      "term": 9,
+      "pct": 1.0,
       "n_pct": 9,
-      "tac": 0.9722
+      "tac": 1.0
     },
     {
       "i": "436526",
@@ -215,7 +215,7 @@
       "ept": "Declaración Anual de Patrimonio F1",
       "n": 6,
       "term": 0,
-      "pct": 0.6,
+      "pct": 0.625,
       "n_pct": 6,
       "tac": 0.3833
     },
@@ -226,10 +226,10 @@
       "ep": "457548",
       "ept": "Parametrización y Configuración F1",
       "n": 5,
-      "term": 4,
-      "pct": 0.96,
+      "term": 5,
+      "pct": 1.0,
       "n_pct": 5,
-      "tac": 0.95
+      "tac": 1.0
     },
     {
       "i": "484515",
@@ -262,10 +262,10 @@
       "ep": "457548",
       "ept": "Parametrización y Configuración F1",
       "n": 4,
-      "term": 2,
-      "pct": 0.9,
+      "term": 4,
+      "pct": 1.0,
       "n_pct": 4,
-      "tac": 0.875
+      "tac": 1.0
     },
     {
       "i": "487120",
@@ -311,9 +311,9 @@
       "ept": "Parametrización y Configuración F1",
       "n": 3,
       "term": 0,
-      "pct": 0.5267,
+      "pct": 0.3067,
       "n_pct": 3,
-      "tac": 0.3833
+      "tac": 0.1333
     },
     {
       "i": "484520",
@@ -944,10 +944,10 @@
     {
       "i": "467379",
       "t": "HU_ParMar_022_Administrar índices de actualización",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "457549",
       "ep": "457548",
       "r": "Nancy Natalie Valverde Morantes"
@@ -1010,10 +1010,10 @@
     {
       "i": "470394",
       "t": "HU_ParGes_012_Listado y Consulta de Usuarios",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "487165",
       "ep": "457548",
       "r": "Nancy Natalie Valverde Morantes"
@@ -1098,10 +1098,10 @@
     {
       "i": "479254",
       "t": "HU_ParMar_023_Gestionar vigencia-año",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "457549",
       "ep": "457548",
       "r": "Nancy Natalie Valverde Morantes"
@@ -1109,13 +1109,13 @@
     {
       "i": "479320",
       "t": "HU_ParGes_024_Administración de catálogo maestro CRUD v2",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "4. Refinamiento",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.8,
+      "v": 0.14,
       "f": "484511",
       "ep": "457548",
-      "r": "Osmar Peña González"
+      "r": "Ricardo Andres Prieto Callejas"
     },
     {
       "i": "479457",
@@ -1456,7 +1456,7 @@
       "v": 0.65,
       "f": "487144",
       "ep": "467870",
-      "r": "Jose Luis Cortes Jerez"
+      "r": "John Sebastian Rincon Pulido"
     },
     {
       "i": "489948",
@@ -1577,7 +1577,7 @@
       "v": 0.65,
       "f": "487144",
       "ep": "467870",
-      "r": "Jose Luis Cortes Jerez"
+      "r": "John Sebastian Rincon Pulido"
     },
     {
       "i": "491757",
@@ -2033,10 +2033,10 @@
     {
       "i": "514191",
       "t": "HU_DecGes_094_Registrar ingresos",
-      "e": "6. Desarrollo",
+      "e": "6.1 Esperando Despliegue DEV",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.35,
+      "v": 0.5,
       "f": "565767",
       "ep": "487098",
       "r": "Elkin Johan Imbachí Sánchez"
@@ -2622,7 +2622,7 @@
       "v": 0.35,
       "f": "487116",
       "ep": "487098",
-      "r": "Ricardo Andres Prieto Callejas"
+      "r": "Elkin Johan Imbachí Sánchez"
     },
     {
       "i": "565773",
@@ -2704,10 +2704,10 @@
     {
       "i": "567173",
       "t": "HU_AccOnb_123_Plantilla de correo Verificación de correo electrónico",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "7.2 Aprobación por Cliente a QA",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.8,
+      "v": 1.0,
       "f": "487224",
       "ep": "435992",
       "r": "John Sebastian Rincon Pulido"
@@ -2832,46 +2832,46 @@
     "n_feature_con_hu": 35,
     "feature_sin_hu": 21,
     "hu_omitidas": 60,
-    "pct_global": 0.6189,
-    "term_global": 35,
+    "pct_global": 0.6213,
+    "term_global": 39,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
-    "feature_100_sin_cerrar": 4,
+    "feature_100_sin_cerrar": 7,
     "feature_estado_ajeno": 3,
     "feature_removido_con_hu": 0,
     "feature_removidas_excluidas": 0
   },
   "homologacion": "Homologación estados Azure proyectos V2.xlsx · hoja 461",
   "cmi": {
-    "tactico": 0.2363,
-    "estrategico": 0.0714,
+    "tactico": 0.2355,
+    "estrategico": 0.125,
     "n": 56,
-    "d": 4,
+    "d": 7,
     "u": "funcionalidades",
     "isEpics": false,
     "feat_total": 56,
-    "feat_ent": 4,
+    "feat_ent": 7,
     "hu_total": 120,
     "buckets": {
-      "100": 35,
-      "75": 18,
+      "100": 39,
+      "75": 13,
       "50": 0,
       "20": 42,
-      "0": 25
+      "0": 26
     },
     "hu_buckets": {
-      "100": 35,
-      "75": 18,
+      "100": 39,
+      "75": 13,
       "50": 0,
       "20": 42,
-      "0": 25
+      "0": 26
     },
     "feat_buckets": {
-      "100": 4,
-      "75": 5,
+      "100": 7,
+      "75": 2,
       "50": 1,
-      "20": 12,
-      "0": 34
+      "20": 11,
+      "0": 35
     },
     "n_con_hu": 35,
     "n_sin_hu": 21,

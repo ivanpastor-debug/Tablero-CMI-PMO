@@ -1,16 +1,16 @@
 {
   "codigo": "419-RAMA",
-  "corte": "2026-12-16",
-  "generado": "2026-12-16 15:40",
-  "archivo": "HU_419-RAMA_20261216.csv",
+  "corte": "2026-12-17",
+  "generado": "2026-12-17 10:17",
+  "archivo": "HU_419-RAMA_20261217.csv",
   "epics": [
     {
       "i": "531912",
       "t": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n_f": 13,
       "n": 63,
-      "term": 2,
-      "pct": 0.5857
+      "term": 4,
+      "pct": 0.5952
     },
     {
       "i": "373561",
@@ -42,7 +42,7 @@
       "n_f": 8,
       "n": 42,
       "term": 0,
-      "pct": 0.3067
+      "pct": 0.3638
     },
     {
       "i": "407898",
@@ -488,9 +488,9 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 6,
       "term": 2,
-      "pct": 0.8667,
+      "pct": 0.7333,
       "n_pct": 6,
-      "tac": 0.6667
+      "tac": 0.4667
     },
     {
       "i": "546349",
@@ -499,10 +499,10 @@
       "ep": "531912",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 6,
-      "term": 0,
-      "pct": 0.5,
+      "term": 2,
+      "pct": 0.7333,
       "n_pct": 6,
-      "tac": 0.2
+      "tac": 0.4667
     },
     {
       "i": "585895",
@@ -524,9 +524,9 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
       "n": 6,
       "term": 0,
-      "pct": 0.3,
+      "pct": 0.5,
       "n_pct": 6,
-      "tac": 0.0667
+      "tac": 0.2
     },
     {
       "i": "598058",
@@ -663,14 +663,14 @@
     {
       "i": "598034",
       "t": "PR_F7_PAGO POR FRACCIONAMIENTO INDIVIDUAL (INGRESO, AUTORIZACION, RECHAZO)",
-      "e": "1. En Planeacion",
+      "e": "2. En Curso",
       "ep": "585964",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
       "n": 5,
       "term": 0,
-      "pct": 0.26,
+      "pct": 0.5,
       "n_pct": 5,
-      "tac": 0.04
+      "tac": 0.2
     },
     {
       "i": "360577",
@@ -986,7 +986,7 @@
     },
     {
       "i": "598458",
-      "t": "PR_F4_REFINAMIENTOS 12",
+      "t": "PR_F4_REFINAMIENTOS A",
       "e": "1. En Planeacion",
       "ep": "585964",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
@@ -5873,10 +5873,10 @@
     {
       "i": "532588",
       "t": "419_PR_TPM_HU001_Descargar_y_cargar_archivo_Traslado_Procesos_Masivo",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "532582",
       "ep": "531912",
       "r": "Viki Liseth Cruz Plaza"
@@ -5884,10 +5884,10 @@
     {
       "i": "532590",
       "t": "419_PR_TPM_HU002_Gestionar_Autorizacion_Rechazo_Traslado_Procesos_Masivo",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "532582",
       "ep": "531912",
       "r": "Viki Liseth Cruz Plaza"
@@ -5895,10 +5895,10 @@
     {
       "i": "532591",
       "t": "419_PR_TPM_HU003_Procesar_Registros_Traslado_Procesos_Masivo",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "532582",
       "ep": "531912",
       "r": "Viki Liseth Cruz Plaza"
@@ -5906,10 +5906,10 @@
     {
       "i": "532593",
       "t": "419_PR_TPM_HU004_Consultar_Resultado_Traslado_Procesos_Masivo",
-      "e": "3. Entregado",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.8,
+      "v": 0.6,
       "f": "532582",
       "ep": "531912",
       "r": "Viki Liseth Cruz Plaza"
@@ -5961,10 +5961,10 @@
     {
       "i": "546367",
       "t": "419_PR_NOV_HU001_Registrar novedad de Activar, Inactivar o Cancelación sobre cuenta judicial",
-      "e": "7. Backlog QA",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "546349",
       "ep": "531912",
       "r": "Viki Liseth Cruz Plaza"
@@ -5972,10 +5972,10 @@
     {
       "i": "546372",
       "t": "419_PR_NOV_HU002_Registrar_\"Otras novedades\"_sobre_cuenta_judicial",
-      "e": "7. Backlog QA",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "546349",
       "ep": "531912",
       "r": "Viki Liseth Cruz Plaza"
@@ -5983,10 +5983,10 @@
     {
       "i": "546375",
       "t": "419_PR_NOV_HU003_Registrar_novedad_de_Reordenamiento_sobre cuenta_judicial",
-      "e": "7. Backlog QA",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "546349",
       "ep": "531912",
       "r": "Viki Liseth Cruz Plaza"
@@ -5994,10 +5994,10 @@
     {
       "i": "546378",
       "t": "419_PR_NOV_HU004 — Diligenciar_formato_para_la_novedad_de_Reordenamiento",
-      "e": "7. Backlog QA",
+      "e": "7.1  Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "546349",
       "ep": "531912",
       "r": "Viki Liseth Cruz Plaza"
@@ -6148,10 +6148,10 @@
     {
       "i": "550637",
       "t": "419_PB_TEC001_Arquitectura de Datos",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.5,
+      "v": 1.0,
       "f": "546349",
       "ep": "531912",
       "r": "Viki Liseth Cruz Plaza"
@@ -6357,10 +6357,10 @@
     {
       "i": "564928",
       "t": "419_PR_TEC002_Arquitectura_Tecnologica",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.5,
+      "v": 1.0,
       "f": "546349",
       "ep": "531912",
       "r": "Viki Liseth Cruz Plaza"
@@ -6577,68 +6577,68 @@
     {
       "i": "596851",
       "t": "419_PR_AONM_HU001_Consultar_Operaciones_No_Monetarias",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "596848",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Eduardo Tordecilla Paez"
     },
     {
       "i": "596864",
       "t": "419_PR_AONM_HU002_Registrar_Solicitud_Anulacion",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "596848",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Eduardo Tordecilla Paez"
     },
     {
       "i": "596872",
       "t": "419_PR_AONM_HU003_Gestionar_Autorizacion_o_Rechazo_Anulacion",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "596848",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Eduardo Tordecilla Paez"
     },
     {
       "i": "597843",
       "t": "419_PR_AONM_HU004_Procesar_Anulacion",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "596848",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Eduardo Tordecilla Paez"
     },
     {
       "i": "598044",
       "t": "419_PR_FI_HU001_Consultar_Validar_Deposito_FraccionamientoIndividual",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "598034",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Yuliana Delgado Osorio"
     },
     {
       "i": "598047",
       "t": "419_PR_FI_HU002_Registrar_FraccionamientoIndividual",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "598034",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Yuliana Delgado Osorio"
     },
     {
       "i": "598049",
@@ -6654,13 +6654,13 @@
     {
       "i": "598055",
       "t": "419_PR_FI_HU003_Autorizacion_Rechazo_FraccionamientoIndividual",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "598034",
       "ep": "585964",
-      "r": "Hellen Alejandra Rincon Soler"
+      "r": "Yuliana Delgado Osorio"
     },
     {
       "i": "598062",
@@ -6775,10 +6775,10 @@
     {
       "i": "598425",
       "t": "419_PB_TEC002_Arquitectura_Tecnologica",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "598034",
       "ep": "585964",
       "r": "Yuliana Delgado Osorio"
@@ -6914,8 +6914,8 @@
     "n_feature_con_hu": 70,
     "feature_sin_hu": 106,
     "hu_omitidas": 0,
-    "pct_global": 0.7952,
-    "term_global": 123,
+    "pct_global": 0.8027,
+    "term_global": 125,
     "feature_sin_frente": 2,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 1,
@@ -6924,7 +6924,7 @@
     "feature_removidas_excluidas": 0
   },
   "cmi": {
-    "tactico": 0.2603,
+    "tactico": 0.2624,
     "estrategico": 0.1387,
     "n": 173,
     "d": 24,
@@ -6934,25 +6934,25 @@
     "feat_ent": 24,
     "hu_total": 399,
     "buckets": {
-      "100": 123,
+      "100": 125,
       "75": 152,
-      "50": 20,
-      "20": 65,
-      "0": 39
+      "50": 16,
+      "20": 75,
+      "0": 31
     },
     "hu_buckets": {
-      "100": 123,
+      "100": 125,
       "75": 152,
-      "50": 20,
-      "20": 65,
-      "0": 39
+      "50": 16,
+      "20": 75,
+      "0": 31
     },
     "feat_buckets": {
       "100": 24,
       "75": 20,
-      "50": 4,
-      "20": 11,
-      "0": 114
+      "50": 3,
+      "20": 14,
+      "0": 112
     },
     "n_con_hu": 70,
     "n_sin_hu": 103,

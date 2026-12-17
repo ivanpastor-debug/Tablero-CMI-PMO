@@ -1,16 +1,16 @@
 {
   "codigo": "420",
-  "corte": "2026-12-16",
-  "generado": "2026-12-16 15:40",
-  "archivo": "HU_420_20261216.csv",
+  "corte": "2026-12-17",
+  "generado": "2026-12-17 10:17",
+  "archivo": "HU_420_20261217.csv",
   "epics": [
     {
       "i": "357078",
       "t": "Cuentas médicas",
       "n_f": 14,
-      "n": 197,
+      "n": 199,
       "term": 153,
-      "pct": 0.902
+      "pct": 0.895
     },
     {
       "i": "357729",
@@ -211,6 +211,18 @@
       "tac": 0.9583
     },
     {
+      "i": "382413",
+      "t": "Conciliación",
+      "e": "1. En Planeacion",
+      "ep": "357078",
+      "ept": "Cuentas médicas",
+      "n": 23,
+      "term": 14,
+      "pct": 0.8174,
+      "n_pct": 23,
+      "tac": 0.713
+    },
+    {
       "i": "358512",
       "t": "Radicación de facturas",
       "e": "1. En Planeacion",
@@ -221,18 +233,6 @@
       "pct": 0.9773,
       "n_pct": 22,
       "tac": 0.9636
-    },
-    {
-      "i": "382413",
-      "t": "Conciliación",
-      "e": "1. En Planeacion",
-      "ep": "357078",
-      "ept": "Cuentas médicas",
-      "n": 21,
-      "term": 14,
-      "pct": 0.8762,
-      "n_pct": 21,
-      "tac": 0.781
     },
     {
       "i": "357083",
@@ -7674,7 +7674,7 @@
       "v": 0.5,
       "f": "382413",
       "ep": "357078",
-      "r": "orlando perez"
+      "r": "Francisco Jose Hernandez Cordero"
     },
     {
       "i": "594202",
@@ -7685,7 +7685,7 @@
       "v": 0.5,
       "f": "382413",
       "ep": "357078",
-      "r": "orlando perez"
+      "r": "Francisco Jose Hernandez Cordero"
     },
     {
       "i": "594214",
@@ -7696,7 +7696,7 @@
       "v": 0.5,
       "f": "358673",
       "ep": "358672",
-      "r": "orlando perez"
+      "r": "David Fernando Amador Montaño"
     },
     {
       "i": "594566",
@@ -7707,7 +7707,7 @@
       "v": 0.5,
       "f": "377082",
       "ep": "357078",
-      "r": "orlando perez"
+      "r": "Javier Francisco Rios Erazo"
     },
     {
       "i": "594571",
@@ -7718,7 +7718,7 @@
       "v": 0.5,
       "f": "391351",
       "ep": "357078",
-      "r": "orlando perez"
+      "r": "Javier Francisco Rios Erazo"
     },
     {
       "i": "595026",
@@ -7762,7 +7762,7 @@
       "v": 0.5,
       "f": "358512",
       "ep": "357078",
-      "r": "orlando perez"
+      "r": "Javier Francisco Rios Erazo"
     },
     {
       "i": "601256",
@@ -7784,31 +7784,51 @@
       "v": 0.2,
       "f": "382413",
       "ep": "357078",
-      "r": "Alba Lucero Tangarife Camargo",
-      "az": 1
+      "r": "Alba Lucero Tangarife Camargo"
+    },
+    {
+      "i": "603171",
+      "t": "HU0751_Positiva_Conciliación_Conciliación_Unilateral_V2",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "382413",
+      "ep": "357078",
+      "r": "Alba Lucero Tangarife Camargo"
+    },
+    {
+      "i": "603174",
+      "t": "HU0047_Positiva_Listado_Gestión_Conciliación_V3",
+      "e": "1. En Planeacion",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "382413",
+      "ep": "357078",
+      "r": "Alba Lucero Tangarife Camargo"
     }
   ],
   "kpi": {
-    "n_hu": 627,
-    "n_hu_activas": 627,
+    "n_hu": 629,
+    "n_hu_activas": 629,
     "hu_sin_feature": 0,
     "n_feature": 62,
     "n_epic": 16,
     "n_feature_con_hu": 57,
     "feature_sin_hu": 5,
     "hu_omitidas": 0,
-    "pct_global": 0.9453,
+    "pct_global": 0.9429,
     "term_global": 550,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 34,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
-    "feature_removidas_excluidas": 0,
-    "hu_desde_api_azure": 1
+    "feature_removidas_excluidas": 0
   },
   "cmi": {
-    "tactico": 0.823,
+    "tactico": 0.8219,
     "estrategico": 0.5645,
     "n": 62,
     "d": 35,
@@ -7816,25 +7836,25 @@
     "isEpics": false,
     "feat_total": 62,
     "feat_ent": 35,
-    "hu_total": 627,
+    "hu_total": 629,
     "buckets": {
       "100": 550,
       "75": 0,
       "50": 41,
       "20": 9,
-      "0": 27
+      "0": 29
     },
     "hu_buckets": {
       "100": 550,
       "75": 0,
       "50": 41,
       "20": 9,
-      "0": 27
+      "0": 29
     },
     "feat_buckets": {
       "100": 35,
-      "75": 15,
-      "50": 4,
+      "75": 14,
+      "50": 5,
       "20": 1,
       "0": 7
     },
