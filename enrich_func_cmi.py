@@ -269,6 +269,60 @@ def alinear_estructura(data, cod, estructura):
 TIPOS_HU_AZURE = ("User Story", "Product Backlog Item", "Historia Técnica", "Entregable Documental")
 
 
+# Funcionalidades que llegan a un subproyecto solo porque alguna de sus HU (del otro proyecto Azure) cuelga de ellas.
+# 355 → 416 (decisión del usuario 17-dic-2026): 345796 416_AP_Emisión aparecía en 355 y en 416 y el POS la contaba dos
+# veces (65 en vez de 64). Se quitan del 355 y sus HU pasan a la misma funcionalidad en el 416.
+DUEÑO_FEATURE = {'355': '416'}
+
+
+def separar_features_ajenas(data, cod, estructura):
+    """Quita de `data` las Features que en Azure pertenecen al proyecto dueño (DUEÑO_FEATURE) y devuelve sus HU."""
+    dueño = DUEÑO_FEATURE.get(cod)
+    if not dueño:
+        return []
+    az = estructura.get(dueño) or []
+    ajenas = {x['i'] for x in az if x.get('w') == 'Feature'}
+    epics_ajenas = {x['i'] for x in az if x.get('w') == 'Epic'}
+    feats = data.get('features') or []
+    quitar = {str(f.get('i')) for f in feats if str(f.get('i')) in ajenas}
+    if not quitar:
+        return []
+    data['features'] = [f for f in feats if str(f.get('i')) not in quitar]
+    movidas = [h for h in (data.get('hus') or []) if str(h.get('f')) in quitar]
+    data['hus'] = [h for h in (data.get('hus') or []) if str(h.get('f')) not in quitar]
+    con_f = {str(f.get('ep')) for f in data['features']}
+    data['epics'] = [e for e in (data.get('epics') or []) if not (str(e.get('i')) in epics_ajenas and str(e.get('i')) not in con_f)]
+    kpi = data.get('kpi')
+    if isinstance(kpi, dict):
+        kpi['n_feature'] = len(data['features'])
+        kpi['n_hu'] = len(data['hus']); kpi['n_hu_activas'] = sum(1 for h in data['hus'] if h.get('a') != 0)
+        kpi['n_feature_con_hu'] = sum(1 for f in data['features'] if (f.get('n') or 0) > 0)
+        kpi['feature_sin_hu'] = sum(1 for f in data['features'] if not (f.get('n') or 0))
+        kpi['n_epic'] = len([e for e in data['epics'] if e.get('i') != '_sin_frente'])
+    print(f"  [{cod}] Funcionalidades del {dueño} quitadas (duplicadas en POS): {sorted(quitar)}; {len(movidas)} HU pasan al {dueño}")
+    return movidas
+
+
+def recibir_hus_ajenas(data, hus):
+    """Agrega al proyecto dueño las HU que colgaban de sus Features desde el otro subproyecto."""
+    feats = {str(f.get('i')): f for f in data.get('features') or []}
+    ya = {str(h.get('i')) for h in data.get('hus') or []}
+    n = 0
+    for h in hus:
+        f = feats.get(str(h.get('f')))
+        if not f or str(h.get('i')) in ya:
+            continue
+        h = dict(h); h['ep'] = f.get('ep'); data.setdefault('hus', []).append(h); n += 1
+        act = [x for x in data['hus'] if str(x.get('f')) == str(f.get('i')) and x.get('a') != 0]
+        vs = [x['v'] for x in act if x.get('v') is not None]
+        f['n'], f['n_pct'] = len(act), len(vs)
+        f['pct'] = round(sum(vs) / len(vs), 4) if vs else None
+        f['term'] = sum(1 for v in vs if v >= 0.999)
+    if n and isinstance(data.get('kpi'), dict):
+        data['kpi']['n_hu'] = len(data['hus']); data['kpi']['n_hu_activas'] = sum(1 for x in data['hus'] if x.get('a') != 0)
+    return n
+
+
 def incorporar_hus_azure(data, cod, estructura):
     """Agrega las HU VIGENTES de Azure (leídas por API) que no trae el export de Tableros y que cuelgan
     directamente de una funcionalidad del árbol (decisión PMO 09-dic-2026). Etapa/avance/activa se toman de
@@ -684,6 +738,7 @@ def main():
     # 1. Procesar cada archivo individual de detalle de funcionalidades
     json_files = glob.glob(os.path.join(data_func_dir, '*.json'))
     det_por_cod = {}  # detalle ya enriquecido de 355 y 416, para armar el árbol unificado POS
+    hus_para_dueño = {}  # HU de Features ajenas (p. ej. 355 → 416) que se entregan al proyecto dueño
     for path in sorted(json_files):
         with open(path, 'r', encoding='utf-8-sig') as f:
             data = json.load(f)
@@ -702,6 +757,11 @@ def main():
         n_hu_az, n_f_hu_az = incorporar_hus_azure(data, cod, estructura_az)
         if n_hu_az:
             print(f"  [{cod}] HU incorporadas desde la API de Azure: {n_hu_az} en {n_f_hu_az} funcionalidades")
+        if cod in DUEÑO_FEATURE:
+            hus_para_dueño.setdefault(DUEÑO_FEATURE[cod], []).extend(separar_features_ajenas(data, cod, estructura_az))
+        if hus_para_dueño.get(cod):
+            n_rec = recibir_hus_ajenas(data, hus_para_dueño[cod])
+            print(f"  [{cod}] HU recibidas de otro subproyecto: {n_rec}")
         if cod in index_data.get('proyectos', {}) and data.get('kpi'):
             index_data['proyectos'][cod]['kpi'] = data['kpi']
 

@@ -77,14 +77,6 @@
       "pct": 0.4545
     },
     {
-      "i": "345824",
-      "t": "416_Accidentes Personales",
-      "n_f": 1,
-      "n": 1,
-      "term": 0,
-      "pct": 0.3
-    },
-    {
       "i": "548339",
       "t": "416_Arandas - Incidentes y Requerimientos Producción",
       "e": "2. En Curso",
@@ -679,18 +671,6 @@
       "pct": 0.322,
       "n_pct": 5,
       "tac": 0.15
-    },
-    {
-      "i": "345796",
-      "t": "416_AP_Emisión",
-      "e": "2. En Curso",
-      "ep": "345824",
-      "ept": "416_Accidentes Personales",
-      "n": 1,
-      "term": 0,
-      "pct": 0.3,
-      "n_pct": 1,
-      "tac": 0.0
     },
     {
       "i": "388795",
@@ -13094,17 +13074,6 @@
       "r": "Andrés Stick Melo Figueroa"
     },
     {
-      "i": "585364",
-      "t": "416_AP_ EMI_HU807_Modulo Autorización de Políticas de suscripción",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.3,
-      "f": "345796",
-      "ep": "345824",
-      "r": "Jhon Alexander Quiroga"
-    },
-    {
       "i": "585379",
       "t": "416_CV_EMI_HU230_CREAR SOLICITUD DE PÓLIZA A PARTIR DE COTIZACIÓN",
       "e": "Bloqueado",
@@ -13404,12 +13373,12 @@
     }
   ],
   "kpi": {
-    "n_hu": 1145,
-    "n_hu_activas": 1145,
+    "n_hu": 1144,
+    "n_hu_activas": 1144,
     "hu_sin_feature": 67,
-    "n_feature": 57,
-    "n_epic": 12,
-    "n_feature_con_hu": 52,
+    "n_feature": 56,
+    "n_epic": 11,
+    "n_feature_con_hu": 51,
     "feature_sin_hu": 5,
     "hu_omitidas": 0,
     "pct_global": 0.6673,
@@ -13423,42 +13392,42 @@
     "hu_desde_api_azure": 12
   },
   "cmi": {
-    "tactico": 0.3376,
+    "tactico": 0.3437,
     "estrategico": 0.0,
-    "n": 57,
+    "n": 56,
     "d": 0,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 57,
+    "feat_total": 56,
     "feat_ent": 0,
-    "hu_total": 1078,
+    "hu_total": 1077,
     "buckets": {
       "100": 279,
       "75": 337,
       "50": 0,
       "20": 98,
-      "0": 364
+      "0": 363
     },
     "hu_buckets": {
       "100": 279,
       "75": 337,
       "50": 0,
       "20": 98,
-      "0": 364
+      "0": 363
     },
     "feat_buckets": {
       "100": 0,
       "75": 7,
       "50": 16,
       "20": 12,
-      "0": 22
+      "0": 21
     },
-    "n_con_hu": 52,
+    "n_con_hu": 51,
     "n_sin_hu": 5,
     "n_cerr_sin_hu": 0,
     "n_cerr_sin_hu_cuentan": 0,
     "cerr_sin_hu_cuentan": [],
     "n_fuera_ind": 0,
-    "n_vigentes": 57
+    "n_vigentes": 56
   }
 }
