@@ -1,7 +1,7 @@
 {
   "codigo": "POS",
   "corte": "2026-12-18",
-  "generado": "2026-12-18 10:29",
+  "generado": "2026-12-18 12:23",
   "archivo": "Consolidado Positiva Core (355 + 416 · 2026-12-18)",
   "epics": [
     {
@@ -16,9 +16,9 @@
       "i": "397818",
       "t": "416_Transversales",
       "n_f": 5,
-      "n": 165,
+      "n": 163,
       "term": 42,
-      "pct": 0.6624
+      "pct": 0.6646
     },
     {
       "i": "559751",
@@ -166,11 +166,11 @@
       "e": "2. En Curso",
       "ep": "397818",
       "ept": "416_Transversales",
-      "n": 54,
+      "n": 53,
       "term": 15,
-      "pct": 0.7617,
-      "n_pct": 54,
-      "tac": 0.6519
+      "pct": 0.7609,
+      "n_pct": 53,
+      "tac": 0.65
     },
     {
       "i": "226092",
@@ -214,11 +214,11 @@
       "e": "2. En Curso",
       "ep": "397818",
       "ept": "416_Transversales",
-      "n": 38,
+      "n": 37,
       "term": 16,
-      "pct": 0.6721,
-      "n_pct": 38,
-      "tac": 0.5158
+      "pct": 0.6857,
+      "n_pct": 37,
+      "tac": 0.5297
     },
     {
       "i": "226113",
@@ -2277,17 +2277,6 @@
       "f": null,
       "ep": null,
       "r": "Cristian David Franco Camacho"
-    },
-    {
-      "i": "307872",
-      "t": "416_REA_HU350 Estados de los contratos de reaseguros",
-      "e": "8. Esperando Despliegue QA-UAT",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.8,
-      "f": "400816",
-      "ep": "397818",
-      "r": "Juan Sifontez"
     },
     {
       "i": "307918",
@@ -8261,17 +8250,6 @@
       "f": "559811",
       "ep": "397818",
       "r": "JENIFER AYALA AGUILAR"
-    },
-    {
-      "i": "482571",
-      "t": "416_REFACT_EV_VG_ RECA_HU0222_Reporte de Aplicación",
-      "e": "4. Refinamiento",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.17,
-      "f": "559811",
-      "ep": "397818",
-      "r": ""
     },
     {
       "i": "482573",
@@ -16870,8 +16848,8 @@
     }
   ],
   "kpi": {
-    "n_hu": 1439,
-    "n_hu_activas": 1439,
+    "n_hu": 1437,
+    "n_hu_activas": 1437,
     "hu_sin_feature": 65,
     "n_feature": 64,
     "n_epic": 13,
@@ -16884,10 +16862,10 @@
     "feature_100_sin_cerrar": 1,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
-    "pct_global": 0.605
+    "pct_global": 0.6052
   },
   "cmi": {
-    "tactico": 0.3317,
+    "tactico": 0.3319,
     "estrategico": 0.0,
     "n": 64,
     "d": 0,
@@ -16895,20 +16873,20 @@
     "isEpics": false,
     "feat_total": 64,
     "feat_ent": 0,
-    "hu_total": 1374,
+    "hu_total": 1372,
     "buckets": {
       "100": 280,
-      "75": 415,
+      "75": 414,
       "50": 0,
       "20": 114,
-      "0": 565
+      "0": 564
     },
     "hu_buckets": {
       "100": 280,
-      "75": 415,
+      "75": 414,
       "50": 0,
       "20": 114,
-      "0": 565
+      "0": 564
     },
     "feat_buckets": {
       "100": 0,

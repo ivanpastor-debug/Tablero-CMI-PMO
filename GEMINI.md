@@ -1756,10 +1756,10 @@ Desde el 18-dic-2026, por decisión del usuario, el CMI mide **todas las épicas
 - **453:** entran los CU transversales del Foco A.
 - **Cerradas o entregadas sin HU:** cuentan con 0% en todos los proyectos.
 
-Resultado al corte del 18-dic: 2.459 funcionalidades en el CMI frente a 2.458 en Azure. La diferencia es la 194933 del 348, que tiene 1 HU en el 348 pero no figura como Feature del proyecto en Azure.
+Además, el tablero queda tal como está en Azure: sale toda funcionalidad o épica que no exista como vigente en el proyecto de Azure (`quitar_ausentes_azure`; p. ej. 348 · 194933 «Limpieza Datos» y su épica 194925). Al corte del 18-dic los 18 proyectos cuadran 1 a 1 con Azure en épicas y funcionalidades (348 = 148).
 
 Variaciones (antes → ahora; universo, táctico y estratégico):
-- **348:** universo 20 → 149; táctico 84,77% → 27,70%; estratégico 60,00% → 18,12%.
+- **348:** universo 20 → 148; táctico 84,77% → 27,89%; estratégico 60,00% → 18,24%.
 - **421:** universo 132 → 151; táctico 55,64% → 56,54%; estratégico 18,18% → 21,19%.
 - **005:** universo 79 → 93; táctico 66,81% → 57,02%.
 - **397:** universo 205 → 234; táctico 84,83% → 74,31%.

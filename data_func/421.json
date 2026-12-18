@@ -1,16 +1,16 @@
 {
   "codigo": "421",
   "corte": "2026-12-18",
-  "generado": "2026-12-18 10:29",
+  "generado": "2026-12-18 12:23",
   "archivo": "HU_421_20261218.csv",
   "epics": [
     {
       "i": "83469",
       "t": "Afiliaciones y Novedades",
       "n_f": 71,
-      "n": 502,
+      "n": 501,
       "term": 293,
-      "pct": 0.8467
+      "pct": 0.8481
     },
     {
       "i": "83437",
@@ -71,11 +71,11 @@
       "e": "1. En Planeacion",
       "ep": "83503",
       "ept": "Funcionalidades Transversales",
-      "n": 93,
-      "term": 87,
-      "pct": 0.9645,
-      "n_pct": 93,
-      "tac": 0.9516
+      "n": 89,
+      "term": 85,
+      "pct": 0.9674,
+      "n_pct": 89,
+      "tac": 0.9551
     },
     {
       "i": "417212",
@@ -515,10 +515,10 @@
       "e": "1. En Planeacion",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
-      "n": 10,
+      "n": 9,
       "term": 0,
-      "pct": 0.208,
-      "n_pct": 10,
+      "pct": 0.2122,
+      "n_pct": 9,
       "tac": 0.0
     },
     {
@@ -1438,7 +1438,7 @@
     {
       "i": "308762",
       "t": "Afiliaciones y Novedades",
-      "e": "2. En Curso",
+      "e": "RQC",
       "ep": "308761",
       "ept": "Requerimientos Contractuales",
       "n": 0,
@@ -1451,7 +1451,7 @@
     {
       "i": "309405",
       "t": "Recaudo y Cartera",
-      "e": "3. Entregado",
+      "e": "RQC",
       "ep": "308761",
       "ept": "Requerimientos Contractuales",
       "n": 0,
@@ -1477,7 +1477,7 @@
     {
       "i": "419662",
       "t": "Transversales: N/A cliente",
-      "e": "2. En Curso",
+      "e": "RQC",
       "ep": "308761",
       "ept": "Requerimientos Contractuales",
       "n": 0,
@@ -1915,6 +1915,18 @@
       "n_pct": 0,
       "az": 1,
       "tac": 0.0
+    },
+    {
+      "i": "605959",
+      "t": "Ciberseguridad - Vlnerabilidades",
+      "e": "2. En Curso",
+      "ep": "83503",
+      "ept": "Funcionalidades Transversales",
+      "n": 4,
+      "term": 2,
+      "pct": 0.9,
+      "n_pct": 4,
+      "tac": 0.875
     }
   ],
   "hus": [
@@ -11033,7 +11045,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "417232",
+      "f": "605959",
       "ep": "83503",
       "r": "Arnold Joan Brinez Tamara"
     },
@@ -12870,7 +12882,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "417232",
+      "f": "605959",
       "ep": "83503",
       "r": "Jhon Fredy Torres Peña"
     },
@@ -12936,7 +12948,7 @@
       "p": "DESARROLLO",
       "a": 1,
       "v": 0.8,
-      "f": "417232",
+      "f": "605959",
       "ep": "83503",
       "r": "Jhon Fredy Torres Peña"
     },
@@ -13585,7 +13597,7 @@
       "p": "EN PRODUCCIÓN",
       "a": 1,
       "v": 1.0,
-      "f": "417232",
+      "f": "605959",
       "ep": "83503",
       "r": "Jose Luis Monasterio Yeguez"
     },
@@ -14250,17 +14262,6 @@
       "r": "Paola Peña"
     },
     {
-      "i": "597813",
-      "t": "HU004 - Documentos obligatorios en la afiliación por traslado",
-      "e": "4. Refinamiento",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.17,
-      "f": "574118",
-      "ep": "83469",
-      "r": "Luis Rosemberg Zambrano Guerrero"
-    },
-    {
       "i": "597816",
       "t": "HU005 - Copia del correo de bienvenida a suscripcion@positiva.gov.co",
       "e": "4. Refinamiento",
@@ -14790,65 +14791,60 @@
     }
   ],
   "kpi": {
-    "n_hu": 1170,
-    "n_hu_activas": 1170,
+    "n_hu": 1169,
+    "n_hu_activas": 1169,
     "hu_sin_feature": 1,
-    "n_feature": 151,
+    "n_feature": 152,
     "n_epic": 7,
-    "n_feature_con_hu": 112,
+    "n_feature_con_hu": 113,
     "feature_sin_hu": 39,
     "hu_omitidas": 0,
-    "pct_global": 0.8461,
+    "pct_global": 0.8467,
     "term_global": 700,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 13,
     "feature_estado_ajeno": 0,
     "feature_removido_con_hu": 0,
-    "feature_removidas_excluidas": 1
+    "feature_removidas_excluidas": 1,
+    "hu_desde_api_azure": 0
   },
   "cmi": {
-    "tactico": 0.5654,
-    "estrategico": 0.2119,
-    "n": 151,
+    "tactico": 0.5675,
+    "estrategico": 0.2105,
+    "n": 152,
     "d": 32,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 151,
+    "feat_total": 152,
     "feat_ent": 32,
-    "hu_total": 1169,
+    "hu_total": 1168,
     "buckets": {
       "100": 700,
       "75": 278,
       "50": 0,
       "20": 26,
-      "0": 165
+      "0": 164
     },
     "hu_buckets": {
       "100": 700,
       "75": 278,
       "50": 0,
       "20": 26,
-      "0": 165
+      "0": 164
     },
     "feat_buckets": {
       "100": 32,
-      "75": 53,
+      "75": 54,
       "50": 8,
       "20": 9,
       "0": 49
     },
-    "n_con_hu": 112,
+    "n_con_hu": 113,
     "n_sin_hu": 39,
     "n_cerr_sin_hu": 0,
-    "n_cerr_sin_hu_cuentan": 4,
+    "n_cerr_sin_hu_cuentan": 3,
     "cerr_sin_hu_cuentan": [
-      {
-        "i": "309405",
-        "t": "Recaudo y Cartera",
-        "e": "3. Entregado",
-        "ept": "Requerimientos Contractuales"
-      },
       {
         "i": "586996",
         "t": "095_RyC_Administrativos",
@@ -14869,7 +14865,7 @@
       }
     ],
     "n_fuera_ind": 0,
-    "n_vigentes": 151
+    "n_vigentes": 152
   },
   "rqc": {
     "corte": "2026-12-18",

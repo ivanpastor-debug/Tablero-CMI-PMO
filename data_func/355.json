@@ -1,7 +1,7 @@
 {
   "codigo": "355",
   "corte": "2026-12-18",
-  "generado": "2026-12-18 10:29",
+  "generado": "2026-12-18 12:23",
   "archivo": "HU_355_20261218.csv",
   "epics": [
     {
@@ -16,9 +16,9 @@
       "i": "397818",
       "t": "416_Transversales",
       "n_f": 5,
-      "n": 165,
+      "n": 163,
       "term": 42,
-      "pct": 0.6624
+      "pct": 0.6646
     },
     {
       "i": "559751",
@@ -150,11 +150,11 @@
       "e": "2. En Curso",
       "ep": "397818",
       "ept": "416_Transversales",
-      "n": 54,
+      "n": 53,
       "term": 15,
-      "pct": 0.7617,
-      "n_pct": 54,
-      "tac": 0.6519
+      "pct": 0.7609,
+      "n_pct": 53,
+      "tac": 0.65
     },
     {
       "i": "226092",
@@ -198,11 +198,11 @@
       "e": "2. En Curso",
       "ep": "397818",
       "ept": "416_Transversales",
-      "n": 38,
+      "n": 37,
       "term": 16,
-      "pct": 0.6721,
-      "n_pct": 38,
-      "tac": 0.5158
+      "pct": 0.6857,
+      "n_pct": 37,
+      "tac": 0.5297
     },
     {
       "i": "226113",
@@ -2164,17 +2164,6 @@
       "f": null,
       "ep": null,
       "r": "Cristian David Franco Camacho"
-    },
-    {
-      "i": "307872",
-      "t": "416_REA_HU350 Estados de los contratos de reaseguros",
-      "e": "8. Esperando Despliegue QA-UAT",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.8,
-      "f": "400816",
-      "ep": "397818",
-      "r": "Juan Sifontez"
     },
     {
       "i": "307918",
@@ -8150,17 +8139,6 @@
       "r": "JENIFER AYALA AGUILAR"
     },
     {
-      "i": "482571",
-      "t": "416_REFACT_EV_VG_ RECA_HU0222_Reporte de Aplicación",
-      "e": "4. Refinamiento",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.17,
-      "f": "559811",
-      "ep": "397818",
-      "r": ""
-    },
-    {
       "i": "482573",
       "t": "416_REFACT_TRANS_RECA_HU565_Creación de depósitos sin deudor_REV",
       "e": "5. Backlog General",
@@ -13559,15 +13537,15 @@
     }
   ],
   "kpi": {
-    "n_hu": 1150,
-    "n_hu_activas": 1150,
+    "n_hu": 1148,
+    "n_hu_activas": 1148,
     "hu_sin_feature": 65,
     "n_feature": 56,
     "n_epic": 11,
     "n_feature_con_hu": 51,
     "feature_sin_hu": 5,
     "hu_omitidas": 0,
-    "pct_global": 0.6777,
+    "pct_global": 0.6781,
     "term_global": 303,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -13578,7 +13556,7 @@
     "hu_desde_api_azure": 12
   },
   "cmi": {
-    "tactico": 0.3537,
+    "tactico": 0.3539,
     "estrategico": 0.0,
     "n": 56,
     "d": 0,
@@ -13586,20 +13564,20 @@
     "isEpics": false,
     "feat_total": 56,
     "feat_ent": 0,
-    "hu_total": 1085,
+    "hu_total": 1083,
     "buckets": {
       "100": 280,
-      "75": 366,
+      "75": 365,
       "50": 0,
       "20": 106,
-      "0": 333
+      "0": 332
     },
     "hu_buckets": {
       "100": 280,
-      "75": 366,
+      "75": 365,
       "50": 0,
       "20": 106,
-      "0": 333
+      "0": 332
     },
     "feat_buckets": {
       "100": 0,

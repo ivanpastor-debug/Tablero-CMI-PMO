@@ -266,6 +266,41 @@ def alinear_estructura(data, cod, estructura):
     return n_ep, n_f, n_par
 
 
+def quitar_ausentes_azure(data, cod, estructura):
+    """18-dic-2026 (decisión del usuario): el tablero queda tal como está en Azure. Quita las Features que no
+    existen como Feature vigente del proyecto en Azure (p. ej. la 348 · 194933, a la que apunta una HU pero que
+    la consulta del proyecto no devuelve), con sus HU, y las épicas que tampoco están en Azure.
+    Devuelve (features_quitadas, epicas_quitadas)."""
+    grupos = {'419': ['419-DEP', '419-RAMA'], '355': ['355', '416'], '416': ['355', '416']}
+    cods = grupos.get(cod, [cod])
+    if not all(estructura.get(c) for c in cods):
+        return 0, 0   # sin estructura de Azure para comparar (p. ej. 004): no se toca
+    az = [x for c in cods for x in estructura[c]]
+    f_az = {x['i'] for x in az if x['w'] == 'Feature' and not es_removido(x['e'])}
+    e_az = {x['i'] for x in az if x['w'] == 'Epic' and not es_removido(x['e'])}
+    feats = data.get('features') or []
+    fuera = {str(f.get('i')) for f in feats if str(f.get('i')) not in f_az}
+    data['features'] = [f for f in feats if str(f.get('i')) not in fuera]
+    data['hus'] = [h for h in (data.get('hus') or []) if str(h.get('f') or '') not in fuera]
+    usadas = {str(f.get('ep')) for f in data['features']}
+    eps = data.get('epics') or []
+    e_fuera = [e for e in eps if str(e.get('i')) not in e_az
+               and not (e.get('i') == '_sin_frente' and '_sin_frente' in usadas)]
+    data['epics'] = [e for e in eps if e not in e_fuera]
+    kpi = data.get('kpi')
+    if isinstance(kpi, dict) and (fuera or e_fuera):
+        fs, hus = data['features'], data['hus']
+        kpi.update({
+            'n_feature': len(fs),
+            'n_epic': len([e for e in data['epics'] if e.get('i') != '_sin_frente']),
+            'n_feature_con_hu': sum(1 for f in fs if (f.get('n') or 0) > 0),
+            'feature_sin_hu': sum(1 for f in fs if not (f.get('n') or 0)),
+            'n_hu': len(hus),
+            'n_hu_activas': sum(1 for h in hus if h.get('a') != 0),
+        })
+    return len(fuera), len(e_fuera)
+
+
 TIPOS_HU_AZURE = ("User Story", "Product Backlog Item", "Historia Técnica", "Entregable Documental")
 
 
@@ -791,6 +826,9 @@ def main():
         n_ep_az, n_f_az, n_par_az = alinear_estructura(data, cod, estructura_az)
         if n_ep_az or n_f_az or n_par_az:
             print(f"  [{cod}] Alineado a Azure: +{n_ep_az} épicas, +{n_f_az} funcionalidades sin HU, {n_par_az} frentes corregidos")
+        n_f_aus, n_e_aus = quitar_ausentes_azure(data, cod, estructura_az)
+        if n_f_aus or n_e_aus:
+            print(f"  [{cod}] Fuera por no existir en Azure: {n_f_aus} funcionalidades y {n_e_aus} épicas")
         n_hu_az, n_f_hu_az = incorporar_hus_azure(data, cod, estructura_az)
         if n_hu_az:
             print(f"  [{cod}] HU incorporadas desde la API de Azure: {n_hu_az} en {n_f_hu_az} funcionalidades")

@@ -45,7 +45,7 @@ Cada unidad de medición contractual es evaluada bajo los 5 cubos de la escala o
 > - **453:** entran los CU transversales del Foco A.
 > - **Cerradas o entregadas sin HU:** cuentan con 0% en todos los proyectos.
 >
-> Resultado al corte del 18-dic: 2.459 funcionalidades en el CMI frente a 2.458 en Azure. La diferencia es la 194933 del 348, que tiene 1 HU en el 348 pero no figura como Feature del proyecto en Azure.
+> Además, el tablero queda tal como está en Azure: sale toda funcionalidad o épica que no exista como vigente en el proyecto de Azure (`quitar_ausentes_azure`; p. ej. 348 · 194933 «Limpieza Datos» y su épica 194925). Al corte del 18-dic los 18 proyectos cuadran 1 a 1 con Azure en épicas y funcionalidades (348 = 148).
 > Las filas siguientes quedan como histórico.
 
 | Proyecto | Unidad de Gobierno CMI | Indicador Táctico | Indicador Estratégico | Regla de Negocio Específica |

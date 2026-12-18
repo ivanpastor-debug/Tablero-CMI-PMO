@@ -1,7 +1,7 @@
 {
   "codigo": "348",
   "corte": "2026-12-18",
-  "generado": "2026-12-18 10:30",
+  "generado": "2026-12-18 12:23",
   "archivo": "HU_348_20261218.csv",
   "epics": [
     {
@@ -83,14 +83,6 @@
       "n": 41,
       "term": 41,
       "pct": 1.0
-    },
-    {
-      "i": "194925",
-      "t": "4. Preparación & Limpieza de Datos",
-      "n_f": 1,
-      "n": 1,
-      "term": 0,
-      "pct": 0.2
     },
     {
       "i": "259197",
@@ -1306,18 +1298,6 @@
       "pct": 1.0,
       "n_pct": 1,
       "tac": 1.0
-    },
-    {
-      "i": "194933",
-      "t": "Limpieza Datos",
-      "e": "2. En Curso",
-      "ep": "194925",
-      "ept": "4. Preparación & Limpieza de Datos",
-      "n": 1,
-      "term": 0,
-      "pct": 0.2,
-      "n_pct": 1,
-      "tac": 0.0
     },
     {
       "i": "259198",
@@ -12348,17 +12328,6 @@
       "f": null,
       "ep": null,
       "r": "Lady Tatiana Mejía Lemus"
-    },
-    {
-      "i": "226371",
-      "t": "HU007_348_Limpieza, preparación y carga Lote 2 Juridica",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "194933",
-      "ep": "194925",
-      "r": "Carlos Arturo Redondo Hurtado"
     },
     {
       "i": "226393",
@@ -24473,12 +24442,12 @@
     }
   ],
   "kpi": {
-    "n_hu": 2048,
-    "n_hu_activas": 2048,
+    "n_hu": 2047,
+    "n_hu_activas": 2047,
     "hu_sin_feature": 30,
-    "n_feature": 149,
-    "n_epic": 13,
-    "n_feature_con_hu": 115,
+    "n_feature": 148,
+    "n_epic": 12,
+    "n_feature_con_hu": 114,
     "feature_sin_hu": 34,
     "hu_omitidas": 0,
     "pct_global": 0.4606,
@@ -24491,37 +24460,37 @@
     "feature_removidas_excluidas": 0
   },
   "cmi": {
-    "tactico": 0.277,
-    "estrategico": 0.1812,
-    "n": 149,
+    "tactico": 0.2789,
+    "estrategico": 0.1824,
+    "n": 148,
     "d": 27,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 149,
+    "feat_total": 148,
     "feat_ent": 27,
-    "hu_total": 2018,
+    "hu_total": 2017,
     "buckets": {
       "100": 481,
       "75": 0,
       "50": 45,
       "20": 366,
-      "0": 1126
+      "0": 1125
     },
     "hu_buckets": {
       "100": 481,
       "75": 0,
       "50": 45,
       "20": 366,
-      "0": 1126
+      "0": 1125
     },
     "feat_buckets": {
       "100": 27,
       "75": 3,
       "50": 7,
       "20": 20,
-      "0": 92
+      "0": 91
     },
-    "n_con_hu": 115,
+    "n_con_hu": 114,
     "n_sin_hu": 34,
     "n_cerr_sin_hu": 0,
     "n_cerr_sin_hu_cuentan": 2,
@@ -24540,6 +24509,6 @@
       }
     ],
     "n_fuera_ind": 0,
-    "n_vigentes": 149
+    "n_vigentes": 148
   }
 }
