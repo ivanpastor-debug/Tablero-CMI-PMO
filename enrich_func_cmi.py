@@ -195,7 +195,7 @@ def quitar_removidas(data, cod):
 
 
 # Proyectos cuyo alcance en el CMI lo recortó la PMO (solo se completan Features dentro de sus épicas medidas)
-ALCANCE_RECORTADO = {'348', '421'}
+ALCANCE_RECORTADO = set()   # 18-dic-2026: sin recortes (antes 348 y 421)
 
 
 def alinear_estructura(data, cod, estructura):
@@ -548,7 +548,9 @@ def fuera_indicadores(f, cod):
 # 384 (decisión del usuario 16-dic-2026): las 9 Entregadas/Cerradas en Azure sin HU entran con 0% (753 funcionalidades);
 #   sin HU no hay evidencia de avance. Si el equipo carga sus HU, se miden con la regla general.
 # 421 (decisión del usuario 16-dic-2026): igual, sus 3 cerradas sin HU entran con 0% (132 funcionalidades).
-CERR_SIN_HU_CUENTAN = {'384', '421'}
+# 18-dic-2026 (decisión del usuario): sin excepciones por proyecto; las cerradas sin HU cuentan en TODOS con 0%.
+CERR_SIN_HU_TODOS = True
+CERR_SIN_HU_CUENTAN = {'384', '421'}   # histórico; ya no limita
 
 
 def cerrada_sin_hu(f):
@@ -565,17 +567,13 @@ def calc_cmi_project(epics, features, cod, hus=None):
         e for e in (epics or [])
         if e.get('i') != '_sin_frente'
         and e.get('t') != '(sin frente)'
-        and 'seguimiento_transversal_linktic' not in str(e.get('t') or '').lower()
-        and str(e.get('i') or '') != '327682'
     ]
     # Denominador (decisión PMO 09-dic-2026): TODAS las funcionalidades vigentes del proyecto, tengan o no HU.
     # Las que aún no tienen HU (gestión no iniciada) entran con 0%, igual que los CU sin HU del 453.
     # Excepción: cerradas/entregadas en Azure sin HU no entran (cerrada_sin_hu).
     feats = [
         f for f in (features or [])
-        if not es_removido(f.get('e')) and (not cerrada_sin_hu(f) or str(cod) in CERR_SIN_HU_CUENTAN)
-        and 'seguimiento_transversal_linktic' not in str(f.get('ept') or '').lower()
-        and str(f.get('ep') or '') != '327682'
+        if not es_removido(f.get('e'))
         and not fuera_indicadores(f, cod)
     ]
     feat_tot = len(feats)
@@ -585,27 +583,13 @@ def calc_cmi_project(epics, features, cod, hus=None):
     #    Antes: valores fijos del Excel (97,06% / 91,18% sobre 34 frentes, rotulados como 57 épicas).
 
     # 2. 348: alcance recortado a las 2 épicas de certificación
-    if cod == '348':
-        target_epics = ['539569', '539200']
-        valid_epics = [e for e in (epics or []) if str(e.get('i') or '') in target_epics]
-        feats = [
-            f for f in (features or [])
-            if str(f.get('ep') or '') in target_epics and not es_removido(f.get('e')) and not cerrada_sin_hu(f)
-        ]
-        feat_tot = len(feats)
-        feat_ent = sum(1 for f in feats if (f.get('pct') or 0) >= 0.999)
+    # 348: desde el 18-dic-2026 (decisión del usuario) se mide todo lo no removido de Azure (antes: 2 épicas de certificación).
 
     # 419: desde el 09-dic-2026 (decisión PMO) se mide en vivo con la regla general sobre DEP + RAMA.
     #    Antes: táctico fijo 11,96% (hoja CMI) y estratégico = en producción / 466 contractuales.
 
     # 3. 421: BALÚ - Filtrar frentes de producto (Afiliaciones y Recaudo; excluir Transversales y Automatización QA)
-    if cod == '421':
-        excluded_epics = ['funcionalidades transversales', 'automatización_qa balu', 'automatizacion_qa balu']
-        feats = [
-            f for f in feats
-            if not any(ex in str(f.get('ept') or '').strip().lower() for ex in excluded_epics)
-        ]
-        feat_tot = len(feats)
+    # 421: desde el 18-dic-2026 (decisión del usuario) se mide todo lo no removido de Azure (antes: solo 2 frentes de producto).
 
     # 4. 416: desde el 09-dic-2026 (decisión PMO) se mide por FUNCIONALIDADES con la regla general, en vivo
     #    desde las HU. Antes: 2 "ramos" (épicas) con táctico fijo 29% y estratégico 0%.
@@ -653,7 +637,7 @@ def calc_cmi_project(epics, features, cod, hus=None):
 
         if hu_scores:
             avg_f = sum(hu_scores) / len(hu_scores)
-        elif str(cod) in CERR_SIN_HU_CUENTAN and cerrada_sin_hu(f):
+        elif (CERR_SIN_HU_TODOS or str(cod) in CERR_SIN_HU_CUENTAN) and cerrada_sin_hu(f):
             avg_f = 0.0   # cerrada en Azure sin HU: cuenta con 0% (alerta), no se toma el estado como entrega
         else:
             avg_f = escala_pmo(f.get('pct', 0.0), f.get('e', ''))
@@ -679,17 +663,10 @@ def calc_cmi_project(epics, features, cod, hus=None):
 
     # Conteos de alcance para la sección de funcionalidades (mismos filtros del cálculo)
     def _base(f):
-        if es_removido(f.get('e')) or 'seguimiento_transversal_linktic' in str(f.get('ept') or '').lower()                 or str(f.get('ep') or '') == '327682':
-            return False
-        if cod == '348' and str(f.get('ep') or '') not in ('539569', '539200'):
-            return False
-        if cod == '421' and any(x in str(f.get('ept') or '').strip().lower()
-                                for x in ('funcionalidades transversales', 'automatización_qa balu', 'automatizacion_qa balu')):
-            return False
-        return True
+        return not es_removido(f.get('e'))
     n_sin_hu = sum(1 for f in feats if not (f.get('n') or 0))
     cerr_all = [f for f in (features or []) if _base(f) and cerrada_sin_hu(f) and not fuera_indicadores(f, cod)]
-    cerr_cuentan = [f for f in cerr_all if str(cod) in CERR_SIN_HU_CUENTAN]
+    cerr_cuentan = [f for f in cerr_all if CERR_SIN_HU_TODOS or str(cod) in CERR_SIN_HU_CUENTAN]
     n_cerr_sin_hu = len(cerr_all) - len(cerr_cuentan)
     n_fuera_ind = sum(1 for f in (features or []) if _base(f) and fuera_indicadores(f, cod))
 
@@ -826,49 +803,6 @@ def main():
         if cod in index_data.get('proyectos', {}) and data.get('kpi'):
             index_data['proyectos'][cod]['kpi'] = data['kpi']
 
-        if cod == '421':
-            excluded_epics = ["funcionalidades transversales", "automatización_qa balu", "automatizacion_qa balu"]
-            valid_epics = [
-                e for e in (data.get("epics") or [])
-                if not any(ex in str(e.get("t") or "").strip().lower() for ex in excluded_epics)
-            ]
-            valid_epic_ids = {str(e.get("i")) for e in valid_epics}
-            valid_features = [
-                f for f in (data.get("features") or [])
-                if str(f.get("ep")) in valid_epic_ids
-                and not any(ex in str(f.get("ept") or "").strip().lower() for ex in excluded_epics)
-            ]
-            valid_feat_ids = {str(f.get("i")) for f in valid_features}
-            valid_hus = [
-                h for h in (data.get("hus") or [])
-                if str(h.get("f")) in valid_feat_ids
-            ]
-
-            n_hu = len(valid_hus)
-            n_hu_act = len([h for h in valid_hus if h.get("a") != 0])
-            term_global = sum(1 for h in valid_hus if (h.get("p") == "EN PRODUCCIÓN" or (h.get("v") is not None and h.get("v") >= 0.999)))
-
-            data["epics"] = valid_epics
-            data["features"] = valid_features
-            data["hus"] = valid_hus
-            data["kpi"] = {
-                "n_hu": n_hu,
-                "n_hu_activas": n_hu_act,
-                "hu_sin_feature": 0,
-                "n_feature": len(valid_features),
-                "n_epic": len(valid_epics),
-                "n_feature_con_hu": sum(1 for f in valid_features if (f.get("n", 0) or 0) > 0),
-                "feature_sin_hu": sum(1 for f in valid_features if (f.get("n", 0) or 0) == 0),
-                "hu_omitidas": sum(1 for h in valid_hus if h.get("a") == 0),
-                "pct_global": round(sum((f.get("pct", 0) or 0) * (f.get("n", 0) or 0) for f in valid_features) / sum(f.get("n", 0) or 0 for f in valid_features), 4) if valid_features else 0.0,
-                "term_global": term_global,
-                "feature_sin_frente": 0,
-                "hu_sin_frente": 0,
-                "feature_100_sin_cerrar": sum(1 for f in valid_features if (f.get("pct") or 0) >= 0.999 and not str(f.get("e", "")).startswith("4")),
-                "feature_estado_ajeno": 0,
-                "feature_removido_con_hu": 0,
-            }
-
         aplicar_homologacion(data, cod)
         if cod in HOMOLOGACION_ESTADOS and cod in index_data.get('proyectos', {}) and data.get('kpi'):
             index_data['proyectos'][cod]['kpi'] = data['kpi']
@@ -925,7 +859,7 @@ def main():
                 d421 = json.load(rf)
             if 'kpi' in d421:
                 index_data['proyectos']['421']['kpi'] = d421['kpi']
-                index_data['proyectos']['421']['archivo'] = f"Azure DevOps · {(d421.get('cmi') or {}).get('n', len(d421.get('features') or []))} Funcionalidades de Producto (2 Frentes)"
+                index_data['proyectos']['421']['archivo'] = f"Azure DevOps · {(d421.get('cmi') or {}).get('n', len(d421.get('features') or []))} Funcionalidades"
 
     with open(index_file, 'w', encoding='utf-8') as f:
         json.dump(index_data, f, ensure_ascii=False, indent=2)
@@ -1145,7 +1079,8 @@ def main():
         # Decisión del usuario 14-dic-2026: el táctico y el estratégico del 453 se miden sobre los CU de los focos
         # (los mismos de la tabla de cronograma por focos). Los transversales del Foco A (sin iteración o etapa
         # "10. Transversal") siguen visibles en el árbol y en fechas, pero NO entran al denominador.
-        cus_cmi = [c for c in cus_list if 'A' not in (c.get('trv') or [])]
+        # 18-dic-2026 (decisión del usuario): sin excepciones; los CU transversales del Foco A también cuentan.
+        cus_cmi = list(cus_list)
         n_cus_trv = len(cus_list) - len(cus_cmi)
         n_cus = len(cus_cmi)
         for cu in cus_cmi:

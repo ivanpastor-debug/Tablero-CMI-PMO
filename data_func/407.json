@@ -1,8 +1,8 @@
 {
   "codigo": "407",
-  "corte": "2026-12-17",
-  "generado": "2026-12-17 10:17",
-  "archivo": "HU_407_20261217.csv",
+  "corte": "2026-12-18",
+  "generado": "2026-12-18 10:30",
+  "archivo": "HU_407_20261218.csv",
   "epics": [
     {
       "i": "188047",
@@ -804,7 +804,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "228152",
@@ -816,7 +817,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "234559",
@@ -828,7 +830,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     }
   ],
   "hus": [
@@ -8431,13 +8434,13 @@
     "feature_removidas_excluidas": 4
   },
   "cmi": {
-    "tactico": 0.7409,
-    "estrategico": 0.6545,
-    "n": 55,
+    "tactico": 0.7026,
+    "estrategico": 0.6207,
+    "n": 58,
     "d": 36,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 55,
+    "feat_total": 58,
     "feat_ent": 36,
     "hu_total": 611,
     "buckets": {
@@ -8459,13 +8462,32 @@
       "75": 0,
       "50": 6,
       "20": 4,
-      "0": 9
+      "0": 12
     },
     "n_con_hu": 55,
-    "n_sin_hu": 0,
-    "n_cerr_sin_hu": 3,
-    "n_cerr_sin_hu_cuentan": 0,
-    "cerr_sin_hu_cuentan": [],
+    "n_sin_hu": 3,
+    "n_cerr_sin_hu": 0,
+    "n_cerr_sin_hu_cuentan": 3,
+    "cerr_sin_hu_cuentan": [
+      {
+        "i": "213788",
+        "t": "Diego Alejandro Sarmiento Vargas",
+        "e": "4. Cerrado",
+        "ept": "Seguimiento"
+      },
+      {
+        "i": "228152",
+        "t": "Andrés Palacio Sánchez",
+        "e": "4. Cerrado",
+        "ept": "Seguimiento"
+      },
+      {
+        "i": "234559",
+        "t": "Nicol  Steeven Gomez Marin",
+        "e": "4. Cerrado",
+        "ept": "Seguimiento"
+      }
+    ],
     "n_fuera_ind": 0,
     "n_vigentes": 58
   }

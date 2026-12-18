@@ -1,8 +1,8 @@
 {
   "codigo": "005",
-  "corte": "2026-12-17",
-  "generado": "2026-12-17 10:17",
-  "archivo": "HU_005_20261217.csv",
+  "corte": "2026-12-18",
+  "generado": "2026-12-18 10:30",
+  "archivo": "HU_005_20261218.csv",
   "epics": [
     {
       "i": "2227",
@@ -18,7 +18,7 @@
       "n_f": 17,
       "n": 69,
       "term": 36,
-      "pct": 0.7581
+      "pct": 0.7501
     },
     {
       "i": "578",
@@ -42,7 +42,7 @@
       "n_f": 1,
       "n": 2,
       "term": 0,
-      "pct": 0.5
+      "pct": 0.25
     },
     {
       "i": "153",
@@ -309,9 +309,9 @@
       "ept": "Evolutivos",
       "n": 3,
       "term": 0,
-      "pct": 0.6,
+      "pct": 0.3,
       "n_pct": 3,
-      "tac": 0.2
+      "tac": 0.0
     },
     {
       "i": "2935",
@@ -417,9 +417,9 @@
       "ept": "Épica de gestión",
       "n": 2,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.25,
       "n_pct": 2,
-      "tac": 0.2
+      "tac": 0.1
     },
     {
       "i": "2549",
@@ -561,9 +561,9 @@
       "ept": "Evolutivos",
       "n": 1,
       "term": 0,
-      "pct": 0.6,
+      "pct": 0.95,
       "n_pct": 1,
-      "tac": 0.2
+      "tac": 0.75
     },
     {
       "i": "646",
@@ -863,7 +863,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "90",
@@ -875,7 +876,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "92",
@@ -887,7 +889,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "105",
@@ -899,7 +902,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "109",
@@ -911,7 +915,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "110",
@@ -923,7 +928,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "121",
@@ -1052,7 +1058,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "2984",
@@ -1064,7 +1071,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "2986",
@@ -1076,7 +1084,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "2989",
@@ -1088,7 +1097,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "3127",
@@ -1100,7 +1110,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "3136",
@@ -1112,7 +1123,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "3275",
@@ -1136,7 +1148,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "4471",
@@ -1187,7 +1200,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     }
   ],
   "hus": [
@@ -1590,10 +1604,10 @@
     {
       "i": "200",
       "t": "HU-SGDEA-TUT-01 - Adición de nuevas columnas al reporte de tutelas",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "9. Esperando Despliegue UAT-PROD",
+      "p": "PENDIENTE POR DESPLEGAR EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.6,
+      "v": 0.95,
       "f": "99",
       "ep": "82",
       "r": "Dario Lopez"
@@ -2217,10 +2231,10 @@
     {
       "i": "647",
       "t": "Tareas y Bugs transversales de Docum - Dev",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "New",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.5,
+      "v": 0.0,
       "f": "1462",
       "ep": "568",
       "r": "jhan.rivero 3tcapital.co"
@@ -2267,7 +2281,7 @@
       "v": 0.17,
       "f": "793",
       "ep": "2227",
-      "r": "Jairo Tibaquira"
+      "r": "Esteban Pallares"
     },
     {
       "i": "877",
@@ -2382,13 +2396,13 @@
     {
       "i": "1754",
       "t": "HU-PE-01 Configurar la vigencia de la regla PQRD Express y los departamentos cobijados",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.3,
       "f": "1753",
       "ep": "82",
-      "r": "Mery Rojas"
+      "r": "Dario Lopez"
     },
     {
       "i": "1994",
@@ -4263,24 +4277,24 @@
     {
       "i": "4865",
       "t": "HU-PE-02 Registrar automáticamente como PQRD Express las quejas y reclamos de los departamentos cobijados",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.3,
       "f": "1753",
       "ep": "82",
-      "r": "Mery Rojas"
+      "r": "Dario Lopez"
     },
     {
       "i": "4868",
       "t": "HU-PE-03 Consultar la evidencia de la conversión a PQRD Express en el detalle del radicado",
-      "e": "7.1 Pruebas QA",
-      "p": "QA",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.3,
       "f": "1753",
       "ep": "82",
-      "r": "Mery Rojas"
+      "r": "Dario Lopez"
     },
     {
       "i": "4886",
@@ -4584,7 +4598,7 @@
     "n_feature_con_hu": 67,
     "feature_sin_hu": 26,
     "hu_omitidas": 0,
-    "pct_global": 0.823,
+    "pct_global": 0.8196,
     "term_global": 200,
     "feature_sin_frente": 11,
     "hu_sin_frente": 0,
@@ -4595,41 +4609,126 @@
     "hu_desde_api_azure": 17
   },
   "cmi": {
-    "tactico": 0.6681,
-    "estrategico": 0.5823,
-    "n": 79,
+    "tactico": 0.5702,
+    "estrategico": 0.4946,
+    "n": 93,
     "d": 46,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 79,
+    "feat_total": 93,
     "feat_ent": 46,
     "hu_total": 305,
     "buckets": {
       "100": 200,
-      "75": 32,
+      "75": 33,
       "50": 0,
-      "20": 18,
-      "0": 55
+      "20": 13,
+      "0": 59
     },
     "hu_buckets": {
       "100": 200,
-      "75": 32,
+      "75": 33,
       "50": 0,
-      "20": 18,
-      "0": 55
+      "20": 13,
+      "0": 59
     },
     "feat_buckets": {
       "100": 46,
-      "75": 5,
+      "75": 6,
       "50": 1,
-      "20": 8,
-      "0": 19
+      "20": 5,
+      "0": 35
     },
     "n_con_hu": 67,
-    "n_sin_hu": 12,
-    "n_cerr_sin_hu": 14,
-    "n_cerr_sin_hu_cuentan": 0,
-    "cerr_sin_hu_cuentan": [],
+    "n_sin_hu": 26,
+    "n_cerr_sin_hu": 0,
+    "n_cerr_sin_hu_cuentan": 14,
+    "cerr_sin_hu_cuentan": [
+      {
+        "i": "89",
+        "t": "Ajuste servicio de información para que modifique el dato \"Documento equivalenmte\" por \"NIT\"",
+        "e": "4. Cerrado",
+        "ept": "Evolutivos"
+      },
+      {
+        "i": "90",
+        "t": "Se requiere contar con un agente dedicado de envio de correo electronico certificado para el flujo de medicina laboral",
+        "e": "4. Cerrado",
+        "ept": "Evolutivos"
+      },
+      {
+        "i": "92",
+        "t": "Optimización descarga factura",
+        "e": "4. Cerrado",
+        "ept": "Evolutivos"
+      },
+      {
+        "i": "105",
+        "t": "Flujo de Correspondencia - SEGUIMIENTO Y ENVIO -",
+        "e": "4. Cerrado",
+        "ept": "Evolutivos"
+      },
+      {
+        "i": "109",
+        "t": "IA - AGENTE LLM - ( Medicina Laboral)",
+        "e": "4. Cerrado",
+        "ept": "Evolutivos"
+      },
+      {
+        "i": "110",
+        "t": "Dashboard Terceros",
+        "e": "4. Cerrado",
+        "ept": "Evolutivos"
+      },
+      {
+        "i": "2851",
+        "t": "Aprobación - PQRD",
+        "e": "4. Cerrado",
+        "ept": "Garantía - En producción"
+      },
+      {
+        "i": "2984",
+        "t": "Administración - Entes de control",
+        "e": "4. Cerrado",
+        "ept": "Garantía - En producción"
+      },
+      {
+        "i": "2986",
+        "t": "Transversales - Entes de control",
+        "e": "4. Cerrado",
+        "ept": "Garantía - En producción"
+      },
+      {
+        "i": "2989",
+        "t": "Centro De Notificaciones",
+        "e": "4. Cerrado",
+        "ept": "Garantía - En producción"
+      },
+      {
+        "i": "3127",
+        "t": "Migración del bucket y conectarlo a ms-storage y unos ajustes de refactorización",
+        "e": "4. Cerrado",
+        "ept": "Garantía - En producción"
+      },
+      {
+        "i": "3136",
+        "t": "Administración de usuarios",
+        "e": "4. Cerrado",
+        "ept": "Garantía - En producción"
+      },
+      {
+        "i": "3467",
+        "t": "Inhabilitar opción \"Abrir\" en el editor de texto al cargar plantillas parametrizadas por prefijo",
+        "e": "3. Entregado",
+        "ept": "(sin frente)"
+      },
+      {
+        "i": "4801",
+        "t": "Ajustes Consulta General – nuevos filtros y mejoras",
+        "e": "4. Cerrado",
+        "ept": "(sin frente)"
+      }
+    ],
     "n_fuera_ind": 0,
     "n_vigentes": 93
   }

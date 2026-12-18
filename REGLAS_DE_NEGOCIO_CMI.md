@@ -37,6 +37,17 @@ Cada unidad de medición contractual es evaluada bajo los 5 cubos de la escala o
 
 ## 3. Reglas Específicas y Excepciones por Proyecto
 
+> **Regla vigente (18-dic-2026): sin excepciones por proyecto.**
+> Desde el 18-dic-2026, por decisión del usuario, el CMI mide **todas las épicas y funcionalidades vigentes de Azure DevOps**. Solo se excluye lo que está en estado Removido. Quedan sin efecto los recortes por proyecto:
+> - **348:** ya no solo las 2 épicas de certificación.
+> - **421:** ya no solo los 2 frentes de producto; entran Transversales, QA, Control de Sprints y Requerimientos Contractuales.
+> - **419:** entra el Seguimiento Transversal Linktic.
+> - **453:** entran los CU transversales del Foco A.
+> - **Cerradas o entregadas sin HU:** cuentan con 0% en todos los proyectos.
+>
+> Resultado al corte del 18-dic: 2.459 funcionalidades en el CMI frente a 2.458 en Azure. La diferencia es la 194933 del 348, que tiene 1 HU en el 348 pero no figura como Feature del proyecto en Azure.
+> Las filas siguientes quedan como histórico.
+
 | Proyecto | Unidad de Gobierno CMI | Indicador Táctico | Indicador Estratégico | Regla de Negocio Específica |
 | :--- | :---: | :---: | :---: | :--- |
 | **005** · Positiva SGDEA 2026 - 3T | **63 Funcionalidades** | `74,72%` | `69,84%` (44/63) | **Captura Azure DevOps viva:** 63 funcionalidades, 250 HUs (153 terminadas en producción). Incorporación formal de deuda técnica y evolutivos cerrados. Preservación estricta de libros financieros. |

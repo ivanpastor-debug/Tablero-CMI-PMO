@@ -1,8 +1,8 @@
 {
   "codigo": "019",
-  "corte": "2026-12-17",
-  "generado": "2026-12-17 10:17",
-  "archivo": "HU_019_20261217.csv",
+  "corte": "2026-12-18",
+  "generado": "2026-12-18 10:30",
+  "archivo": "HU_019_20261218.csv",
   "epics": [
     {
       "i": "388889",
@@ -26,7 +26,7 @@
       "n_f": 3,
       "n": 13,
       "term": 0,
-      "pct": 0.46
+      "pct": 0.4767
     },
     {
       "i": "388891",
@@ -66,7 +66,7 @@
       "n_f": 1,
       "n": 2,
       "term": 1,
-      "pct": 0.7
+      "pct": 0.75
     },
     {
       "i": "388888",
@@ -196,9 +196,9 @@
       "ept": "019_Intermediarios",
       "n": 6,
       "term": 0,
-      "pct": 0.1833,
+      "pct": 0.2167,
       "n_pct": 6,
-      "tac": 0.0
+      "tac": 0.0333
     },
     {
       "i": "595228",
@@ -232,7 +232,7 @@
       "ept": "019_Novedades",
       "n": 2,
       "term": 1,
-      "pct": 0.7,
+      "pct": 0.75,
       "n_pct": 2,
       "tac": 0.6
     },
@@ -1855,10 +1855,10 @@
     {
       "i": "463366",
       "t": "HU326 - Adicionar nuevas opciones de búsqueda rápida al filtro de la vista principal de vinculación de intermediarios.",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.3,
+      "v": 0.5,
       "f": "428149",
       "ep": "388890",
       "r": "zuly.pena wimbu.co"
@@ -2372,10 +2372,10 @@
     {
       "i": "600280",
       "t": "HU372 - Incluir y visualizar los campos: Fecha Final del trámite, Usuario Finalizador del trámite y Duración del Trámite en Novedades.",
-      "e": "6.1 Esperando Despliegue DEV-QA",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.4,
+      "v": 0.5,
       "f": "392775",
       "ep": "388892",
       "r": "zuly.pena wimbu.co"
@@ -2390,7 +2390,7 @@
     "n_feature_con_hu": 14,
     "feature_sin_hu": 8,
     "hu_omitidas": 0,
-    "pct_global": 0.5868,
+    "pct_global": 0.5889,
     "term_global": 36,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -2400,7 +2400,7 @@
     "feature_removidas_excluidas": 0
   },
   "cmi": {
-    "tactico": 0.3782,
+    "tactico": 0.3798,
     "estrategico": 0.1364,
     "n": 22,
     "d": 3,
@@ -2413,15 +2413,15 @@
       "100": 33,
       "75": 47,
       "50": 0,
-      "20": 7,
-      "0": 60
+      "20": 8,
+      "0": 59
     },
     "hu_buckets": {
       "100": 33,
       "75": 47,
       "50": 0,
-      "20": 7,
-      "0": 60
+      "20": 8,
+      "0": 59
     },
     "feat_buckets": {
       "100": 3,

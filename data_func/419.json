@@ -1,8 +1,8 @@
 {
   "codigo": "419",
-  "corte": "2026-12-17",
-  "generado": "2026-12-17 10:17",
-  "archivo": "Consolidado 419 (DEP + RAMA · 2026-12-17)",
+  "corte": "2026-12-18",
+  "generado": "2026-12-18 10:29",
+  "archivo": "Consolidado 419 (DEP + RAMA · 2026-12-18)",
   "epics": [
     {
       "i": "417341",
@@ -39,10 +39,10 @@
     {
       "i": "577399",
       "t": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n_f": 29,
-      "n": 133,
+      "n_f": 30,
+      "n": 135,
       "term": 0,
-      "pct": 0.3507
+      "pct": 0.3529
     },
     {
       "i": "407644",
@@ -82,7 +82,7 @@
       "n_f": 5,
       "n": 38,
       "term": 15,
-      "pct": 0.7684
+      "pct": 0.7763
     },
     {
       "i": "517451",
@@ -106,7 +106,7 @@
       "n_f": 13,
       "n": 63,
       "term": 4,
-      "pct": 0.5952
+      "pct": 0.627
     },
     {
       "i": "373561",
@@ -138,7 +138,7 @@
       "n_f": 8,
       "n": 42,
       "term": 0,
-      "pct": 0.3638
+      "pct": 0.3852
     },
     {
       "i": "407898",
@@ -492,7 +492,8 @@
       "n": 12,
       "term": 0,
       "pct": 0.7,
-      "n_pct": 12
+      "n_pct": 12,
+      "tac": 0.4167
     },
     {
       "i": "570635",
@@ -514,8 +515,9 @@
       "ept": "419DPJ_EP_LT_Seguimiento_Transversal_Linktic",
       "n": 11,
       "term": 8,
-      "pct": 0.8909,
-      "n_pct": 11
+      "pct": 0.9182,
+      "n_pct": 11,
+      "tac": 0.8364
     },
     {
       "i": "377383",
@@ -646,7 +648,8 @@
       "n": 9,
       "term": 6,
       "pct": 0.8333,
-      "n_pct": 9
+      "n_pct": 9,
+      "tac": 0.7333
     },
     {
       "i": "321392",
@@ -683,18 +686,6 @@
       "pct": 0.9,
       "n_pct": 9,
       "tac": 0.75
-    },
-    {
-      "i": "569012",
-      "t": "SP8_PB_F20_GESTION CONVERSION CSJ-BAC INDIVIDUAL Y MASIVA",
-      "e": "1. En Planeacion",
-      "ep": "577399",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n": 9,
-      "term": 0,
-      "pct": 0.3489,
-      "n_pct": 9,
-      "tac": 0.1111
     },
     {
       "i": "318956",
@@ -1165,6 +1156,18 @@
       "tac": 0.4143
     },
     {
+      "i": "569012",
+      "t": "SP8_PB_F20_GESTION CONVERSION CSJ-BAC INDIVIDUAL Y MASIVA",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 7,
+      "term": 0,
+      "pct": 0.4143,
+      "n_pct": 7,
+      "tac": 0.1429
+    },
+    {
       "i": "574522",
       "t": "SP8_PB_F3_PAGO CENTRALIZADO MASIVO",
       "e": "2. En Curso",
@@ -1191,7 +1194,7 @@
     {
       "i": "574560",
       "t": "SP8_PB_F16_CONVERSIÓN DE DEPÓSITOS ESPECIALES A JUDICIALES MASIVO",
-      "e": "2. En Curso",
+      "e": "3. Entregado",
       "ep": "577399",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
       "n": 7,
@@ -1813,6 +1816,18 @@
       "tac": 0.2
     },
     {
+      "i": "598098",
+      "t": "SP9_PB_F2_CONSULTA VOLUMEN  Y CONDICIONES TRANSVERSAL",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 4,
+      "term": 0,
+      "pct": 0.275,
+      "n_pct": 4,
+      "tac": 0.05
+    },
+    {
       "i": "598163",
       "t": "SP9_PB_F13_CONSULTA GENERAL DE DEPOSITOS JUDICIALES",
       "e": "1. En Planeacion",
@@ -1823,6 +1838,18 @@
       "pct": 0.2,
       "n_pct": 4,
       "tac": 0.0
+    },
+    {
+      "i": "598289",
+      "t": "SP9_PB_F22_CONSULTA DE AUTORIZACIONES CONTINGENCIA (FIRMA ELECTRONICA-BIOMETRIA) FUNCIONALIDAD BANCO",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 4,
+      "term": 0,
+      "pct": 0.275,
+      "n_pct": 4,
+      "tac": 0.05
     },
     {
       "i": "598427",
@@ -1953,7 +1980,8 @@
       "n": 3,
       "term": 1,
       "pct": 0.6667,
-      "n_pct": 3
+      "n_pct": 3,
+      "tac": 0.4667
     },
     {
       "i": "504351",
@@ -1964,7 +1992,8 @@
       "n": 3,
       "term": 0,
       "pct": 0.5,
-      "n_pct": 3
+      "n_pct": 3,
+      "tac": 0.2
     },
     {
       "i": "529401",
@@ -2051,18 +2080,6 @@
       "tac": 0.3833
     },
     {
-      "i": "598098",
-      "t": "SP9_PB_F2_CONSULTA VOLUMEN  Y CONDICIONES TRANSVERSAL",
-      "e": "1. En Planeacion",
-      "ep": "577399",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n": 3,
-      "term": 0,
-      "pct": 0.2,
-      "n_pct": 3,
-      "tac": 0.0
-    },
-    {
       "i": "598126",
       "t": "SP9_PB_F18_CONSULTA GENERAL DE TRANSACCIONES REALIZADAS",
       "e": "1. En Planeacion",
@@ -2089,18 +2106,6 @@
     {
       "i": "598170",
       "t": "SP9_PB_F4_REVERSO DE PAGO POR PANTALLA CENTRALIZADO BAC",
-      "e": "1. En Planeacion",
-      "ep": "577399",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n": 3,
-      "term": 0,
-      "pct": 0.2,
-      "n_pct": 3,
-      "tac": 0.0
-    },
-    {
-      "i": "598289",
-      "t": "SP9_PB_F22_CONSULTA DE AUTORIZACIONES CONTINGENCIA (FIRMA ELECTRONICA-BIOMETRIA) FUNCIONALIDAD BANCO",
       "e": "1. En Planeacion",
       "ep": "577399",
       "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
@@ -2227,6 +2232,18 @@
       "n": 2,
       "term": 0,
       "pct": 0.04,
+      "n_pct": 2,
+      "tac": 0.0
+    },
+    {
+      "i": "602786",
+      "t": "PB_REFINAMIENTO A",
+      "e": "1. En Planeacion",
+      "ep": "577399",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
+      "n": 2,
+      "term": 0,
+      "pct": 0.12,
       "n_pct": 2,
       "tac": 0.0
     },
@@ -2785,14 +2802,14 @@
     {
       "i": "598104",
       "t": "SP8_PR_F3_ASOCIACION Y/O MODIFICACION DJ A PROCESO MASIVA",
-      "e": "1. En Planeacion",
+      "e": "2. En Curso",
       "ep": "585964",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
       "n": 6,
       "term": 0,
-      "pct": 0.3,
+      "pct": 0.45,
       "n_pct": 6,
-      "tac": 0.0667
+      "tac": 0.1667
     },
     {
       "i": "360626",
@@ -2838,9 +2855,9 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 5,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.9,
       "n_pct": 5,
-      "tac": 0.2
+      "tac": 0.75
     },
     {
       "i": "532409",
@@ -3254,20 +3271,21 @@
       "i": "433460",
       "t": "419_FT_BAC_TRASLADO_DE_PROCESOS_MASIVOS",
       "e": "3. Entregado",
-      "ep": "_sin_frente",
-      "ept": "(sin frente)",
+      "ep": "379729",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_4",
       "n": 0,
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "433461",
       "t": "419_FT_BAC_CAMBIOS DE ESTADO DE TITULOS ESPECIALES",
       "e": "2. En Curso",
-      "ep": "_sin_frente",
-      "ept": "(sin frente)",
+      "ep": "399824",
+      "ept": "419_EP_BAC_ PRIORIZACIÓN_5",
       "n": 0,
       "term": 0,
       "pct": null,
@@ -5239,19 +5257,6 @@
       "tac": 0.0
     },
     {
-      "i": "602786",
-      "t": "PB_REFINAMIENTO A",
-      "e": "1. En Planeacion",
-      "ep": "577399",
-      "ept": "419_EP_BAC_ PRIORIZACIÓN_9",
-      "n": 0,
-      "term": 0,
-      "pct": null,
-      "n_pct": 0,
-      "az": 1,
-      "tac": 0.0
-    },
-    {
       "i": "360686",
       "t": "419_FT_RAMA_ADMINISTRACIÓN_DIVIPOLA_V1",
       "e": "3. Entregado",
@@ -5261,7 +5266,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "360687",
@@ -5273,7 +5279,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "360688",
@@ -5285,7 +5292,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "591816",
@@ -17948,13 +17956,13 @@
     {
       "i": "574563",
       "t": "419_PB_CDEM_HU001_Descargar_plantilla_conversion_depositos_especiales_masivo",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "574560",
       "ep": "577399",
-      "r": "Miguel Angel Marin Toro"
+      "r": "Johnatan Alonso Ospina Zapata"
     },
     {
       "i": "574565",
@@ -17970,13 +17978,13 @@
     {
       "i": "574566",
       "t": "419_PB_CDEM_HU002_Cargar_archivo_conversion_depositos_especiales_masivo",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "574560",
       "ep": "577399",
-      "r": "Miguel Angel Marin Toro"
+      "r": "Johnatan Alonso Ospina Zapata"
     },
     {
       "i": "574570",
@@ -17992,35 +18000,35 @@
     {
       "i": "574572",
       "t": "419_PB_CDEM_HU003_Gestionar_autorizacion_rechazo_conversion_depositos_especiales_masivo",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "574560",
       "ep": "577399",
-      "r": "Miguel Angel Marin Toro"
+      "r": "Johnatan Alonso Ospina Zapata"
     },
     {
       "i": "574574",
       "t": "419_PB_CDEM_HU004_Procesar_registros_conversion_depositos_especiales_masivo",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "574560",
       "ep": "577399",
-      "r": "Miguel Angel Marin Toro"
+      "r": "Johnatan Alonso Ospina Zapata"
     },
     {
       "i": "574579",
       "t": "419_PB_CDEM_HU005_Consultar_resultado_y_registros_no_procesados_conversion_depositos_especiales_masivo",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "7. Backlog QA",
+      "p": "QA",
       "a": 1,
       "v": 0.5,
       "f": "574560",
       "ep": "577399",
-      "r": "Miguel Angel Marin Toro"
+      "r": "Johnatan Alonso Ospina Zapata"
     },
     {
       "i": "574584",
@@ -18619,10 +18627,10 @@
     {
       "i": "588563",
       "t": "419_PB_AD_HU002_Seguimiento_Administrativo_Adherencia_Desarrolladores_Sprint_9_V1",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "3. Entregado",
+      "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.8,
       "f": "330488",
       "ep": "327682",
       "r": "Nathaly Sánchez Hincapié"
@@ -19025,12 +19033,12 @@
     },
     {
       "i": "598643",
-      "t": "419_PB_ONPA_HU006_Registrar_Orden_No_Pago_Automatico",
+      "t": "419_PB_Refinamiento_Registrar_Orden_No_Pago_Automatico",
       "e": "1. En Planeacion",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.2,
-      "f": "569012",
+      "f": "602786",
       "ep": "577399",
       "r": "Edisson Leonardo Rojas Guerrero"
     },
@@ -19047,12 +19055,12 @@
     },
     {
       "i": "598664",
-      "t": "419_PB_ONPA_HU007_Levantar_Orden_No_Pago_Automatico",
+      "t": "419_PB_Refinamiento_Levantar_Orden_No_Pago_Automatico",
       "e": "0. Pendiente Levantamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.04,
-      "f": "569012",
+      "f": "602786",
       "ep": "577399",
       "r": "Edisson Leonardo Rojas Guerrero"
     },
@@ -19306,6 +19314,28 @@
       "a": 1,
       "v": 0.04,
       "f": "602630",
+      "ep": "577399",
+      "r": ""
+    },
+    {
+      "i": "604713",
+      "t": "419_PB_TEC001_Arquitectura_de_Datos",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "598098",
+      "ep": "577399",
+      "r": ""
+    },
+    {
+      "i": "604714",
+      "t": "419_PB_TEC001_Arquitectura_de_Datos",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.5,
+      "f": "598289",
       "ep": "577399",
       "r": ""
     },
@@ -21413,10 +21443,10 @@
     {
       "i": "401391",
       "t": "419_PR_CFA_HU001_Comportamiento_Flujo_Autorizacion",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.9,
       "f": "401379",
       "ep": "531912",
       "r": "Jhon Fredy Valencia Naranjo"
@@ -21424,10 +21454,10 @@
     {
       "i": "401680",
       "t": "419_PR_CFR_HU002_Comportamiento_Flujo_Rechazo",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.9,
       "f": "401379",
       "ep": "531912",
       "r": "Jhon Fredy Valencia Naranjo"
@@ -21974,10 +22004,10 @@
     {
       "i": "417198",
       "t": "419_PR_CFR_HU003_Generalidades",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.9,
       "f": "401379",
       "ep": "531912",
       "r": "Jhon Fredy Valencia Naranjo"
@@ -23019,10 +23049,10 @@
     {
       "i": "547686",
       "t": "419_PB_TEC001_Arquitectura_De_Datos",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.9,
       "f": "401379",
       "ep": "531912",
       "r": "Jhon Fredy Valencia Naranjo"
@@ -23096,10 +23126,10 @@
     {
       "i": "551319",
       "t": "419_PR_TEC002_Arquitectura_Tecnologica",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.9,
       "f": "401379",
       "ep": "531912",
       "r": "Jhon Fredy Valencia Naranjo"
@@ -23657,24 +23687,24 @@
     {
       "i": "598107",
       "t": "419_PR_HU001_Descargar_y_Carga_Plantilla_Asociación_modificación_proceso_DJ",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "598104",
       "ep": "585964",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Guillermo Peñaranda Hernandez"
     },
     {
       "i": "598113",
       "t": "419_PR_HU002_Autorización_Rechazo_del _cargue_masivo_asociacion_modificacion_proceso_DJ",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "598104",
       "ep": "585964",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Guillermo Peñaranda Hernandez"
     },
     {
       "i": "598120",
@@ -23690,13 +23720,13 @@
     {
       "i": "598124",
       "t": "419_PR_HU004_Consulta_Registros_no_procesados_del _cargue_masivo_asociacion_modificacion_proceso_DJ",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "598104",
       "ep": "585964",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Guillermo Peñaranda Hernandez"
     },
     {
       "i": "598388",
@@ -23773,7 +23803,7 @@
       "v": 0.5,
       "f": "598104",
       "ep": "585964",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Guillermo Peñaranda Hernandez"
     },
     {
       "i": "600098",
@@ -23839,21 +23869,21 @@
       "v": 0.5,
       "f": "598104",
       "ep": "585964",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Guillermo Peñaranda Hernandez"
     }
   ],
   "kpi": {
-    "n_hu": 1566,
-    "n_hu_activas": 1566,
+    "n_hu": 1568,
+    "n_hu_activas": 1568,
     "hu_sin_feature": 35,
     "n_feature": 504,
     "n_epic": 36,
-    "n_feature_con_hu": 244,
-    "feature_sin_hu": 260,
+    "n_feature_con_hu": 245,
+    "feature_sin_hu": 259,
     "hu_omitidas": 0,
-    "pct_global": 0.8092,
+    "pct_global": 0.8109,
     "term_global": 562,
-    "feature_sin_frente": 5,
+    "feature_sin_frente": 3,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 1,
     "feature_estado_ajeno": 0,
@@ -23861,42 +23891,67 @@
     "feature_removidas_excluidas": 21
   },
   "cmi": {
-    "tactico": 0.315,
-    "estrategico": 0.1737,
-    "n": 495,
+    "tactico": 0.3162,
+    "estrategico": 0.1706,
+    "n": 504,
     "d": 86,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 495,
+    "feat_total": 504,
     "feat_ent": 86,
-    "hu_total": 1493,
+    "hu_total": 1533,
     "buckets": {
-      "100": 545,
-      "75": 477,
-      "50": 89,
-      "20": 283,
-      "0": 99
+      "100": 560,
+      "75": 482,
+      "50": 101,
+      "20": 292,
+      "0": 98
     },
     "hu_buckets": {
-      "100": 545,
-      "75": 477,
-      "50": 89,
-      "20": 283,
-      "0": 99
+      "100": 560,
+      "75": 482,
+      "50": 101,
+      "20": 292,
+      "0": 98
     },
     "feat_buckets": {
       "100": 86,
-      "75": 61,
-      "50": 17,
-      "20": 43,
-      "0": 288
+      "75": 63,
+      "50": 18,
+      "20": 45,
+      "0": 292
     },
-    "n_con_hu": 239,
-    "n_sin_hu": 256,
-    "n_cerr_sin_hu": 4,
-    "n_cerr_sin_hu_cuentan": 0,
-    "cerr_sin_hu_cuentan": [],
+    "n_con_hu": 245,
+    "n_sin_hu": 259,
+    "n_cerr_sin_hu": 0,
+    "n_cerr_sin_hu_cuentan": 4,
+    "cerr_sin_hu_cuentan": [
+      {
+        "i": "433460",
+        "t": "419_FT_BAC_TRASLADO_DE_PROCESOS_MASIVOS",
+        "e": "3. Entregado",
+        "ept": "419_EP_BAC_ PRIORIZACIÓN_4"
+      },
+      {
+        "i": "360686",
+        "t": "419_FT_RAMA_ADMINISTRACIÓN_DIVIPOLA_V1",
+        "e": "3. Entregado",
+        "ept": "419_EP_RAMA_PRIORIZACIÓN_2"
+      },
+      {
+        "i": "360687",
+        "t": "419_FT_RAMA_ADMINISTRACIÓN_DE_SECCIONALES_v1",
+        "e": "4. Cerrado",
+        "ept": "(sin frente)"
+      },
+      {
+        "i": "360688",
+        "t": "419_FT_RAMA_ ADMINISTRACIÓN_TIPO_DE_DEPENDENCIA_V1",
+        "e": "4. Cerrado",
+        "ept": "(sin frente)"
+      }
+    ],
     "n_fuera_ind": 0,
-    "n_vigentes": 499
+    "n_vigentes": 504
   }
 }

@@ -1,8 +1,8 @@
 {
   "codigo": "416",
-  "corte": "2026-12-17",
-  "generado": "2026-12-17 10:17",
-  "archivo": "HU_416_20261217.csv",
+  "corte": "2026-12-18",
+  "generado": "2026-12-18 10:29",
+  "archivo": "HU_416_20261218.csv",
   "epics": [
     {
       "i": "345822",
@@ -18,7 +18,7 @@
       "n_f": 4,
       "n": 109,
       "term": 0,
-      "pct": 0.3904
+      "pct": 0.3964
     }
   ],
   "features": [
@@ -42,9 +42,9 @@
       "ept": "416_Accidentes Personales",
       "n": 45,
       "term": 0,
-      "pct": 0.2444,
+      "pct": 0.2522,
       "n_pct": 45,
-      "tac": 0.0211
+      "tac": 0.0333
     },
     {
       "i": "345796",
@@ -54,7 +54,7 @@
       "ept": "416_Accidentes Personales",
       "n": 37,
       "term": 0,
-      "pct": 0.6833,
+      "pct": 0.6917,
       "n_pct": 36,
       "tac": 0.4892
     },
@@ -76,11 +76,11 @@
       "e": "1. En Planeación",
       "ep": "345824",
       "ept": "416_Accidentes Personales",
-      "n": 21,
+      "n": 26,
       "term": 0,
-      "pct": 0.2595,
-      "n_pct": 21,
-      "tac": 0.0
+      "pct": 0.3885,
+      "n_pct": 26,
+      "tac": 0.1442
     },
     {
       "i": "346275",
@@ -124,10 +124,10 @@
     {
       "i": "346314",
       "t": "416_AP_EMI_HU445_CERTIFICADO INDIVIDUAL",
-      "e": "7. Backlog QA",
+      "e": "7.1 Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "345796",
       "ep": "345824",
       "r": "Anderson Guerrero"
@@ -289,10 +289,10 @@
     {
       "i": "346317",
       "t": "416_AP_EMI_HU576_TIPO DE VIGENCIA ABIERTA",
-      "e": "7. Backlog QA",
+      "e": "7.1 Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "345796",
       "ep": "345824",
       "r": "Angie Vanessa Guillen Yazo"
@@ -630,10 +630,10 @@
     {
       "i": "346498",
       "t": "416_AP_NOV_HU249_EDITAR COASEGURO",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8.1 Pruebas UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.85,
       "f": "345655",
       "ep": "345824",
       "r": "Diego Humberto Puerta Villareal"
@@ -773,10 +773,10 @@
     {
       "i": "346311",
       "t": "416_AP_EMI_HU253_EDITAR-DATOS DEL GRUPO ASEGURABLE",
-      "e": "7. Backlog QA",
+      "e": "7.1 Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "345796",
       "ep": "345824",
       "r": "Jhon Deyver Vivas Henao"
@@ -939,23 +939,23 @@
       "r": "Mauricio Vargas Gordillo"
     },
     {
-      "i": "346654",
-      "t": "416_VI_NOV_HU447_SOLICITUD DE NOVEDAD",
-      "e": "8.1 Pruebas UAT",
-      "p": "CLIENTE",
-      "a": 1,
-      "v": 0.85,
-      "f": "346274",
-      "ep": "345822",
-      "r": "Miriam Guerrero Infante"
-    },
-    {
       "i": "434330",
       "t": "416_VI_NOV_HU838_6 - Cálculo y migración de fechas de vencimiento por amparo",
       "e": "4. Refinamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
       "v": 0.17,
+      "f": "346274",
+      "ep": "345822",
+      "r": "Miriam Guerrero Infante"
+    },
+    {
+      "i": "346654",
+      "t": "416_VI_NOV_HU447_SOLICITUD DE NOVEDAD",
+      "e": "8.1 Pruebas UAT",
+      "p": "CLIENTE",
+      "a": 1,
+      "v": 0.85,
       "f": "346274",
       "ep": "345822",
       "r": "Miriam Guerrero Infante"
@@ -2314,116 +2314,6 @@
       "r": "Omar Fernando Cantor Largo"
     },
     {
-      "i": "434332",
-      "t": "416_VI_NOV_HU077_1 - Consultar y buscar pólizas para anulación",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.3,
-      "f": "346274",
-      "ep": "345822",
-      "r": "Omar Fernando Cantor Largo"
-    },
-    {
-      "i": "434333",
-      "t": "416_VI_NOV_HU077_2 - Seleccionar tipo y confirmar anulación de póliza",
-      "e": "6. Desarrollo",
-      "p": "DESARROLLO",
-      "a": 1,
-      "v": 0.3,
-      "f": "346274",
-      "ep": "345822",
-      "r": "Omar Fernando Cantor Largo"
-    },
-    {
-      "i": "434334",
-      "t": "416_VI_NOV_HU077_3 - Ejecutar anulación por error de usuario",
-      "e": "4. Refinamiento",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.17,
-      "f": "346274",
-      "ep": "345822",
-      "r": "Omar Fernando Cantor Largo"
-    },
-    {
-      "i": "434336",
-      "t": "416_VI_NOV_HU077_4 - Ejecutar anulación anticipada con cálculo de rescate",
-      "e": "4. Refinamiento",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.17,
-      "f": "346274",
-      "ep": "345822",
-      "r": "Omar Fernando Cantor Largo"
-    },
-    {
-      "i": "556653",
-      "t": "416_AP_NOV_HU772 - Retorno de Primas- Contabilidad",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "345655",
-      "ep": "345824",
-      "r": "Omar Fernando Cantor Largo"
-    },
-    {
-      "i": "557418",
-      "t": "416_AP_NOV_HU447_SOLICITUD DE NOVEDAD",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "345655",
-      "ep": "345824",
-      "r": "Omar Fernando Cantor Largo"
-    },
-    {
-      "i": "557453",
-      "t": "416_AP_NOV_TRA_HU845_Articulación Anulación de movimiento y Anulación de pólizas",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "345655",
-      "ep": "345824",
-      "r": "Omar Fernando Cantor Largo"
-    },
-    {
-      "i": "557472",
-      "t": "416_AP_NOV_HU_846 Histórico factura por asegurado",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "345655",
-      "ep": "345824",
-      "r": "Omar Fernando Cantor Largo"
-    },
-    {
-      "i": "557486",
-      "t": "416_AP_NOV_HU867_CLAUSULADOS",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "345655",
-      "ep": "345824",
-      "r": "Omar Fernando Cantor Largo"
-    },
-    {
-      "i": "557488",
-      "t": "416_AP_NOV_HU586_Cambio de aclaraciones",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "345655",
-      "ep": "345824",
-      "r": "Omar Fernando Cantor Largo"
-    },
-    {
       "i": "346655",
       "t": "416_VI_NOV_HU485_REPORTE DE MODIFICACIONES",
       "e": "5. Backlog General",
@@ -2699,6 +2589,17 @@
       "r": "Omar Fernando Cantor Largo"
     },
     {
+      "i": "409589",
+      "t": "416_AP_NOV_HU404_Cargue Masivo de beneficiarios",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345655",
+      "ep": "345824",
+      "r": "Omar Fernando Cantor Largo"
+    },
+    {
       "i": "423211",
       "t": "416_AP_NOV_HU 774-Retornos de primas - Gestor Documental",
       "e": "5. Backlog General",
@@ -2712,28 +2613,6 @@
     {
       "i": "409414",
       "t": "416_AP_NOV_HU586_Inclusion y Modificación de Aclaraciones",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "345655",
-      "ep": "345824",
-      "r": "Omar Fernando Cantor Largo"
-    },
-    {
-      "i": "409416",
-      "t": "416_AP_NOV_HU087_Facturar póliza VG-AP-Exequias",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
-      "a": 1,
-      "v": 0.2,
-      "f": "345655",
-      "ep": "345824",
-      "r": "Omar Fernando Cantor Largo"
-    },
-    {
-      "i": "409589",
-      "t": "416_AP_NOV_HU404_Cargue Masivo de beneficiarios",
       "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -2983,6 +2862,127 @@
       "f": "346274",
       "ep": "345822",
       "r": "Omar Fernando Cantor Largo"
+    },
+    {
+      "i": "434332",
+      "t": "416_VI_NOV_HU077_1 - Consultar y buscar pólizas para anulación",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "346274",
+      "ep": "345822",
+      "r": "Omar Fernando Cantor Largo"
+    },
+    {
+      "i": "434333",
+      "t": "416_VI_NOV_HU077_2 - Seleccionar tipo y confirmar anulación de póliza",
+      "e": "6. Desarrollo",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "346274",
+      "ep": "345822",
+      "r": "Omar Fernando Cantor Largo"
+    },
+    {
+      "i": "434334",
+      "t": "416_VI_NOV_HU077_3 - Ejecutar anulación por error de usuario",
+      "e": "4. Refinamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.17,
+      "f": "346274",
+      "ep": "345822",
+      "r": "Omar Fernando Cantor Largo"
+    },
+    {
+      "i": "434336",
+      "t": "416_VI_NOV_HU077_4 - Ejecutar anulación anticipada con cálculo de rescate",
+      "e": "4. Refinamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.17,
+      "f": "346274",
+      "ep": "345822",
+      "r": "Omar Fernando Cantor Largo"
+    },
+    {
+      "i": "556653",
+      "t": "416_AP_NOV_HU772 - Retorno de Primas- Contabilidad",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345655",
+      "ep": "345824",
+      "r": "Omar Fernando Cantor Largo"
+    },
+    {
+      "i": "557418",
+      "t": "416_AP_NOV_HU447_SOLICITUD DE NOVEDAD",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345655",
+      "ep": "345824",
+      "r": "Omar Fernando Cantor Largo"
+    },
+    {
+      "i": "557453",
+      "t": "416_AP_NOV_TRA_HU845_Articulación Anulación de movimiento y Anulación de pólizas",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345655",
+      "ep": "345824",
+      "r": "Omar Fernando Cantor Largo"
+    },
+    {
+      "i": "557472",
+      "t": "416_AP_NOV_HU_846 Histórico factura por asegurado",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345655",
+      "ep": "345824",
+      "r": "Omar Fernando Cantor Largo"
+    },
+    {
+      "i": "557486",
+      "t": "416_AP_NOV_HU867_CLAUSULADOS",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345655",
+      "ep": "345824",
+      "r": "Omar Fernando Cantor Largo"
+    },
+    {
+      "i": "557488",
+      "t": "416_AP_NOV_HU586_Cambio de aclaraciones",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345655",
+      "ep": "345824",
+      "r": "Omar Fernando Cantor Largo"
+    },
+    {
+      "i": "409416",
+      "t": "416_AP_NOV_HU087_Facturar póliza VG-AP-Exequias",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "345655",
+      "ep": "345824",
+      "r": "Robinson Dario Calderon Roa"
     },
     {
       "i": "346574",
@@ -3254,6 +3254,61 @@
       "az": 1
     },
     {
+      "i": "235840",
+      "t": "416_SIN_SALUD_HU632_Transferencia de resultados de radicación y auditoria",
+      "e": "9. Esperando Despliegue UAT-PROD",
+      "p": "PENDIENTE POR DESPLEGAR EN PRODUCCIÓN",
+      "a": 1,
+      "v": 0.95,
+      "f": "345652",
+      "ep": "345824",
+      "r": "Diego Fernando Gil Gomez"
+    },
+    {
+      "i": "235843",
+      "t": "416_SIN_SALUD_HU633_Transferencia de sustentación de Gloses",
+      "e": "9. Esperando Despliegue UAT-PROD",
+      "p": "PENDIENTE POR DESPLEGAR EN PRODUCCIÓN",
+      "a": 1,
+      "v": 0.95,
+      "f": "345652",
+      "ep": "345824",
+      "r": "Diego Fernando Gil Gomez"
+    },
+    {
+      "i": "235983",
+      "t": "416_SIN_SALUD_HU635_Pagos Servicio enviar Soporte de pago",
+      "e": "9. Esperando Despliegue UAT-PROD",
+      "p": "PENDIENTE POR DESPLEGAR EN PRODUCCIÓN",
+      "a": 1,
+      "v": 0.95,
+      "f": "345652",
+      "ep": "345824",
+      "r": "Diego Fernando Gil Gomez"
+    },
+    {
+      "i": "254048",
+      "t": "416_SIN_HU634_Transferencia de información de propuestas de pago",
+      "e": "8.1 Pruebas UAT",
+      "p": "CLIENTE",
+      "a": 1,
+      "v": 0.85,
+      "f": "345652",
+      "ep": "345824",
+      "r": "Diego Fernando Gil Gomez"
+    },
+    {
+      "i": "283214",
+      "t": "416_SIN_HU792_Integración ISARL - GAIA Cuentas Médicas - Facturas Devueltas",
+      "e": "9. Esperando Despliegue UAT-PROD",
+      "p": "PENDIENTE POR DESPLEGAR EN PRODUCCIÓN",
+      "a": 1,
+      "v": 0.95,
+      "f": "345652",
+      "ep": "345824",
+      "r": "Diego Fernando Gil Gomez"
+    },
+    {
       "i": "585364",
       "t": "416_AP_ EMI_HU807_Modulo Autorización de Políticas de suscripción",
       "e": "6. Desarrollo",
@@ -3266,15 +3321,15 @@
     }
   ],
   "kpi": {
-    "n_hu": 284,
-    "n_hu_activas": 284,
+    "n_hu": 289,
+    "n_hu_activas": 289,
     "hu_sin_feature": 0,
     "n_feature": 8,
     "n_epic": 2,
     "n_feature_con_hu": 7,
     "feature_sin_hu": 1,
     "hu_omitidas": 0,
-    "pct_global": 0.3135,
+    "pct_global": 0.3158,
     "term_global": 0,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -3284,7 +3339,7 @@
     "hu_desde_api_azure": 16
   },
   "cmi": {
-    "tactico": 0.1582,
+    "tactico": 0.1777,
     "estrategico": 0.0,
     "n": 8,
     "d": 0,
@@ -3292,19 +3347,19 @@
     "isEpics": false,
     "feat_total": 8,
     "feat_ent": 0,
-    "hu_total": 284,
+    "hu_total": 289,
     "buckets": {
       "100": 0,
-      "75": 43,
+      "75": 49,
       "50": 0,
-      "20": 9,
+      "20": 8,
       "0": 232
     },
     "hu_buckets": {
       "100": 0,
-      "75": 43,
+      "75": 49,
       "50": 0,
-      "20": 9,
+      "20": 8,
       "0": 232
     },
     "feat_buckets": {

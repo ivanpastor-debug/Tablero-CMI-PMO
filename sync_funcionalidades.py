@@ -311,8 +311,8 @@ def main():
                 shutil.copytree(s, target)
                 print(f"  -> {folder}/ ({len(os.listdir(target))} archivos)")
         build_consolidated_419(d)
-        filter_348(d)
-        filter_421(d)
+        # 18-dic-2026 (decisión del usuario): sin recortes por proyecto; se mide todo lo no removido de Azure.
+        # filter_348(d) y filter_421(d) quedan desactivados.
         # Asegurar que data_func/453.json exista en la carpeta correspondiente replicando data_453_cpe.json
         cpe_src = os.path.join(d, "data_453_cpe.json")
         f453_dest = os.path.join(d, "data_func", "453.json")

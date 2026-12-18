@@ -1,7 +1,7 @@
 {
   "codigo": "004",
   "corte": "2026-10-30",
-  "generado": "2026-12-17 10:17",
+  "generado": "2026-12-18 10:29",
   "archivo": "HU_004_20261030.csv",
   "epics": [
     {
@@ -611,7 +611,8 @@
       "n": 0,
       "term": 0,
       "pct": null,
-      "n_pct": 0
+      "n_pct": 0,
+      "tac": 0.0
     },
     {
       "i": "370476",
@@ -622,7 +623,8 @@
       "n": 0,
       "term": 0,
       "pct": null,
-      "n_pct": 0
+      "n_pct": 0,
+      "tac": 0.0
     },
     {
       "i": "371148",
@@ -633,7 +635,8 @@
       "n": 0,
       "term": 0,
       "pct": null,
-      "n_pct": 0
+      "n_pct": 0,
+      "tac": 0.0
     },
     {
       "i": "371152",
@@ -644,7 +647,8 @@
       "n": 0,
       "term": 0,
       "pct": null,
-      "n_pct": 0
+      "n_pct": 0,
+      "tac": 0.0
     },
     {
       "i": "371588",
@@ -2551,13 +2555,13 @@
     "feature_removidas_excluidas": 0
   },
   "cmi": {
-    "tactico": 0.2822,
-    "estrategico": 0.1628,
-    "n": 43,
+    "tactico": 0.2582,
+    "estrategico": 0.1489,
+    "n": 47,
     "d": 7,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 43,
+    "feat_total": 47,
     "feat_ent": 7,
     "hu_total": 168,
     "buckets": {
@@ -2579,13 +2583,38 @@
       "75": 5,
       "50": 1,
       "20": 2,
-      "0": 28
+      "0": 32
     },
     "n_con_hu": 41,
-    "n_sin_hu": 2,
-    "n_cerr_sin_hu": 4,
-    "n_cerr_sin_hu_cuentan": 0,
-    "cerr_sin_hu_cuentan": [],
+    "n_sin_hu": 6,
+    "n_cerr_sin_hu": 0,
+    "n_cerr_sin_hu_cuentan": 4,
+    "cerr_sin_hu_cuentan": [
+      {
+        "i": "370473",
+        "t": "Gestión - Medicina laboral",
+        "e": "4. Cerrado",
+        "ept": "Medicina Laboral"
+      },
+      {
+        "i": "370476",
+        "t": "Aprobación - Medicina laboral",
+        "e": "4. Cerrado",
+        "ept": "Medicina Laboral"
+      },
+      {
+        "i": "371148",
+        "t": "Radicación - PQRD",
+        "e": "4. Cerrado",
+        "ept": "PRQRS"
+      },
+      {
+        "i": "371152",
+        "t": "Aprobación - PQRD",
+        "e": "4. Cerrado",
+        "ept": "PRQRS"
+      }
+    ],
     "n_fuera_ind": 0,
     "n_vigentes": 47
   }

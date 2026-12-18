@@ -1,16 +1,16 @@
 {
   "codigo": "020",
-  "corte": "2026-12-17",
-  "generado": "2026-12-17 10:17",
-  "archivo": "HU_020_20261217.csv",
+  "corte": "2026-12-18",
+  "generado": "2026-12-18 10:30",
+  "archivo": "HU_020_20261218.csv",
   "epics": [
     {
       "i": "525431",
       "t": "OPERACIÓN",
       "n_f": 5,
       "n": 86,
-      "term": 81,
-      "pct": 0.9709
+      "term": 82,
+      "pct": 0.9767
     },
     {
       "i": "525428",
@@ -58,10 +58,10 @@
       "ep": "525431",
       "ept": "OPERACIÓN",
       "n": 31,
-      "term": 28,
-      "pct": 0.9516,
+      "term": 29,
+      "pct": 0.9677,
       "n_pct": 31,
-      "tac": 0.9226
+      "tac": 0.9484
     },
     {
       "i": "527008",
@@ -1611,10 +1611,10 @@
     {
       "i": "596624",
       "t": "HU_003_ID_020_CLASIFICACIÓN DE SINIESTROS CON IA – RESOLUCIÓN 1401 DE 2007",
-      "e": "2. En Curso",
-      "p": "DESARROLLO",
+      "e": "4. Cerrado",
+      "p": "EN PRODUCCIÓN",
       "a": 1,
-      "v": 0.5,
+      "v": 1.0,
       "f": "527006",
       "ep": "525431",
       "r": "jair.vargas wimbu.co"
@@ -1684,8 +1684,8 @@
     "n_feature_con_hu": 8,
     "feature_sin_hu": 4,
     "hu_omitidas": 0,
-    "pct_global": 0.9699,
-    "term_global": 127,
+    "pct_global": 0.9737,
+    "term_global": 128,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
     "feature_100_sin_cerrar": 3,
@@ -1694,7 +1694,7 @@
     "feature_removidas_excluidas": 0
   },
   "cmi": {
-    "tactico": 0.6444,
+    "tactico": 0.6466,
     "estrategico": 0.3333,
     "n": 12,
     "d": 4,
@@ -1704,17 +1704,17 @@
     "feat_ent": 4,
     "hu_total": 133,
     "buckets": {
-      "100": 125,
+      "100": 126,
       "75": 0,
       "50": 0,
-      "20": 8,
+      "20": 7,
       "0": 0
     },
     "hu_buckets": {
-      "100": 125,
+      "100": 126,
       "75": 0,
       "50": 0,
-      "20": 8,
+      "20": 7,
       "0": 0
     },
     "feat_buckets": {

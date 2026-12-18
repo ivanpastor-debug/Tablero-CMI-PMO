@@ -1,8 +1,8 @@
 {
   "codigo": "457",
-  "corte": "2026-12-17",
-  "generado": "2026-12-17 10:17",
-  "archivo": "HU_457_20261217.csv",
+  "corte": "2026-12-18",
+  "generado": "2026-12-18 10:30",
+  "archivo": "HU_457_20261218.csv",
   "epics": [
     {
       "i": "292522",
@@ -675,7 +675,8 @@
       "n": 0,
       "term": 0,
       "pct": null,
-      "n_pct": 0
+      "n_pct": 0,
+      "tac": 0.0
     },
     {
       "i": "135661",
@@ -686,7 +687,8 @@
       "n": 0,
       "term": 0,
       "pct": null,
-      "n_pct": 0
+      "n_pct": 0,
+      "tac": 0.0
     },
     {
       "i": "94688",
@@ -697,7 +699,8 @@
       "n": 0,
       "term": 0,
       "pct": null,
-      "n_pct": 0
+      "n_pct": 0,
+      "tac": 0.0
     },
     {
       "i": "243644",
@@ -4355,13 +4358,13 @@
     "hu_desde_api_azure": 29
   },
   "cmi": {
-    "tactico": 0.9422,
-    "estrategico": 0.8947,
-    "n": 57,
+    "tactico": 0.8951,
+    "estrategico": 0.85,
+    "n": 60,
     "d": 51,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 57,
+    "feat_total": 60,
     "feat_ent": 51,
     "hu_total": 320,
     "buckets": {
@@ -4383,13 +4386,32 @@
       "75": 1,
       "50": 2,
       "20": 2,
-      "0": 1
+      "0": 4
     },
     "n_con_hu": 56,
-    "n_sin_hu": 1,
-    "n_cerr_sin_hu": 3,
-    "n_cerr_sin_hu_cuentan": 0,
-    "cerr_sin_hu_cuentan": [],
+    "n_sin_hu": 4,
+    "n_cerr_sin_hu": 0,
+    "n_cerr_sin_hu_cuentan": 3,
+    "cerr_sin_hu_cuentan": [
+      {
+        "i": "94685",
+        "t": "Cotizadores_V1",
+        "e": "4. Cerrado",
+        "ept": "Portal Clientes"
+      },
+      {
+        "i": "135661",
+        "t": "SOAT_V1",
+        "e": "4. Cerrado",
+        "ept": "Portal Clientes"
+      },
+      {
+        "i": "94688",
+        "t": "Tienda_Virtual_V1",
+        "e": "4. Cerrado",
+        "ept": "Portal Clientes"
+      }
+    ],
     "n_fuera_ind": 0,
     "n_vigentes": 60
   }

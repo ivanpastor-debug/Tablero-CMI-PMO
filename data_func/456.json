@@ -1,8 +1,8 @@
 {
   "codigo": "456",
-  "corte": "2026-12-17",
-  "generado": "2026-12-17 10:17",
-  "archivo": "HU_456_20261217.csv",
+  "corte": "2026-12-18",
+  "generado": "2026-12-18 10:30",
+  "archivo": "HU_456_20261218.csv",
   "epics": [
     {
       "i": "544970",
@@ -184,7 +184,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "578892",
@@ -196,7 +197,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "578894",
@@ -299,7 +301,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "590606",
@@ -324,7 +327,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     }
   ],
   "hus": [
@@ -523,13 +527,13 @@
     "feature_removido_con_hu": 0
   },
   "cmi": {
-    "tactico": 0.1667,
+    "tactico": 0.1364,
     "estrategico": 0.0,
-    "n": 18,
+    "n": 22,
     "d": 0,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 18,
+    "feat_total": 22,
     "feat_ent": 0,
     "hu_total": 13,
     "buckets": {
@@ -551,13 +555,38 @@
       "75": 4,
       "50": 0,
       "20": 0,
-      "0": 14
+      "0": 18
     },
     "n_con_hu": 4,
-    "n_sin_hu": 14,
-    "n_cerr_sin_hu": 4,
-    "n_cerr_sin_hu_cuentan": 0,
-    "cerr_sin_hu_cuentan": [],
+    "n_sin_hu": 18,
+    "n_cerr_sin_hu": 0,
+    "n_cerr_sin_hu_cuentan": 4,
+    "cerr_sin_hu_cuentan": [
+      {
+        "i": "578891",
+        "t": "Fase 1 - Gate 1 exp 1",
+        "e": "3. Entregado",
+        "ept": "2. MVP 1 - EXPERIMENTO 1"
+      },
+      {
+        "i": "578892",
+        "t": "Fase 2- Gate 2 exp 1",
+        "e": "3. Entregado",
+        "ept": "2. MVP 1 - EXPERIMENTO 1"
+      },
+      {
+        "i": "590599",
+        "t": "Fase 0 - Gate 0 exp 1",
+        "e": "4. Cerrado",
+        "ept": "2. MVP 1 - EXPERIMENTO 1"
+      },
+      {
+        "i": "590671",
+        "t": "Gestión de prorroga - custodio documental",
+        "e": "3. Entregado",
+        "ept": "2. MVP 1 - EXPERIMENTO 1"
+      }
+    ],
     "n_fuera_ind": 0,
     "n_vigentes": 22
   }

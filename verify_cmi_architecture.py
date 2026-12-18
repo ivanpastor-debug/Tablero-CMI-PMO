@@ -5,7 +5,7 @@ Script de Verificación y Auditoría de Arquitectura del Tablero CMI PMO.
 Valida exhaustivamente:
 1. Integridad estructural y de regex de Tablero_CMI_PMO.html.
 2. Certificación de indicadores tácticos y estratégicos de todos los proyectos alineados con data_func.json.
-3. Reglas de negocio y filtros estrictos (348: 20 func; 421 sin transversales; 419, 456 y 397 en vivo por funcionalidades desde 09-dic-2026).
+3. Reglas de negocio (desde 18-dic-2026 sin recortes por proyecto: se mide todo lo no removido de Azure; 419, 456 y 397 en vivo por funcionalidades desde 09-dic-2026).
 4. Integridad de los archivos JSON de Azure DevOps (data_func.json, data_453_cpe.json, data_rqc.json, data_func/*.json).
 5. Sincronía exacta entre las 3 visuales (Libre, Master PMO, Vista por Clave) y las 4 rutas espejo maestras.
 """
@@ -96,14 +96,12 @@ def test_business_rules(errors: list[str]):
         if expected_tag not in content:
             errors.append(f"005: El callout no muestra '{expected_tag}'")
 
-    # 2.2 Proyecto 348 (SGDEA Acueducto): Exactamente 20 funcionalidades de certificación
+    # 2.2 Proyecto 348: desde el 18-dic-2026 (decisión del usuario) se mide todo lo no removido de Azure.
     p348 = projs.get("348", {}).get("cmi", {})
-    if p348.get("n") != 20 or p348.get("feat_total") != 20:
-        errors.append(f"348: data_func.json debe reflejar exactamente 20 funcionalidades, tiene: {p348.get('n')}")
-    if 'Azure · 20 Func.' not in content:
-        errors.append("348: El callout no muestra 'Azure · 20 Func.'")
+    if p348.get("n") and f"Azure · {p348.get('n')} Func." not in content:
+        errors.append(f"348: El callout no muestra 'Azure · {p348.get('n')} Func.'")
 
-    # 2.3 Proyecto 421 (Balú): Funcionalidades de producto (excluye transversales y QA)
+    # 2.3 Proyecto 421 (Balú): desde el 18-dic-2026 todo lo no removido de Azure (todas sus épicas)
     p421 = projs.get("421", {}).get("cmi", {})
     feat_421 = p421.get("feat_total") or p421.get("n")
     if feat_421:
@@ -140,29 +138,12 @@ def test_json_pipeline(errors: list[str]):
         except Exception as e:
             errors.append(f"data_func.json contiene JSON inválido: {e}")
 
-    # data_func/348.json
-    f348 = ROOT / "data_func" / "348.json"
-    if f348.is_file():
-        try:
-            with open(f348, "r", encoding="utf-8") as f:
-                d348 = json.load(f)
-            n_features = len(d348.get("features", []))
-            if n_features != 20:
-                errors.append(f"data_func/348.json debe contener exactamente 20 funcionalidades, tiene: {n_features}")
-        except Exception as e:
-            errors.append(f"data_func/348.json inválido: {e}")
-
     # data_func/421.json
     f421 = ROOT / "data_func" / "421.json"
     if f421.is_file():
         try:
             with open(f421, "r", encoding="utf-8") as f:
                 d421 = json.load(f)
-            epics = d421.get("epics", [])
-            for e in epics:
-                title = str(e.get("t") or "").lower()
-                if "transversal" in title or "automatizaci" in title:
-                    errors.append(f"data_func/421.json contiene épica que debió ser excluida: '{title}'")
             n_features = len(d421.get("features", []))
             n_esperado = d421.get("kpi", {}).get("total_func") or len(d421.get("features", []))
             if n_features != n_esperado:

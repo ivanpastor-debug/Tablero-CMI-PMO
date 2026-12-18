@@ -1745,3 +1745,29 @@ enderCrono421Collapsible):**
 * `actualizar_todo.py`: mensaje de commit dinámico con el corte; sin descarga duplicada desde `ACTUALIZAR.py` (`CMI_ORQUESTADO=1`).
 * `generate_three_views.py`: idempotente, sin acumular líneas vacías en la cabecera.
 * Uso diario: `ACTUALIZAR_TODO.bat` y responder `s` para publicar.
+
+
+## 120. Sin excepciones por proyecto (18-dic-2026)
+
+Desde el 18-dic-2026, por decisión del usuario, el CMI mide **todas las épicas y funcionalidades vigentes de Azure DevOps**. Solo se excluye lo que está en estado Removido. Quedan sin efecto los recortes por proyecto:
+- **348:** ya no solo las 2 épicas de certificación.
+- **421:** ya no solo los 2 frentes de producto; entran Transversales, QA, Control de Sprints y Requerimientos Contractuales.
+- **419:** entra el Seguimiento Transversal Linktic.
+- **453:** entran los CU transversales del Foco A.
+- **Cerradas o entregadas sin HU:** cuentan con 0% en todos los proyectos.
+
+Resultado al corte del 18-dic: 2.459 funcionalidades en el CMI frente a 2.458 en Azure. La diferencia es la 194933 del 348, que tiene 1 HU en el 348 pero no figura como Feature del proyecto en Azure.
+
+Variaciones (antes → ahora; universo, táctico y estratégico):
+- **348:** universo 20 → 149; táctico 84,77% → 27,70%; estratégico 60,00% → 18,12%.
+- **421:** universo 132 → 151; táctico 55,64% → 56,54%; estratégico 18,18% → 21,19%.
+- **005:** universo 79 → 93; táctico 66,81% → 57,02%.
+- **397:** universo 205 → 234; táctico 84,83% → 74,31%.
+- **453:** universo 94 → 111 CU; táctico 33,40% → 30,81%.
+- **419:** universo 495 → 504.
+- **456:** universo 18 → 22.
+- **457:** universo 57 → 60.
+- **407:** universo 55 → 58.
+
+Archivos modificados: `enrich_func_cmi.py`, `sync_funcionalidades.py` (se desactivan filter_348 y filter_421), `ACTUALIZAR.py`, `verify_cmi_architecture.py`, `actualizar_callouts.py` y los textos del HTML. El respaldo previo está en `backups/antes_sin_excepciones_20261218`. El inventario de Azure está en `Inventario_Azure_Epicas_Funcionalidades_20261218.xlsx`.
+

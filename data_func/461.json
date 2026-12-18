@@ -1,8 +1,8 @@
 {
   "codigo": "461",
-  "corte": "2026-12-17",
-  "generado": "2026-12-17 10:17",
-  "archivo": "HU_461_20261217.csv",
+  "corte": "2026-12-18",
+  "generado": "2026-12-18 10:30",
+  "archivo": "HU_461_20261218.csv",
   "epics": [
     {
       "i": "457548",
@@ -10,7 +10,7 @@
       "n_f": 7,
       "n": 34,
       "term": 15,
-      "pct": 0.7482
+      "pct": 0.7676
     },
     {
       "i": "435992",
@@ -311,9 +311,9 @@
       "ept": "Parametrización y Configuración F1",
       "n": 3,
       "term": 0,
-      "pct": 0.3067,
+      "pct": 0.5267,
       "n_pct": 3,
-      "tac": 0.1333
+      "tac": 0.3833
     },
     {
       "i": "484520",
@@ -839,6 +839,19 @@
       "n_pct": 0,
       "az": 1,
       "tac": 0.0
+    },
+    {
+      "i": "605327",
+      "t": "Eventos",
+      "e": "New",
+      "ep": "588233",
+      "ept": "Gestión",
+      "n": 0,
+      "term": 0,
+      "pct": 0.0,
+      "n_pct": 0,
+      "az": 1,
+      "tac": 0.0
     }
   ],
   "hus": [
@@ -1109,13 +1122,13 @@
     {
       "i": "479320",
       "t": "HU_ParGes_024_Administración de catálogo maestro CRUD v2",
-      "e": "4. Refinamiento",
-      "p": "REQUERIMIENTOS",
+      "e": "7.1 Pruebas QA",
+      "p": "QA",
       "a": 1,
-      "v": 0.14,
+      "v": 0.8,
       "f": "484511",
       "ep": "457548",
-      "r": "Ricardo Andres Prieto Callejas"
+      "r": "Osmar Peña González"
     },
     {
       "i": "479457",
@@ -2827,12 +2840,12 @@
     "n_hu": 180,
     "n_hu_activas": 120,
     "hu_sin_feature": 0,
-    "n_feature": 56,
+    "n_feature": 57,
     "n_epic": 17,
     "n_feature_con_hu": 35,
-    "feature_sin_hu": 21,
+    "feature_sin_hu": 22,
     "hu_omitidas": 60,
-    "pct_global": 0.6213,
+    "pct_global": 0.6268,
     "term_global": 39,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
@@ -2843,42 +2856,42 @@
   },
   "homologacion": "Homologación estados Azure proyectos V2.xlsx · hoja 461",
   "cmi": {
-    "tactico": 0.2355,
-    "estrategico": 0.125,
-    "n": 56,
+    "tactico": 0.2357,
+    "estrategico": 0.1228,
+    "n": 57,
     "d": 7,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 56,
+    "feat_total": 57,
     "feat_ent": 7,
     "hu_total": 120,
     "buckets": {
       "100": 39,
-      "75": 13,
+      "75": 14,
       "50": 0,
       "20": 42,
-      "0": 26
+      "0": 25
     },
     "hu_buckets": {
       "100": 39,
-      "75": 13,
+      "75": 14,
       "50": 0,
       "20": 42,
-      "0": 26
+      "0": 25
     },
     "feat_buckets": {
       "100": 7,
       "75": 2,
       "50": 1,
-      "20": 11,
+      "20": 12,
       "0": 35
     },
     "n_con_hu": 35,
-    "n_sin_hu": 21,
+    "n_sin_hu": 22,
     "n_cerr_sin_hu": 0,
     "n_cerr_sin_hu_cuentan": 0,
     "cerr_sin_hu_cuentan": [],
     "n_fuera_ind": 0,
-    "n_vigentes": 56
+    "n_vigentes": 57
   }
 }

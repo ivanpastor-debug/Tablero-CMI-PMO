@@ -1,8 +1,8 @@
 {
   "codigo": "421",
-  "corte": "2026-12-17",
-  "generado": "2026-12-17 10:17",
-  "archivo": "HU_421_20261217.csv",
+  "corte": "2026-12-18",
+  "generado": "2026-12-18 10:29",
+  "archivo": "HU_421_20261218.csv",
   "epics": [
     {
       "i": "83469",
@@ -10,18 +10,85 @@
       "n_f": 71,
       "n": 502,
       "term": 293,
-      "pct": 0.8449
+      "pct": 0.8467
     },
     {
       "i": "83437",
       "t": "Sistema de Recaudo y Cartera",
       "n_f": 29,
-      "n": 419,
+      "n": 420,
       "term": 189,
-      "pct": 0.8198
+      "pct": 0.8122
+    },
+    {
+      "i": "83503",
+      "t": "Funcionalidades Transversales",
+      "n_f": 11,
+      "n": 142,
+      "term": 126,
+      "pct": 0.9277
+    },
+    {
+      "i": "417182",
+      "t": "Automatización_QA Balu",
+      "n_f": 2,
+      "n": 105,
+      "term": 92,
+      "pct": 0.8897
+    },
+    {
+      "i": "207836",
+      "t": "Control de Sprints",
+      "e": "2. En Curso",
+      "n": 0,
+      "pct": null,
+      "term": 0,
+      "az": 1
+    },
+    {
+      "i": "308761",
+      "t": "Requerimientos Contractuales",
+      "e": "3. Entregado",
+      "n": 0,
+      "pct": null,
+      "term": 0,
+      "az": 1
+    },
+    {
+      "i": "329495",
+      "t": "API para liquidación - contextualización.",
+      "e": "4. Cerrado",
+      "n": 0,
+      "pct": null,
+      "term": 0,
+      "az": 1
     }
   ],
   "features": [
+    {
+      "i": "417232",
+      "t": "Actividades Transversales",
+      "e": "1. En Planeacion",
+      "ep": "83503",
+      "ept": "Funcionalidades Transversales",
+      "n": 93,
+      "term": 87,
+      "pct": 0.9645,
+      "n_pct": 93,
+      "tac": 0.9516
+    },
+    {
+      "i": "417212",
+      "t": "Automatización BALÚ - Back - Front E2E",
+      "e": "1. En Planeacion",
+      "ep": "417182",
+      "ept": "Automatización_QA Balu",
+      "n": 64,
+      "term": 59,
+      "pct": 0.9391,
+      "n_pct": 64,
+      "tac": 0.9219
+    },
     {
       "i": "579762",
       "t": "029_Cartera- Estados de cuenta V2",
@@ -47,6 +114,18 @@
       "tac": 0.9535
     },
     {
+      "i": "417189",
+      "t": "Automatización Front E2E",
+      "e": "1. En Planeacion",
+      "ep": "417182",
+      "ept": "Automatización_QA Balu",
+      "n": 41,
+      "term": 33,
+      "pct": 0.8127,
+      "n_pct": 41,
+      "tac": 0.8049
+    },
+    {
       "i": "307852",
       "t": "012_Cartera-Constitucion en mora",
       "e": "2. En Curso",
@@ -54,9 +133,9 @@
       "ept": "Sistema de Recaudo y Cartera",
       "n": 39,
       "term": 13,
-      "pct": 0.7808,
+      "pct": 0.7887,
       "n_pct": 38,
-      "tac": 0.6859
+      "tac": 0.7
     },
     {
       "i": "313337",
@@ -143,6 +222,18 @@
       "tac": 0.9762
     },
     {
+      "i": "307836",
+      "t": "007_Recaudo - Procesamiento de No Vinculados.",
+      "e": "2. En Curso",
+      "ep": "83437",
+      "ept": "Sistema de Recaudo y Cartera",
+      "n": 21,
+      "term": 7,
+      "pct": 0.7795,
+      "n_pct": 21,
+      "tac": 0.7262
+    },
+    {
       "i": "307826",
       "t": "004_Recaudo - Consultas Recaudo.",
       "e": "2. En Curso",
@@ -162,9 +253,9 @@
       "ept": "Sistema de Recaudo y Cartera",
       "n": 21,
       "term": 0,
-      "pct": 0.5484,
+      "pct": 0.5589,
       "n_pct": 19,
-      "tac": 0.2929
+      "tac": 0.319
     },
     {
       "i": "574178",
@@ -177,18 +268,6 @@
       "pct": 0.84,
       "n_pct": 5,
       "tac": 0.1786
-    },
-    {
-      "i": "307836",
-      "t": "007_Recaudo - Procesamiento de No Vinculados.",
-      "e": "2. En Curso",
-      "ep": "83437",
-      "ept": "Sistema de Recaudo y Cartera",
-      "n": 20,
-      "term": 7,
-      "pct": 0.8165,
-      "n_pct": 20,
-      "tac": 0.7625
     },
     {
       "i": "307839",
@@ -251,6 +330,18 @@
       "tac": 0.9844
     },
     {
+      "i": "101755",
+      "t": "Estandarización de Funcionalidades y Campos",
+      "e": "2. En Curso",
+      "ep": "83503",
+      "ept": "Funcionalidades Transversales",
+      "n": 15,
+      "term": 15,
+      "pct": 1.0,
+      "n_pct": 15,
+      "tac": 1.0
+    },
+    {
       "i": "85834",
       "t": "000_Web Service",
       "e": "2. En Curso",
@@ -270,8 +361,8 @@
       "ept": "Sistema de Recaudo y Cartera",
       "n": 15,
       "term": 5,
-      "pct": 0.9833,
-      "n_pct": 6,
+      "pct": 0.6545,
+      "n_pct": 11,
       "tac": 0.3833
     },
     {
@@ -301,7 +392,7 @@
     {
       "i": "84186",
       "t": "014_Independientes_Afiliados_Novedades_Web",
-      "e": "2. En Curso",
+      "e": "4. Cerrado",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
       "n": 13,
@@ -426,9 +517,21 @@
       "ept": "Afiliaciones y Novedades",
       "n": 10,
       "term": 0,
-      "pct": 0.183,
+      "pct": 0.208,
       "n_pct": 10,
       "tac": 0.0
+    },
+    {
+      "i": "596314",
+      "t": "Base de Datos",
+      "e": "2. En Curso",
+      "ep": "83503",
+      "ept": "Funcionalidades Transversales",
+      "n": 10,
+      "term": 1,
+      "pct": 0.318,
+      "n_pct": 10,
+      "tac": 0.1
     },
     {
       "i": "314172",
@@ -462,7 +565,7 @@
       "ept": "Afiliaciones y Novedades",
       "n": 9,
       "term": 0,
-      "pct": 0.1833,
+      "pct": 0.1867,
       "n_pct": 9,
       "tac": 0.0
     },
@@ -563,6 +666,18 @@
       "tac": 1.0
     },
     {
+      "i": "180126",
+      "t": "Actualizaciones y mejoras",
+      "e": "2. En Curso",
+      "ep": "83503",
+      "ept": "Funcionalidades Transversales",
+      "n": 7,
+      "term": 6,
+      "pct": 0.9786,
+      "n_pct": 7,
+      "tac": 0.9643
+    },
+    {
       "i": "574057",
       "t": "068_Actualizar datos contratante por independiente 723",
       "e": "2. En Curso",
@@ -642,7 +757,7 @@
       "ept": "Afiliaciones y Novedades",
       "n": 6,
       "term": 0,
-      "pct": 0.5167,
+      "pct": 0.55,
       "n_pct": 6,
       "tac": 0.2
     },
@@ -657,6 +772,18 @@
       "pct": 0.2,
       "n_pct": 6,
       "tac": 0.0
+    },
+    {
+      "i": "85105",
+      "t": "Funcionalidad Opciones del Usuario",
+      "e": "4. Cerrado",
+      "ep": "83503",
+      "ept": "Funcionalidades Transversales",
+      "n": 5,
+      "term": 5,
+      "pct": 1.0,
+      "n_pct": 5,
+      "tac": 1.0
     },
     {
       "i": "314314",
@@ -712,6 +839,18 @@
       "e": "3. Entregado",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
+      "n": 4,
+      "term": 4,
+      "pct": 1.0,
+      "n_pct": 4,
+      "tac": 1.0
+    },
+    {
+      "i": "85107",
+      "t": "Funcionalidad Recuperar Contraseña",
+      "e": "4. Cerrado",
+      "ep": "83503",
+      "ept": "Funcionalidades Transversales",
       "n": 4,
       "term": 4,
       "pct": 1.0,
@@ -906,9 +1045,21 @@
       "ept": "Afiliaciones y Novedades",
       "n": 3,
       "term": 0,
-      "pct": 0.5333,
+      "pct": 0.6667,
       "n_pct": 3,
-      "tac": 0.2
+      "tac": 0.3833
+    },
+    {
+      "i": "85104",
+      "t": "Funcionalidad Ingreso de Usuario",
+      "e": "4. Cerrado",
+      "ep": "83503",
+      "ept": "Funcionalidades Transversales",
+      "n": 2,
+      "term": 2,
+      "pct": 1.0,
+      "n_pct": 2,
+      "tac": 1.0
     },
     {
       "i": "307821",
@@ -916,6 +1067,18 @@
       "e": "4. Cerrado",
       "ep": "83437",
       "ept": "Sistema de Recaudo y Cartera",
+      "n": 2,
+      "term": 2,
+      "pct": 1.0,
+      "n_pct": 2,
+      "tac": 1.0
+    },
+    {
+      "i": "85109",
+      "t": "Funcionalidad de Preguntas Frecuentes",
+      "e": "4. Cerrado",
+      "ep": "83503",
+      "ept": "Funcionalidades Transversales",
       "n": 2,
       "term": 2,
       "pct": 1.0,
@@ -957,6 +1120,18 @@
       "pct": 0.9,
       "n_pct": 2,
       "tac": 0.875
+    },
+    {
+      "i": "180688",
+      "t": "MVP 2 - Nuevas funcionalidades",
+      "e": "2. En Curso",
+      "ep": "83503",
+      "ept": "Funcionalidades Transversales",
+      "n": 2,
+      "term": 2,
+      "pct": 1.0,
+      "n_pct": 2,
+      "tac": 1.0
     },
     {
       "i": "98031",
@@ -1029,6 +1204,30 @@
       "pct": 0.8,
       "n_pct": 2,
       "tac": 0.75
+    },
+    {
+      "i": "85108",
+      "t": "Funcionalidad Formulario Contáctenos",
+      "e": "4. Cerrado",
+      "ep": "83503",
+      "ept": "Funcionalidades Transversales",
+      "n": 1,
+      "term": 1,
+      "pct": 1.0,
+      "n_pct": 1,
+      "tac": 1.0
+    },
+    {
+      "i": "85119",
+      "t": "Funcionalidad Administración Videos e Instructivos",
+      "e": "4. Cerrado",
+      "ep": "83503",
+      "ept": "Funcionalidades Transversales",
+      "n": 1,
+      "term": 1,
+      "pct": 1.0,
+      "n_pct": 1,
+      "tac": 1.0
     },
     {
       "i": "85123",
@@ -1201,7 +1400,7 @@
     {
       "i": "582704",
       "t": "092_BOTÓN MESA DE AYUDA",
-      "e": "1. En Planeacion",
+      "e": "2. En Curso",
       "ep": "83469",
       "ept": "Afiliaciones y Novedades",
       "n": 1,
@@ -1209,6 +1408,84 @@
       "pct": 0.8,
       "n_pct": 1,
       "tac": 0.75
+    },
+    {
+      "i": "300787",
+      "t": "Control de Sprints",
+      "e": "2. En Curso",
+      "ep": "207836",
+      "ept": "Control de Sprints",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "n_pct": 0,
+      "az": 1,
+      "tac": 0.0
+    },
+    {
+      "i": "303396",
+      "t": "Solicitudes de Testing",
+      "e": "2. En Curso",
+      "ep": "207836",
+      "ept": "Control de Sprints",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "n_pct": 0,
+      "az": 1,
+      "tac": 0.0
+    },
+    {
+      "i": "308762",
+      "t": "Afiliaciones y Novedades",
+      "e": "2. En Curso",
+      "ep": "308761",
+      "ept": "Requerimientos Contractuales",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "n_pct": 0,
+      "az": 1,
+      "tac": 0.0
+    },
+    {
+      "i": "309405",
+      "t": "Recaudo y Cartera",
+      "e": "3. Entregado",
+      "ep": "308761",
+      "ept": "Requerimientos Contractuales",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "n_pct": 0,
+      "az": 1,
+      "tac": 0.0
+    },
+    {
+      "i": "333474",
+      "t": "Mejora de Experiencia",
+      "e": "1. En Planeacion",
+      "ep": "207836",
+      "ept": "Control de Sprints",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "n_pct": 0,
+      "az": 1,
+      "tac": 0.0
+    },
+    {
+      "i": "419662",
+      "t": "Transversales: N/A cliente",
+      "e": "2. En Curso",
+      "ep": "308761",
+      "ept": "Requerimientos Contractuales",
+      "n": 0,
+      "term": 0,
+      "pct": null,
+      "n_pct": 0,
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "560616",
@@ -1730,6 +2007,17 @@
       "r": "Paola Peña"
     },
     {
+      "i": "83868",
+      "t": "HU_01_Gal_Estandarización de campos \"Tipo de Documento\" y \"Número de Documento\"",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "101755",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
       "i": "84148",
       "t": "98062_HU011(CC1)_Gal_Generar_certificado_no_afiliado",
       "e": "10. En Producción",
@@ -1807,6 +2095,39 @@
       "r": "Miguel Angel Suarez Sanchez"
     },
     {
+      "i": "84863",
+      "t": "HU_02_GAL_Estandarización de campos \"Nombres y Apellidos\", \"Razón Social\"",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "101755",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
+      "i": "84865",
+      "t": "HU_03_GAL_Estandarización de campo de \"Dirección\"",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "101755",
+      "ep": "83503",
+      "r": "Cristian Camilo Rojas Ascencio"
+    },
+    {
+      "i": "84866",
+      "t": "HU_04_GAL_Estandarización de campos de \"Números de Teléfono\"",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "101755",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
       "i": "85079",
       "t": "307037_HU001_Preregistro_usuarios_bienvenida",
       "e": "10. En Producción",
@@ -1871,6 +2192,116 @@
       "f": "98062",
       "ep": "83469",
       "r": "Paola Peña"
+    },
+    {
+      "i": "86537",
+      "t": "HU_01_GAL_Ejecutar Inicio de Sesión",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "85104",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
+      "i": "86597",
+      "t": "HU_05_GAL_Estandarización de campo \"País\"",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "101755",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
+      "i": "86600",
+      "t": "HU_01_GAL_Ver perfil de usuario",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "85105",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
+      "i": "86627",
+      "t": "HU_02_GAL_Cambiar contraseña para usuarios logeados",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "85105",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
+      "i": "86643",
+      "t": "HU_03_GAL_Cerrar sesión",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "85105",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
+      "i": "86685",
+      "t": "HU_01_GAL_Opción Olvidé contraseña",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "85107",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
+      "i": "86686",
+      "t": "HU_02_GAL_Ingreso y validación Código de seguridad al Recuperar Contraseña",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "85107",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
+      "i": "86687",
+      "t": "HU_12_GAL_Plantilla Envío de notificación código de seguridad",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "101755",
+      "ep": "83503",
+      "r": "Maria Fernanda Mendoza"
+    },
+    {
+      "i": "86688",
+      "t": "HU_04_GAL_Formulario para Ingreso de nueva contraseña",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "85107",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
+      "i": "86689",
+      "t": "HU_01_GAL_Diligenciamiento y almacenamiento de información del Formulario de contacto",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "85108",
+      "ep": "83503",
+      "r": "Cesar Torrens"
     },
     {
       "i": "86908",
@@ -2181,6 +2612,17 @@
       "r": "Paola Peña"
     },
     {
+      "i": "88102",
+      "t": "HU_06_GAL_Estandarización de Grillas de consulta",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "101755",
+      "ep": "83503",
+      "r": "David Alejandro García Cortes"
+    },
+    {
       "i": "88255",
       "t": "307852_Parte0_HU002_Consulta_de_Procesos_en_Mora",
       "e": "10. En Producción",
@@ -2412,6 +2854,39 @@
       "r": "Cesar Torrens"
     },
     {
+      "i": "88699",
+      "t": "HU_13_GAL_Estandarización Interfaz de usuario",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "85119",
+      "ep": "83503",
+      "r": "Andrés Álvarez Vergel"
+    },
+    {
+      "i": "88741",
+      "t": "HU_09_GAL_Estandarización de campo \"Sexo\"",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "101755",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
+      "i": "88806",
+      "t": "HU_10_GAL_Estandarización de \"Correo electrónico\"",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "101755",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
       "i": "88816",
       "t": "85834_HU011_WS_Tipo_Documento",
       "e": "10. En Producción",
@@ -2434,6 +2909,17 @@
       "r": "Paola Peña"
     },
     {
+      "i": "90206",
+      "t": "HU_15_GAL_Estandarización validaciones de contraseña",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "101755",
+      "ep": "83503",
+      "r": "Sergio Lara"
+    },
+    {
       "i": "90831",
       "t": "313337_HU007_Reglas_de_validación_en_los_tipos_y_números_de_documentos_afiliaciones_y_novedades",
       "e": "10. En Producción",
@@ -2442,6 +2928,17 @@
       "v": 1.0,
       "f": "313337",
       "ep": "83469",
+      "r": "Juan Jose Aviles Roa"
+    },
+    {
+      "i": "91002",
+      "t": "HU_16_GAL_Estandarización de campo \"Nacionalidad\"",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "101755",
+      "ep": "83503",
       "r": "Juan Jose Aviles Roa"
     },
     {
@@ -2555,6 +3052,17 @@
       "r": "Victor Alejandro Moreno Gonzalez"
     },
     {
+      "i": "93257",
+      "t": "HU_02_GAL_Controlar Caducidad Inicio de Sesión",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "85104",
+      "ep": "83503",
+      "r": "Juan Jose Aviles Roa"
+    },
+    {
       "i": "93286",
       "t": "85123_HU001_Visualizar Trazabilidad de la herramienta",
       "e": "10. En Producción",
@@ -2564,6 +3072,28 @@
       "f": "85123",
       "ep": "83437",
       "r": "Cristian Camilo Rojas Ascencio"
+    },
+    {
+      "i": "93421",
+      "t": "HU_19_GAL_Aceptación del usuario externo para el envío de notificaciones",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "101755",
+      "ep": "83503",
+      "r": "Sergio Lara"
+    },
+    {
+      "i": "93427",
+      "t": "HU_20_GAL_Plantilla de Certificado autorización envío de notificaciones",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "101755",
+      "ep": "83503",
+      "r": "Cesar Torrens"
     },
     {
       "i": "93693",
@@ -2654,6 +3184,17 @@
       "r": "Paola Peña"
     },
     {
+      "i": "94212",
+      "t": "HU_21_GAL_Visor de documentos",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "101755",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
       "i": "94476",
       "t": "85834_HU007_WS_Ocupaciones",
       "e": "10. En Producción",
@@ -2709,6 +3250,17 @@
       "r": "Paola Peña"
     },
     {
+      "i": "96138",
+      "t": "HU_23_GAL_Estandarización Firmas Digitales para documentos generados en la ARL",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "101755",
+      "ep": "83503",
+      "r": "Andrés Álvarez Vergel"
+    },
+    {
       "i": "97656",
       "t": "94067_HU001_Gal_Afiliación_trabajadores_individual_dependiente",
       "e": "10. En Producción",
@@ -2718,6 +3270,17 @@
       "f": "94067",
       "ep": "83469",
       "r": "Andrés Álvarez Vergel"
+    },
+    {
+      "i": "97911",
+      "t": "HU_04_GAL_Mantener Información diligenciada al actualizar la página del sistema ARL",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "85105",
+      "ep": "83503",
+      "r": "Cesar Torrens"
     },
     {
       "i": "97985",
@@ -2751,6 +3314,17 @@
       "f": "314156",
       "ep": "83469",
       "r": "Andrés Álvarez Vergel"
+    },
+    {
+      "i": "98008",
+      "t": "* HU_01_GAL_Visualización de preguntas frecuentes",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "85109",
+      "ep": "83503",
+      "r": "Jesus Navas"
     },
     {
       "i": "98009",
@@ -2861,6 +3435,28 @@
       "f": "98035",
       "ep": "83469",
       "r": "Daniel Bonalde"
+    },
+    {
+      "i": "100714",
+      "t": "HU_06_GAL_Visualización del Banner desde el Home",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "85105",
+      "ep": "83503",
+      "r": "David Alejandro García Cortes"
+    },
+    {
+      "i": "100891",
+      "t": "* HU_02_GAL_Parametrizar preguntas frecuentes",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "85109",
+      "ep": "83503",
+      "r": "Jesus Navas"
     },
     {
       "i": "101659",
@@ -3270,6 +3866,17 @@
       "r": "Paula Gomez Cantor"
     },
     {
+      "i": "180101",
+      "t": "HU_1_GAL_Opción Actualización de datos",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "180126",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
       "i": "180534",
       "t": "98058_HU003_aprobación_de_retiros_empleador_por_parte_del_funcionario",
       "e": "0. Pendiente Levantamiento",
@@ -3290,6 +3897,28 @@
       "f": "307799",
       "ep": "83437",
       "r": "Jhoan Stiven Montealegre Quitora"
+    },
+    {
+      "i": "180704",
+      "t": "HU_2_GAL_Estandarización en características de campos \"Fecha\" y \"Valor o Monto\" en la herramienta GAL",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "180126",
+      "ep": "83503",
+      "r": "Andrés Álvarez Vergel"
+    },
+    {
+      "i": "180705",
+      "t": "HU_5_GAL_Realizar el Ingreso del tipo y número de documento como dato de \"usuario\" en el Login",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "180126",
+      "ep": "83503",
+      "r": "Cesar Torrens"
     },
     {
       "i": "180707",
@@ -3523,6 +4152,17 @@
       "r": "Miguel Angel Suarez Sanchez"
     },
     {
+      "i": "195135",
+      "t": "HU_3_GAL_Definir tiempo en cambio de contraseña desde el administrador",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "180126",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
       "i": "196161",
       "t": "83504_HU005_asignación_contraseña_temporal_proceso_comercial",
       "e": "10. En Producción",
@@ -3677,6 +4317,17 @@
       "r": "Bryson Steven Mosquera Florez"
     },
     {
+      "i": "213885",
+      "t": "HU_4_GAL_Ingreso del correo electrónico como dato de \"usuario\" en el Login",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "180126",
+      "ep": "83503",
+      "r": "Paola Peña"
+    },
+    {
       "i": "217303",
       "t": "307799_HU007 (CC2)_Adicionar campo \"Actividad económica\" en formulario PILA individual",
       "e": "10. En Producción",
@@ -3745,24 +4396,24 @@
     {
       "i": "219362",
       "t": "307837_HU007_Proceso_automático_conciliación_mensual_Autorizaciones_vs_Auto-descuentos",
-      "e": "BLOQUEADO",
-      "p": "DESARROLLO",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": null,
+      "v": 0.2,
       "f": "307837",
       "ep": "83437",
-      "r": "Cristian Camilo Rojas Ascencio"
+      "r": "Justine Pulido"
     },
     {
       "i": "219368",
       "t": "307837_HU006_WS_Servicio_consulta_autorizaciones_Indemnizaciones",
-      "e": "BLOQUEADO",
+      "e": "6. Desarrollo Backend",
       "p": "DESARROLLO",
       "a": 1,
-      "v": null,
+      "v": 0.3,
       "f": "307837",
       "ep": "83437",
-      "r": "Cristian Camilo Rojas Ascencio"
+      "r": "Justine Pulido"
     },
     {
       "i": "219370",
@@ -3899,13 +4550,13 @@
     {
       "i": "233390",
       "t": "308714_HU010_F3_Consultar_Bitacora_y_Registrar_Observaciones",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "308714",
       "ep": "83437",
-      "r": "Daniel Suarez Suarez"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "233897",
@@ -4302,6 +4953,17 @@
       "f": "307827",
       "ep": "83437",
       "r": "Harol Alberto Paez Hernandez"
+    },
+    {
+      "i": "260031",
+      "t": "HU_1_Gal_Parametrizar por back información cliente",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "180688",
+      "ep": "83503",
+      "r": "Jesus Navas"
     },
     {
       "i": "260210",
@@ -5538,13 +6200,13 @@
     {
       "i": "301591",
       "t": "307837_HU009_Generación_archivo_Auto-descuentos_y_cargue_de_legalización",
-      "e": "BLOQUEADO",
-      "p": "DESARROLLO",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": null,
+      "v": 0.2,
       "f": "307837",
       "ep": "83437",
-      "r": "Cristian Camilo Rojas Ascencio"
+      "r": "Justine Pulido"
     },
     {
       "i": "301668",
@@ -5578,6 +6240,17 @@
       "f": "308714",
       "ep": "83437",
       "r": "Yesid Sanabria Rey"
+    },
+    {
+      "i": "302238",
+      "t": "HU_3_Gal_soporte en linea",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "180688",
+      "ep": "83503",
+      "r": "Yiced Baracaldo"
     },
     {
       "i": "302747",
@@ -6482,6 +7155,17 @@
       "r": "Cesar Torrens"
     },
     {
+      "i": "406994",
+      "t": "85107_HU005_Mejora Olvido de contraseña",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "85107",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
       "i": "407128",
       "t": "307799_HU014_Evitar duplicidad de planillas con validación ampliada de conciliación",
       "e": "10. En Producción",
@@ -6535,6 +7219,94 @@
       "f": "100219",
       "ep": "83469",
       "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "410215",
+      "t": "HU-PR001_Automatización del flujo de Pre-registro con validación en Registraduría",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "412613",
+      "t": "HU_001_Aplicación apoyo QA_Interfaz web básica",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "412623",
+      "t": "HU_002_Aplicación apoyo QA_Implementación lógica generación usuarios pre-registrados",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "412660",
+      "t": "HU_003_Aplicación apoyo QA_Implementación lógica generación usuarios funcionario",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "412764",
+      "t": "HU_004_Aplicación apoyo QA_Implementación afiliación empleador mercantil",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "412777",
+      "t": "HU_005_Aplicación apoyo QA_Implementación afiliados a empleador existente",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "412786",
+      "t": "HU_006_Aplicación apoyo QA_Implementación afiliados a empleador nuevo",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "412798",
+      "t": "HU_007_Aplicación apoyo QA_Documentación inicial",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
     },
     {
       "i": "413257",
@@ -6790,6 +7562,17 @@
       "r": "Cesar Torrens"
     },
     {
+      "i": "417270",
+      "t": "HU-PR002_Afiliación de empleado en portal BALU (Positiva)",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
       "i": "417720",
       "t": "100219_HU067_Gal_actualización_fechas_Cobertura_empleador_por_funcionario",
       "e": "10. En Producción",
@@ -6799,6 +7582,17 @@
       "f": "100219",
       "ep": "83469",
       "r": "Cesar Torrens"
+    },
+    {
+      "i": "417780",
+      "t": "Glosas",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "419373",
@@ -6845,6 +7639,17 @@
       "r": "Paula Gomez Cantor"
     },
     {
+      "i": "420615",
+      "t": "HU_008_Aplicación apoyo QA_Implementación afiliación empleador domestico",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
       "i": "421543",
       "t": "100219_HU_090_Mensaje_al_descargar_certificados_por_funcionario",
       "e": "8.1. Pruebas UAT",
@@ -6854,6 +7659,28 @@
       "f": "574148",
       "ep": "83469",
       "r": "Jerson Octavio Lopez Hernandez"
+    },
+    {
+      "i": "423752",
+      "t": "HU_009_Aplicación apoyo QA_Implementación afiliación independiente voluntario",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "423754",
+      "t": "HU_010_Aplicación apoyo QA_Implementación afiliación prestador de servicios",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
     },
     {
       "i": "424453",
@@ -6876,6 +7703,17 @@
       "f": "100219",
       "ep": "83469",
       "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "424532",
+      "t": "Hallazgos_Ambiente_QA_AyN y RC",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "424716",
@@ -7128,7 +7966,7 @@
       "v": null,
       "f": "307837",
       "ep": "83437",
-      "r": "Cristian Camilo Rojas Ascencio"
+      "r": "Juan Felipe Zea Sanchez"
     },
     {
       "i": "430777",
@@ -7139,7 +7977,7 @@
       "v": null,
       "f": "307837",
       "ep": "83437",
-      "r": "Cristian Camilo Rojas Ascencio"
+      "r": "Juan Felipe Zea Sanchez"
     },
     {
       "i": "430835",
@@ -7150,7 +7988,29 @@
       "v": null,
       "f": "307837",
       "ep": "83437",
-      "r": "Cristian Camilo Rojas Ascencio"
+      "r": "Juan Felipe Zea Sanchez"
+    },
+    {
+      "i": "431014",
+      "t": "HU_011_Aplicación apoyo QA_Implementación afiliación taxista",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "431015",
+      "t": "HU_012_Aplicación apoyo QA_Implementación afiliación concejal-edil",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
     },
     {
       "i": "431221",
@@ -7161,29 +8021,29 @@
       "v": null,
       "f": "307837",
       "ep": "83437",
-      "r": "Cristian Camilo Rojas Ascencio"
+      "r": "Juan Felipe Zea Sanchez"
     },
     {
       "i": "431281",
       "t": "307837_HU014_Vista_Autorizaciones_Auto-descuentos",
-      "e": "BLOQUEADO",
+      "e": "6. Desarrollo Backend",
       "p": "DESARROLLO",
       "a": 1,
-      "v": null,
+      "v": 0.3,
       "f": "307837",
       "ep": "83437",
-      "r": "Cristian Camilo Rojas Ascencio"
+      "r": "Justine Pulido"
     },
     {
       "i": "431302",
       "t": "307837_HU015_Vista_Resumen_Auto-descuentos",
-      "e": "BLOQUEADO",
+      "e": "6. Desarrollo Backend",
       "p": "DESARROLLO",
       "a": 1,
-      "v": null,
+      "v": 0.3,
       "f": "307837",
       "ep": "83437",
-      "r": "Cristian Camilo Rojas Ascencio"
+      "r": "Justine Pulido"
     },
     {
       "i": "431677",
@@ -7217,6 +8077,39 @@
       "f": "307839",
       "ep": "83437",
       "r": "Cristian Camilo Rojas Ascencio"
+    },
+    {
+      "i": "431816",
+      "t": "HU-PR003_Afiliación de Independientes en portal BALU (Positiva)",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "431980",
+      "t": "Glosas - SP 51",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "432008",
+      "t": "Zendesk - SP 51",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "434062",
@@ -7934,6 +8827,61 @@
       "r": "Jhon Fredy Torres Peña"
     },
     {
+      "i": "456306",
+      "t": "HU_013_Aplicación apoyo QA_Implementación multiafiliados independiente voluntario",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "456307",
+      "t": "HU_014_Aplicación apoyo QA_Implementación multiafiliados independiente prestador de servicios",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "456308",
+      "t": "HU_015_Aplicación apoyo QA_Implementación multiafiliados independiente taxista",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "456309",
+      "t": "HU_016_Aplicación apoyo QA_Implementación multiafiliados independiente concejal-edil",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "456528",
+      "t": "Glosas - SP 52",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
       "i": "456757",
       "t": "96139_HU013_Gal_Ajuste_notificación_individual_y_masivo_desplazamiento_trabajador_por_empleador_ - CC2",
       "e": "10. En Producción",
@@ -7942,6 +8890,17 @@
       "v": 1.0,
       "f": "96139",
       "ep": "83469",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "456877",
+      "t": "Zendesk - SP 52",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
       "r": "Jhon Fredy Torres Peña"
     },
     {
@@ -7976,6 +8935,39 @@
       "f": "434061",
       "ep": "83437",
       "r": "Cristian Camilo Rojas Ascencio"
+    },
+    {
+      "i": "457893",
+      "t": "HU-PR004_Automatización funcional (Playwright) de la segunda parte del flujo de afiliación de independientes",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "457904",
+      "t": "HU-PR005_Implementar CI/CD en Azure DevOps para la ejecución automática de los tests del repositorio",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "457913",
+      "t": "HU-PR006_Automatización para la creación/carga de casos de prueba en Azure Test Plans",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
     },
     {
       "i": "458918",
@@ -8440,6 +9432,116 @@
       "r": "Harol Alberto Paez Hernandez"
     },
     {
+      "i": "464949",
+      "t": "HU-PR007_Automatización del flujo de actualización masiva de empleados dependientes (Contextualización)",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "464961",
+      "t": "HU_001_E2E_Recaudo_Automatización_Flujo_Cargue_Planilla_TipoA_TipoI",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "465016",
+      "t": "Nivelación ambientes micros afiliaciones y transversal",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Emmanuel Camacho Orozco"
+    },
+    {
+      "i": "465088",
+      "t": "Seguridad prod- SP 52",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "César Alejandro Garcia Tous"
+    },
+    {
+      "i": "465098",
+      "t": "Uat presentacion",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Santiago Cardenas Amaya"
+    },
+    {
+      "i": "465127",
+      "t": "Glosas - SP 53",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "465131",
+      "t": "Zendesk - SP 53",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "465145",
+      "t": "Zendesk - SP 53 SCA",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Santiago Cardenas Amaya"
+    },
+    {
+      "i": "465163",
+      "t": "Zendesk - SP 53 CAGT",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "César Alejandro Garcia Tous"
+    },
+    {
+      "i": "465667",
+      "t": "Actividades Arnold SP 53",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Arnold Joan Brinez Tamara"
+    },
+    {
       "i": "465859",
       "t": "459471_HU004_Consulta_Aportante_pantalla_filtros_grilla",
       "e": "10. En Producción",
@@ -8638,6 +9740,61 @@
       "r": "Harol Alberto Paez Hernandez"
     },
     {
+      "i": "473645",
+      "t": "Zendesk - SP 54",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "César Alejandro Garcia Tous"
+    },
+    {
+      "i": "473655",
+      "t": "HU_002_E2E_Recaudo_Automatización_Flujo_Cargue_Log_Bancario",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "473664",
+      "t": "Zendesk - SP 54",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "473668",
+      "t": "Glosas - SP 54",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "473676",
+      "t": "HU_003_E2E_Recaudo_Automatización_Flujo_Conciliación",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
       "i": "473699",
       "t": "100219_HU111_Espacio_de_trabajo_funcionario_reclasificacion",
       "e": "10. En Producción",
@@ -8647,6 +9804,39 @@
       "f": "100219",
       "ep": "83469",
       "r": "Paula Gomez Cantor"
+    },
+    {
+      "i": "473978",
+      "t": "Nivelación ambientes micros afiliaciones y transversal - SP 54",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Emmanuel Camacho Orozco"
+    },
+    {
+      "i": "473998",
+      "t": "Zendesk - SP 54",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Santiago Cardenas Amaya"
+    },
+    {
+      "i": "474092",
+      "t": "HU-PR008_Automatización del flujo de actualización masiva de empleados Independientes",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
     },
     {
       "i": "475170",
@@ -8869,6 +10059,72 @@
       "r": "Harol Alberto Paez Hernandez"
     },
     {
+      "i": "484956",
+      "t": "HU_004_E2E_Recaudo_Automatización_Flujo_Estados_SISE_Generación_Data",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "484967",
+      "t": "HU-PR009_Automatización del flujo de actualización masiva de empleados voluntarios",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "484986",
+      "t": "Glosas - SP 55",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "484993",
+      "t": "Zendesk - SP 55",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "484994",
+      "t": "Zendesk - SP 55",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "César Alejandro Garcia Tous"
+    },
+    {
+      "i": "485309",
+      "t": "Ajustes de ANS y otros con gerencia",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Arnold Joan Brinez Tamara"
+    },
+    {
       "i": "485601",
       "t": "485086_HU001_Recepcion_SFTP_Otras_Administradoras",
       "e": "8.1. Pruebas UAT",
@@ -8968,6 +10224,17 @@
       "r": "Jhon Fredy Torres Peña"
     },
     {
+      "i": "486233",
+      "t": "Zendesk - SP 55",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Santiago Cardenas Amaya"
+    },
+    {
       "i": "486754",
       "t": "434061_HU028_Adicionar plantilla segundo PDF del Correo electrónico tras ejecutar la radicación de solicitud de Devolución (Resumen datos de solicitud)",
       "e": "8.1. Pruebas UAT",
@@ -8977,6 +10244,72 @@
       "f": "434061",
       "ep": "83437",
       "r": "Harol Alberto Paez Hernandez"
+    },
+    {
+      "i": "487147",
+      "t": "Seguridad",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Juan Felipe Zea Sanchez"
+    },
+    {
+      "i": "487157",
+      "t": "Barrido codigo Infraestructura SP 55",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jaiber Antonio León García"
+    },
+    {
+      "i": "487159",
+      "t": "Barrido codigo Infraestructura SP 55",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Ricardo Andres Marin Pinilla"
+    },
+    {
+      "i": "487164",
+      "t": "Barrido codigo Infraestructura SP 55",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Javier Alfonso Santiago Salazar"
+    },
+    {
+      "i": "487169",
+      "t": "Barrido codigo Infraestructura SP 55",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jose Luis Monasterio Yeguez"
+    },
+    {
+      "i": "487207",
+      "t": "Comunicaciones entre RQ y QA",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "487282",
@@ -9032,6 +10365,17 @@
       "f": "437764",
       "ep": "83437",
       "r": "Harol Alberto Paez Hernandez"
+    },
+    {
+      "i": "489412",
+      "t": "HU_005_E2E_Recaudo_Automatización_Flujo_Estados_SISE_Consumo_EndPoints_Generación_Archivos",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
     },
     {
       "i": "489414",
@@ -9353,6 +10697,83 @@
       "r": "Jhon Fredy Torres Peña"
     },
     {
+      "i": "492019",
+      "t": "HU_017_Aplicación apoyo QA_Desarrollo_Interfaz_Módulo_Recaudo",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "492020",
+      "t": "HU_018_Aplicación apoyo QA_Desarrollo_Interfaz_Modulo_Conciliacion",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "492021",
+      "t": "HU_019_Aplicación apoyo QA_Desarrollo_Motor_Archivos_Ancho_Fijo_Módulo_Recaudo",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "492022",
+      "t": "HU_020_Aplicación apoyo QA_Desarrollo_Plantillas_Semilla_Módulo_Recaudo",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "492023",
+      "t": "HU_021_Aplicación apoyo QA_Desarrollo_Plantillas_Dependiente_Independiente_LogBancario_Módulo_Recaudo",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "492024",
+      "t": "HU_022_Aplicación apoyo QA_Desarrollo_Cargue_Planillas_LogBancario_Módulo_Recaudo",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "492025",
+      "t": "HU_023_Aplicación apoyo QA_Desarrollo_Conciliación_Módulo_Recaudo",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
       "i": "492725",
       "t": "314172_HU015_CC_Novedaes_Ingreso_PILA_Pagos",
       "e": "8.1. Pruebas UAT",
@@ -9384,6 +10805,50 @@
       "f": "313337",
       "ep": "83469",
       "r": "Santiago Piña Bustos"
+    },
+    {
+      "i": "494064",
+      "t": "Zendesk - SP 56",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "494066",
+      "t": "HU-PR010_Automatización del flujo de actualización masiva de empleados de Medicina Interna",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "494072",
+      "t": "SonarQube - SP 56",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "César Alejandro Garcia Tous"
+    },
+    {
+      "i": "494433",
+      "t": "Zendesk – Nivel 3 Desarrollo - Sprint 56",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Carlos Andres Diaz De Felipe"
     },
     {
       "i": "494559",
@@ -9527,6 +10992,50 @@
       "f": "579762",
       "ep": "83437",
       "r": "Erika Catherine Botero Quintero"
+    },
+    {
+      "i": "495370",
+      "t": "Revision y modificacion de estilos en nuevo componente de calendiario transversal",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jose Luis Monasterio Yeguez"
+    },
+    {
+      "i": "495375",
+      "t": "Actualizacion de librerias y dependendencia proyecto  Balu front",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jose Luis Monasterio Yeguez"
+    },
+    {
+      "i": "495382",
+      "t": "Limpieza de issues en sonar",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jose Luis Monasterio Yeguez"
+    },
+    {
+      "i": "496762",
+      "t": "Ajustes de ANS y otros con gerencia - SP56",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Arnold Joan Brinez Tamara"
     },
     {
       "i": "497078",
@@ -9705,6 +11214,17 @@
       "r": "Luis Rosemberg Zambrano Guerrero"
     },
     {
+      "i": "502811",
+      "t": "SonarQube - SP 56",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "César Alejandro Garcia Tous"
+    },
+    {
       "i": "505003",
       "t": "88254_HU049: F1 · EC-HU-V06 — Filtrar la consulta del estado de cuenta por cotizante",
       "e": "4. Refinamiento",
@@ -9714,6 +11234,83 @@
       "f": "579762",
       "ep": "83437",
       "r": "Erika Catherine Botero Quintero"
+    },
+    {
+      "i": "505480",
+      "t": "HU_001_Script_Pruebas_Carga_K6_Construir el flujo completo de pre-registro de usuario externo",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "505481",
+      "t": "HU_002_Script_Pruebas_Carga_K6_Construir el escenario de carga del pre-registro y generar el set de usuarios",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "505482",
+      "t": "HU_003_Script_Pruebas_Carga_K6_Construir la autenticacion, el manejo de sesion y los usuarios internos",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "505483",
+      "t": "HU_004_Script_Pruebas_Carga_K6_Construir el escenario de carga de autenticacion",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "505594",
+      "t": "SP 57- Plan Integral de Mejora de Calidad, Seguridad y Desarrollo de Software (SonarQube)",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "César Alejandro Garcia Tous"
+    },
+    {
+      "i": "505634",
+      "t": "Zendesk – Nivel 3 Desarrollo - Sprint 57",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Carlos Andres Diaz De Felipe"
+    },
+    {
+      "i": "505638",
+      "t": "SP 57- Plan Integral de Mejora de Calidad, Seguridad y Desarrollo de Software (SonarQube) -",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jaiber Antonio León García"
     },
     {
       "i": "505915",
@@ -9738,6 +11335,72 @@
       "r": "Andres Mauricio Quintero Mejia"
     },
     {
+      "i": "506064",
+      "t": "HU_PR011_Adaptar el framework Hermes QA al proyecto Balu mediante un perfil",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "506145",
+      "t": "Actividades Javier Santiago Sprint 57",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "180126",
+      "ep": "83503",
+      "r": "Javier Alfonso Santiago Salazar"
+    },
+    {
+      "i": "506745",
+      "t": "Glosas - SP 57",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "506747",
+      "t": "Zendesk - SP 57",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "507596",
+      "t": "Creacion de componentes de graficos transversales",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jose Luis Monasterio Yeguez"
+    },
+    {
+      "i": "507648",
+      "t": "Modificacion sistema de diseño de la aplicacion Balu",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jose Luis Monasterio Yeguez"
+    },
+    {
       "i": "507714",
       "t": "101755_HU_24_CC1_Actualización del catálogo de tipos de documento de identificación, de sus longitudes y de sus caracteres permitidos",
       "e": "9. Esperando Despliegue UAT.PROD",
@@ -9747,6 +11410,138 @@
       "f": "574044",
       "ep": "83469",
       "r": "Paula Gomez Cantor"
+    },
+    {
+      "i": "508108",
+      "t": "Ajustes de gerencia y resolucion de procesos en produccion - SP57",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Arnold Joan Brinez Tamara"
+    },
+    {
+      "i": "508115",
+      "t": "Generación de pruebas de estres y para estados de cuenta",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Emmanuel Camacho Orozco"
+    },
+    {
+      "i": "508284",
+      "t": "casos de prueba y agilización de certificacion",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Maralis Villadiego Gasabon"
+    },
+    {
+      "i": "508285",
+      "t": "Creacion de componentes de graficos transversales",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Sergio Lara"
+    },
+    {
+      "i": "508286",
+      "t": "Resolucion de Issues y SonarQube",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jose Luis Monasterio Yeguez"
+    },
+    {
+      "i": "508309",
+      "t": "HU_005_Script_Pruebas_Carga_K6_Construir los componentes comunes de afiliacion",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "508311",
+      "t": "HU_006_Script_Pruebas_Carga_K6_Construir el flujo de afiliacion de independiente taxista",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "508312",
+      "t": "HU_007_Script_Pruebas_Carga_K6_Construir el flujo de afiliacion de independiente por prestacion de servicios",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "508313",
+      "t": "HU_008_Script_Pruebas_Carga_K6_Construir el flujo de afiliacion de independiente voluntario",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "508314",
+      "t": "HU_009_Script_Pruebas_Carga_K6_Construir el flujo de afiliacion de independiente concejal-edil",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "508316",
+      "t": "HU_010_Script_Pruebas_Carga_K6_Construir el flujo de afiliacion de empleador mercantil con su aprobacion",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "508317",
+      "t": "HU_011_Script_Pruebas_Carga_K6_Construir el flujo de afiliacion de empleador domestico",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
     },
     {
       "i": "510118",
@@ -10013,6 +11808,226 @@
       "r": "Yiced Baracaldo"
     },
     {
+      "i": "514894",
+      "t": "HU_PR012_Adaptar el framework Hermes QA al proyecto Balu mediante un perfil (TestPLan - Certificación)",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "515505",
+      "t": "HU_012_Script_Pruebas_Carga_K6_Desarrollo_Adminitrador_Distribuidor",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "515564",
+      "t": "Glosas - SP 58",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "515565",
+      "t": "Verificación de contenido de HUs de UAT y corrección de errores",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Ricardo Andres Marin Pinilla"
+    },
+    {
+      "i": "515566",
+      "t": "SP_58_Plan Integral de Mejora de Calidad, Seguridad y Desarrollo de Software (SonarQube Y Glosas) y seguimientos",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "César Alejandro Garcia Tous"
+    },
+    {
+      "i": "515568",
+      "t": "Acompañamiento y solucion de errores en UAT - Paola Peña",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Paola Peña"
+    },
+    {
+      "i": "515569",
+      "t": "verificacion de contenido de HUs de UAT y correccion de errores SP58",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jaiber Antonio León García"
+    },
+    {
+      "i": "515588",
+      "t": "SP_58_Plan Integral de Mejora de Calidad, Seguridad y Desarrollo de Software",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "515589",
+      "t": "Apoyo en revision HU UAT Jose Monasterio",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jose Luis Monasterio Yeguez"
+    },
+    {
+      "i": "515592",
+      "t": "Apoyo en revision HUs UAT Andres Alvarez",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Andrés Álvarez Vergel"
+    },
+    {
+      "i": "515818",
+      "t": "Apoyo y revision de historias de Usuario UAT y correccion de errores",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Arnold Joan Brinez Tamara"
+    },
+    {
+      "i": "515822",
+      "t": "Actividades transversales recaudo",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Arnold Joan Brinez Tamara"
+    },
+    {
+      "i": "515826",
+      "t": "Acompañamiento QA y apoyo UAT",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Emmanuel Camacho Orozco"
+    },
+    {
+      "i": "515843",
+      "t": "Acompañamiento y apoyo UAT CP - JUAN ZEA",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Juan Felipe Zea Sanchez"
+    },
+    {
+      "i": "515845",
+      "t": "Apoyo y revision de historias de Usuario UAT y correccion de errores",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Santiago Cardenas Amaya"
+    },
+    {
+      "i": "515849",
+      "t": "Apoyo en revision HUs Lina Ramirez",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Lina María Ramirez Martinez"
+    },
+    {
+      "i": "515855",
+      "t": "Soporte técnico y funcional a correcciones de aportes, QR y entregas a QA",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Javier Alfonso Santiago Salazar"
+    },
+    {
+      "i": "515887",
+      "t": "Apoyo en revision HUs UAT Sergio Lara",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Sergio Lara"
+    },
+    {
+      "i": "515966",
+      "t": "Zendesk – Nivel 3 Desarrollo - Sprint 58",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Carlos Andres Diaz De Felipe"
+    },
+    {
+      "i": "516043",
+      "t": "Acompañamiento y solucion de errores en UAT - Cesar torrens",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Cesar Torrens"
+    },
+    {
       "i": "518769",
       "t": "96139_HU020_Generar el carné de afiliación de un trabajador",
       "e": "8. Esperando Despliegue QA-UAT",
@@ -10180,13 +12195,13 @@
     {
       "i": "519975",
       "t": "307852_Parte2_03_HU36_B2_Procesar_Respuesta_Georreferenciacion_Con_Marca_CM-NF",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "307852",
       "ep": "83437",
-      "r": "Juan Sebastián González Rivera"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "519976",
@@ -10552,6 +12567,171 @@
       "r": "Maralis Villadiego Gasabon"
     },
     {
+      "i": "525295",
+      "t": "HU_024_Aplicación apoyo QA_Desarrollo_Implementación_Revisión Documental_Afiliaciones",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "526717",
+      "t": "Glosas - SP 59",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "526720",
+      "t": "SP_59_Plan Integral de Mejora de Calidad, Seguridad y Desarrollo de Software",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "526878",
+      "t": "SP_59_Glosas",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "César Alejandro Garcia Tous"
+    },
+    {
+      "i": "526886",
+      "t": "HU_025_Aplicación apoyo QA_Desarrollo_Implementación_Consultas_Empleados_Conciliación",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "527152",
+      "t": "Actividades transversales y apoyo - Juan Zea",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Juan Felipe Zea Sanchez"
+    },
+    {
+      "i": "527154",
+      "t": "Apoyo en revision HUs Lina Ramirez (Sprint 59)",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Lina María Ramirez Martinez"
+    },
+    {
+      "i": "527161",
+      "t": "HU Transversal – Javier Santiago – Acompañamiento técnico y soporte al equipo",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Javier Alfonso Santiago Salazar"
+    },
+    {
+      "i": "527162",
+      "t": "Zendesk – Nivel 3 Desarrollo - Sprint 59",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Carlos Andres Diaz De Felipe"
+    },
+    {
+      "i": "527164",
+      "t": "Apoyo y revision de historias de Usuario UAT y correccion de errores",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Santiago Cardenas Amaya"
+    },
+    {
+      "i": "527167",
+      "t": "Apoyo en revision HUs UAT Y QA Jose Monasterio",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jose Luis Monasterio Yeguez"
+    },
+    {
+      "i": "527168",
+      "t": "Acompañamiento QA y apoyo UAT - SP 59",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Emmanuel Camacho Orozco"
+    },
+    {
+      "i": "527176",
+      "t": "Apoyo en revisión HUs UAT Y QA - Juan Felipe Zea",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Juan Felipe Zea Sanchez"
+    },
+    {
+      "i": "527550",
+      "t": "Actividades transversales recaudo SP 59",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "527588",
+      "t": "HU_PR013_Protección del código fuente de QualtityLite para distribución al equipo QA",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
       "i": "530473",
       "t": "307836_HU012_Envío de Notificación de NO VINCULADO al Aportante",
       "e": "8. Esperando Despliegue QA-UAT",
@@ -10594,6 +12774,17 @@
       "f": "573901",
       "ep": "83469",
       "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "534564",
+      "t": "180126_HU_005_Actualizaciones PDF Footer Consultas RYC",
+      "e": "8.1. Pruebas UAT",
+      "p": "CLIENTE",
+      "a": 1,
+      "v": 0.85,
+      "f": "180126",
+      "ep": "83503",
+      "r": "Alejandra Calderón Pérez"
     },
     {
       "i": "534594",
@@ -10652,7 +12843,7 @@
     },
     {
       "i": "536692",
-      "t": "307836_HU008_CC1_Visualización dinámica de estados según filtro aplicado en consulta principal",
+      "t": "307836_HU013_conservación de información y resultado de identificación",
       "e": "0. Pendiente Levantamiento",
       "p": "REQUERIMIENTOS",
       "a": 1,
@@ -10673,6 +12864,50 @@
       "r": "Erika Catherine Botero Quintero"
     },
     {
+      "i": "537456",
+      "t": "SP_60_Remediación vulnerabilidades SOC Retest 14/10/2026 - Afiliaciones, Web, Transversal e Infra",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.8,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "537491",
+      "t": "HU_014_Planeación_Ejecución_Y_Generación_Reportes_Pruebas_Rendimiento_Carga_Estres_Balu",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "537497",
+      "t": "HU_013_Script_Pruebas_Carga_K6_Integrar_Servicios_Flujos_Recaudo",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "538824",
+      "t": "Zendesk – Nivel 3 Desarrollo - Sprint 60",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Carlos Andres Diaz De Felipe"
+    },
+    {
       "i": "539184",
       "t": "307836_HU004_CC1_Actualización en los nombres de los estados de No Vinculados (Tabla de resultado Pantalla principal, Detalle y Trazabilidad).",
       "e": "0. Pendiente Levantamiento",
@@ -10682,6 +12917,28 @@
       "f": "307836",
       "ep": "83437",
       "r": "Harol Alberto Paez Hernandez"
+    },
+    {
+      "i": "539617",
+      "t": "HU_PR014_Automatización de la regresión funcional (Playwright) de la Feature 307841 – Corrección de aportes",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "543674",
+      "t": "SP_60_Deuda técnica backend - Afiliaciones y Transversal (AS-IS 21/10/2026)",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.8,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jhon Fredy Torres Peña"
     },
     {
       "i": "545541",
@@ -11014,6 +13271,61 @@
       "r": "Alejandra Calderón Pérez"
     },
     {
+      "i": "551153",
+      "t": "HU_027_Aplicación apoyo QA_Desarrollo_Implementación_Modulo_Administracion_Roles",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "551159",
+      "t": "HU_026_Aplicación apoyo QA_Desarrollo_Implementación_Modulo_Login",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "551160",
+      "t": "HU_028_Aplicación apoyo QA_Desarrollo_Implementación_Seleccion_Dinamica_Ambientes",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "551410",
+      "t": "HU_PR015_QA_Automatización de ejecución de pruebas – Feature 308714 Marcación de siniestros para recobro por mora",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "551616",
+      "t": "HU_PR016_QA_Marco de automatización de pruebas Balú (regresión y ejecución por entrega)",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
       "i": "551864",
       "t": "Registro en Log Transaccional",
       "e": "0. Pendiente Levantamiento",
@@ -11078,6 +13390,17 @@
       "f": "574057",
       "ep": "83469",
       "r": "Yesid Sanabria Rey"
+    },
+    {
+      "i": "558603",
+      "t": "Zendesk – Nivel 3 Desarrollo - Sprint 61",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Carlos Andres Diaz De Felipe"
     },
     {
       "i": "559890",
@@ -11168,6 +13491,17 @@
       "r": "Yesid Sanabria Rey"
     },
     {
+      "i": "566227",
+      "t": "HU_001_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Multiafiliación Empleador",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
       "i": "566288",
       "t": "308714_HU008_B2_Ajustar_Estados_Candidato_y_Apto_para_Recobro",
       "e": "7. Backlog QA",
@@ -11212,6 +13546,50 @@
       "r": "Carlos Andres Diaz De Felipe"
     },
     {
+      "i": "568791",
+      "t": "Zendesk – Nivel 3 Desarrollo - Sprint 62",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Carlos Andres Diaz De Felipe"
+    },
+    {
+      "i": "568911",
+      "t": "Implementacion de mejoras en sistema de Diseño",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jose Luis Monasterio Yeguez"
+    },
+    {
+      "i": "568968",
+      "t": "Resolucion de vulnerabilidades en proyecto Balu",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jose Luis Monasterio Yeguez"
+    },
+    {
+      "i": "568975",
+      "t": "Actulizacion version de Node.js y Tailwind en proyecto Balu front",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jose Luis Monasterio Yeguez"
+    },
+    {
       "i": "569247",
       "t": "313337_HU_51_Habilitación del manejo de subempresas para la Gobernación de Cundinamarca (NIT 899.999.114)",
       "e": "8. Esperando Despliegue QA-UAT",
@@ -11223,15 +13601,169 @@
       "r": "Jhon Fredy Torres Peña"
     },
     {
+      "i": "569252",
+      "t": "HU_002_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Empleador_Afiliado_Multiempresa",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "569255",
+      "t": "HU_003_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Empleador_Afiliado_Gestión_De_Usuarios",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "569257",
+      "t": "HU_004_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Independiente_Afiliado_Multiafiliación",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "570086",
+      "t": "HU_PR017_421-balu-regresion-devoluciones: Creación de regresión",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "570095",
+      "t": "HU_PR018_421-balu-regresion-devoluciones: CI Testkube",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "570096",
+      "t": "HU_PR019_421-balu-regresion-cartera-preventiva: Creación de regresión",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "570097",
+      "t": "HU_PR020_421-balu-regresion-cartera-preventiva: CI Testkube",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "570098",
+      "t": "HU_PR021_421-balu-regresion-log-bancario: Creación de regresión",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "570100",
+      "t": "HU_PR022_421-balu-regresion-log-bancario: CI Testkube",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "570101",
+      "t": "HU_PR023_421-balu-regresion-alerta-notificaciones: Creación de regresión",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "570102",
+      "t": "HU_PR024_421-balu-regresion-alerta-notificaciones: CI Testkube",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "570103",
+      "t": "HU_PR025_421-balu-regresion-consecutivos: Creación de regresión",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "570104",
+      "t": "HU_PR026_421-balu-regresion-consecutivos: CI Testkube",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "570105",
+      "t": "HU_PR027_Integración completa en Testkube (Flujos de regresión Recaudo)",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
       "i": "575557",
       "t": "574123_HU047_Cotizante_76_Autogestion_Portal_Transaccional",
-      "e": "7.1. Pruebas QA",
-      "p": "QA",
+      "e": "8. Esperando Despliegue QA-UAT",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.6,
+      "v": 0.8,
       "f": "574123",
       "ep": "83469",
-      "r": "Maria Victoria Martins Souza"
+      "r": "Yesid Sanabria Rey"
     },
     {
       "i": "576773",
@@ -11258,10 +13790,10 @@
     {
       "i": "582071",
       "t": "574123_HU048_Cotizante_76_Autogestion_Peligros_Soportes_Afiliación",
-      "e": "7. Backlog QA",
+      "e": "7.1. Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "574123",
       "ep": "83469",
       "r": "Maria Victoria Martins Souza"
@@ -11280,10 +13812,10 @@
     {
       "i": "582073",
       "t": "574124_HU049_Cotizante_76_Afiliación_Individual_Funcionario",
-      "e": "7. Backlog QA",
+      "e": "7.1. Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "574124",
       "ep": "83469",
       "r": "Nain Grande Ortiz"
@@ -11302,10 +13834,10 @@
     {
       "i": "582076",
       "t": "574123_HU053_Cotizante_76_Retiro_Automatico_Sistema",
-      "e": "7. Backlog QA",
+      "e": "7.1. Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "574123",
       "ep": "83469",
       "r": "Maria Victoria Martins Souza"
@@ -11335,13 +13867,112 @@
     {
       "i": "583490",
       "t": "307852_Parte2_12_HU42_F7_Consultar_Y_Descargar_Los_ZIP_De_La_Generacion_Masiva",
-      "e": "5. Backlog General",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.3,
       "f": "307852",
       "ep": "83437",
       "r": "Emmanuel Camacho Orozco"
+    },
+    {
+      "i": "583811",
+      "t": "Apoyo en revisión HUs CP en UAT Y QA - Juan Felipe Zea",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Juan Felipe Zea Sanchez"
+    },
+    {
+      "i": "583859",
+      "t": "HU_005_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Funcionario - Gestión Comercial",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "583860",
+      "t": "HU_006_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Independientes Afiliados - Novedades Web - Parte1",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "583862",
+      "t": "HU_007_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Independientes Afiliados - Novedades Web - Parte2",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "583863",
+      "t": "HU_008_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Web Service (Afiliaciones y Novedades) - Parte1",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "583865",
+      "t": "HU_009_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Web Service (Afiliaciones y Novedades) - Parte 2",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "583866",
+      "t": "HU_010_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Web Service (Afiliaciones y Novedades) - Parte3",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "583867",
+      "t": "HU_011_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Web Service (Afiliaciones y Novedades) - Parte4",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "583872",
+      "t": "HU_012_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Empleador Afiliado - Afiliar Trabajadores",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
     },
     {
       "i": "585700",
@@ -11366,6 +13997,17 @@
       "r": "Jhon Fredy Torres Peña"
     },
     {
+      "i": "586014",
+      "t": "Zendesk – Nivel 3 Desarrollo - Sprint 63",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Carlos Andres Diaz De Felipe"
+    },
+    {
       "i": "586093",
       "t": "98062_HU305_Mensaje_advertencia_para_seleccionar_NIT_cuando_empleador_o_contratante_es_persona_jurídica",
       "e": "8. Esperando Despliegue QA-UAT",
@@ -11375,6 +14017,83 @@
       "f": "98062",
       "ep": "83469",
       "r": "Jhon Fredy Torres Peña"
+    },
+    {
+      "i": "586392",
+      "t": "HU_PR028_421-balu-regresion-trazabilidad: Creación de regresión",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "586393",
+      "t": "HU_PR029_421-balu-regresion-trazabilidad: CI Testkube",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "586394",
+      "t": "HU_PR030_421-balu-regresion-estados-cuenta: Creación de regresión",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "586395",
+      "t": "HU_PR031_421-balu-regresion-estados-cuenta: CI Testkube",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "586396",
+      "t": "HU_PR032_421-balu-regresion-reclasificacion-empleador: Creación de regresión",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "586397",
+      "t": "HU_PR033_421-balu-regresion-reclasificacion-empleador: CI Testkube",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "586790",
+      "t": "Configuraciones PROD.",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Jose Luis Monasterio Yeguez"
     },
     {
       "i": "592428",
@@ -11434,13 +14153,13 @@
     {
       "i": "594921",
       "t": "574142_HU005_Renombrar_Modulo_Afiliaciones_y_Habilitar_Flujo_Individual_Funcionario",
-      "e": "4. Refinamiento",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.17,
+      "v": 0.2,
       "f": "574142",
       "ep": "83469",
-      "r": "Alejandra Calderón Pérez"
+      "r": "Ricardo Andres Marin Pinilla"
     },
     {
       "i": "594923",
@@ -11489,10 +14208,10 @@
     {
       "i": "595438",
       "t": "574124_HU55_Certificado_de_Afiliación_Cotizante_76",
-      "e": "7. Backlog QA",
+      "e": "7.1. Pruebas QA",
       "p": "QA",
       "a": 1,
-      "v": 0.5,
+      "v": 0.6,
       "f": "574124",
       "ep": "83469",
       "r": "Nain Grande Ortiz"
@@ -11500,13 +14219,13 @@
     {
       "i": "597365",
       "t": "HU001 - Fecha de inicio de cobertura",
-      "e": "6. Desarrollo Backend",
+      "e": "6.1 Backlog Frontend",
       "p": "DESARROLLO",
       "a": 1,
-      "v": 0.3,
+      "v": 0.33,
       "f": "574118",
       "ep": "83469",
-      "r": "Paola Peña"
+      "r": "Cesar Torrens"
     },
     {
       "i": "597383",
@@ -11522,13 +14241,13 @@
     {
       "i": "597800",
       "t": "HU003 - Selección de la sucursal de la póliza",
-      "e": "4. Refinamiento",
-      "p": "REQUERIMIENTOS",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.17,
+      "v": 0.3,
       "f": "574118",
       "ep": "83469",
-      "r": "Luis Rosemberg Zambrano Guerrero"
+      "r": "Paola Peña"
     },
     {
       "i": "597813",
@@ -11555,35 +14274,35 @@
     {
       "i": "597847",
       "t": "HU006 - Acceso y permisos a la opción Reportes comerciales",
-      "e": "4. Refinamiento",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.17,
+      "v": 0.2,
       "f": "574118",
       "ep": "83469",
-      "r": "Luis Rosemberg Zambrano Guerrero"
+      "r": "Paola Peña"
     },
     {
       "i": "597851",
       "t": "HU007 - Filtros y parámetros de consulta de reportes",
-      "e": "4. Refinamiento",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.17,
+      "v": 0.2,
       "f": "574118",
       "ep": "83469",
-      "r": "Luis Rosemberg Zambrano Guerrero"
+      "r": "Paola Peña"
     },
     {
       "i": "597861",
       "t": "HU008 - Lista de Resultados con Totales y Detallado",
-      "e": "4. Refinamiento",
+      "e": "5. Backlog General",
       "p": "REQUERIMIENTOS",
       "a": 1,
-      "v": 0.17,
+      "v": 0.2,
       "f": "574118",
       "ep": "83469",
-      "r": "Luis Rosemberg Zambrano Guerrero"
+      "r": "Paola Peña"
     },
     {
       "i": "597865",
@@ -11606,6 +14325,17 @@
       "f": "574118",
       "ep": "83469",
       "r": "Luis Rosemberg Zambrano Guerrero"
+    },
+    {
+      "i": "597882",
+      "t": "560619_HU001_Lectura programada y control de los archivos 3-1 y 3-7 del SAT en la carpeta FTP",
+      "e": "3. Aprobación de HU y Artefactos",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.16,
+      "f": null,
+      "ep": null,
+      "r": "Jerson Octavio Lopez Hernandez"
     },
     {
       "i": "597911",
@@ -11685,6 +14415,116 @@
       "r": "Alejandra Calderón Pérez"
     },
     {
+      "i": "600287",
+      "t": "HU_032_AD_421_GOBIERNO Y ADMINISTRACIÓN DE BASES DE DATOS BALU - S21",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "596314",
+      "ep": "83503",
+      "r": "Lady Johana Heredia Rodriguez"
+    },
+    {
+      "i": "600378",
+      "t": "HU_001_ID_421_MIGRACIÓN DE RELACIONES LABORALES INACTIVAS DE SIARP A ESQUEMA HISTÓRICO EN BALU - S21",
+      "e": "10. En Producción",
+      "p": "EN PRODUCCIÓN",
+      "a": 1,
+      "v": 1.0,
+      "f": "596314",
+      "ep": "83503",
+      "r": "Carlos Mario Moreno Gamarra"
+    },
+    {
+      "i": "600395",
+      "t": "HU_032_AD_421_CALIDAD E INTEGRIDAD DE DATOS SIARP VS BALÚ - S21",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "596314",
+      "ep": "83503",
+      "r": "Carlos Mario Moreno Gamarra"
+    },
+    {
+      "i": "600409",
+      "t": "HU_003_IN_421_GESTIÓN DE SOLICITUDES DIRECTIVAS S21",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "596314",
+      "ep": "83503",
+      "r": "Carlos Mario Moreno Gamarra"
+    },
+    {
+      "i": "600421",
+      "t": "HU_032_AD_421_[MEETING] PROYECTO BALÚ - S21",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "596314",
+      "ep": "83503",
+      "r": "Edward Fabian Buitrago Luengas"
+    },
+    {
+      "i": "600428",
+      "t": "HU_017_AD_421_SOLUCIÓN DE TICKETS NUEVOS Y URGENTES - S21",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "596314",
+      "ep": "83503",
+      "r": "Lady Johana Heredia Rodriguez"
+    },
+    {
+      "i": "600460",
+      "t": "HU_005_IN_421_SOLICITUDES ALTERNAS BALÚ - S21",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "596314",
+      "ep": "83503",
+      "r": "Lady Johana Heredia Rodriguez"
+    },
+    {
+      "i": "600466",
+      "t": "HU_034_AD_421_ FUNCIONALIDADES SIGES",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "596314",
+      "ep": "83503",
+      "r": "Lady Johana Heredia Rodriguez"
+    },
+    {
+      "i": "600468",
+      "t": "HU_032_AD_421_TRANSFERENCIA DE CONOCIMIENTO",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "596314",
+      "ep": "83503",
+      "r": "Edward Fabian Buitrago Luengas"
+    },
+    {
+      "i": "600473",
+      "t": "HU_033_AD_421_GESTIÓN DEL CAMBIO",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "596314",
+      "ep": "83503",
+      "r": "Edward Fabian Buitrago Luengas"
+    },
+    {
       "i": "601602",
       "t": "308714_HU021_F8_Actualizar_Selector_De_Periodo_En_La_Consulta_De_Recobro",
       "e": "2. Elaboración HU",
@@ -11762,6 +14602,160 @@
       "r": "César Alejandro Garcia Tous"
     },
     {
+      "i": "601813",
+      "t": "Zendesk – Nivel 3 Desarrollo - Sprint 64",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Carlos Andres Diaz De Felipe"
+    },
+    {
+      "i": "602307",
+      "t": "HU_013_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Empleador Afiliado - Novedades Web",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "602308",
+      "t": "HU_014_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Empleador Afiliado - Reclasificación del Empleador",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "602309",
+      "t": "HU_015_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Carné y Plantillas",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "602310",
+      "t": "HU_016_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Afiliaciones - Registro y acceso del usuario externo",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "602311",
+      "t": "HU_017_Automatización BALÚ_Desarrollo_Implementación_Regresión E2E_Recaudo - Procesamiento de Archivos PILA",
+      "e": "5. Backlog General",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.2,
+      "f": "417212",
+      "ep": "417182",
+      "r": "William Javier Granados Olarte"
+    },
+    {
+      "i": "602678",
+      "t": "HU_PR034_421-balu-regresion-cartera-preventiva: Creación de regresión",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "602679",
+      "t": "HU_PR035_421-balu-regresion-cartera-preventiva: CI Testkube",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "602680",
+      "t": "HU_PR036_421-balu-regresion-afiliacion-empleadores: Creación de regresión",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "602681",
+      "t": "HU_PR037_421-balu-regresion-afiliacion-empleadores: CI Testkube",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "602682",
+      "t": "HU_PR038_421-balu-regresion-afiliacion-independientes: Creación de regresión",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "602683",
+      "t": "HU_PR039_421-balu-regresion-afiliacion-independientes: CI Testkube",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "602684",
+      "t": "HU_PR040_421-balu-regresion-gestion-afiliaciones: Creación de regresión",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
+      "i": "602685",
+      "t": "HU_PR041_421-balu-regresion-gestion-afiliaciones: CI Testkube",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "417189",
+      "ep": "417182",
+      "r": "Andres Javier Sanchez Barrera"
+    },
+    {
       "i": "602747",
       "t": "88254_HU057: FB4 · EC-HU-V09 — Filtrar, ordenar, elegir columnas y descargar el listado de cotizantes",
       "e": "4. Refinamiento",
@@ -11771,61 +14765,90 @@
       "f": "579762",
       "ep": "83437",
       "r": "Erika Catherine Botero Quintero"
+    },
+    {
+      "i": "603860",
+      "t": "SP_64_Automatización cargues PILA, log bancario y archivo SISE - Recaudo",
+      "e": "6. Desarrollo Backend",
+      "p": "DESARROLLO",
+      "a": 1,
+      "v": 0.3,
+      "f": "417232",
+      "ep": "83503",
+      "r": "Hugo Armando Forero Hernández"
+    },
+    {
+      "i": "604592",
+      "t": "307836_HU013_1.2. Validación automática de vinculación",
+      "e": "0. Pendiente Levantamiento",
+      "p": "REQUERIMIENTOS",
+      "a": 1,
+      "v": 0.04,
+      "f": "307836",
+      "ep": "83437",
+      "r": "Harol Alberto Paez Hernandez"
     }
   ],
   "kpi": {
-    "n_hu": 921,
-    "n_hu_activas": 921,
-    "hu_sin_feature": 0,
-    "n_feature": 132,
-    "n_epic": 2,
-    "n_feature_con_hu": 99,
-    "feature_sin_hu": 33,
+    "n_hu": 1170,
+    "n_hu_activas": 1170,
+    "hu_sin_feature": 1,
+    "n_feature": 151,
+    "n_epic": 7,
+    "n_feature_con_hu": 112,
+    "feature_sin_hu": 39,
     "hu_omitidas": 0,
-    "pct_global": 0.8333,
-    "term_global": 482,
+    "pct_global": 0.8461,
+    "term_global": 700,
     "feature_sin_frente": 0,
     "hu_sin_frente": 0,
-    "feature_100_sin_cerrar": 12,
+    "feature_100_sin_cerrar": 13,
     "feature_estado_ajeno": 0,
-    "feature_removido_con_hu": 0
+    "feature_removido_con_hu": 0,
+    "feature_removidas_excluidas": 1
   },
   "cmi": {
-    "tactico": 0.5564,
-    "estrategico": 0.1818,
-    "n": 132,
-    "d": 24,
+    "tactico": 0.5654,
+    "estrategico": 0.2119,
+    "n": 151,
+    "d": 32,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 132,
-    "feat_ent": 24,
-    "hu_total": 921,
+    "feat_total": 151,
+    "feat_ent": 32,
+    "hu_total": 1169,
     "buckets": {
-      "100": 482,
-      "75": 272,
+      "100": 700,
+      "75": 278,
       "50": 0,
-      "20": 29,
-      "0": 138
+      "20": 26,
+      "0": 165
     },
     "hu_buckets": {
-      "100": 482,
-      "75": 272,
+      "100": 700,
+      "75": 278,
       "50": 0,
-      "20": 29,
-      "0": 138
+      "20": 26,
+      "0": 165
     },
     "feat_buckets": {
-      "100": 24,
-      "75": 50,
-      "50": 7,
+      "100": 32,
+      "75": 53,
+      "50": 8,
       "20": 9,
-      "0": 42
+      "0": 49
     },
-    "n_con_hu": 99,
-    "n_sin_hu": 33,
+    "n_con_hu": 112,
+    "n_sin_hu": 39,
     "n_cerr_sin_hu": 0,
-    "n_cerr_sin_hu_cuentan": 3,
+    "n_cerr_sin_hu_cuentan": 4,
     "cerr_sin_hu_cuentan": [
+      {
+        "i": "309405",
+        "t": "Recaudo y Cartera",
+        "e": "3. Entregado",
+        "ept": "Requerimientos Contractuales"
+      },
       {
         "i": "586996",
         "t": "095_RyC_Administrativos",
@@ -11846,10 +14869,10 @@
       }
     ],
     "n_fuera_ind": 0,
-    "n_vigentes": 132
+    "n_vigentes": 151
   },
   "rqc": {
-    "corte": "2026-12-17",
+    "corte": "2026-12-18",
     "total": 913,
     "removidos": 283,
     "activos": 630,

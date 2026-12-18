@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17 10:17",
+  "generado": "2026-12-18 10:30",
   "proyectos": {
     "004": {
       "corte": "2026-10-30",
@@ -23,13 +23,13 @@
         "feature_removidas_excluidas": 0
       },
       "cmi": {
-        "tactico": 0.2822,
-        "estrategico": 0.1628,
-        "n": 43,
+        "tactico": 0.2582,
+        "estrategico": 0.1489,
+        "n": 47,
         "d": 7,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 43,
+        "feat_total": 47,
         "feat_ent": 7,
         "hu_total": 168,
         "buckets": {
@@ -51,41 +51,66 @@
           "75": 5,
           "50": 1,
           "20": 2,
-          "0": 28
+          "0": 32
         },
         "n_con_hu": 41,
-        "n_sin_hu": 2,
-        "n_cerr_sin_hu": 4,
-        "n_cerr_sin_hu_cuentan": 0,
-        "cerr_sin_hu_cuentan": [],
+        "n_sin_hu": 6,
+        "n_cerr_sin_hu": 0,
+        "n_cerr_sin_hu_cuentan": 4,
+        "cerr_sin_hu_cuentan": [
+          {
+            "i": "370473",
+            "t": "Gestión - Medicina laboral",
+            "e": "4. Cerrado",
+            "ept": "Medicina Laboral"
+          },
+          {
+            "i": "370476",
+            "t": "Aprobación - Medicina laboral",
+            "e": "4. Cerrado",
+            "ept": "Medicina Laboral"
+          },
+          {
+            "i": "371148",
+            "t": "Radicación - PQRD",
+            "e": "4. Cerrado",
+            "ept": "PRQRS"
+          },
+          {
+            "i": "371152",
+            "t": "Aprobación - PQRD",
+            "e": "4. Cerrado",
+            "ept": "PRQRS"
+          }
+        ],
         "n_fuera_ind": 0,
         "n_vigentes": 47
       }
     },
     "384": {
-      "corte": "2026-12-17",
-      "archivo": "HU_384_20261217.csv",
+      "corte": "2026-12-18",
+      "archivo": "HU_384_20261218.csv",
       "kpi": {
-        "n_hu": 6761,
-        "n_hu_activas": 6761,
+        "n_hu": 6766,
+        "n_hu_activas": 6766,
         "hu_sin_feature": 16,
         "n_feature": 754,
         "n_epic": 53,
         "n_feature_con_hu": 639,
         "feature_sin_hu": 115,
         "hu_omitidas": 0,
-        "pct_global": 0.8229,
-        "term_global": 3464,
-        "feature_sin_frente": 5,
+        "pct_global": 0.8279,
+        "term_global": 3474,
+        "feature_sin_frente": 4,
         "hu_sin_frente": 1,
-        "feature_100_sin_cerrar": 306,
+        "feature_100_sin_cerrar": 321,
         "feature_estado_ajeno": 0,
         "feature_removido_con_hu": 0,
-        "feature_removidas_excluidas": 43,
-        "hu_desde_api_azure": 570
+        "feature_removidas_excluidas": 46,
+        "hu_desde_api_azure": 455
       },
       "cmi": {
-        "tactico": 0.5732,
+        "tactico": 0.5762,
         "estrategico": 0.2082,
         "n": 754,
         "d": 157,
@@ -93,26 +118,26 @@
         "isEpics": false,
         "feat_total": 754,
         "feat_ent": 157,
-        "hu_total": 6745,
+        "hu_total": 6750,
         "buckets": {
-          "100": 3462,
-          "75": 1536,
-          "50": 1,
-          "20": 1191,
-          "0": 555
+          "100": 3472,
+          "75": 1630,
+          "50": 0,
+          "20": 1075,
+          "0": 573
         },
         "hu_buckets": {
-          "100": 3462,
-          "75": 1536,
-          "50": 1,
-          "20": 1191,
-          "0": 555
+          "100": 3472,
+          "75": 1630,
+          "50": 0,
+          "20": 1075,
+          "0": 573
         },
         "feat_buckets": {
           "100": 157,
           "75": 228,
-          "50": 90,
-          "20": 91,
+          "50": 91,
+          "20": 90,
           "0": 188
         },
         "n_con_hu": 639,
@@ -180,8 +205,8 @@
       }
     },
     "397": {
-      "corte": "2026-12-17",
-      "archivo": "HU_397_20261217.csv",
+      "corte": "2026-12-18",
+      "archivo": "HU_397_20261218.csv",
       "kpi": {
         "n_hu": 461,
         "n_hu_activas": 461,
@@ -201,13 +226,13 @@
         "hu_desde_api_azure": 233
       },
       "cmi": {
-        "tactico": 0.8483,
-        "estrategico": 0.7854,
-        "n": 205,
+        "tactico": 0.7431,
+        "estrategico": 0.688,
+        "n": 234,
         "d": 161,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 205,
+        "feat_total": 234,
         "feat_ent": 161,
         "hu_total": 453,
         "buckets": {
@@ -229,41 +254,216 @@
           "75": 8,
           "50": 7,
           "20": 7,
-          "0": 22
+          "0": 51
         },
         "n_con_hu": 202,
-        "n_sin_hu": 3,
-        "n_cerr_sin_hu": 29,
-        "n_cerr_sin_hu_cuentan": 0,
-        "cerr_sin_hu_cuentan": [],
+        "n_sin_hu": 32,
+        "n_cerr_sin_hu": 0,
+        "n_cerr_sin_hu_cuentan": 29,
+        "cerr_sin_hu_cuentan": [
+          {
+            "i": "192185",
+            "t": "13. REFAC_REFACTORIZACIÓN PARÁMETROS",
+            "e": "4. Cerrado",
+            "ept": "13. REFAC_REFACTORIZACIÓN"
+          },
+          {
+            "i": "192188",
+            "t": "13. REFAC_REFACTORIZACIÓN REPORTES",
+            "e": "4. Cerrado",
+            "ept": "13. REFAC_REFACTORIZACIÓN"
+          },
+          {
+            "i": "202187",
+            "t": "13. REFAC_REFACTORIZACIÓN WELCOME KIT",
+            "e": "4. Cerrado",
+            "ept": "13. REFAC_REFACTORIZACIÓN"
+          },
+          {
+            "i": "239612",
+            "t": "R32 - HU194 Notas técnicas",
+            "e": "4. Cerrado",
+            "ept": "06. RES_RESERVAS"
+          },
+          {
+            "i": "239617",
+            "t": "R30 - HU178 Inclusión de Tablas de mortalidad",
+            "e": "4. Cerrado",
+            "ept": "06. RES_RESERVAS"
+          },
+          {
+            "i": "239619",
+            "t": "R31-HU179 Reporte Resumen Definitivo",
+            "e": "4. Cerrado",
+            "ept": "06. RES_RESERVAS"
+          },
+          {
+            "i": "240729",
+            "t": "397_EYP_R16_Reporte de nómina",
+            "e": "4. Cerrado",
+            "ept": "02. EYP_EMISIÓN DE PÓLIZAS"
+          },
+          {
+            "i": "240838",
+            "t": "397_RR_R34 - 1 HU 291 Incluir Datos OBP  Archivo Plano",
+            "e": "4. Cerrado",
+            "ept": "08. RR_REPORTES REGULATORIOS"
+          },
+          {
+            "i": "248941",
+            "t": "397_EYP_ Integración con CRM",
+            "e": "4. Cerrado",
+            "ept": "09. INT_INTEGRACIONES"
+          },
+          {
+            "i": "249167",
+            "t": "R27 - Entrega Archivo FTP Prophet",
+            "e": "4. Cerrado",
+            "ept": "397_P1_Otros"
+          },
+          {
+            "i": "252703",
+            "t": "397-INT-R33- 6 - Integración Docuware Consulta masiva documentos",
+            "e": "4. Cerrado",
+            "ept": "09. INT_INTEGRACIONES"
+          },
+          {
+            "i": "255341",
+            "t": "397_EYP_R40_HU 52_ Radicar rentas en Gestor documental",
+            "e": "4. Cerrado",
+            "ept": "02. EYP_EMISIÓN DE PÓLIZAS"
+          },
+          {
+            "i": "273673",
+            "t": "397_INT_R37_Integración Validación de Identidad",
+            "e": "4. Cerrado",
+            "ept": "09. INT_INTEGRACIONES"
+          },
+          {
+            "i": "301590",
+            "t": "397_INT_R39_Integración listas restrictivas",
+            "e": "4. Cerrado",
+            "ept": "09. INT_INTEGRACIONES"
+          },
+          {
+            "i": "329029",
+            "t": "397_RR_R120 HU 197-199 Analítica y reportes",
+            "e": "4. Cerrado",
+            "ept": "08. RR_REPORTES REGULATORIOS"
+          },
+          {
+            "i": "329637",
+            "t": "397_SIN_R62_ Validación de Identidad de sufragantes y_o apoderados",
+            "e": "4. Cerrado",
+            "ept": "07. SIN_SINIESTROS"
+          },
+          {
+            "i": "329659",
+            "t": "397_SIN_R91_Generación y descarga de comunicaciones",
+            "e": "4. Cerrado",
+            "ept": "07. SIN_SINIESTROS"
+          },
+          {
+            "i": "329676",
+            "t": "397_SIN_R111_reversion de pagos siniestros",
+            "e": "4. Cerrado",
+            "ept": "07. SIN_SINIESTROS"
+          },
+          {
+            "i": "330099",
+            "t": "397_CAR_R86 generar nota crédito a la DIAN",
+            "e": "4. Cerrado",
+            "ept": "03. CAR_CARTERA"
+          },
+          {
+            "i": "330110",
+            "t": "397_CAR_R86_HU117_ generar nota de crédito a la DIAN",
+            "e": "4. Cerrado",
+            "ept": "03. CAR_CARTERA"
+          },
+          {
+            "i": "330248",
+            "t": "397_SIN_R68 - Registro de fallecimiento",
+            "e": "4. Cerrado",
+            "ept": "07. SIN_SINIESTROS"
+          },
+          {
+            "i": "330300",
+            "t": "397_SIN_R122 - Flujo de preescritos",
+            "e": "4. Cerrado",
+            "ept": "07. SIN_SINIESTROS"
+          },
+          {
+            "i": "330335",
+            "t": "397_SIN_R96-Reversion de siniestros",
+            "e": "4. Cerrado",
+            "ept": "07. SIN_SINIESTROS"
+          },
+          {
+            "i": "330402",
+            "t": "397_ADMP_R73_Novedades_Actualización_Datos_(Actualiza)",
+            "e": "4. Cerrado",
+            "ept": "05. ADMP_ADMINISTRACIÓN DE PÓLIZAS"
+          },
+          {
+            "i": "330489",
+            "t": "397_SIN_R92 _Tramites de gestión",
+            "e": "4. Cerrado",
+            "ept": "07. SIN_SINIESTROS"
+          },
+          {
+            "i": "331005",
+            "t": "397_SIN_R110 Reportes de trazabilidad de comunicaciones",
+            "e": "4. Cerrado",
+            "ept": "07. SIN_SINIESTROS"
+          },
+          {
+            "i": "332664",
+            "t": "397_SIN_R93-Alertas  y notificaciones para Auxilio funerario",
+            "e": "4. Cerrado",
+            "ept": "07. SIN_SINIESTROS"
+          },
+          {
+            "i": "333805",
+            "t": "397_P1_RES_R57_Contabilizar_reservas_en_el_ERP",
+            "e": "4. Cerrado",
+            "ept": "397_P1_Reservas"
+          },
+          {
+            "i": "333924",
+            "t": "397_P4,5_TEI_Rxx_Control_de_Procesos",
+            "e": "4. Cerrado",
+            "ept": "397_P4,5_Transversales e Integrales"
+          }
+        ],
         "n_fuera_ind": 0,
         "n_vigentes": 234
       }
     },
     "355": {
-      "corte": "2026-12-17",
-      "archivo": "HU_355_20261217.csv",
+      "corte": "2026-12-18",
+      "archivo": "HU_355_20261218.csv",
       "kpi": {
-        "n_hu": 1144,
-        "n_hu_activas": 1144,
-        "hu_sin_feature": 67,
+        "n_hu": 1150,
+        "n_hu_activas": 1150,
+        "hu_sin_feature": 65,
         "n_feature": 56,
         "n_epic": 11,
         "n_feature_con_hu": 51,
         "feature_sin_hu": 5,
         "hu_omitidas": 0,
-        "pct_global": 0.6673,
-        "term_global": 302,
+        "pct_global": 0.6777,
+        "term_global": 303,
         "feature_sin_frente": 0,
         "hu_sin_frente": 0,
         "feature_100_sin_cerrar": 1,
         "feature_estado_ajeno": 0,
         "feature_removido_con_hu": 0,
-        "feature_removidas_excluidas": 36,
+        "feature_removidas_excluidas": 35,
         "hu_desde_api_azure": 12
       },
       "cmi": {
-        "tactico": 0.3488,
+        "tactico": 0.3537,
         "estrategico": 0.0,
         "n": 56,
         "d": 0,
@@ -271,20 +471,20 @@
         "isEpics": false,
         "feat_total": 56,
         "feat_ent": 0,
-        "hu_total": 1077,
+        "hu_total": 1085,
         "buckets": {
-          "100": 279,
-          "75": 349,
+          "100": 280,
+          "75": 366,
           "50": 0,
           "20": 106,
-          "0": 343
+          "0": 333
         },
         "hu_buckets": {
-          "100": 279,
-          "75": 349,
+          "100": 280,
+          "75": 366,
           "50": 0,
           "20": 106,
-          "0": 343
+          "0": 333
         },
         "feat_buckets": {
           "100": 0,
@@ -303,18 +503,18 @@
       }
     },
     "416": {
-      "corte": "2026-12-17",
-      "archivo": "HU_416_20261217.csv",
+      "corte": "2026-12-18",
+      "archivo": "HU_416_20261218.csv",
       "kpi": {
-        "n_hu": 284,
-        "n_hu_activas": 284,
+        "n_hu": 289,
+        "n_hu_activas": 289,
         "hu_sin_feature": 0,
         "n_feature": 8,
         "n_epic": 2,
         "n_feature_con_hu": 7,
         "feature_sin_hu": 1,
         "hu_omitidas": 0,
-        "pct_global": 0.3135,
+        "pct_global": 0.3158,
         "term_global": 0,
         "feature_sin_frente": 0,
         "hu_sin_frente": 0,
@@ -324,7 +524,7 @@
         "hu_desde_api_azure": 16
       },
       "cmi": {
-        "tactico": 0.1582,
+        "tactico": 0.1777,
         "estrategico": 0.0,
         "n": 8,
         "d": 0,
@@ -332,19 +532,19 @@
         "isEpics": false,
         "feat_total": 8,
         "feat_ent": 0,
-        "hu_total": 284,
+        "hu_total": 289,
         "buckets": {
           "100": 0,
-          "75": 43,
+          "75": 49,
           "50": 0,
-          "20": 9,
+          "20": 8,
           "0": 232
         },
         "hu_buckets": {
           "100": 0,
-          "75": 43,
+          "75": 49,
           "50": 0,
-          "20": 9,
+          "20": 8,
           "0": 232
         },
         "feat_buckets": {
@@ -364,61 +564,68 @@
       }
     },
     "421": {
-      "corte": "2026-12-17",
-      "archivo": "Azure DevOps · 132 Funcionalidades de Producto (2 Frentes)",
+      "corte": "2026-12-18",
+      "archivo": "Azure DevOps · 151 Funcionalidades",
       "kpi": {
-        "n_hu": 921,
-        "n_hu_activas": 921,
-        "hu_sin_feature": 0,
-        "n_feature": 132,
-        "n_epic": 2,
-        "n_feature_con_hu": 99,
-        "feature_sin_hu": 33,
+        "n_hu": 1170,
+        "n_hu_activas": 1170,
+        "hu_sin_feature": 1,
+        "n_feature": 151,
+        "n_epic": 7,
+        "n_feature_con_hu": 112,
+        "feature_sin_hu": 39,
         "hu_omitidas": 0,
-        "pct_global": 0.8333,
-        "term_global": 482,
+        "pct_global": 0.8461,
+        "term_global": 700,
         "feature_sin_frente": 0,
         "hu_sin_frente": 0,
-        "feature_100_sin_cerrar": 12,
+        "feature_100_sin_cerrar": 13,
         "feature_estado_ajeno": 0,
-        "feature_removido_con_hu": 0
+        "feature_removido_con_hu": 0,
+        "feature_removidas_excluidas": 1
       },
       "cmi": {
-        "tactico": 0.5564,
-        "estrategico": 0.1818,
-        "n": 132,
-        "d": 24,
+        "tactico": 0.5654,
+        "estrategico": 0.2119,
+        "n": 151,
+        "d": 32,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 132,
-        "feat_ent": 24,
-        "hu_total": 921,
+        "feat_total": 151,
+        "feat_ent": 32,
+        "hu_total": 1169,
         "buckets": {
-          "100": 482,
-          "75": 272,
+          "100": 700,
+          "75": 278,
           "50": 0,
-          "20": 29,
-          "0": 138
+          "20": 26,
+          "0": 165
         },
         "hu_buckets": {
-          "100": 482,
-          "75": 272,
+          "100": 700,
+          "75": 278,
           "50": 0,
-          "20": 29,
-          "0": 138
+          "20": 26,
+          "0": 165
         },
         "feat_buckets": {
-          "100": 24,
-          "75": 50,
-          "50": 7,
+          "100": 32,
+          "75": 53,
+          "50": 8,
           "20": 9,
-          "0": 42
+          "0": 49
         },
-        "n_con_hu": 99,
-        "n_sin_hu": 33,
+        "n_con_hu": 112,
+        "n_sin_hu": 39,
         "n_cerr_sin_hu": 0,
-        "n_cerr_sin_hu_cuentan": 3,
+        "n_cerr_sin_hu_cuentan": 4,
         "cerr_sin_hu_cuentan": [
+          {
+            "i": "309405",
+            "t": "Recaudo y Cartera",
+            "e": "3. Entregado",
+            "ept": "Requerimientos Contractuales"
+          },
           {
             "i": "586996",
             "t": "095_RyC_Administrativos",
@@ -439,10 +646,10 @@
           }
         ],
         "n_fuera_ind": 0,
-        "n_vigentes": 132
+        "n_vigentes": 151
       },
       "rqc": {
-        "corte": "2026-12-17",
+        "corte": "2026-12-18",
         "total": 913,
         "removidos": 283,
         "activos": 630,
@@ -487,20 +694,20 @@
       }
     },
     "419-DEP": {
-      "corte": "2026-12-17",
-      "archivo": "HU_419-DEP_20261217.csv",
+      "corte": "2026-12-18",
+      "archivo": "HU_419-DEP_20261218.csv",
       "kpi": {
-        "n_hu": 1154,
-        "n_hu_activas": 1154,
+        "n_hu": 1156,
+        "n_hu_activas": 1156,
         "hu_sin_feature": 22,
         "n_feature": 328,
         "n_epic": 19,
-        "n_feature_con_hu": 174,
-        "feature_sin_hu": 154,
+        "n_feature_con_hu": 175,
+        "feature_sin_hu": 153,
         "hu_omitidas": 0,
-        "pct_global": 0.8114,
+        "pct_global": 0.8112,
         "term_global": 437,
-        "feature_sin_frente": 3,
+        "feature_sin_frente": 1,
         "hu_sin_frente": 0,
         "feature_100_sin_cerrar": 0,
         "feature_estado_ajeno": 0,
@@ -508,48 +715,55 @@
         "feature_removidas_excluidas": 21
       },
       "cmi": {
-        "tactico": 0.3432,
-        "estrategico": 0.1925,
-        "n": 322,
+        "tactico": 0.3455,
+        "estrategico": 0.189,
+        "n": 328,
         "d": 62,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 322,
+        "feat_total": 328,
         "feat_ent": 62,
-        "hu_total": 1094,
+        "hu_total": 1134,
         "buckets": {
-          "100": 420,
+          "100": 435,
           "75": 325,
-          "50": 73,
-          "20": 208,
-          "0": 68
+          "50": 85,
+          "20": 219,
+          "0": 70
         },
         "hu_buckets": {
-          "100": 420,
+          "100": 435,
           "75": 325,
-          "50": 73,
-          "20": 208,
-          "0": 68
+          "50": 85,
+          "20": 219,
+          "0": 70
         },
         "feat_buckets": {
           "100": 62,
-          "75": 41,
-          "50": 14,
-          "20": 29,
-          "0": 176
+          "75": 42,
+          "50": 15,
+          "20": 32,
+          "0": 177
         },
-        "n_con_hu": 169,
+        "n_con_hu": 175,
         "n_sin_hu": 153,
-        "n_cerr_sin_hu": 1,
-        "n_cerr_sin_hu_cuentan": 0,
-        "cerr_sin_hu_cuentan": [],
+        "n_cerr_sin_hu": 0,
+        "n_cerr_sin_hu_cuentan": 1,
+        "cerr_sin_hu_cuentan": [
+          {
+            "i": "433460",
+            "t": "419_FT_BAC_TRASLADO_DE_PROCESOS_MASIVOS",
+            "e": "3. Entregado",
+            "ept": "419_EP_BAC_ PRIORIZACIÓN_4"
+          }
+        ],
         "n_fuera_ind": 0,
-        "n_vigentes": 323
+        "n_vigentes": 328
       }
     },
     "419-RAMA": {
-      "corte": "2026-12-17",
-      "archivo": "HU_419-RAMA_20261217.csv",
+      "corte": "2026-12-18",
+      "archivo": "HU_419-RAMA_20261218.csv",
       "kpi": {
         "n_hu": 412,
         "n_hu_activas": 412,
@@ -559,7 +773,7 @@
         "n_feature_con_hu": 70,
         "feature_sin_hu": 106,
         "hu_omitidas": 0,
-        "pct_global": 0.8027,
+        "pct_global": 0.81,
         "term_global": 125,
         "feature_sin_frente": 2,
         "hu_sin_frente": 0,
@@ -569,108 +783,141 @@
         "feature_removidas_excluidas": 0
       },
       "cmi": {
-        "tactico": 0.2624,
-        "estrategico": 0.1387,
-        "n": 173,
+        "tactico": 0.2616,
+        "estrategico": 0.1364,
+        "n": 176,
         "d": 24,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 173,
+        "feat_total": 176,
         "feat_ent": 24,
         "hu_total": 399,
         "buckets": {
           "100": 125,
-          "75": 152,
+          "75": 157,
           "50": 16,
-          "20": 75,
-          "0": 31
+          "20": 73,
+          "0": 28
         },
         "hu_buckets": {
           "100": 125,
-          "75": 152,
+          "75": 157,
           "50": 16,
-          "20": 75,
-          "0": 31
+          "20": 73,
+          "0": 28
         },
         "feat_buckets": {
           "100": 24,
-          "75": 20,
+          "75": 21,
           "50": 3,
-          "20": 14,
-          "0": 112
+          "20": 13,
+          "0": 115
         },
         "n_con_hu": 70,
-        "n_sin_hu": 103,
-        "n_cerr_sin_hu": 3,
-        "n_cerr_sin_hu_cuentan": 0,
-        "cerr_sin_hu_cuentan": [],
+        "n_sin_hu": 106,
+        "n_cerr_sin_hu": 0,
+        "n_cerr_sin_hu_cuentan": 3,
+        "cerr_sin_hu_cuentan": [
+          {
+            "i": "360686",
+            "t": "419_FT_RAMA_ADMINISTRACIÓN_DIVIPOLA_V1",
+            "e": "3. Entregado",
+            "ept": "419_EP_RAMA_PRIORIZACIÓN_2"
+          },
+          {
+            "i": "360687",
+            "t": "419_FT_RAMA_ADMINISTRACIÓN_DE_SECCIONALES_v1",
+            "e": "4. Cerrado",
+            "ept": "(sin frente)"
+          },
+          {
+            "i": "360688",
+            "t": "419_FT_RAMA_ ADMINISTRACIÓN_TIPO_DE_DEPENDENCIA_V1",
+            "e": "4. Cerrado",
+            "ept": "(sin frente)"
+          }
+        ],
         "n_fuera_ind": 0,
         "n_vigentes": 176
       }
     },
     "348": {
-      "corte": "2026-12-17",
-      "archivo": "HU_348_20261217.csv",
+      "corte": "2026-12-18",
+      "archivo": "HU_348_20261218.csv",
       "kpi": {
-        "n_hu": 397,
-        "n_hu_activas": 397,
-        "hu_sin_feature": 0,
-        "n_feature": 20,
-        "n_epic": 2,
-        "n_feature_con_hu": 20,
-        "feature_sin_hu": 0,
+        "n_hu": 2048,
+        "n_hu_activas": 2048,
+        "hu_sin_feature": 30,
+        "n_feature": 149,
+        "n_epic": 13,
+        "n_feature_con_hu": 115,
+        "feature_sin_hu": 34,
         "hu_omitidas": 0,
-        "pct_global": 0.738,
-        "term_global": 355,
-        "feature_sin_frente": 0,
-        "hu_sin_frente": 0,
-        "feature_100_sin_cerrar": 0,
+        "pct_global": 0.4606,
+        "term_global": 489,
+        "feature_sin_frente": 41,
+        "hu_sin_frente": 65,
+        "feature_100_sin_cerrar": 6,
         "feature_estado_ajeno": 0,
-        "feature_removido_con_hu": 0
+        "feature_removido_con_hu": 0,
+        "feature_removidas_excluidas": 0
       },
       "cmi": {
-        "tactico": 0.8477,
-        "estrategico": 0.6,
-        "n": 20,
-        "d": 12,
+        "tactico": 0.277,
+        "estrategico": 0.1812,
+        "n": 149,
+        "d": 27,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 20,
-        "feat_ent": 12,
-        "hu_total": 397,
+        "feat_total": 149,
+        "feat_ent": 27,
+        "hu_total": 2018,
         "buckets": {
-          "100": 355,
+          "100": 481,
           "75": 0,
-          "50": 0,
-          "20": 42,
-          "0": 0
+          "50": 45,
+          "20": 366,
+          "0": 1126
         },
         "hu_buckets": {
-          "100": 355,
+          "100": 481,
           "75": 0,
-          "50": 0,
-          "20": 42,
-          "0": 0
+          "50": 45,
+          "20": 366,
+          "0": 1126
         },
         "feat_buckets": {
-          "100": 12,
-          "75": 2,
-          "50": 4,
-          "20": 2,
-          "0": 0
+          "100": 27,
+          "75": 3,
+          "50": 7,
+          "20": 20,
+          "0": 92
         },
-        "n_con_hu": 20,
-        "n_sin_hu": 0,
+        "n_con_hu": 115,
+        "n_sin_hu": 34,
         "n_cerr_sin_hu": 0,
-        "n_cerr_sin_hu_cuentan": 0,
-        "cerr_sin_hu_cuentan": [],
+        "n_cerr_sin_hu_cuentan": 2,
+        "cerr_sin_hu_cuentan": [
+          {
+            "i": "54717",
+            "t": "DIAGNOSTICO -  ALCANCE",
+            "e": "4. Cerrado",
+            "ept": "(sin frente)"
+          },
+          {
+            "i": "207222",
+            "t": "CREACION DE TABLA DINAMICA GENERAL",
+            "e": "4. Cerrado",
+            "ept": "(sin frente)"
+          }
+        ],
         "n_fuera_ind": 0,
-        "n_vigentes": 20
+        "n_vigentes": 149
       }
     },
     "020": {
-      "corte": "2026-12-17",
-      "archivo": "HU_020_20261217.csv",
+      "corte": "2026-12-18",
+      "archivo": "HU_020_20261218.csv",
       "kpi": {
         "n_hu": 135,
         "n_hu_activas": 135,
@@ -680,8 +927,8 @@
         "n_feature_con_hu": 8,
         "feature_sin_hu": 4,
         "hu_omitidas": 0,
-        "pct_global": 0.9699,
-        "term_global": 127,
+        "pct_global": 0.9737,
+        "term_global": 128,
         "feature_sin_frente": 0,
         "hu_sin_frente": 0,
         "feature_100_sin_cerrar": 3,
@@ -690,7 +937,7 @@
         "feature_removidas_excluidas": 0
       },
       "cmi": {
-        "tactico": 0.6444,
+        "tactico": 0.6466,
         "estrategico": 0.3333,
         "n": 12,
         "d": 4,
@@ -700,17 +947,17 @@
         "feat_ent": 4,
         "hu_total": 133,
         "buckets": {
-          "100": 125,
+          "100": 126,
           "75": 0,
           "50": 0,
-          "20": 8,
+          "20": 7,
           "0": 0
         },
         "hu_buckets": {
-          "100": 125,
+          "100": 126,
           "75": 0,
           "50": 0,
-          "20": 8,
+          "20": 7,
           "0": 0
         },
         "feat_buckets": {
@@ -730,8 +977,8 @@
       }
     },
     "420": {
-      "corte": "2026-12-17",
-      "archivo": "HU_420_20261217.csv",
+      "corte": "2026-12-18",
+      "archivo": "HU_420_20261218.csv",
       "kpi": {
         "n_hu": 629,
         "n_hu_activas": 629,
@@ -741,8 +988,8 @@
         "n_feature_con_hu": 57,
         "feature_sin_hu": 5,
         "hu_omitidas": 0,
-        "pct_global": 0.9429,
-        "term_global": 550,
+        "pct_global": 0.9432,
+        "term_global": 551,
         "feature_sin_frente": 0,
         "hu_sin_frente": 0,
         "feature_100_sin_cerrar": 34,
@@ -751,7 +998,7 @@
         "feature_removidas_excluidas": 0
       },
       "cmi": {
-        "tactico": 0.8219,
+        "tactico": 0.8221,
         "estrategico": 0.5645,
         "n": 62,
         "d": 35,
@@ -761,16 +1008,16 @@
         "feat_ent": 35,
         "hu_total": 629,
         "buckets": {
-          "100": 550,
+          "100": 551,
           "75": 0,
-          "50": 41,
+          "50": 40,
           "20": 9,
           "0": 29
         },
         "hu_buckets": {
-          "100": 550,
+          "100": 551,
           "75": 0,
-          "50": 41,
+          "50": 40,
           "20": 9,
           "0": 29
         },
@@ -791,8 +1038,8 @@
       }
     },
     "457": {
-      "corte": "2026-12-17",
-      "archivo": "HU_457_20261217.csv",
+      "corte": "2026-12-18",
+      "archivo": "HU_457_20261218.csv",
       "kpi": {
         "n_hu": 321,
         "n_hu_activas": 321,
@@ -813,13 +1060,13 @@
         "hu_desde_api_azure": 29
       },
       "cmi": {
-        "tactico": 0.9422,
-        "estrategico": 0.8947,
-        "n": 57,
+        "tactico": 0.8951,
+        "estrategico": 0.85,
+        "n": 60,
         "d": 51,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 57,
+        "feat_total": 60,
         "feat_ent": 51,
         "hu_total": 320,
         "buckets": {
@@ -841,20 +1088,39 @@
           "75": 1,
           "50": 2,
           "20": 2,
-          "0": 1
+          "0": 4
         },
         "n_con_hu": 56,
-        "n_sin_hu": 1,
-        "n_cerr_sin_hu": 3,
-        "n_cerr_sin_hu_cuentan": 0,
-        "cerr_sin_hu_cuentan": [],
+        "n_sin_hu": 4,
+        "n_cerr_sin_hu": 0,
+        "n_cerr_sin_hu_cuentan": 3,
+        "cerr_sin_hu_cuentan": [
+          {
+            "i": "94685",
+            "t": "Cotizadores_V1",
+            "e": "4. Cerrado",
+            "ept": "Portal Clientes"
+          },
+          {
+            "i": "135661",
+            "t": "SOAT_V1",
+            "e": "4. Cerrado",
+            "ept": "Portal Clientes"
+          },
+          {
+            "i": "94688",
+            "t": "Tienda_Virtual_V1",
+            "e": "4. Cerrado",
+            "ept": "Portal Clientes"
+          }
+        ],
         "n_fuera_ind": 0,
         "n_vigentes": 60
       }
     },
     "456": {
-      "corte": "2026-12-17",
-      "archivo": "HU_456_20261217.csv",
+      "corte": "2026-12-18",
+      "archivo": "HU_456_20261218.csv",
       "kpi": {
         "n_hu": 16,
         "n_hu_activas": 16,
@@ -873,13 +1139,13 @@
         "feature_removido_con_hu": 0
       },
       "cmi": {
-        "tactico": 0.1667,
+        "tactico": 0.1364,
         "estrategico": 0.0,
-        "n": 18,
+        "n": 22,
         "d": 0,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 18,
+        "feat_total": 22,
         "feat_ent": 0,
         "hu_total": 13,
         "buckets": {
@@ -901,20 +1167,45 @@
           "75": 4,
           "50": 0,
           "20": 0,
-          "0": 14
+          "0": 18
         },
         "n_con_hu": 4,
-        "n_sin_hu": 14,
-        "n_cerr_sin_hu": 4,
-        "n_cerr_sin_hu_cuentan": 0,
-        "cerr_sin_hu_cuentan": [],
+        "n_sin_hu": 18,
+        "n_cerr_sin_hu": 0,
+        "n_cerr_sin_hu_cuentan": 4,
+        "cerr_sin_hu_cuentan": [
+          {
+            "i": "578891",
+            "t": "Fase 1 - Gate 1 exp 1",
+            "e": "3. Entregado",
+            "ept": "2. MVP 1 - EXPERIMENTO 1"
+          },
+          {
+            "i": "578892",
+            "t": "Fase 2- Gate 2 exp 1",
+            "e": "3. Entregado",
+            "ept": "2. MVP 1 - EXPERIMENTO 1"
+          },
+          {
+            "i": "590599",
+            "t": "Fase 0 - Gate 0 exp 1",
+            "e": "4. Cerrado",
+            "ept": "2. MVP 1 - EXPERIMENTO 1"
+          },
+          {
+            "i": "590671",
+            "t": "Gestión de prorroga - custodio documental",
+            "e": "3. Entregado",
+            "ept": "2. MVP 1 - EXPERIMENTO 1"
+          }
+        ],
         "n_fuera_ind": 0,
         "n_vigentes": 22
       }
     },
     "005": {
-      "corte": "2026-12-17",
-      "archivo": "HU_005_20261217.csv",
+      "corte": "2026-12-18",
+      "archivo": "HU_005_20261218.csv",
       "kpi": {
         "n_hu": 306,
         "n_hu_activas": 306,
@@ -924,7 +1215,7 @@
         "n_feature_con_hu": 67,
         "feature_sin_hu": 26,
         "hu_omitidas": 0,
-        "pct_global": 0.823,
+        "pct_global": 0.8196,
         "term_global": 200,
         "feature_sin_frente": 11,
         "hu_sin_frente": 0,
@@ -935,58 +1226,143 @@
         "hu_desde_api_azure": 17
       },
       "cmi": {
-        "tactico": 0.6681,
-        "estrategico": 0.5823,
-        "n": 79,
+        "tactico": 0.5702,
+        "estrategico": 0.4946,
+        "n": 93,
         "d": 46,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 79,
+        "feat_total": 93,
         "feat_ent": 46,
         "hu_total": 305,
         "buckets": {
           "100": 200,
-          "75": 32,
+          "75": 33,
           "50": 0,
-          "20": 18,
-          "0": 55
+          "20": 13,
+          "0": 59
         },
         "hu_buckets": {
           "100": 200,
-          "75": 32,
+          "75": 33,
           "50": 0,
-          "20": 18,
-          "0": 55
+          "20": 13,
+          "0": 59
         },
         "feat_buckets": {
           "100": 46,
-          "75": 5,
+          "75": 6,
           "50": 1,
-          "20": 8,
-          "0": 19
+          "20": 5,
+          "0": 35
         },
         "n_con_hu": 67,
-        "n_sin_hu": 12,
-        "n_cerr_sin_hu": 14,
-        "n_cerr_sin_hu_cuentan": 0,
-        "cerr_sin_hu_cuentan": [],
+        "n_sin_hu": 26,
+        "n_cerr_sin_hu": 0,
+        "n_cerr_sin_hu_cuentan": 14,
+        "cerr_sin_hu_cuentan": [
+          {
+            "i": "89",
+            "t": "Ajuste servicio de información para que modifique el dato \"Documento equivalenmte\" por \"NIT\"",
+            "e": "4. Cerrado",
+            "ept": "Evolutivos"
+          },
+          {
+            "i": "90",
+            "t": "Se requiere contar con un agente dedicado de envio de correo electronico certificado para el flujo de medicina laboral",
+            "e": "4. Cerrado",
+            "ept": "Evolutivos"
+          },
+          {
+            "i": "92",
+            "t": "Optimización descarga factura",
+            "e": "4. Cerrado",
+            "ept": "Evolutivos"
+          },
+          {
+            "i": "105",
+            "t": "Flujo de Correspondencia - SEGUIMIENTO Y ENVIO -",
+            "e": "4. Cerrado",
+            "ept": "Evolutivos"
+          },
+          {
+            "i": "109",
+            "t": "IA - AGENTE LLM - ( Medicina Laboral)",
+            "e": "4. Cerrado",
+            "ept": "Evolutivos"
+          },
+          {
+            "i": "110",
+            "t": "Dashboard Terceros",
+            "e": "4. Cerrado",
+            "ept": "Evolutivos"
+          },
+          {
+            "i": "2851",
+            "t": "Aprobación - PQRD",
+            "e": "4. Cerrado",
+            "ept": "Garantía - En producción"
+          },
+          {
+            "i": "2984",
+            "t": "Administración - Entes de control",
+            "e": "4. Cerrado",
+            "ept": "Garantía - En producción"
+          },
+          {
+            "i": "2986",
+            "t": "Transversales - Entes de control",
+            "e": "4. Cerrado",
+            "ept": "Garantía - En producción"
+          },
+          {
+            "i": "2989",
+            "t": "Centro De Notificaciones",
+            "e": "4. Cerrado",
+            "ept": "Garantía - En producción"
+          },
+          {
+            "i": "3127",
+            "t": "Migración del bucket y conectarlo a ms-storage y unos ajustes de refactorización",
+            "e": "4. Cerrado",
+            "ept": "Garantía - En producción"
+          },
+          {
+            "i": "3136",
+            "t": "Administración de usuarios",
+            "e": "4. Cerrado",
+            "ept": "Garantía - En producción"
+          },
+          {
+            "i": "3467",
+            "t": "Inhabilitar opción \"Abrir\" en el editor de texto al cargar plantillas parametrizadas por prefijo",
+            "e": "3. Entregado",
+            "ept": "(sin frente)"
+          },
+          {
+            "i": "4801",
+            "t": "Ajustes Consulta General – nuevos filtros y mejoras",
+            "e": "4. Cerrado",
+            "ept": "(sin frente)"
+          }
+        ],
         "n_fuera_ind": 0,
         "n_vigentes": 93
       }
     },
     "461": {
-      "corte": "2026-12-17",
-      "archivo": "HU_461_20261217.csv",
+      "corte": "2026-12-18",
+      "archivo": "HU_461_20261218.csv",
       "kpi": {
         "n_hu": 180,
         "n_hu_activas": 120,
         "hu_sin_feature": 0,
-        "n_feature": 56,
+        "n_feature": 57,
         "n_epic": 17,
         "n_feature_con_hu": 35,
-        "feature_sin_hu": 21,
+        "feature_sin_hu": 22,
         "hu_omitidas": 60,
-        "pct_global": 0.6213,
+        "pct_global": 0.6268,
         "term_global": 39,
         "feature_sin_frente": 0,
         "hu_sin_frente": 0,
@@ -996,48 +1372,48 @@
         "feature_removidas_excluidas": 0
       },
       "cmi": {
-        "tactico": 0.2355,
-        "estrategico": 0.125,
-        "n": 56,
+        "tactico": 0.2357,
+        "estrategico": 0.1228,
+        "n": 57,
         "d": 7,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 56,
+        "feat_total": 57,
         "feat_ent": 7,
         "hu_total": 120,
         "buckets": {
           "100": 39,
-          "75": 13,
+          "75": 14,
           "50": 0,
           "20": 42,
-          "0": 26
+          "0": 25
         },
         "hu_buckets": {
           "100": 39,
-          "75": 13,
+          "75": 14,
           "50": 0,
           "20": 42,
-          "0": 26
+          "0": 25
         },
         "feat_buckets": {
           "100": 7,
           "75": 2,
           "50": 1,
-          "20": 11,
+          "20": 12,
           "0": 35
         },
         "n_con_hu": 35,
-        "n_sin_hu": 21,
+        "n_sin_hu": 22,
         "n_cerr_sin_hu": 0,
         "n_cerr_sin_hu_cuentan": 0,
         "cerr_sin_hu_cuentan": [],
         "n_fuera_ind": 0,
-        "n_vigentes": 56
+        "n_vigentes": 57
       }
     },
     "407": {
-      "corte": "2026-12-17",
-      "archivo": "HU_407_20261217.csv",
+      "corte": "2026-12-18",
+      "archivo": "HU_407_20261218.csv",
       "kpi": {
         "n_hu": 689,
         "n_hu_activas": 689,
@@ -1057,13 +1433,13 @@
         "feature_removidas_excluidas": 4
       },
       "cmi": {
-        "tactico": 0.7409,
-        "estrategico": 0.6545,
-        "n": 55,
+        "tactico": 0.7026,
+        "estrategico": 0.6207,
+        "n": 58,
         "d": 36,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 55,
+        "feat_total": 58,
         "feat_ent": 36,
         "hu_total": 611,
         "buckets": {
@@ -1085,20 +1461,39 @@
           "75": 0,
           "50": 6,
           "20": 4,
-          "0": 9
+          "0": 12
         },
         "n_con_hu": 55,
-        "n_sin_hu": 0,
-        "n_cerr_sin_hu": 3,
-        "n_cerr_sin_hu_cuentan": 0,
-        "cerr_sin_hu_cuentan": [],
+        "n_sin_hu": 3,
+        "n_cerr_sin_hu": 0,
+        "n_cerr_sin_hu_cuentan": 3,
+        "cerr_sin_hu_cuentan": [
+          {
+            "i": "213788",
+            "t": "Diego Alejandro Sarmiento Vargas",
+            "e": "4. Cerrado",
+            "ept": "Seguimiento"
+          },
+          {
+            "i": "228152",
+            "t": "Andrés Palacio Sánchez",
+            "e": "4. Cerrado",
+            "ept": "Seguimiento"
+          },
+          {
+            "i": "234559",
+            "t": "Nicol  Steeven Gomez Marin",
+            "e": "4. Cerrado",
+            "ept": "Seguimiento"
+          }
+        ],
         "n_fuera_ind": 0,
         "n_vigentes": 58
       }
     },
     "414": {
-      "corte": "2026-12-17",
-      "archivo": "HU_414_20261217.csv",
+      "corte": "2026-12-18",
+      "archivo": "HU_414_20261218.csv",
       "kpi": {
         "n_hu": 596,
         "n_hu_activas": 596,
@@ -1158,8 +1553,8 @@
       }
     },
     "019": {
-      "corte": "2026-12-17",
-      "archivo": "HU_019_20261217.csv",
+      "corte": "2026-12-18",
+      "archivo": "HU_019_20261218.csv",
       "kpi": {
         "n_hu": 182,
         "n_hu_activas": 182,
@@ -1169,7 +1564,7 @@
         "n_feature_con_hu": 14,
         "feature_sin_hu": 8,
         "hu_omitidas": 0,
-        "pct_global": 0.5868,
+        "pct_global": 0.5889,
         "term_global": 36,
         "feature_sin_frente": 0,
         "hu_sin_frente": 0,
@@ -1179,7 +1574,7 @@
         "feature_removidas_excluidas": 0
       },
       "cmi": {
-        "tactico": 0.3782,
+        "tactico": 0.3798,
         "estrategico": 0.1364,
         "n": 22,
         "d": 3,
@@ -1192,15 +1587,15 @@
           "100": 33,
           "75": 47,
           "50": 0,
-          "20": 7,
-          "0": 60
+          "20": 8,
+          "0": 59
         },
         "hu_buckets": {
           "100": 33,
           "75": 47,
           "50": 0,
-          "20": 7,
-          "0": 60
+          "20": 8,
+          "0": 59
         },
         "feat_buckets": {
           "100": 3,
@@ -1219,20 +1614,20 @@
       }
     },
     "419": {
-      "corte": "2026-12-17",
-      "archivo": "Consolidado 419 (DEP + RAMA · 2026-12-17)",
+      "corte": "2026-12-18",
+      "archivo": "Consolidado 419 (DEP + RAMA · 2026-12-18)",
       "kpi": {
-        "n_hu": 1566,
-        "n_hu_activas": 1566,
+        "n_hu": 1568,
+        "n_hu_activas": 1568,
         "hu_sin_feature": 35,
         "n_feature": 504,
         "n_epic": 36,
-        "n_feature_con_hu": 244,
-        "feature_sin_hu": 260,
+        "n_feature_con_hu": 245,
+        "feature_sin_hu": 259,
         "hu_omitidas": 0,
-        "pct_global": 0.8092,
+        "pct_global": 0.8109,
         "term_global": 562,
-        "feature_sin_frente": 5,
+        "feature_sin_frente": 3,
         "hu_sin_frente": 0,
         "feature_100_sin_cerrar": 1,
         "feature_estado_ajeno": 0,
@@ -1240,50 +1635,75 @@
         "feature_removidas_excluidas": 21
       },
       "cmi": {
-        "tactico": 0.315,
-        "estrategico": 0.1737,
-        "n": 495,
+        "tactico": 0.3162,
+        "estrategico": 0.1706,
+        "n": 504,
         "d": 86,
         "u": "funcionalidades",
         "isEpics": false,
-        "feat_total": 495,
+        "feat_total": 504,
         "feat_ent": 86,
-        "hu_total": 1493,
+        "hu_total": 1533,
         "buckets": {
-          "100": 545,
-          "75": 477,
-          "50": 89,
-          "20": 283,
-          "0": 99
+          "100": 560,
+          "75": 482,
+          "50": 101,
+          "20": 292,
+          "0": 98
         },
         "hu_buckets": {
-          "100": 545,
-          "75": 477,
-          "50": 89,
-          "20": 283,
-          "0": 99
+          "100": 560,
+          "75": 482,
+          "50": 101,
+          "20": 292,
+          "0": 98
         },
         "feat_buckets": {
           "100": 86,
-          "75": 61,
-          "50": 17,
-          "20": 43,
-          "0": 288
+          "75": 63,
+          "50": 18,
+          "20": 45,
+          "0": 292
         },
-        "n_con_hu": 239,
-        "n_sin_hu": 256,
-        "n_cerr_sin_hu": 4,
-        "n_cerr_sin_hu_cuentan": 0,
-        "cerr_sin_hu_cuentan": [],
+        "n_con_hu": 245,
+        "n_sin_hu": 259,
+        "n_cerr_sin_hu": 0,
+        "n_cerr_sin_hu_cuentan": 4,
+        "cerr_sin_hu_cuentan": [
+          {
+            "i": "433460",
+            "t": "419_FT_BAC_TRASLADO_DE_PROCESOS_MASIVOS",
+            "e": "3. Entregado",
+            "ept": "419_EP_BAC_ PRIORIZACIÓN_4"
+          },
+          {
+            "i": "360686",
+            "t": "419_FT_RAMA_ADMINISTRACIÓN_DIVIPOLA_V1",
+            "e": "3. Entregado",
+            "ept": "419_EP_RAMA_PRIORIZACIÓN_2"
+          },
+          {
+            "i": "360687",
+            "t": "419_FT_RAMA_ADMINISTRACIÓN_DE_SECCIONALES_v1",
+            "e": "4. Cerrado",
+            "ept": "(sin frente)"
+          },
+          {
+            "i": "360688",
+            "t": "419_FT_RAMA_ ADMINISTRACIÓN_TIPO_DE_DEPENDENCIA_V1",
+            "e": "4. Cerrado",
+            "ept": "(sin frente)"
+          }
+        ],
         "n_fuera_ind": 0,
-        "n_vigentes": 499
+        "n_vigentes": 504
       }
     },
     "POS": {
-      "corte": "2026-12-17",
+      "corte": "2026-12-18",
       "archivo": "Consolidado Positiva Core (355 + 416)",
       "cmi": {
-        "tactico": 0.325,
+        "tactico": 0.3317,
         "estrategico": 0.0,
         "n": 64,
         "d": 0,
@@ -1291,20 +1711,20 @@
         "isEpics": false,
         "feat_total": 64,
         "feat_ent": 0,
-        "hu_total": 1361,
+        "hu_total": 1374,
         "buckets": {
-          "100": 279,
-          "75": 392,
+          "100": 280,
+          "75": 415,
           "50": 0,
-          "20": 115,
-          "0": 575
+          "20": 114,
+          "0": 565
         },
         "hu_buckets": {
-          "100": 279,
-          "75": 392,
+          "100": 280,
+          "75": 415,
           "50": 0,
-          "20": 115,
-          "0": 575
+          "20": 114,
+          "0": 565
         },
         "feat_buckets": {
           "100": 0,
@@ -1322,46 +1742,46 @@
         "n_vigentes": 64
       },
       "kpi": {
-        "n_hu": 1428,
-        "n_hu_activas": 1428,
-        "hu_sin_feature": 67,
+        "n_hu": 1439,
+        "n_hu_activas": 1439,
+        "hu_sin_feature": 65,
         "n_feature": 64,
         "n_epic": 13,
         "n_feature_con_hu": 58,
         "feature_sin_hu": 6,
         "hu_omitidas": 0,
-        "term_global": 302,
+        "term_global": 303,
         "feature_sin_frente": 0,
         "hu_sin_frente": 0,
         "feature_100_sin_cerrar": 1,
         "feature_estado_ajeno": 0,
         "feature_removido_con_hu": 0,
-        "pct_global": 0.5969
+        "pct_global": 0.605
       }
     },
     "453": {
-      "corte": "2026-12-17",
+      "corte": "2026-12-18",
       "archivo": "453 CPE (Focos y Casos de Uso)",
       "cmi": {
-        "tactico": 0.334,
-        "estrategico": 0.3085,
+        "tactico": 0.3081,
+        "estrategico": 0.2793,
         "exito": 0.4507,
-        "n": 94,
-        "d": 29,
+        "n": 111,
+        "d": 31,
         "u": "casos de uso",
         "isFocos": false,
         "isCus": true,
-        "feat_total": 94,
-        "feat_ent": 29,
+        "feat_total": 111,
+        "feat_ent": 31,
         "buckets": {
-          "100": 29,
+          "100": 31,
           "75": 0,
           "50": 0,
-          "20": 12,
-          "0": 53
+          "20": 16,
+          "0": 64
         },
         "n_vigentes": 111,
-        "n_fuera_ind": 17
+        "n_fuera_ind": 0
       }
     }
   }

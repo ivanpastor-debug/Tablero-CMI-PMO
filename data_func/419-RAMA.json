@@ -1,8 +1,8 @@
 {
   "codigo": "419-RAMA",
-  "corte": "2026-12-17",
-  "generado": "2026-12-17 10:17",
-  "archivo": "HU_419-RAMA_20261217.csv",
+  "corte": "2026-12-18",
+  "generado": "2026-12-18 10:29",
+  "archivo": "HU_419-RAMA_20261218.csv",
   "epics": [
     {
       "i": "531912",
@@ -10,7 +10,7 @@
       "n_f": 13,
       "n": 63,
       "term": 4,
-      "pct": 0.5952
+      "pct": 0.627
     },
     {
       "i": "373561",
@@ -42,7 +42,7 @@
       "n_f": 8,
       "n": 42,
       "term": 0,
-      "pct": 0.3638
+      "pct": 0.3852
     },
     {
       "i": "407898",
@@ -543,14 +543,14 @@
     {
       "i": "598104",
       "t": "SP8_PR_F3_ASOCIACION Y/O MODIFICACION DJ A PROCESO MASIVA",
-      "e": "1. En Planeacion",
+      "e": "2. En Curso",
       "ep": "585964",
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_9",
       "n": 6,
       "term": 0,
-      "pct": 0.3,
+      "pct": 0.45,
       "n_pct": 6,
-      "tac": 0.0667
+      "tac": 0.1667
     },
     {
       "i": "360626",
@@ -596,9 +596,9 @@
       "ept": "419_EP_RAMA_ PRIORIZACIÓN_8",
       "n": 5,
       "term": 0,
-      "pct": 0.5,
+      "pct": 0.9,
       "n_pct": 5,
-      "tac": 0.2
+      "tac": 0.75
     },
     {
       "i": "532409",
@@ -1018,7 +1018,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "360687",
@@ -1030,7 +1031,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "360688",
@@ -1042,7 +1044,8 @@
       "term": 0,
       "pct": null,
       "n_pct": 0,
-      "az": 1
+      "az": 1,
+      "tac": 0.0
     },
     {
       "i": "591816",
@@ -4476,10 +4479,10 @@
     {
       "i": "401391",
       "t": "419_PR_CFA_HU001_Comportamiento_Flujo_Autorizacion",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.9,
       "f": "401379",
       "ep": "531912",
       "r": "Jhon Fredy Valencia Naranjo"
@@ -4487,10 +4490,10 @@
     {
       "i": "401680",
       "t": "419_PR_CFR_HU002_Comportamiento_Flujo_Rechazo",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.9,
       "f": "401379",
       "ep": "531912",
       "r": "Jhon Fredy Valencia Naranjo"
@@ -5037,10 +5040,10 @@
     {
       "i": "417198",
       "t": "419_PR_CFR_HU003_Generalidades",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.9,
       "f": "401379",
       "ep": "531912",
       "r": "Jhon Fredy Valencia Naranjo"
@@ -6082,10 +6085,10 @@
     {
       "i": "547686",
       "t": "419_PB_TEC001_Arquitectura_De_Datos",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.9,
       "f": "401379",
       "ep": "531912",
       "r": "Jhon Fredy Valencia Naranjo"
@@ -6159,10 +6162,10 @@
     {
       "i": "551319",
       "t": "419_PR_TEC002_Arquitectura_Tecnologica",
-      "e": "7. Backlog QA",
-      "p": "QA",
+      "e": "8.2 Aprobación por Cliente UAT",
+      "p": "CLIENTE",
       "a": 1,
-      "v": 0.5,
+      "v": 0.9,
       "f": "401379",
       "ep": "531912",
       "r": "Jhon Fredy Valencia Naranjo"
@@ -6720,24 +6723,24 @@
     {
       "i": "598107",
       "t": "419_PR_HU001_Descargar_y_Carga_Plantilla_Asociación_modificación_proceso_DJ",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "598104",
       "ep": "585964",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Guillermo Peñaranda Hernandez"
     },
     {
       "i": "598113",
       "t": "419_PR_HU002_Autorización_Rechazo_del _cargue_masivo_asociacion_modificacion_proceso_DJ",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "598104",
       "ep": "585964",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Guillermo Peñaranda Hernandez"
     },
     {
       "i": "598120",
@@ -6753,13 +6756,13 @@
     {
       "i": "598124",
       "t": "419_PR_HU004_Consulta_Registros_no_procesados_del _cargue_masivo_asociacion_modificacion_proceso_DJ",
-      "e": "1. En Planeacion",
-      "p": "REQUERIMIENTOS",
+      "e": "2. En Curso",
+      "p": "DESARROLLO",
       "a": 1,
-      "v": 0.2,
+      "v": 0.5,
       "f": "598104",
       "ep": "585964",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Guillermo Peñaranda Hernandez"
     },
     {
       "i": "598388",
@@ -6836,7 +6839,7 @@
       "v": 0.5,
       "f": "598104",
       "ep": "585964",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Guillermo Peñaranda Hernandez"
     },
     {
       "i": "600098",
@@ -6902,7 +6905,7 @@
       "v": 0.5,
       "f": "598104",
       "ep": "585964",
-      "r": "Nicolas Giraldo Arenas"
+      "r": "Guillermo Peñaranda Hernandez"
     }
   ],
   "kpi": {
@@ -6914,7 +6917,7 @@
     "n_feature_con_hu": 70,
     "feature_sin_hu": 106,
     "hu_omitidas": 0,
-    "pct_global": 0.8027,
+    "pct_global": 0.81,
     "term_global": 125,
     "feature_sin_frente": 2,
     "hu_sin_frente": 0,
@@ -6924,41 +6927,60 @@
     "feature_removidas_excluidas": 0
   },
   "cmi": {
-    "tactico": 0.2624,
-    "estrategico": 0.1387,
-    "n": 173,
+    "tactico": 0.2616,
+    "estrategico": 0.1364,
+    "n": 176,
     "d": 24,
     "u": "funcionalidades",
     "isEpics": false,
-    "feat_total": 173,
+    "feat_total": 176,
     "feat_ent": 24,
     "hu_total": 399,
     "buckets": {
       "100": 125,
-      "75": 152,
+      "75": 157,
       "50": 16,
-      "20": 75,
-      "0": 31
+      "20": 73,
+      "0": 28
     },
     "hu_buckets": {
       "100": 125,
-      "75": 152,
+      "75": 157,
       "50": 16,
-      "20": 75,
-      "0": 31
+      "20": 73,
+      "0": 28
     },
     "feat_buckets": {
       "100": 24,
-      "75": 20,
+      "75": 21,
       "50": 3,
-      "20": 14,
-      "0": 112
+      "20": 13,
+      "0": 115
     },
     "n_con_hu": 70,
-    "n_sin_hu": 103,
-    "n_cerr_sin_hu": 3,
-    "n_cerr_sin_hu_cuentan": 0,
-    "cerr_sin_hu_cuentan": [],
+    "n_sin_hu": 106,
+    "n_cerr_sin_hu": 0,
+    "n_cerr_sin_hu_cuentan": 3,
+    "cerr_sin_hu_cuentan": [
+      {
+        "i": "360686",
+        "t": "419_FT_RAMA_ADMINISTRACIÓN_DIVIPOLA_V1",
+        "e": "3. Entregado",
+        "ept": "419_EP_RAMA_PRIORIZACIÓN_2"
+      },
+      {
+        "i": "360687",
+        "t": "419_FT_RAMA_ADMINISTRACIÓN_DE_SECCIONALES_v1",
+        "e": "4. Cerrado",
+        "ept": "(sin frente)"
+      },
+      {
+        "i": "360688",
+        "t": "419_FT_RAMA_ ADMINISTRACIÓN_TIPO_DE_DEPENDENCIA_V1",
+        "e": "4. Cerrado",
+        "ept": "(sin frente)"
+      }
+    ],
     "n_fuera_ind": 0,
     "n_vigentes": 176
   }
